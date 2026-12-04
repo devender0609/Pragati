@@ -1,0 +1,26 @@
+[p1:3] 4.1 Introduction
+[p1:4] In the previous chapter, we have studied about matrices
+[p1:5] and algebra of matrices. We have also learnt that a system
+[p1:6] of algebraic equations can be expressed in the form of
+[p1:7] matrices. This means, a system of linear equations like
+[p1:8]                            a1 x + b1 y = c 1
+[p1:9]                            a2 x + b2 y = c 2
+[p1:10]                       a b   x c 
+[p1:11] can be represented as  1 1    =  1  . Now, this
+[p1:12]                        a2 b2   y  c2 
+[p1:13] system of equations has a unique solution or not, is
+[p1:14] determined by the number a1 b2 – a2 b1. (Recall that if
+[p1:15]  a1 b1                                                                P.S. Laplace
+[p1:16]    ≠    or, a1 b2 – a2 b1 ≠ 0, then the system of linear
+[p1:17]  a2 b2                                                                (1749-1827)
+[p1:18] equations has a unique solution). The number a1 b2 – a2 b1
+[p1:19]                                                                                 a b 
+[p1:20] which determines uniqueness of solution is associated with the matrix A =  1 1 
+[p1:21]                                                                                  a2 b2 
+[p1:22] and is called the determinant of A or det A. Determinants have wide applications in
+[p1:23] Engineering, Science, Economics, Social Science, etc.
+[p1:24]     In this chapter, we shall study determinants up to order three only with real entries.
+[p1:25] Also, we will study various properties of determinants, minors, cofactors and applications
+[p1:26] of determinants in finding the area of a triangle, adjoint and inverse of a square matrix,
+[p1:27] consistency and inconsistency of system of linear equations and solution of linear
+[p1:28] equations in two or three variables using inverse of a matrix.

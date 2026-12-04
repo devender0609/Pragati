@@ -1,0 +1,117 @@
+[p30:15]                      Miscellaneous Exercise on Chapter 13
+[p30:16]   1. A and B are two events such that P (A) ≠ 0. Find P(B|A), if
+[p30:17]        (i) A is a subset of B           (ii) A ∩ B = φ
+[p30:18]   2. A couple has two children,
+[p30:19]         (i) Find the probability that both children are males, if it is known that at least
+[p30:20]             one of the children is male.
+[p30:21]         (ii) Find the probability that both children are females, if it is known that the
+[p30:22]              elder child is a female.
+[p30:23]   3. Suppose that 5% of men and 0.25% of women have grey hair. A grey haired
+[p30:24]      person is selected at random. What is the probability of this person being male?
+[p30:25]      Assume that there are equal number of males and females.
+[p30:26]   4. Suppose that 90% of people are right-handed. What is the probability that
+[p30:27]      at most 6 of a random sample of 10 people are right-handed?
+[p30:28]   5. If a leap year is selected at random, what is the chance that it will contain 53
+[p30:29]      tuesdays?
+[p30:30]   6. Suppose we have four boxes A,B,C and D containing coloured marbles as given
+[p30:31]      below:
+[p31:0]                      Box              Marble colour
+[p31:1]                                Red           White           Black
+[p31:2]                       A          1              6               3
+[p31:3]                       B          6              2               2
+[p31:4]                       C          8              1               1
+[p31:5]                       D          0              6               4
+[p31:6]         One of the boxes has been selected at random and a single marble is drawn from
+[p31:7] it. If the marble is red, what is the probability that it was drawn from box A?, box B?,
+[p31:8] box C?
+[p31:9]    7. Assume that the chances of a patient having a heart attack is 40%. It is also
+[p31:10]          assumed that a meditation and yoga course reduce the risk of heart attack by
+[p31:11]          30% and prescription of certain drug reduces its chances by 25%. At a time a
+[p31:12]          patient can choose any one of the two options with equal probabilities. It is given
+[p31:13]          that after going through one of the two options the patient selected at random
+[p31:14]          suffers a heart attack. Find the probability that the patient followed a course of
+[p31:15]          meditation and yoga?
+[p31:16]    8. If each element of a second order determinant is either zero or one, what is the
+[p31:17]          probability that the value of the determinant is positive? (Assume that the indi-
+[p31:18]          vidual entries of the determinant are chosen independently, each value being
+[p31:19]                                 1
+[p31:20]       assumed with probability    ).
+[p31:21]                                 2
+[p31:22]   9. An electronic assembly consists of two subsystems, say, A and B. From previ-
+[p31:23]      ous testing procedures, the following probabilities are assumed to be known:
+[p31:24]                          P(A fails) = 0.2
+[p31:25]                     P(B fails alone) = 0.15
+[p31:26]                     P(A and B fail) = 0.15
+[p31:27]      Evaluate the following probabilities
+[p31:28]        (i) P(A fails|B has failed)        (ii) P(A fails alone)
+[p31:29] 10. Bag I contains 3 red and 4 black balls and Bag II contains 4 red and 5 black balls.
+[p31:30]     One ball is transferred from Bag I to Bag II and then a ball is drawn from Bag II.
+[p31:31]     The ball so drawn is found to be red in colour. Find the probability that the
+[p31:32]     transferred ball is black.
+[p31:33] Choose the correct answer in each of the following:
+[p31:34]  11. If A and B are two events such that P(A) ≠ 0 and P(B | A) = 1, then
+[p31:35]       (A) A ⊂ B            (B) B ⊂ A            (C) B = φ           (D) A = φ
+[p32:0] 12. If P(A|B) > P(A), then which of the following is correct :
+[p32:1]      (A) P(B|A) < P(B)                            (B) P(A ∩ B) < P(A) . P(B)
+[p32:2]      (C) P(B|A) > P(B)                            (D) P(B|A) = P(B)
+[p32:3] 13. If A and B are any two events such that P(A) + P(B) – P(A and B) = P(A), then
+[p32:4]      (A) P(B|A) = 1                               (B) P(A|B) = 1
+[p32:5]      (C) P(B|A) = 0                               (D) P(A|B) = 0
+[p32:6]                                        Summary
+[p32:7]   The salient features of the chapter are –
+[p32:8]   ® The conditional probability of an event E, given the occurrence of the event F
+[p32:9]                                 P (E ∩ F)
+[p32:10]        is given by P(E | F) =             , P(F) ≠ 0
+[p32:11]                                    P(F)
+[p32:12]   ® 0 ≤ P (E|F) ≤ 1,             P (E′|F) = 1 – P (E|F)
+[p32:13]     P ((E ∪ F)|G) = P (E|G) + P (F|G) – P ((E ∩ F)|G)
+[p32:14]   ® P (E ∩ F) = P (E) P (F|E), P (E) ≠ 0
+[p32:15]     P (E ∩ F) = P (F) P (E|F), P (F) ≠ 0
+[p32:16]   ® If E and F are independent, then
+[p32:17]     P (E ∩ F) = P (E) P (F)
+[p32:18]     P (E|F) = P (E), P (F) ≠ 0
+[p32:19]     P (F|E) = P (F), P(E) ≠ 0
+[p32:20]   ® Theorem of total probability
+[p32:21]     Let {E1, E2, ...,En) be a partition of a sample space and suppose that each of
+[p32:22]     E1, E2, ..., En has nonzero probability. Let A be any event associated with S,
+[p32:23]     then
+[p32:24]     P(A) = P(E1) P (A|E1) + P (E2) P (A|E2) + ... + P (En) P(A|En)
+[p32:25]   ® Bayes' theorem If E1, E2, ..., En are events which constitute a partition of
+[p32:26]     sample space S, i.e. E1, E2, ..., En are pairwise disjoint and E1 4 E2 4 ... 4 En = S
+[p32:27]     and A be any event with nonzero probability, then
+[p32:28]                                            P(E i ) P(A|Ei )
+[p32:29]                           P(E i | A) = n
+[p32:30]                                       ∑ P(E j ) P (A|E j )
+[p32:31]                                       j =1
+[p33:0]                                   Historical Note
+[p33:1]        The earliest indication on measurement of chances in game of dice appeared
+[p33:2]   in 1477 in a commentary on Dante's Divine Comedy. A treatise on gambling
+[p33:3]   named liber de Ludo Alcae, by Geronimo Carden (1501-1576) was published
+[p33:4]   posthumously in 1663. In this treatise, he gives the number of favourable cases
+[p33:5]   for each event when two dice are thrown.
+[p33:6]        Galileo (1564-1642) gave casual remarks concerning the correct evaluation
+[p33:7]   of chance in a game of three dice. Galileo analysed that when three dice are
+[p33:8]   thrown, the sum of the number that appear is more likely to be 10 than the sum 9,
+[p33:9]   because the number of cases favourable to 10 are more than the number of
+[p33:10]   cases for the appearance of number 9.
+[p33:11]        Apart from these early contributions, it is generally acknowledged that the
+[p33:12]   true origin of the science of probability lies in the correspondence between two
+[p33:13]   great men of the seventeenth century, Pascal (1623-1662) and Pierre de Fermat
+[p33:14]   (1601-1665). A French gambler, Chevalier de Metre asked Pascal to explain
+[p33:15]   some seeming contradiction between his theoretical reasoning and the
+[p33:16]   observation gathered from gambling. In a series of letters written around 1654,
+[p33:17]   Pascal and Fermat laid the first foundation of science of probability. Pascal solved
+[p33:18]   the problem in algebraic manner while Fermat used the method of combinations.
+[p33:19]        Great Dutch Scientist, Huygens (1629-1695), became acquainted with the
+[p33:20]   content of the correspondence between Pascal and Fermat and published a first
+[p33:21]   book on probability, "De Ratiociniis in Ludo Aleae" containing solution of many
+[p33:22]   interesting rather than difficult problems on probability in games of chances.
+[p33:23]        The next great work on probability theory is by Jacob Bernoulli (1654-1705),
+[p33:24]   in the form of a great book, "Ars Conjectendi" published posthumously in 1713
+[p33:25]   by his nephew, Nicholes Bernoulli. To him is due the discovery of one of the most
+[p33:26]   important probability distribution known as Binomial distribution. The next
+[p33:27]   remarkable work on probability lies in 1993. A. N. Kolmogorov (1903-1987) is
+[p33:28]   credited with the axiomatic theory of probability. His book, ‘Foundations of
+[p33:29]   probability’ published in 1933, introduces probability as a set function and is
+[p33:30]   considered a ‘classic!’.
+[p33:31]                                        —v—

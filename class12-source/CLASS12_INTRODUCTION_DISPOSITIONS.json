@@ -1,0 +1,173 @@
+{
+ "generatedBy": "tools/class12/sourceScopeRecords.py (checkpoint 119, c12.11; errata ledger c121)",
+ "count": 13,
+ "rule": "An introduction is not assumed non-instructional: each was read in full and classified.",
+ "introductions": [
+  {
+   "section": "1.1",
+   "disposition": "INSTRUCTIONAL_DEFINITION",
+   "evidence": {
+    "at": "1.1 p1:24",
+    "quote": "we define mathematically a relation R from A to B as an arbitrary subset",
+    "verified": true
+   },
+   "content": "Defines a relation as a subset of A × B and the notation a R b; §1.2 builds on it.",
+   "sourceIssues": [
+    "STALE_PREVIEW: promises 'binary operations', absent from the 2026-27 chapter"
+   ]
+  },
+  {
+   "section": "2.1",
+   "disposition": "PREREQUISITE_RECALL",
+   "evidence": {
+    "at": "2.1 p1:6",
+    "quote": "In Chapter 1, we have studied that the inverse of a function",
+    "verified": true
+   },
+   "content": "Recalls that f⁻¹ exists iff f is one-one and onto, and that trig functions need restricted domains — the premise of §2.2.",
+   "sourceIssues": [
+    "STALE_PREVIEW: 'some elementary properties will also be discussed' refers to §2.3, which is NCERT-only"
+   ]
+  },
+  {
+   "section": "3.1",
+   "disposition": "MOTIVATIONAL_FRAMING",
+   "evidence": {
+    "at": "3.1 p1:2",
+    "quote": "The knowledge of matrices is necessary in various branches of mathematics",
+    "verified": true
+   },
+   "content": "Applications of matrices; no definition or procedure.",
+   "sourceIssues": []
+  },
+  {
+   "section": "4.1",
+   "disposition": "INSTRUCTIONAL_DEFINITION",
+   "evidence": {
+    "at": "4.1 p1:20",
+    "quote": "which determines uniqueness of solution is associated with the matrix A",
+    "verified": true
+   },
+   "content": "Introduces det A as the number a1b2 − a2b1 that decides uniqueness of a 2 × 2 system; states the order-3, real-entries scope.",
+   "sourceIssues": [
+    "STALE_PREVIEW: 'we will study various properties of determinants' — no such section in the 2026-27 chapter"
+   ]
+  },
+  {
+   "section": "5.1",
+   "disposition": "PREREQUISITE_RECALL",
+   "evidence": {
+    "at": "5.1 p1:6",
+    "quote": "This chapter is essentially a continuation of our study of",
+    "verified": true
+   },
+   "content": "Places the chapter after Class XI differentiation of polynomial and trigonometric functions.",
+   "sourceIssues": []
+  },
+  {
+   "section": "6.1",
+   "disposition": "MOTIVATIONAL_FRAMING",
+   "evidence": {
+    "at": "6.1 p1:10",
+    "quote": "how the derivative can be used (i) to determine rate of change of quantities",
+    "verified": true
+   },
+   "content": "Lists applications.",
+   "sourceIssues": [
+    "STALE_PREVIEW: promises 'equations of tangent and normal' and 'approximate value of certain quantities', absent from the 2026-27 chapter"
+   ]
+  },
+  {
+   "section": "7.1",
+   "disposition": "INSTRUCTIONAL_DEFINITION",
+   "evidence": {
+    "at": "7.1 p1:17",
+    "quote": "function as a derivative are called anti derivatives (or",
+    "verified": true
+   },
+   "content": "Defines antiderivative/primitive, indefinite integral and integration, and frames the two problems (antiderivative, area).",
+   "sourceIssues": []
+  },
+  {
+   "section": "8.1",
+   "disposition": "MOTIVATIONAL_FRAMING",
+   "evidence": {
+    "at": "8.1 p1:19",
+    "quote": "area between lines and arcs of circles, parabolas and",
+    "verified": true
+   },
+   "content": "States the chapter's curve scope (standard forms only).",
+   "sourceIssues": [
+    "STALE_PREVIEW: says the previous chapter computed area 'while calculating definite integral as the limit of a sum' — §7.7 only mentions limit of a sum",
+    "PROMISE_NOT_TAUGHT: parabolas are promised but no worked parabola example exists (see atomic audit III.4#02.b)"
+   ]
+  },
+  {
+   "section": "9.1",
+   "disposition": "INSTRUCTIONAL_DEFINITION",
+   "evidence": {
+    "at": "9.1 p1:16",
+    "quote": "An equation of the form (1) is known as a differential",
+    "verified": true
+   },
+   "content": "Informal definition of a differential equation as dy/dx = g(x).",
+   "sourceIssues": [
+    "STALE_PREVIEW: promises 'formation of differential equations' and applications, absent from the 2026-27 chapter"
+   ]
+  },
+  {
+   "section": "10.1",
+   "disposition": "INSTRUCTIONAL_DEFINITION",
+   "evidence": {
+    "at": "10.1 p1:12",
+    "quote": "is a real number. Such quantities are called scalars",
+    "verified": true
+   },
+   "content": "Defines scalar and vector quantities — the only place NCERT does (atomic audit IV.1#01.a).",
+   "sourceIssues": []
+  },
+  {
+   "section": "11.1",
+   "disposition": "PREREQUISITE_RECALL",
+   "evidence": {
+    "at": "11.1 p1:5",
+    "quote": "dimensions, and the introduction to three dimensional",
+    "verified": true
+   },
+   "content": "Recalls Class XI 3-D coordinates and Chapter 10 vectors.",
+   "sourceIssues": [
+    "STALE_PREVIEW: promises planes, angle between planes / line and plane, distance of a point from a plane — the 2026-27 chapter covers lines only"
+   ]
+  },
+  {
+   "section": "12.1",
+   "disposition": "MOTIVATING_PROBLEM",
+   "evidence": {
+    "at": "12.1 p1:12",
+    "quote": "A furniture dealer deals in only two items–tables and",
+    "verified": true
+   },
+   "content": "Poses the furniture-dealer problem that §12.2 formalises; names optimisation problems.",
+   "sourceIssues": []
+  },
+  {
+   "section": "13.1",
+   "disposition": "PREREQUISITE_RECALL",
+   "evidence": {
+    "at": "13.1 p1:5",
+    "quote": "In earlier Classes, we have studied the probability as a",
+    "verified": true
+   },
+   "content": "Recalls axiomatic and classical probability and the addition rule.",
+   "sourceIssues": [
+    "STALE_PREVIEW: promises random variables, probability distributions, mean/variance and the Binomial distribution — absent from the 2026-27 chapter"
+   ]
+  }
+ ],
+ "dispositionCounts": {
+  "INSTRUCTIONAL_DEFINITION": 5,
+  "MOTIVATING_PROBLEM": 1,
+  "MOTIVATIONAL_FRAMING": 3,
+  "PREREQUISITE_RECALL": 4
+ }
+}

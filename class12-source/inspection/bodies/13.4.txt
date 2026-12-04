@@ -1,0 +1,230 @@
+[p12:8] 13.4 Independent Events
+[p12:9] Consider the experiment of drawing a card from a deck of 52 playing cards, in which
+[p12:10] the elementary events are assumed to be equally likely. If E and F denote the events
+[p12:11] 'the card drawn is a spade' and 'the card drawn is an ace' respectively, then
+[p12:12]                                         13 1                4    1
+[p12:13]                                 P(E) =    = and P(F) =        =
+[p12:14]                                         52 4               52 13
+[p12:15] Also E and F is the event ' the card drawn is the ace of spades' so that
+[p12:16]                                          1
+[p12:17]                            P(E ∩ F) =
+[p12:18]                                          52
+[p12:19]                                                    1
+[p12:20]                                        P (E ∩ F) 52 1
+[p12:21] Hence                         P(E|F) =          =    =
+[p12:22]                                           P (F)    1 4
+[p12:23]                                                   13
+[p12:24]                    1
+[p12:25]     Since P(E) =     = P (E|F), we can say that the occurrence of event F has not
+[p12:26]                    4
+[p12:27] affected the probability of occurrence of the event E.
+[p12:28] We also have
+[p12:29]                                                   1
+[p12:30]                                        P (E ∩ F) 52 1
+[p12:31]                               P(F|E) =          =   = = P(F)
+[p12:32]                                           P(E)    1 13
+[p12:33]                                                   4
+[p12:34]                       1
+[p12:35]     Again, P (F) =       = P (F|E) shows that occurrence of event E has not affected
+[p12:36]                      13
+[p12:37] the probability of occurrence of the event F.
+[p12:38]     Thus, E and F are two events such that the probability of occurrence of one of
+[p12:39] them is not affected by occurrence of the other.
+[p12:40] Such events are called independent events.
+[p13:0] Definition 2 Two events E and F are said to be independent, if
+[p13:1]                               P (F|E) = P (F) provided P (E) ≠ 0
+[p13:2] and                           P (E|F) = P (E) provided P (F) ≠ 0
+[p13:3] Thus, in this definition we need to have P (E) ≠ 0 and P(F) ≠ 0
+[p13:4] Now, by the multiplication rule of probability, we have
+[p13:5]                            P (E ∩ F) = P(E) . P (F|E)                        ... (1)
+[p13:6] If E and F are independent, then (1) becomes
+[p13:7]                            P (E ∩ F) = P(E) . P(F)                           ... (2)
+[p13:8] Thus, using (2), the independence of two events is also defined as follows:
+[p13:9] Definition 3 Let E and F be two events associated with the same random experiment,
+[p13:10] then E and F are said to be independent if
+[p13:11]                            P (E ∩ F) = P(E) . P (F)
+[p13:12] Remarks
+[p13:13]   (i) Two events E and F are said to be dependent if they are not independent, i.e. if
+[p13:14]                                P(E ∩ F ) ≠ P (E) . P (F)
+[p13:15]  (ii) Sometimes there is a confusion between independent events and mutually
+[p13:16]       exclusive events. Term ‘independent’ is defined in terms of ‘probability of events’
+[p13:17]       whereas mutually exclusive is defined in term of events (subset of sample space).
+[p13:18]       Moreover, mutually exclusive events never have an outcome common, but
+[p13:19]       independent events, may have common outcome. Clearly, ‘independent’ and
+[p13:20]       ‘mutually exclusive’ do not have the same meaning.
+[p13:21]       In other words, two independent events having nonzero probabilities of occurrence
+[p13:22]       can not be mutually exclusive, and conversely, i.e. two mutually exclusive events
+[p13:23]       having nonzero probabilities of occurrence can not be independent.
+[p13:24] (iii) Two experiments are said to be independent if for every pair of events E and F,
+[p13:25]       where E is associated with the first experiment and F with the second experiment,
+[p13:26]       the probability of the simultaneous occurrence of the events E and F when the
+[p13:27]       two experiments are performed is the product of P(E) and P(F) calculated
+[p13:28]       separately on the basis of two experiments, i.e., P (E ∩ F) = P (E) . P(F)
+[p13:29] (iv) Three events A, B and C are said to be mutually independent, if
+[p13:30]                            P (A ∩ B) = P (A) P (B)
+[p13:31]                           P (A ∩ C) = P (A) P (C)
+[p13:32]                           P (B ∩ C) = P (B) P(C)
+[p13:33]       and            P (A ∩ B ∩ C) = P (A) P (B) P (C)
+[p14:0]    If at least one of the above is not true for three given events, we say that the
+[p14:1] events are not independent.
+[p14:2] Example 10 A die is thrown. If E is the event ‘the number appearing is a multiple of
+[p14:3] 3’ and F be the event ‘the number appearing is even’ then find whether E and F are
+[p14:4] independent ?
+[p14:5] Solution We know that the sample space is S = {1, 2, 3, 4, 5, 6}
+[p14:6] Now           E = { 3, 6}, F = { 2, 4, 6} and E ∩ F = {6}
+[p14:7]                           2 1        3 1                1
+[p14:8] Then            P (E) =    = , P(F) = = and P (E ∩ F) =
+[p14:9]                           6 3        6 2                6
+[p14:10] Clearly         P (E ∩ F) = P(E). P (F)
+[p14:11] Hence           E and F are independent events.
+[p14:12] Example 11 An unbiased die is thrown twice. Let the event A be ‘odd number on the
+[p14:13] first throw’ and B the event ‘odd number on the second throw’. Check the independence
+[p14:14] of the events A and B.
+[p14:15] Solution If all the 36 elementary events of the experiment are considered to be equally
+[p14:16] likely, we have
+[p14:17]                                       18 1              18 1
+[p14:18]                                P(A) =     = and P (B) = =
+[p14:19]                                       36 2              36 2
+[p14:20] Also                      P (A ∩ B) = P (odd number on both throws)
+[p14:21]                                           9 1
+[p14:22]                                      =     =
+[p14:23]                                          36 4
+[p14:24]                                          1 1 1
+[p14:25] Now                       P (A) P(B) =    × =
+[p14:26]                                          2 2 4
+[p14:27] Clearly                   P (A ∩ B) = P (A) × P (B)
+[p14:28] Thus,           A and B are independent events
+[p14:29] Example 12 Three coins are tossed simultaneously. Consider the event E ‘three heads
+[p14:30] or three tails’, F ‘at least two heads’ and G ‘at most two heads’. Of the pairs (E,F),
+[p14:31] (E,G) and (F,G), which are independent? which are dependent?
+[p14:32] Solution The sample space of the experiment is given by
+[p14:33]                   S = {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}
+[p14:34] Clearly           E = {HHH, TTT}, F= {HHH, HHT, HTH, THH}
+[p15:0] and                     G = {HHT, HTH, THH, HTT, THT, TTH, TTT}
+[p15:1] Also               E ∩ F = {HHH}, E ∩ G = {TTT}, F ∩ G = {HHT, HTH, THH}
+[p15:2]                               2 1         4 1         7
+[p15:3] Therefore           P (E) =    = , P (F) = = , P(G) =
+[p15:4]                               8 4         8 2         8
+[p15:5]                               1              1             3
+[p15:6] and             P (E ∩F) =      , P (E ∩ G) = , P(F ∩ G) =
+[p15:7]                               8              8             8
+[p15:8]                               1 1 1               1 7 7
+[p15:9] Also         P(E) . P (F) =    × = , P(E) ⋅ P(G) = × =
+[p15:10]                               4 2 8               4 8 32
+[p15:11]                               1 7 7
+[p15:12] and          P(F) . P(G) =     × =
+[p15:13]                               2 8 16
+[p15:14] Thus           P (E ∩ F) = P(E) . P(F)
+[p15:15]                P (E ∩ G) ≠ P(E) . P(G)
+[p15:16] and            P (F ∩ G) ≠ P (F) . P(G)
+[p15:17]     Hence, the events (E and F) are independent, and the events (E and G) and
+[p15:18] (F and G) are dependent.
+[p15:19] Example 13 Prove that if E and F are independent events, then so are the events
+[p15:20] E and F′.
+[p15:21] Solution Since E and F are independent, we have
+[p15:22]                P (E ∩ F) = P(E) . P(F)                                                 ....(1)
+[p15:23]      From the venn diagram in Fig 13.3, it is clear
+[p15:24] that E ∩ F and E ∩ F ′ are mutually exclusive events                    (E ’ ∩ F ’ )       S
+[p15:25]                                                           E                            F
+[p15:26] and also E =(E ∩ F) ∪ (E ∩ F′).
+[p15:27] Therefore           P (E) = P(E ∩ F) + P(E ∩ F′)
+[p15:28] or            P (E ∩ F′) = P(E) − P(E ∩ F)
+[p15:29]                                                        (E ∩ F ’ )                  (E ’∩ F)
+[p15:30]                           = P(E) − P(E) . P(F)                       (E ∩ F)
+[p15:31]                             (by (1))                                Fig 13.3
+[p15:32]                           = P(E) (1−P(F))
+[p15:33]                           = P(E). P(F′)
+[p15:34] Hence, E and F′ are independent
+[p16:0]  A Note In a similar manner, it can be shown that if the events E and F are
+[p16:1]  independent, then
+[p16:2]     (a) E′ and F are independent,
+[p16:3]     (b) E′ and F′ are independent
+[p16:4] Example 14 If A and B are two independent events, then the probability of occurrence
+[p16:5] of at least one of A and B is given by 1– P(A′) P(B′)
+[p16:6] Solution We have
+[p16:7]          P (at least one of A and B) = P(A ∪ B)
+[p16:8]                                      = P(A) + P(B) − P(A ∩ B)
+[p16:9]                                      = P(A) + P(B) − P(A) P(B)
+[p16:10]                                      = P(A) + P(B) [1−P(A)]
+[p16:11]                                      = P(A) + P(B). P(A′)
+[p16:12]                                      = 1− P(A′) + P(B) P(A′)
+[p16:13]                                      = 1− P(A′) [1− P(B)]
+[p16:14]                                      = 1− P(A′) P (B′)
+[p16:15]                                  EXERCISE 13.2
+[p16:16]                  3            1
+[p16:17]   1. If P(A) =     and P (B) = , find P (A ∩ B) if A and B are independent events.
+[p16:18]                  5            5
+[p16:19]   2. Two cards are drawn at random and without replacement from a pack of 52
+[p16:20]      playing cards. Find the probability that both the cards are black.
+[p16:21]   3. A box of oranges is inspected by examining three randomly selected oranges
+[p16:22]      drawn without replacement. If all the three oranges are good, the box is approved
+[p16:23]      for sale, otherwise, it is rejected. Find the probability that a box containing 15
+[p16:24]      oranges out of which 12 are good and 3 are bad ones will be approved for sale.
+[p16:25]   4. A fair coin and an unbiased die are tossed. Let A be the event ‘head appears on
+[p16:26]      the coin’ and B be the event ‘3 on the die’. Check whether A and B are
+[p16:27]      independent events or not.
+[p16:28]   5. A die marked 1, 2, 3 in red and 4, 5, 6 in green is tossed. Let A be the event,
+[p16:29]      ‘the number is even,’ and B be the event, ‘the number is red’. Are A and B
+[p16:30]      independent?
+[p16:31]                                        3           3                1
+[p16:32]   6. Let E and F be events with P (E) = , P (F) =    and P (E ∩ F) = . Are
+[p16:33]                                        5          10                5
+[p16:34]      E and F independent?
+[p17:0]                                                               1              3
+[p17:1]  7. Given that the events A and B are such that P(A) =          , P(A ∪ B) =   and
+[p17:2]                                                               2              5
+[p17:3]     P(B) = p. Find p if they are (i) mutually exclusive (ii) independent.
+[p17:4]  8. Let A and B be independent events with P (A) = 0.3 and P(B) = 0.4. Find
+[p17:5]        (i) P (A ∩ B)                      (ii) P (A ∪ B)
+[p17:6]      (iii) P (A|B)                       (iv) P (B|A)
+[p17:7]                                                       1           1                1
+[p17:8]  9. If A and B are two events such that P(A) =          , P (B) =   and P (A ∩ B) = ,
+[p17:9]                                                       4           2                8
+[p17:10]       find P (not A and not B).
+[p17:11]                                               1           7                          1
+[p17:12] 10. Events A and B are such that P (A) =        , P(B) =     and P(not A or not B) = .
+[p17:13]                                               2          12                          4
+[p17:14]     State whether A and B are independent ?
+[p17:15] 11. Given two independent events A and B such that P(A) = 0.3, P(B) = 0.6.
+[p17:16]     Find
+[p17:17]        (i) P(A and B)                       (ii) P(A and not B)
+[p17:18]      (iii) P(A or B)                       (iv) P(neither A nor B)
+[p17:19] 12. A die is tossed thrice. Find the probability of getting an odd number at least once.
+[p17:20] 13. Two balls are drawn at random with replacement from a box containing 10 black
+[p17:21]     and 8 red balls. Find the probability that
+[p17:22]        (i) both balls are red.
+[p17:23]       (ii) first ball is black and second is red.
+[p17:24]      (iii) one of them is black and other is red.
+[p17:25]                                                                                 1     1
+[p17:26] 14. Probability of solving specific problem independently by A and B are          and
+[p17:27]                                                                                 2     3
+[p17:28]     respectively. If both try to solve the problem independently, find the probability
+[p17:29]     that
+[p17:30]         (i) the problem is solved           (ii) exactly one of them solves the problem.
+[p17:31] 15. One card is drawn at random from a well shuffled deck of 52 cards. In which of
+[p17:32]     the following cases are the events E and F independent ?
+[p17:33]         (i) E : ‘the card drawn is a spade’
+[p17:34]             F : ‘the card drawn is an ace’
+[p17:35]        (ii) E : ‘the card drawn is black’
+[p17:36]             F : ‘the card drawn is a king’
+[p17:37]       (iii) E : ‘the card drawn is a king or queen’
+[p17:38]             F : ‘the card drawn is a queen or jack’.
+[p18:0] 16. In a hostel, 60% of the students read Hindi newspaper, 40% read English
+[p18:1]      newspaper and 20% read both Hindi and English newspapers. A student is
+[p18:2]      selected at random.
+[p18:3]      (a) Find the probability that she reads neither Hindi nor English newspapers.
+[p18:4]      (b) If she reads Hindi newspaper, find the probability that she reads English
+[p18:5]          newspaper.
+[p18:6]      (c) If she reads English newspaper, find the probability that she reads Hindi
+[p18:7]          newspaper.
+[p18:8] Choose the correct answer in Exercises 17 and 18.
+[p18:9] 17. The probability of obtaining an even prime number on each die, when a pair of
+[p18:10]      dice is rolled is
+[p18:11]                               1                    1                  1
+[p18:12]      (A) 0              (B)                  (C)                (D)
+[p18:13]                               3                   12                 36
+[p18:14] 18. Two events A and B will be independent, if
+[p18:15]      (A) A and B are mutually exclusive
+[p18:16]      (B) P(A′B′) = [1 – P(A)] [1 – P(B)]
+[p18:17]      (C) P(A) = P(B)
+[p18:18]      (D) P(A) + P(B) = 1

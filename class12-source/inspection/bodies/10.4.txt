@@ -1,0 +1,88 @@
+[p6:0] 10.4 Addition of Vectors
+[p6:1] A vector     simply means the displacement from a point
+[p6:2] A to the point B. Now consider a situation that a girl
+[p6:3] moves from A to B and then from B to C
+[p6:4] (Fig 10.7). The net displacement made by the girl from
+[p6:5] point A to the point C, is given by the vector     and
+[p6:6] expressed as                                                              Fig 10.7
+[p6:7]                                        =
+[p6:8]     This is known as the triangle law of vector addition.
+[p6:9]     In general, if we have two vectors and (Fig 10.8 (i)), then to add them, they are
+[p6:10] positioned so that the initial point of one coincides with the terminal point of the other
+[p6:11] (Fig 10.8(ii)).
+[p6:12]                                                  C                                   C
+[p6:13]     b
+[p6:14]                                        +b            b                                   b
+[p6:15]                                    a
+[p6:16]                                                                            a
+[p6:17]                             A                            B   A                               B
+[p6:18]             a                            a
+[p6:19]                                                                                                  –b
+[p6:20]                                                                     a –
+[p6:21]                                                                            b
+[p6:22]            (i)                         (ii)                       (iii)
+[p6:23]                                                                                                   C’
+[p6:24]                                            Fig 10.8
+[p6:25]     For example, in Fig 10.8 (ii), we have shifted vector without changing its magnitude
+[p6:26] and direction, so that it’s initial point coincides with the terminal point of . Then, the
+[p6:27] vector + , represented by the third side AC of the triangle ABC, gives us the sum (or
+[p6:28] resultant) of the vectors and i.e., in triangle ABC (Fig 10.8 (ii)), we have
+[p6:29]                                         =
+[p6:30]     Now again, since              , from the above equation, we have
+[p6:31]     This means that when the sides of a triangle are taken in order, it leads to zero
+[p6:32] resultant as the initial and terminal points get coincided (Fig 10.8(iii)).
+[p7:0]     Now, construct a vector         so that its magnitude is same as the vector     , but the
+[p7:1] direction opposite to that of it (Fig 10.8 (iii)), i.e.,
+[p7:2]                                         =
+[p7:3]       Then, on applying triangle law from the Fig 10.8 (iii), we have
+[p7:4]                                          =
+[p7:5]       The vector        is said to represent the difference of           .
+[p7:6]       Now, consider a boat in a river going from one bank of the river to the other in a
+[p7:7] direction perpendicular to the flow of the river. Then, it is acted upon by two velocity
+[p7:8] vectors–one is the velocity imparted to the boat by its engine and other one is the
+[p7:9] velocity of the flow of river water. Under the simultaneous influence of these two
+[p7:10] velocities, the boat in actual starts travelling with a different velocity. To have a precise
+[p7:11] idea about the effective speed and direction
+[p7:12] (i.e., the resultant velocity) of the boat, we have
+[p7:13] the following law of vector addition.
+[p7:14]     If we have two vectors         represented
+[p7:15] by the two adjacent sides of a parallelogram
+[p7:16] in magnitude and direction (Fig 10.9), then their
+[p7:17] sum         is represented in magnitude and
+[p7:18] direction by the diagonal of the parallelogram
+[p7:19] through their common point. This is known as
+[p7:20]                                                                Fig 10.9
+[p7:21] the parallelogram law of vector addition.
+[p7:22]  ANote From Fig 10.9, using the triangle law, one may note that
+[p7:23]                                          =
+[p7:24]  or                                      =                              (since            )
+[p7:25]  which is parallelogram law. Thus, we may say that the two laws of vector
+[p7:26]  addition are equivalent to each other.
+[p7:27] Properties of vector addition
+[p7:28] Property 1 For any two vectors               ,
+[p7:29]                                          =                        (Commutative property)
+[p8:0]   Proof Consider the parallelogram ABCD
+[p8:1] (Fig 10.10). Let                     then using
+[p8:2] the triangle law, from triangle ABC, we have
+[p8:3]       Now, since the opposite sides of a
+[p8:4] parallelogram are equal and parallel, from
+[p8:5] Fig 10.10,    we have,                      and
+[p8:6]                                                        Fig 10.10
+[p8:7]              . Again using triangle law, from
+[p8:8] triangle ADC, we have
+[p8:9] Hence           =
+[p8:10] Property 2 For any three vectors a , b and c
+[p8:11]                                        =                  (Associative property)
+[p8:12] Proof Let the vectors             be represented by                , respectively, as
+[p8:13] shown in Fig 10.11(i) and (ii).
+[p8:14]                                       Fig 10.11
+[p8:15] Then                                   =
+[p8:16] and                                    =
+[p8:17] So                                     =
+[p9:0] and                                       =
+[p9:1] Hence                                     =
+[p9:2] Remark The associative property of vector addition enables us to write the sum of
+[p9:3] three vectors                without using brackets.
+[p9:4] Note that for any vector a , we have
+[p9:5]                                            =
+[p9:6] Here, the zero vector       is called the additive identity for the vector addition.

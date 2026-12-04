@@ -1,0 +1,210 @@
+[p12:23] 4.5.1 Adjoint of a matrix
+[p12:24] Definition 3 The adjoint of a square matrix A = [aij]n × n is defined as the transpose of
+[p12:25] the matrix [Aij]n × n, where Aij is the cofactor of the element aij . Adjoint of the matrix A
+[p12:26] is denoted by adj A.
+[p12:27]                         a11    a12    a13 
+[p12:28] Let               A =  a21    a22    a23 
+[p12:29]                         a31   a32    a33 
+[p13:0]                                 A11 A12      A13   A11        A 21   A 31 
+[p13:1] Then     adj A = Transpose of  A 21 A 22    A 23  =  A12   A 22   A 32 
+[p13:2]                                 A 31 A 32   A 33   A13     A 23   A33 
+[p13:3]                                2 3
+[p13:4] Example 12 Find adj A for A =       
+[p13:5]                                1 4 
+[p13:6] Solution We have A11 = 4, A12 = –1, A21 = –3, A22 = 2
+[p13:7]                                        A11 A 21   4 –3
+[p13:8] Hence                        adj A =             =     
+[p13:9]                                        A12 A 22   –1 2 
+[p13:10] Remark For a square matrix of order 2, given by
+[p13:11]                                          a11 a12 
+[p13:12]                                    A=            
+[p13:13]                                          a21 a22 
+[p13:14]     The adj A can also be obtained by interchanging a11 and a22 and by changing signs
+[p13:15] of a12 and a21, i.e.,
+[p13:16]      We state the following theorem without proof.
+[p13:17] Theorem 1 If A be any given square matrix of order n, then
+[p13:18]                              A(adj A) = (adj A) A = A I ,
+[p13:19] where I is the identity matrix of order n
+[p13:20] Verification
+[p13:21]                  a11 a12 a13                      A11 A 21 A 31 
+[p13:22]                 a                                                 
+[p13:23] Let         A =  21 a22 a23  , then adj A =  A12 A 22 A 32 
+[p13:24]                  a31 a32 a33                    A13 A 23 A 33 
+[p13:25]     Since sum of product of elements of a row (or a column) with corresponding
+[p13:26] cofactors is equal to | A | and otherwise zero, we have
+[p14:0]                               A     0    0           1 0 0 
+[p14:1]                                                      0 1 0
+[p14:2]                   A (adj A) =  0    A    0 = A
+[p14:3]                                                                  = A I
+[p14:4]                                0   0    A           0 0 1 
+[p14:5] Similarly, we can show (adj A) A = A I
+[p14:6] Hence A (adj A) = (adj A) A = A I
+[p14:7] Definition 4 A square matrix A is said to be singular if A = 0.
+[p14:8]                                             1 2
+[p14:9] For example, the determinant of matrix A =  4 8  is zero
+[p14:10]                                                 
+[p14:11] Hence A is a singular matrix.
+[p14:12] Definition 5 A square matrix A is said to be non-singular if A ≠ 0
+[p14:13]                      1 2               1 2
+[p14:14] Let              A=        . Then A =        = 4 – 6 = – 2 ≠ 0.
+[p14:15]                      3 4               3 4
+[p14:16] Hence A is a nonsingular matrix
+[p14:17] We state the following theorems without proof.
+[p14:18] Theorem 2 If A and B are nonsingular matrices of the same order, then AB and BA
+[p14:19] are also nonsingular matrices of the same order.
+[p14:20] Theorem 3 The determinant of the product of matrices is equal to product of their
+[p14:21] respective determinants, that is, AB = A B , where A and B are square matrices of
+[p14:22] the same order
+[p14:23]                                       A               0   0
+[p14:24]                                                              
+[p14:25] Remark We know that (adj A) A = A I =  0              A   0 , A ≠ 0
+[p14:26]                                        0             0   A 
+[p14:27]       Writing determinants of matrices on both sides, we have
+[p14:28]                                         A        0     0
+[p14:29]                             (adj A) A = 0        A     0
+[p14:30]                                         0        0     A
+[p15:0]                                                     1 0 0
+[p15:1]                                                 3
+[p15:2] i.e.                       |(adj A)| |A| = A 0 1 0                                (Why?)
+[p15:3]                                              0 0 1
+[p15:4] i.e.                      |(adj A)| |A| = | A |3 (1)
+[p15:5] i.e.                          |(adj A)| = | A | 2
+[p15:6] In general, if A is a square matrix of order n, then | adj (A) | = | A |n – 1.
+[p15:7] Theorem 4 A square matrix A is invertible if and only if A is nonsingular matrix.
+[p15:8] Proof Let A be invertible matrix of order n and I be the identity matrix of order n.
+[p15:9] Then, there exists a square matrix B of order n such that AB = BA = I
+[p15:10] Now               AB = I. So AB = I           or    A B =1        (since I =1, AB = A B )
+[p15:11] This gives         A ≠ 0. Hence A is nonsingular.
+[p15:12] Conversely, let A be nonsingular. Then A ≠ 0
+[p15:13] Now               A (adj A) = (adj A) A = A I                   (Theorem 1)
+[p15:14]                     1             1             
+[p15:15] or                A       adj A  =        adj A  A = I
+[p15:16]                     | A |           | A |       
+[p15:17]                                                  1
+[p15:18] or                AB = BA = I, where B =            adj A
+[p15:19]                                                 |A|
+[p15:20]                                                1
+[p15:21] Thus              A is invertible and A–1 =       adj A
+[p15:22]                                               |A|
+[p15:23]                   1 3 3
+[p15:24]                          
+[p15:25] Example 13 If A = 1 4 3 , then verify that A adj A = | A | I. Also find A–1.
+[p15:26]                   1 3 4
+[p15:27] Solution We have A = 1 (16 – 9) –3 (4 – 3) + 3 (3 – 4) = 1 ≠ 0
+[p15:28]     Now A11 = 7, A12 = –1, A13 = –1, A21 = –3, A22 = 1,A23 = 0, A31 = –3, A32 = 0,
+[p15:29] A33 = 1
+[p15:30]                                            7 −3 −3
+[p15:31]                                                     
+[p15:32] Therefore                         adj A =  −1 1 0 
+[p15:33]                                            −1 0 1 
+[p16:0]                                             1 3 3   7 −3 −3
+[p16:1]                                                                
+[p16:2] Now                             A (adj A) = 1 4 3   −1 1 0 
+[p16:3]                                             1 3 4   −1 0 1 
+[p16:4]                                              7 − 3 − 3 −3 + 3 + 0 −3 + 0 + 3 
+[p16:5]                                                                                
+[p16:6]                                           =  7 − 4 − 3 −3 + 4 + 0 −3 + 0 + 3 
+[p16:7]                                              7 − 3 − 4 −3 + 3 + 0 −3 + 0 + 4 
+[p16:8]                                             1 0 0             1 0 0 
+[p16:9]                                                               0 1 0
+[p16:10]                                           =  0 1 0  = (1)               = A .I
+[p16:11]                                              0 0 1           0 0 1 
+[p16:12]                                     7 −3 −3    7 −3 −3
+[p16:13]                       1          1                      
+[p16:14] Also            A–1 =   a d j A =  −1 1 0  =  −1 1 0 
+[p16:15]                       A          1
+[p16:16]                                     −1 0 1   −1 0 1 
+[p16:17]                   2 3             1 −2 
+[p16:18] Example 14 If A =        and B =        , then verify that (AB) = B A .
+[p16:19]                                                                    –1  –1 –1
+[p16:20]                   1 − 4           −1 3 
+[p16:21]                       2   3   1 −2   −1 5 
+[p16:22] Solution We have AB =              =       
+[p16:23]                       1 − 4   −1 3   5 −14 
+[p16:24] Since,   AB = –11 ≠ 0, (AB)–1 exists and is given by
+[p16:25]                      1              1  −14 −5 = 1 14 5
+[p16:26]                        adj (AB) = −                    
+[p16:27]                                    11  −5 −1 11  5 1 
+[p16:28]          (AB)–1 =
+[p16:29]                     AB
+[p16:30] Further, A = –11 ≠ 0 and B = 1 ≠ 0. Therefore, A–1 and B–1 both exist and are given by
+[p16:31]                                      1  − 4 −3 −1 3 2
+[p16:32]                           A–1 = −                  ,B = 
+[p16:33]                                      11  −1 2            
+[p16:34]                                                         1 1 
+[p16:35]                                  1 3 2  −4 −3    1  −14 −5  1 14 5
+[p16:36] Therefore        B−1 A −1 = −                  =−          = 
+[p16:37]                                 11 1 1   −1 2    11  −5 −1 11  5 1 
+[p16:38] Hence (AB)–1 = B–1 A–1
+[p17:0]                                            2 3
+[p17:1] Example 15 Show that the matrix A =              satisfies the equation A2 – 4A + I = O,
+[p17:2]                                           1 2
+[p17:3] where I is 2 × 2 identity matrix and O is 2 × 2 zero matrix. Using this equation, find A–1.
+[p17:4]                               2 3   2 3   7 12 
+[p17:5] Solution We have A 2 = A.A =             =     
+[p17:6]                              1 2  1 2  4 7 
+[p17:7]                                  7 12   8 12  1 0   0 0 
+[p17:8] Hence             A 2 − 4A + I =      −      +     =    =O
+[p17:9]                                   4 7   4 8  0 1  0 0
+[p17:10] Now               A2 – 4A + I = O
+[p17:11] Therefore         A A – 4A = – I
+[p17:12] or                A A (A–1) – 4 A A–1 = – I A–1 (Post multiplying by A–1 because |A| ≠ 0)
+[p17:13] or                A (A A–1) – 4I = – A–1
+[p17:14] or                AI – 4I = – A–1
+[p17:15]                                  4 0 2 3     2 −3
+[p17:16] or                A–1 = 4I – A =      −   =       
+[p17:17]                                   0 4 1 2    −1 2 
+[p17:18]                           2 −3 
+[p17:19] Hence             A −1 =       
+[p17:20]                           −1 2 
+[p17:21]                                     EXERCISE 4.4
+[p17:22] Find adjoint of each of the matrices in Exercises 1 and 2.
+[p17:23]                                 1 −1 2
+[p17:24]        1 2                                
+[p17:25]  1.    3 4               2.  2 3 5
+[p17:26]                               −2 0 1 
+[p17:27] Verify A (adj A) = (adj A) A = | A | I in Exercises 3 and 4
+[p17:28]                                 1 −1 2 
+[p17:29]        2 3                                 
+[p17:30]   3.    −4 −6              4. 3 0 −2
+[p17:31]                               1 0 3 
+[p17:32] Find the inverse of each of the matrices (if it exists) given in Exercises 5 to 11.
+[p17:33]                                                            1 2 3
+[p17:34]         2 −2                    −1 5                           
+[p17:35]   5.   4 3                  6.                      7. 0 2 4
+[p17:36]                                 −3 2                   0 0 5 
+[p18:0]        1 0 0                   2 1 3                    1 −1 2 
+[p18:1]        3 3 0                                                      
+[p18:2]   8.                       9.  4 −1 0               10. 0 2 −3
+[p18:3]        5 2 −1                −7 2 1                  3 −2 4 
+[p18:4]     1    0        0 
+[p18:5]     0 cos α    sin α 
+[p18:6] 11. 
+[p18:7]     0 sin α − cos α 
+[p18:8]             3 7            6 8
+[p18:9] 12. Let A =       and B =       . Verify that (AB) = B A .
+[p18:10]                                                       –1  –1 –1
+[p18:11]              2 5           7 9 
+[p18:12]             3 1
+[p18:13] 13. If A =        , show that A – 5A + 7I = O. Hence find A .
+[p18:14]                                  2                           –1
+[p18:15]             −1 2 
+[p18:16]                        3 2 
+[p18:17] 14. For the matrix A =      , find the numbers a and b such that A2 + aA + bI = O.
+[p18:18]                        1 1 
+[p18:19]                        1 1 1 
+[p18:20]                                  
+[p18:21] 15. For the matrix A = 1 2 −3
+[p18:22]                         2 −1 3 
+[p18:23]     Show that A3– 6A2 + 5A + 11 I = O. Hence, find A–1.
+[p18:24]              2 −1 1 
+[p18:25]                          
+[p18:26] 16. If A =  −1 2 −1
+[p18:27]              1 −1 2 
+[p18:28]     Verify that A3 – 6A2 + 9A – 4I = O and hence find A–1
+[p18:29] 17. Let A be a nonsingular square matrix of order 3 × 3. Then | adj A | is equal to
+[p18:30]     (A) | A |            (B) | A | 2         (C) | A | 3        (D) 3 | A |
+[p18:31]                                                          –1
+[p18:32] 18. If A is an invertible matrix of order 2, then det (A ) is equal to
+[p18:33]                                   1
+[p18:34]     (A) det (A)          (B) det (A)         (C) 1              (D) 0

@@ -1,0 +1,69 @@
+{
+ "checkpoint": "118",
+ "canonicalVersion": "0.84.0-c12.10-source-closed-WIP",
+ "archiveClass": "WIP-NOT-FIRST-GREEN",
+ "verdict": "CLASS_12_SOURCE_DECOMPOSITION_INCOMPLETE",
+ "base": {
+  "archive": "pragati-c12_09-wip.zip",
+  "sha256": "91d1560d079e3bb9dd93937a3570fae6ba2a38f71ff6599e4ce21e0a4f72a2f9"
+ },
+ "cbseUploads": [
+  {
+   "sha256": "6bb30a06fcb67e291aaaea8f761033effa01988318f8155c64080ee1e6a6c892",
+   "bytes": 996427,
+   "origin": "Firefox print",
+   "archived": false
+  },
+  {
+   "sha256": "5bf4105d4076189fe00b879fd6d41ffadec87a894a078a7fb912b2f219769572",
+   "bytes": 452732,
+   "origin": "official Word export",
+   "archived": true
+  }
+ ],
+ "recordedShaNotReproducible": "5121a0fb9456269fad833abf173090b99232220bd4acfc8f5907f9edc9b405c0 (a browser print; same content)",
+ "sourceSet": "SOURCE_SET_COMPLETE",
+ "denominators": {
+  "chapters": 13,
+  "sections": 65,
+  "subsections": 47,
+  "pdfPages": 484,
+  "printedFolios": 458
+ },
+ "correspondence": {
+  "items": "83/83",
+  "topicStatusCounts": {
+   "DIRECT_MATCH": 11,
+   "MULTI_SECTION": 2
+  },
+  "dispositionCounts": {
+   "section": {
+    "CBSE_OWNED": 50,
+    "INTRODUCTION_FRAMING": 13,
+    "NCERT_ENRICHMENT": 2
+   },
+   "subsection": {
+    "CBSE_OWNED": 43,
+    "IN_SCOPE_SUPPORTING": 4
+   }
+  },
+  "cbseOnly": [],
+  "unresolved": []
+ },
+ "policy": {
+  "C12-Q2": "RESOLVED — no CBSE-only scope",
+  "C12-Q3": "RESOLVED — no formative-only topic; Lab Manual activity work is internally assessed",
+  "C12-Q6": "NEW, OPEN — Exemplar / Lab Manual not in source set",
+  "appendices": "FINAL — both OPTIONAL_ENRICHMENT"
+ },
+ "notStarted": [
+  "visual inventory",
+  "notation inventory",
+  "65 section intents",
+  "miscellaneous exercise dispositions",
+  "decomposition, granularity, prerequisite graph, transition audit"
+ ],
+ "decompositionGate": "CLOSED",
+ "tests": "155 files / 3309 tests / 0 failures (+1 file, +20 tests vs c12.09)",
+ "class11": "frozen; byte-unchanged"
+}

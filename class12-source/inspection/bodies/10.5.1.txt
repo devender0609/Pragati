@@ -1,0 +1,108 @@
+[p10:5] 10.5.1 Components of a vector
+[p10:6] Let us take the points A(1, 0, 0), B(0, 1, 0) and C(0, 0, 1) on the x-axis, y-axis and
+[p10:7] z-axis, respectively. Then, clearly
+[p10:8]                         |     | = 1, |    | = 1 and |      |= 1
+[p10:9]     The vectors                 , each having magnitude 1,
+[p10:10] are called unit vectors along the axes OX, OY and OZ,
+[p10:11] respectively, and denoted by iˆ, ˆj and kˆ , respectively
+[p10:12] (Fig 10.13).
+[p10:13]                                                                             Fig 10.13
+[p10:14]     Now, consider the position vector     of a point P (x, y, z)
+[p10:15] as in Fig 10.14. Let P1 be the foot of the perpendicular from P on the plane XOY.
+[p10:16]                                             Fig 10.14
+[p10:17] We, thus, see that P1 P is parallel to z-axis. As iˆ, ˆj and kˆ are the unit vectors along the
+[p10:18] x, y and z-axes, respectively, and by the definition of the coordinates of P, we have
+[p10:19]                . Similarly,                 and             .
+[p11:0] Therefore, it follows that                     =
+[p11:1] and                                   =
+[p11:2] Hence, the position vector of P with reference to O is given by
+[p11:3]                                        =
+[p11:4]      This form of any vector is called its component form. Here, x, y and z are called
+[p11:5] as the scalar components of , and xiˆ, yjˆ and zkˆ are called the vector components
+[p11:6] of along the respective axes. Sometimes x, y and z are also termed as rectangular
+[p11:7] components.
+[p11:8]                                = xiˆ + yjˆ + zkˆ , is readily determined by applying the
+[p11:9]     The length of any vector r =
+[p11:10] Pythagoras theorem twice. We note that in the right angle triangle OQP1 (Fig 10.14)
+[p11:11]                                                =                              ,
+[p11:12] and in the right angle triangle OP1P, we have
+[p11:13]                                                =
+[p11:14]                                         = xiˆ + yjˆ + zkˆ is given by
+[p11:15]       Hence, the length of any vector r =
+[p11:16]                                             | | =
+[p11:17]       If         are any two vectors given in the component form a1iˆ + a2 ˆj + a3kˆ and
+[p11:18] b1iˆ + b2 ˆj + b3 kˆ , respectively, then
+[p11:19]  (i) the sum (or resultant) of the vectors                      is given by
+[p11:20]                       = (a1 + b1 )iˆ + (a2 + b2 ) ˆj + (a3 + b3 )kˆ
+[p11:21]  (ii) the difference of the vector                   is given by
+[p11:22]                       = ( a1 − b1 )iˆ + ( a2 − b2 ) ˆj + (a3 − b3 )kˆ
+[p11:23] (iii) the vectors              are equal if and only if
+[p11:24]                   a1 = b1, a2 = b2 and a3 = b3
+[p11:25] (iv) the multiplication of vector by any scalar λ is given by
+[p11:26]                   λ = ( λa1 )iˆ + (λa2 ) ˆj + (λa3 )kˆ
+[p12:0]       The addition of vectors and the multiplication of a vector by a scalar together give
+[p12:1] the following distributive laws:
+[p12:2]       Let         be any two vectors, and k and m be any scalars. Then
+[p12:3]    (i)
+[p12:4]   (ii)
+[p12:5]  (iii)
+[p12:6] Remarks
+[p12:7]  (i) One may observe that whatever be the value of λ, the vector λ is always
+[p12:8]      collinear to the vector . In fact, two vectors             are collinear if and only if
+[p12:9]      there exists a nonzero scalar λ such that          . If the vectors          are given
+[p12:10]      in the component form, i.e. a == a iˆ + a ˆj + a kˆ and
+[p12:11]                                                1       2      3                   , then the
+[p12:12]       two vectors are collinear if and only if
+[p12:13]                          b1iˆ + b2 ˆj + b3 kˆ = λ( a1iˆ + a2 ˆj + a3kˆ )
+[p12:14]       ⇔                  b1iˆ + b2 ˆj + b3 kˆ = (λa1 )iˆ + (λa2 ) ˆj + (λa3 ) kˆ
+[p12:15]       ⇔                            b1 = λ a1 , b2 = λ a2 , b3 = λ a3
+[p12:16]                                         b1   b  b
+[p12:17]       ⇔                                    = 2 = 3 =λ
+[p12:18]                                         a1   a2 a3
+[p12:19]  (ii) If a == a1iˆ + a2 ˆj + a3 kˆ , then a1, a2, a3 are also called direction ratios of .
+[p12:20] (iii) In case if it is given that l, m, n are direction cosines of a vector, then liˆ + mjˆ + nkˆ
+[p12:21]       = (cos α)iˆ + (cos β) ˆj + (cos γ )kˆ is the unit vector in the direction of that vector,
+[p12:22]       where α, β and γ are the angles which the vector makes with x, y and z axes
+[p12:23]       respectively.
+[p12:24] Example 4 Find the values of x, y and z so that the vectors                                  and
+[p12:25]                 are equal.
+[p12:26] Solution Note that two vectors are equal if and only if their corresponding components
+[p12:27] are equal. Thus, the given vectors         will be equal if and only if
+[p12:28]                                   x = 2, y = 2, z = 1
+[p13:0] Example 5 Let                    and                . Is        ? Are the vectors         equal?
+[p13:1] Solution We have                                and
+[p13:2] So,           . But, the two vectors are not equal since their corresponding components
+[p13:3] are distinct.
+[p13:4] Example 6 Find unit vector in the direction of vector
+[p13:5] Solution The unit vector in the direction of a vector is given by                     .
+[p13:6] Now                                            =      2 2 + 32 + 12 = 14
+[p13:7]                            1                          2 ˆ   3 ˆ   1 ˆ
+[p13:8] Therefore       aˆ =          (2iˆ + 3 ˆj + kˆ) =        i+    j+    k
+[p13:9]                            14                         14    14    14
+[p13:10] Example 7 Find a vector in the direction of vector                            that has magnitude
+[p13:11] 7 units.
+[p13:12] Solution The unit vector in the direction of the given vector is
+[p13:13]                                                      1 ˆ              1 ˆ 2 ˆ
+[p13:14]                                                =        (i − 2 ˆj ) =    i−   j
+[p13:15]                                                       5                5    5
+[p13:16] Therefore, the vector having magnitude equal to 7 and in the direction of is
+[p13:17]                                            ∧     1 ∧ 2 ∧    7 ˆ 14 ˆ
+[p13:18]                                           7a = 7   i−   j =    i−   j
+[p13:19]                                                  5    5      5    5
+[p13:20] Example 8 Find the unit vector in the direction of the sum of the vectors,
+[p13:21] and                    .
+[p13:22] Solution The sum of the given vectors is
+[p13:23] and                                            =      42 + 32 + ( −2)2 = 29
+[p14:0] Thus, the required unit vector is
+[p14:1]                               1                        4 ˆ   3 ˆ   2 ˆ
+[p14:2]                          =        (4iˆ + 3 ˆj − 2kˆ) =    i+    j−    k
+[p14:3]                                29                      29    29    29
+[p14:4] Example 9 Write the direction ratio’s of the vector                           and hence calculate
+[p14:5] its direction cosines.
+[p14:6] Solution Note that the direction ratio’s a, b, c of a vector                   are just
+[p14:7] the respective components x, y and z of the vector. So, for the given vector, we have
+[p14:8] a = 1, b = 1 and c = –2. Further, if l, m and n are the direction cosines of the given
+[p14:9] vector, then
+[p14:10]                                  1 1    2 
+[p14:11] Thus, the direction cosines are   ,  ,–   .
+[p14:12]                                  6 6     6

@@ -1,0 +1,61 @@
+[p10:8] 11.5.1 Distance between two skew lines
+[p10:9] We now determine the shortest distance between two skew lines in the following way:
+[p10:10] Let l1 and l2 be two skew lines with equations (Fig. 11.6)
+[p10:11]                                             r      r
+[p10:12]                                          = a1 + λ b1                                   ... (1)
+[p10:13]                                             r      r
+[p10:14] and                                      = a2 + µ b2                                ... (2)
+[p10:15]                                                                                         r
+[p10:16]      Take any point S on l1 with position vector ar1 and T on l2, with position vector a 2.
+[p10:17] Then the magnitude of the shortest distance vector                T
+[p10:18] will be equal to that of the projection of ST along the                          Q
+[p10:19]                                                                                          l2
+[p10:20] direction of the line of shortest distance (See 10.6.2).
+[p10:21]          uuur
+[p10:22]     If PQ is the shortest distance vector between l1
+[p10:23]                                                 r        r
+[p10:24] and l2 , then it being perpendicular to both b1 and b2 ,
+[p10:25]                            uuur                                  S                 P
+[p10:26]                                                                                             l1
+[p10:27] the unit vector n̂ along PQ would therefore be
+[p10:28]                                                                          Fig 11.6
+[p10:29]                                                 r      r
+[p10:30]                                                 b1 × b2
+[p10:31]                                         n̂ = r         r                              ... (3)
+[p10:32]                                              | b1 × b2 |
+[p10:33]                                       uuur
+[p10:34] Then                                  PQ = d n̂
+[p10:35] where, d is the magnitude of the shortest distance vector. Let θ be the angle between
+[p10:36] uur       uuur
+[p10:37] ST and PQ. Then
+[p10:38]                                       PQ = ST | cos θ |
+[p10:39]                                                  uuur uur
+[p10:40]                                                  PQ ⋅ ST
+[p10:41] But                                cos θ = uuuur uur
+[p10:42]                                               | PQ | | ST |
+[p10:43]                                                       r     r                uur
+[p10:44]                                               d nˆ ⋅ (a2 − a1 )                     r     r
+[p10:45]                                            =                         (since ST = a2 − a1 )
+[p10:46]                                                      d ST
+[p10:47]                                                 r      r    r    r
+[p10:48]                                               (b1 × b2 ) ⋅ (a2 − a1)
+[p10:49]                                            =             r r                      [From (3)]
+[p10:50]                                                    ST b1 × b2
+[p11:0] Hence, the required shortest distance is
+[p11:1]                                     d = PQ = ST | cos θ |
+[p11:2]                                                  r      r      r   r
+[p11:3]                                                ( b1 × b2 ) . (a2 × a1 )
+[p11:4] or                                      d=             r     r
+[p11:5]                                                      | b1 × b2 |
+[p11:6] Cartesian form
+[p11:7] The shortest distance between the lines
+[p11:8]                               x − x1    y − y1   z − z1
+[p11:9]                          l1 :        =         =
+[p11:10]                                 a1        b1       c1
+[p11:11]                                    x − x2   y − y2   z − z2
+[p11:12] and                         l2 :          =        =
+[p11:13]                                      a2       b2       c2
+[p11:14]                                    x2 − x1     y2 − y1     z2 − z1
+[p11:15]                                       a1          b1          c1
+[p11:16]                                      a2           b2          c2
+[p11:17] is                     ( b1c2 − b2c1 )2 + ( c1a2 − c2 a1 )2 + ( a1b2 − a2 b1 )2

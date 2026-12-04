@@ -1,0 +1,359 @@
+{
+ "generatedBy": "src/curriculum/__tests__/helpers/class12PilotLedger.ts (checkpoint 124, c12.16)",
+ "c12Q4": "OPEN — pilot evidence recorded; the question is not decided here",
+ "artifacts": [
+  {
+   "contentArtifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+   "canonicalUnitIds": [
+    "C12-REL-05"
+   ],
+   "sourceScope": "1.4/F1",
+   "objectives": [
+    "Form g ∘ f (order of composition)",
+    "State where the composite is defined (range inside domain; otherwise the restricted domain)",
+    "Show that g ∘ f and f ∘ g generally differ",
+    "Distinguish composition from multiplication of function values"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "composition_diagram",
+    "composition_diagram"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-01"
+   ],
+   "sourceScope": "3.2",
+   "objectives": [
+    "Represent information as a matrix of rows and columns",
+    "State the order m × n and count entries",
+    "Name entries aᵢⱼ and construct a matrix from a rule",
+    "Respect the real-entries restriction"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 5
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_types_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-02"
+   ],
+   "sourceScope": "3.3",
+   "objectives": [
+    "Recognise row, column, square, diagonal and scalar matrices",
+    "Recognise the identity matrix",
+    "Recognise zero matrices of any order",
+    "Treat the types as overlapping properties"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 8
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array",
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-03"
+   ],
+   "sourceScope": "3.3.1",
+   "objectives": [
+    "Decide equality: same order and equal corresponding entries",
+    "Find unknown entries from an equality: entry by entry, and together when entries share unknowns",
+    "Recognise when no values make two matrices equal"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-04"
+   ],
+   "sourceScope": "3.4.1",
+   "objectives": [
+    "Add matrices of the same order; recognise when addition is undefined",
+    "Form the negative and the difference",
+    "Use and justify the properties of addition"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 4
+   },
+   "visuals": [
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-04"
+   ],
+   "sourceScope": "3.4.2",
+   "objectives": [
+    "Multiply a matrix by a scalar (including 0, negative and fractional scalars)",
+    "Use the properties of scalar multiplication with addition"
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh2_s10_2_vectors_lesson",
+   "canonicalUnitIds": [
+    "C12-VEC-01"
+   ],
+   "sourceScope": "10.2",
+   "objectives": [
+    "Distinguish scalar quantities from vector quantities",
+    "Describe a vector as a directed line segment whose magnitude is a non-negative scalar",
+    "Write the position vector of a point relative to a stated origin",
+    "Find the magnitude of a position vector exactly"
+   ],
+   "counts": {
+    "explanation": 8,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 5
+   },
+   "visuals": [
+    "position_vector_3d",
+    "position_vector_3d",
+    "position_vector_3d"
+   ]
+  }
+ ],
+ "unitToArtifacts": {
+  "C12-REL-05": [
+   "ncert_lemh1_s1_4_f1_composition_lesson"
+  ],
+  "C12-MAT-01": [
+   "ncert_lemh1_s3_2_matrix_order_lesson"
+  ],
+  "C12-MAT-02": [
+   "ncert_lemh1_s3_3_types_lesson"
+  ],
+  "C12-MAT-03": [
+   "ncert_lemh1_s3_3_1_equality_lesson"
+  ],
+  "C12-MAT-04": [
+   "ncert_lemh1_s3_4_1_addition_lesson",
+   "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+  ],
+  "C12-VEC-01": [
+   "ncert_lemh2_s10_2_vectors_lesson"
+  ]
+ },
+ "decisions": [
+  {
+   "id": "GD-C12-REL05",
+   "units": [
+    "C12-REL-05"
+   ],
+   "question": "Does a REQUIRED_PREREQUISITE, NOT_SUMMATIVE unit (REL-05) work as a standalone artifact, or should it be a section of another?",
+   "decision": "ONE_UNIT_ONE_ARTIFACT",
+   "rationale": [
+    "Composition is a prerequisite for two later units in different chapters (invertible functions in §1.4 and the chain rule in §5.3); a standalone artifact can be reached from both, while a section buried inside another lesson cannot be completed or revisited on its own.",
+    "Its four objectives (order, existence, non-commutativity, composition versus product) each carry their own explanation, worked example and check, which is a full lesson rather than a sidebar.",
+    "It stays in Chapter 1 where the textbook places it, marked in the lesson list as required groundwork, so its prerequisite role is visible without inventing a chapter."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s1_4_f1_composition_lesson"
+    ],
+    "objectives": 4,
+    "workedExamples": 4,
+    "studentChecks": 9
+   }
+  },
+  {
+   "id": "GD-C12-MAT0203",
+   "units": [
+    "C12-MAT-02",
+    "C12-MAT-03"
+   ],
+   "question": "Can MAT-02 (types of matrices) and MAT-03 (equality of matrices) share one Learn artifact without hiding either objective?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "The shared candidate was assembled from the same content blocks (see measured.sharedCandidate). In the five-stage renderer its \"Worked examples\" stage would hold the classification examples followed by the equation-solving examples with no division between them, and its \"Try it\" stage would interleave recognition checks with solving checks. Both objectives would still be present, but neither would be identifiable as a unit of work on screen.",
+    "The two units are independent: each needs only MAT-01, and neither needs the other. One artifact would turn classification into a de-facto gate for equality (or the reverse), creating a dependency the decomposition does not contain.",
+    "They exercise different actions on different representations: MAT-02 recognises properties of a numeric matrix, while MAT-03 solves equations from matrices containing unknown entries. MAT-03 introduces the unknown-entry representation; MAT-02 never uses it.",
+    "Progress is recorded per artifact. In a shared artifact a student who can classify but cannot yet solve for unknown entries would show the same state as one who can do both.",
+    "The granularity question (C12-Q4 in the policy register) stays open: this records the pilot’s evidence for this pair, not a rule for other units sharing a source key."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_3_types_lesson",
+     "ncert_lemh1_s3_3_1_equality_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s3_3_types_lesson",
+      "explanation": 7,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 4
+     },
+     {
+      "id": "ncert_lemh1_s3_3_1_equality_lesson",
+      "explanation": 7,
+      "workedExamples": 5,
+      "checks": 9,
+      "visuals": 3
+     }
+    ],
+    "sharedCandidate": {
+     "explanation": 14,
+     "workedExamples": 9,
+     "checks": 17,
+     "visuals": 7,
+     "objectives": 7
+    },
+    "eachObjectiveIdentifiable": true,
+    "unknownEntryRepresentationUsedBy": [
+     "ncert_lemh1_s3_3_1_equality_lesson"
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-MAT04",
+   "units": [
+    "C12-MAT-04"
+   ],
+   "question": "Is MAT-04 (addition and scalar multiplication with their properties) better taught in one artifact or in complementary artifacts?",
+   "decision": "SPLIT_INTO_COMPLEMENTARY_ARTIFACTS",
+   "rationale": [
+    "The two operations combine different objects under different conditions: addition combines two matrices and exists only for equal orders; scalar multiplication combines a number with a matrix and exists for every order. Teaching both definitions in one artifact puts the most important restriction of one operation next to an operation that has no such restriction.",
+    "Their property sets are separate CBSE requirements (II.1#08.a for addition, II.1#08.b for scalar multiplication), and the distributive properties of scalar multiplication need addition already in place. Two artifacts make that order explicit: the scalar artifact lists the addition artifact as its prerequisite.",
+    "Each artifact carries complete material for its own objectives (explanations, worked examples, checks and a figure), and together they cover all four MAT-04 requirements, so the unit is taught once, in two connected parts, without duplicating any objective.",
+    "This is a teaching decision for this unit, not an artifact-count target; C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_4_1_addition_lesson",
+     "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+    ],
+    "requirementsByArtifact": [
+     {
+      "id": "ncert_lemh1_s3_4_1_addition_lesson",
+      "requirements": [
+       "II.1#06.a",
+       "II.1#08.a"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+      "requirements": [
+       "II.1#07.a",
+       "II.1#08.b"
+      ]
+     }
+    ],
+    "prerequisiteLink": [
+     {
+      "id": "ncert_lemh1_s3_4_1_addition_lesson",
+      "prerequisites": [
+       "ncert_lemh1_s3_2_matrix_order_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+      "prerequisites": [
+       "ncert_lemh1_s3_4_1_addition_lesson"
+      ]
+     }
+    ],
+    "singleCandidate": {
+     "explanation": 11,
+     "workedExamples": 8,
+     "checks": 16
+    }
+   }
+  },
+  {
+   "id": "GD-C12-VEC01",
+   "units": [
+    "C12-VEC-01"
+   ],
+   "question": "Does VEC-01 (scalars and vectors, magnitude, position vector) fit one artifact, given that §10.1 introduces it and §10.2 continues into types of vectors?",
+   "decision": "ONE_UNIT_ONE_ARTIFACT",
+   "rationale": [
+    "The unit’s three requirements (scalar versus vector, magnitude, position vector) build on one another inside a single argument: a vector is defined by having a direction, its magnitude is the scalar part, and the position vector is the first vector a student can measure. Splitting them would leave the first artifact with nothing to compute.",
+    "The §10.1 introduction is used as the opening of this artifact rather than as a separate lesson, because it carries the only definition of a scalar in the book and has no material of its own beyond that definition.",
+    "Types of vectors, which §10.2–10.3 continue into, belong to C12-VEC-02 and are named as not introduced; this artifact stops at the position vector and its magnitude.",
+    "This is a teaching decision for this unit, not an artifact-count target; the granularity question stays open in the policy register."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh2_s10_2_vectors_lesson"
+    ],
+    "objectives": 4,
+    "workedExamples": 4,
+    "studentChecks": 9,
+    "visuals": 3
+   }
+  }
+ ],
+ "noArtifactCountTarget": true
+}

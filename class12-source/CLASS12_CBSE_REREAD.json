@@ -1,0 +1,257 @@
+{
+ "generatedBy": "tools/class12/cbseReread.py (checkpoint 118, c12.10)",
+ "source": {
+  "file": "class12-source/pdfs/Maths_SecP2_2026-27.pdf",
+  "sha256": "5bf4105d4076189fe00b879fd6d41ffadec87a894a078a7fb912b2f219769572",
+  "pdfPages": 12
+ },
+ "pageClassContext": {
+  "1": null,
+  "2": "XI",
+  "3": "XI",
+  "4": "XI",
+  "5": "XI",
+  "6": "XI",
+  "7": "XII",
+  "8": "XII",
+  "9": "XII",
+  "10": "XII",
+  "11": "XII",
+  "12": "XII"
+ },
+ "classXIIPages": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "paperMarks": 80,
+ "internalAssessmentMarks": 20,
+ "units": [
+  {
+   "unit": "I",
+   "title": "Relations and Functions",
+   "marks": 8
+  },
+  {
+   "unit": "II",
+   "title": "Algebra",
+   "marks": 10
+  },
+  {
+   "unit": "III",
+   "title": "Calculus",
+   "marks": 35
+  },
+  {
+   "unit": "IV",
+   "title": "Vectors and Three - Dimensional Geometry",
+   "marks": 14
+  },
+  {
+   "unit": "V",
+   "title": "Linear Programming",
+   "marks": 5
+  },
+  {
+   "unit": "VI",
+   "title": "Probability",
+   "marks": 8
+  }
+ ],
+ "unitMarksTotal": 80,
+ "topics": [
+  {
+   "unit": "I",
+   "n": 1,
+   "title": "Relations and Functions",
+   "scope": "Types of relations: reflexive, symmetric, transitive and equivalence relations. One to one and onto functions."
+  },
+  {
+   "unit": "I",
+   "n": 2,
+   "title": "Inverse Trigonometric Functions",
+   "scope": "Definition, range, domain, principal value branch. Graphs of inverse trigonometric functions."
+  },
+  {
+   "unit": "II",
+   "n": 1,
+   "title": "Matrices",
+   "scope": "Concept, notation, order, equality, types of matrices, zero and identity matrix, transpose of a matrix, symmetric and skew symmetric matrices. Operations on matrices: Addition and multiplication and multiplication with a scalar. Simple properties of addition, multiplication and scalar multiplication. Non- commutativity of multiplication of matrices and existence of non- zero matrices whose product is the zero matrix (restrict to square matrices of order 2). Invertible matrices and proof of the uniqueness of inverse, if it exists; (Here all matrices will have real entries)."
+  },
+  {
+   "unit": "II",
+   "n": 2,
+   "title": "Determinants",
+   "scope": "Determinant of a square matrix (up to 3 x 3 matrices), minors, co-factors and applications of determinants in finding the area of a triangle. Adjoint and inverse of a square matrix. Consistency, inconsistency and number of solutions of system of linear equations by examples, solving system of linear equations in two or three variables (having unique solution) using inverse of a matrix."
+  },
+  {
+   "unit": "III",
+   "n": 1,
+   "title": "Continuity and Differentiability",
+   "scope": "Continuity and differentiability, chain rule, derivative of composite functions, derivatives of inverse trigonometric functions like sin−1 𝑥, cos−1 𝑥 and tan−1 𝑥, derivative of implicit functions. Concept of exponential and logarithmic functions. Derivatives of logarithmic and exponential functions. Logarithmic differentiation, derivative of functions expressed in parametric forms. Second order derivatives."
+  },
+  {
+   "unit": "III",
+   "n": 2,
+   "title": "Applications of Derivatives",
+   "scope": "Applications of derivatives: rate of change of quantities, increasing/decreasing functions, maxima and minima (first derivative test motivated geometrically and second derivative test given as a provable tool). Simple problems (that illustrate basic principles and understanding of the subject as well as real- life situations)."
+  },
+  {
+   "unit": "III",
+   "n": 3,
+   "title": "Integrals",
+   "scope": "Integration as inverse process of differentiation. Integration of a variety of functions by substitution, by partial fractions and by parts, Evaluation of simple integrals of the following types and problems based on them. 𝒅𝒙 𝒅𝒙 𝒅𝒙 𝒅𝒙 𝒅𝒙 𝒑𝒙+𝒒 ∫ 𝒙𝟐 ±𝒂𝟐 , ∫ √ 𝟐 ,∫ ,∫ 𝒂𝒙𝟐 +𝒃𝒙+𝒄 ,∫ ,∫ 𝒂𝒙𝟐 +𝒃𝒙+𝒄 𝒅𝒙, 𝒙 ±𝒂𝟐 √𝒂𝟐 −𝒙𝟐 √𝒂𝒙𝟐 +𝒃𝒙+𝒄 𝒑𝒙+𝒒 ∫√ 𝒅𝒙, ∫ √𝒂𝟐 ± 𝒙𝟐 𝒅𝒙 , ∫ √𝒙𝟐 − 𝒂𝟐 𝒅𝒙 , ∫ √𝒂𝒙𝟐 + 𝒃𝒙 + 𝒄 𝒅𝒙 𝒂𝒙𝟐 +𝒃𝒙+𝒄 Fundamental Theorem of Calculus (without proof). Basic properties of definite integrals and evaluation of definite integrals."
+  },
+  {
+   "unit": "III",
+   "n": 4,
+   "title": "Application of the Integrals",
+   "scope": "Applications in finding the area under simple curves, especially lines, circles/ parabolas/ellipses (in standard form only)"
+  },
+  {
+   "unit": "III",
+   "n": 5,
+   "title": "Differential Equations",
+   "scope": "Definition, order and degree, general and particular solutions of a differential equation. Solution of differential equations by method of separation of variables, solutions of homogeneous differential equations of first order and first degree. Solutions of linear differential equation of the type: 𝑑𝑦 + 𝑝𝑦 = 𝑞, where 𝑝 and 𝑞 are functions of 𝑥 or constants. 𝑑𝑥 𝑑𝑥 + 𝑝𝑥 = 𝑞, where 𝑝 and 𝑞 are functions of 𝑦 or constants. 𝑑𝑦"
+  },
+  {
+   "unit": "IV",
+   "n": 1,
+   "title": "Vectors",
+   "scope": "Vectors and scalars, magnitude and direction of a vector. Direction cosines and direction ratios of a vector. Types of vectors (equal, unit, zero, parallel and collinear vectors), position vector of a point, negative of a vector, components of a vector, addition of vectors, multiplication of a vector by a scalar, position vector of a point dividing a line segment in a given ratio. Definition, Geometrical Interpretation, properties and application of scalar (dot) product of vectors, vector (cross) product of vectors."
+  },
+  {
+   "unit": "IV",
+   "n": 2,
+   "title": "Three-dimensional Geometry",
+   "scope": "Direction cosines and direction ratios of a line joining two points. Cartesian equation and vector equation of a line, skew lines, shortest distance between two lines. Angle between two lines."
+  },
+  {
+   "unit": "V",
+   "n": 1,
+   "title": "Linear Programming",
+   "scope": "Introduction, related terminology such as constraints, objective function, optimization, graphical method of solution for problems in two variables, feasible and infeasible regions (bounded or unbounded), feasible and infeasible solutions, optimal feasible solutions (up to three non-trivial constraints)."
+  },
+  {
+   "unit": "VI",
+   "n": 1,
+   "title": "Probability",
+   "scope": "Conditional probability, multiplication theorem on probability, independent events, total probability, Bayes’ theorem. MATHEMATICS (Code No. – 041)"
+  }
+ ],
+ "topicCount": 13,
+ "internalAssessment": {
+  "periodicTests": 10,
+  "mathematicsActivities": 10,
+  "activitiesRequired": 10,
+  "activitySource": "NCERT Laboratory Manual",
+  "activityWeightage": {
+   "record\n               keeping": 5,
+   "year end test": 3,
+   "viva-voce": 2
+  }
+ },
+ "policyPhrases": [
+  {
+   "page": 6,
+   "class": "XI",
+   "text": "The following topics are included in the syllabus but will be assessed only formatively to reinforce"
+  }
+ ],
+ "classXIIPolicyPhrases": [],
+ "appendixTopicsNamed": {
+  "proofs? in mathematics": false,
+  "mathematical modell?ing": false,
+  "appendix": false
+ },
+ "checkpoint112ExtractionCheck": [
+  {
+   "unit": "Unit-I: Relations and Functions",
+   "topic": "Relations and Functions",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-I: Relations and Functions",
+   "topic": "Inverse Trigonometric Functions",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-II: Algebra",
+   "topic": "Matrices",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-II: Algebra",
+   "topic": "Determinants",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-III: Calculus",
+   "topic": "Continuity and Differentiability",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-III: Calculus",
+   "topic": "Applications of Derivatives",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-III: Calculus",
+   "topic": "Integrals",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-III: Calculus",
+   "topic": "Application of the Integrals",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-III: Calculus",
+   "topic": "Differential Equations",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-IV: Vectors and Three-dimensional Geometry",
+   "topic": "Vectors",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-IV: Vectors and Three-dimensional Geometry",
+   "topic": "Three-dimensional Geometry",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-V: Linear Programming Problem",
+   "topic": "Linear Programming",
+   "recordedScopeWordsFoundContiguously": true
+  },
+  {
+   "unit": "Unit-VI: Probability",
+   "topic": "Probability",
+   "recordedScopeWordsFoundContiguously": true
+  }
+ ],
+ "visualCorrections": [
+  {
+   "topic": "Integrals",
+   "page": 8,
+   "evidence": "rendered page 8 of the archived Word export (checkpoint 118); text extraction scrambles the stacked fractions",
+   "standardIntegralForms": [
+    "∫ dx/(x²±a²)",
+    "∫ dx/√(x²±a²)",
+    "∫ dx/√(a²−x²)",
+    "∫ dx/(ax²+bx+c)",
+    "∫ dx/√(ax²+bx+c)",
+    "∫ (px+q)/(ax²+bx+c) dx",
+    "∫ (px+q)/√(ax²+bx+c) dx",
+    "∫ √(a²±x²) dx",
+    "∫ √(x²−a²) dx",
+    "∫ √(ax²+bx+c) dx"
+   ]
+  }
+ ],
+ "noChapterWeightage": true
+}

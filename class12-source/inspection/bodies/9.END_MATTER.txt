@@ -1,0 +1,159 @@
+[p34:39]                            Miscellaneous Exercise on Chapter 9
+[p34:40]   1. For each of the differential equations given below, indicate its order and degree
+[p34:41]      (if defined).
+[p35:0]                              2                                 3           2
+[p35:1]                d2y         dy                           dy    dy 
+[p35:2]         (i)         + 5 x   − 6 y = log x         (ii)   − 4   + 7 y = sin x
+[p35:3]                dx 2
+[p35:4]                            dx                           dx    dx 
+[p35:5]                d4y         d3y 
+[p35:6]        (iii)        − sin  3 =0
+[p35:7]                dx 4        dx 
+[p35:8]  2. For each of the exercises given below, verify that the given function (implicit or
+[p35:9]     explicit) is a solution of the corresponding differential equation.
+[p35:10]                                                   d2y     dy
+[p35:11]                       x      –x
+[p35:12]         (i) xy = a e + b e + x     2
+[p35:13]                                             : x      2
+[p35:14]                                                        + 2 − xy + x 2 − 2 = 0
+[p35:15]                                                   dx      dx
+[p35:16]                                                 d2y     dy
+[p35:17]         (ii) y = ex (a cos x + b sin x)     :      2
+[p35:18]                                                      − 2 + 2y = 0
+[p35:19]                                                 dx      dx
+[p35:20]                                                 d2y
+[p35:21]        (iii) y = x sin 3x                   :        + 9 y − 6cos3 x = 0
+[p35:22]                                                 dx 2
+[p35:23]                                                          dy
+[p35:24]                                             : (x + y )      − xy = 0
+[p35:25]                                                 2   2
+[p35:26]        (iv) x2 = 2y2 log y
+[p35:27]                                                          dx
+[p35:28]  3. Prove that x2 – y2 = c (x2 + y2)2 is the general solution of differential equation
+[p35:29]     (x3 – 3x y2) dx = (y3 – 3x2y) dy, where c is a parameter.
+[p35:30]                                                                    dy   1 − y2
+[p35:31]  4. Find the general solution of the differential equation            +        =0.
+[p35:32]                                                                    dx   1 − x2
+[p35:33]                                                                dy y 2 + y + 1
+[p35:34]  5. Show that the general solution of the differential equation   +           = 0 is
+[p35:35]                                                                dx x 2 + x + 1
+[p35:36]       given by (x + y + 1) = A (1 – x – y – 2xy), where A is parameter.
+[p35:37]                                                               π
+[p35:38]  6. Find the equation of the curve passing through the point  0,  whose differential
+[p35:39]                                                               4
+[p35:40]     equation is sin x cos y dx + cos x sin y dy = 0.
+[p35:41]  7. Find the particular solution of the differential equation
+[p35:42]     (1 + e2x) dy + (1 + y2) ex dx = 0, given that y = 1 when x = 0.
+[p35:43]                                             x
+[p35:44]                                                x            
+[p35:45]  8. Solve the differential equation y e dx =  x e y + y 2  dy ( y ≠ 0) .
+[p35:46]                                             y
+[p36:0]  9. Find a particular solution of the differential equation (x – y) (dx + dy) = dx – dy,
+[p36:1]     given that y = –1, when x = 0. (Hint: put x – y = t)
+[p36:2]                                      e −2 x   y  dx
+[p36:3] 10. Solve the differential equation         −     = 1 ( x ≠ 0) .
+[p36:4]                                      x         x  dy
+[p36:5]                                                                           dy
+[p36:6] 11. Find a particular solution of the differential equation                  + y cot x = 4x cosec x
+[p36:7]                                                                           dx
+[p36:8]                                                       π.
+[p36:9]      (x ≠ 0), given that y = 0 when x =
+[p36:10]                                                       2
+[p36:11]                                                                                 dy
+[p36:12] 12. Find a particular solution of the differential equation (x + 1)                = 2 e–y – 1, given
+[p36:13]                                                                                 dx
+[p36:14]      that y = 0 when x = 0.
+[p36:15]                                                                      y dx − x dy
+[p36:16] 13. The general solution of the differential equation                            = 0 is
+[p36:17]                                                                           y
+[p36:18]      (A) xy = C                  (B) x = Cy2               (C) y = Cx          (D) y = Cx2
+[p36:19]                                                                                dx
+[p36:20] 14. The general solution of a differential equation of the type                   + P1 x = Q1 is
+[p36:21]                                                                                dy
+[p36:22]      (A) y e ∫ 1
+[p36:23]                P dy
+[p36:24]                          (
+[p36:25]                       = ∫ Q1e ∫ 1
+[p36:26]                                    P dy
+[p36:27]                                           ) dy + C
+[p36:28]      (B) y . e∫ 1
+[p36:29]                 P dx
+[p36:30]                              (
+[p36:31]                        = ∫ Q1e ∫ 1
+[p36:32]                                     P dx
+[p36:33]                                            ) dx + C
+[p36:34]      (C) x e∫ 1
+[p36:35]                P dy
+[p36:36]                          (
+[p36:37]                       = ∫ Q1e∫ 1
+[p36:38]                                    P dy
+[p36:39]                                           ) dy + C
+[p36:40]      (D) x e ∫ 1
+[p36:41]                P dx
+[p36:42]                          (
+[p36:43]                       = ∫ Q1e ∫ 1
+[p36:44]                                    P dx
+[p36:45]                                           ) dx + C
+[p36:46] 15. The general solution of the differential equation ex dy + (y ex + 2x) dx = 0 is
+[p36:47]      (A) x ey + x2 = C                                     (B) x ey + y2 = C
+[p36:48]      (C) y ex + x2 = C                                     (D) y ey + x2 = C
+[p37:0]                                       Summary
+[p37:1]   ® An equation involving derivatives of the dependent variable with respect to
+[p37:2]     independent variable (variables) is known as a differential equation.
+[p37:3]   ® Order of a differential equation is the order of the highest order derivative
+[p37:4]     occurring in the differential equation.
+[p37:5]   ® Degree of a differential equation is defined if it is a polynomial equation in its
+[p37:6]     derivatives.
+[p37:7]   ® Degree (when defined) of a differential equation is the highest power (positive
+[p37:8]     integer only) of the highest order derivative in it.
+[p37:9]   ® A function which satisfies the given differential equation is called its solution.
+[p37:10]     The solution which contains as many arbitrary constants as the order of the
+[p37:11]     differential equation is called a general solution and the solution free from
+[p37:12]     arbitrary constants is called particular solution.
+[p37:13]   ® Variable separable method is used to solve such an equation in which variables
+[p37:14]     can be separated completely i.e. terms containing y should remain with dy
+[p37:15]     and terms containing x should remain with dx.
+[p37:16]   ® A differential equation which can be expressed in the form
+[p37:17]       dy                 dx
+[p37:18]          = f ( x, y ) or    = g ( x, y ) where, f (x, y) and g(x, y) are homogenous
+[p37:19]       dx                 dy
+[p37:20]       functions of degree zero is called a homogeneous differential equation.
+[p37:21]                                            dy
+[p37:22]   ® A differential equation of the form dx + Py = Q , where P and Q are constants
+[p37:23]       or functions of x only is called a first order linear differential equation.
+[p37:24]                                     Historical Note
+[p37:25]       One of the principal languages of Science is that of differential equations.
+[p37:26]   Interestingly, the date of birth of differential equations is taken to be November,
+[p37:27]   11,1675, when Gottfried Wilthelm Freiherr Leibnitz (1646 - 1716) first put in black
+[p37:28]                                  1 2
+[p37:29]   and white the identity ∫ y dy =   y , thereby introducing both the symbols ∫ and dy.
+[p37:30]                                  2
+[p37:31]   Leibnitz was actually interested in the problem of finding a curve whose tangents
+[p37:32]   were prescribed. This led him to discover the ‘method of separation of variables’
+[p37:33]   1691. A year later he formulated the ‘method of solving the homogeneous
+[p38:0] differential equations of the first order’. He went further in a very short time
+[p38:1] to the discovery of the ‘method of solving a linear differential equation of the
+[p38:2] first-order’. How surprising is it that all these methods came from a single man
+[p38:3] and that too within 25 years of the birth of differential equations!
+[p38:4]      In the old days, what we now call the ‘solution’ of a differential equation, was
+[p38:5] used to be referred to as ‘integral’ of the differential equation, the word being
+[p38:6] coined by James Bernoulli (1654 - 1705) in 1690. The word ‘solution was first
+[p38:7] used by Joseph Louis Lagrange (1736 - 1813) in 1774, which was almost hundred
+[p38:8] years since the birth of differential equations. It was Jules Henri Poincare
+[p38:9] (1854 - 1912) who strongly advocated the use of the word ‘solution’ and thus the
+[p38:10] word ‘solution’ has found its deserved place in modern terminology. The name of
+[p38:11] the ‘method of separation of variables’ is due to John Bernoulli (1667 - 1748),
+[p38:12] a younger brother of James Bernoulli.
+[p38:13]      Application to geometric problems were also considered. It was again John
+[p38:14] Bernoulli who first brought into light the intricate nature of differential equations.
+[p38:15] In a letter to Leibnitz, dated May 20, 1715, he revealed the solutions of the
+[p38:16] differential equation
+[p38:17]                                  x2 y″ = 2y,
+[p38:18] which led to three types of curves, viz., parabolas, hyperbolas and a class of
+[p38:19] cubic curves. This shows how varied the solutions of such innocent looking
+[p38:20] differential equation can be. From the second half of the twentieth century attention
+[p38:21] has been drawn to the investigation of this complicated nature of the solutions of
+[p38:22] differential equations, under the heading ‘qualitative analysis of differential
+[p38:23] equations’. Now-a-days, this has acquired prime importance being absolutely
+[p38:24] necessary in almost all investigations.
+[p38:25]                                      —v—

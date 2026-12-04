@@ -1,0 +1,13 @@
+{
+ "scope": "Prelims (lemh1ps 12 pp, lemh2ps 14 pp), Answers (lemh1an pp 1–15, lemh2an pp 1–19) and the two Notes pages (lemh1an p17, lemh2an p20)",
+ "method": "every page rendered at 30 dpi and viewed on two contact sheets (checkpoint 120); role confirmed visually against the back-matter segmentation of checkpoint 117. These pages carry no instructional content to inspect for meaning; their disposition is REFERENCE or NON_INSTRUCTIONAL, never instructional evidence.",
+ "dispositions": {
+  "lemh1ps.pdf": {"pages": "1-12", "disposition": "NON_INSTRUCTIONAL_PRELIMS", "seen": "title page, publication/imprint page, Foreword, Rationalisation of Content, Constitution preamble, Preface, Textbook Development Committee, Acknowledgements, Contents (Part I)"},
+  "lemh2ps.pdf": {"pages": "1-14", "disposition": "NON_INSTRUCTIONAL_PRELIMS", "seen": "same sequence for Part II incl. the Part I contents summary box and Contents (Part II)"},
+  "lemh1an.pdf": {"pages": "1-15", "disposition": "REFERENCE_ANSWERS", "seen": "answers to Exercises 1.1–6.x and Miscellaneous Exercises of chapters 1–6, ending with the ornament on page 15"},
+  "lemh1an.pdf#16": {"pages": "16", "disposition": "INSTRUCTIONAL_SUPPLEMENTARY_MATERIAL", "seen": "read in full in backmatter.json"},
+  "lemh1an.pdf#17": {"pages": "17", "disposition": "BLANK_NOTES_PAGE", "seen": "heading 'Notes' with ruled line only"},
+  "lemh2an.pdf": {"pages": "1-19", "disposition": "REFERENCE_ANSWERS", "seen": "answers for chapters 7–13; page 9 carries an answer-key vector diagram for Exercise 10.1 Q1 (a reference visual, not an instructional figure)"},
+  "lemh2an.pdf#20": {"pages": "20", "disposition": "BLANK_NOTES_PAGE", "seen": "heading 'Notes' with ruled line only"}
+ }
+}

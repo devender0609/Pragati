@@ -1,0 +1,199 @@
+[p30:23] 3.6 Symmetric and Skew Symmetric Matrices
+[p30:24] Definition 4 A square matrix A = [aij] is said to be symmetric if A′ = A, that is,
+[p30:25] [aij] = [aji] for all possible values of i and j.
+[p30:26]                      3  2    3
+[p30:27]                                 
+[p30:28]     For example A =  2 −1.5 −1  is a symmetric matrix as A′ = A
+[p30:29]                      3 −1    1 
+[p30:30]                     
+[p30:31] Definition 5 A square matrix A = [aij] is said to be skew symmetric matrix if
+[p30:32] A′ = – A, that is aji = – aij for all possible values of i and j. Now, if we put i = j, we
+[p30:33] have aii = – aii. Therefore 2aii = 0 or aii = 0 for all i’s.
+[p30:34]     This means that all the diagonal elements of a skew symmetric matrix are zero.
+[p31:0]                                   0        e     f
+[p31:1]      For example, the matrix B =  −e       0     g  is a skew symmetric matrix as B′= –B
+[p31:2]                                  
+[p31:3]                                  − f     −g     0 
+[p31:4]    Now, we are going to prove some results of symmetric and skew-symmetric
+[p31:5] matrices.
+[p31:6] Theorem 1 For any square matrix A with real number entries, A + A′ is a symmetric
+[p31:7] matrix and A – A′ is a skew symmetric matrix.
+[p31:8] Proof Let B = A + A′, then
+[p31:9]                               B′ = (A + A′)′
+[p31:10]                                  = A′ + (A′)′ (as (A + B)′ = A′ + B′)
+[p31:11]                                  = A′ + A (as (A′)′ = A)
+[p31:12]                                  = A + A′ (as A + B = B + A)
+[p31:13]                                  = B
+[p31:14] Therefore                      B = A + A′ is a symmetric matrix
+[p31:15] Now let                        C = A – A′
+[p31:16]                               C′ = (A – A′)′ = A′ – (A′)′         (Why?)
+[p31:17]                                  = A′ – A         (Why?)
+[p31:18]                                  = – (A – A′) = – C
+[p31:19] Therefore                      C = A – A′ is a skew symmetric matrix.
+[p31:20] Theorem 2 Any square matrix can be expressed as the sum of a symmetric and a
+[p31:21] skew symmetric matrix.
+[p31:22] Proof Let A be a square matrix, then we can write
+[p31:23]                             1           1
+[p31:24]                         A = (A + A′) + (A − A′)
+[p31:25]                             2           2
+[p31:26]      From the Theorem 1, we know that (A + A′) is a symmetric matrix and (A – A′) is
+[p31:27]                                                                                 1
+[p31:28] a skew symmetric matrix. Since for any matrix A, (kA)′ = kA′, it follows that     (A + A′)
+[p31:29]                                                                                 2
+[p32:0]                           1
+[p32:1] is symmetric matrix and     (A − A′) is skew symmetric matrix. Thus, any square
+[p32:2]                           2
+[p32:3] matrix can be expressed as the sum of a symmetric and a skew symmetric matrix.
+[p32:4]                                    2 −2 −4 
+[p32:5] Example 22 Express the matrix B = −1 3    4  as the sum of a symmetric and a
+[p32:6]                                   
+[p32:7]                                    1 −2 −3
+[p32:8] skew symmetric matrix.
+[p32:9] Solution Here
+[p32:10]                       2 −1 1 
+[p32:11]                 B′ = − 2 3 −2
+[p32:12]                                
+[p32:13]                       −4 4 −3
+[p32:14]                                                             −3       −3 
+[p32:15]                                                        2    2        2
+[p32:16]                                   4 −3        −3                      
+[p32:17]                                1                      −3            1 ,
+[p32:18]                                                 2 = 
+[p32:19]                     1
+[p32:20] Let              P = (B + B′) = − 3 6                        3
+[p32:21]                                                                          
+[p32:22]                     2          2                         2
+[p32:23]                                   −3 2       −6   −3                
+[p32:24]                                                             1        −3 
+[p32:25]                            −3   −3                    2               
+[p32:26]                      
+[p32:27]                       2   2    2
+[p32:28]                                   
+[p32:29]                        −3
+[p32:30] Now             P′ =      3    1 = P
+[p32:31]                      2            
+[p32:32]                                   
+[p32:33]                       −3 1     −3 
+[p32:34]                       2          
+[p32:35]                       1
+[p32:36] Thus             P = (B + B′) is a symmetric matrix.
+[p32:37]                       2
+[p32:38]                                                      −1      −5 
+[p32:39]                                                  0 2         2
+[p32:40]                                   0 −1 −5                     
+[p32:41]                       1         1                 1
+[p32:42] Also, let       Q = (B – B′) = 1 0 6  =            0      3
+[p32:43]                                                                  
+[p32:44]                       2         2                   2
+[p32:45]                                   5 −6 0                    
+[p32:46]                                                   5 −3        0
+[p32:47]                                                   2            
+[p33:0]                           1       5
+[p33:1]                       0 2         3
+[p33:2]                                      
+[p33:3]                         −1
+[p33:4] Then            Q′ =      0       −3 = − Q
+[p33:5]                      2              
+[p33:6]                                     
+[p33:7]                       −5 3         0
+[p33:8]                       2            
+[p33:9]                          1
+[p33:10] Thus                Q=     (B – B′) is a skew symmetric matrix.
+[p33:11]                          2
+[p33:12]                              −3    −3           −1   −5 
+[p33:13]                  2           2     2 
+[p33:14]                                              0
+[p33:15]                                                    2    2  2
+[p33:16]                                                                  −2 −4
+[p33:17]                     −3
+[p33:18]                                                         3  = −1    3 4  = B
+[p33:19]                                              1
+[p33:20] Now          P+Q=             3    1 +          0
+[p33:21]                   2                     2                
+[p33:22]                                                            1   −2 −3
+[p33:23]                   −3          1    −3 
+[p33:24]                                             5
+[p33:25]                                                    −3    0 
+[p33:26]                   2                    2             
+[p33:27] Thus, B is represented as the sum of a symmetric and a skew symmetric matrix.
+[p33:28]                                    EXERCISE 3.3
+[p33:29]  1. Find the transpose of each of the following matrices:
+[p33:30]             5
+[p33:31]             1                                                      −1 5 6 
+[p33:32]                                          1 −1                             
+[p33:33]         (i)                      (ii)                     (iii)  3 5 6 
+[p33:34]             2                          2 3
+[p33:35]             −1                                                     2 3 −1
+[p33:36]                                                                           
+[p33:37]              −1 2 3           −4 1 −5
+[p33:38]  2. If A = 5 7 9 and B =  1 2 0  , then verify that
+[p33:39]                       
+[p33:40]                                         
+[p33:41]              −2 1 1         1 3 1
+[p33:42]        (i) (A + B)′ = A′ + B′,       (ii) (A – B)′ = A′ – B′
+[p33:43]              3 4
+[p33:44]                              −1 2 1
+[p33:45]  3. If A′ = −1 2  and B =           , then verify that
+[p33:46]                   
+[p33:47]                               1 2 3
+[p33:48]              0 1 
+[p33:49]         (i) (A + B)′ = A′ + B′               (ii) (A – B)′ = A′ – B′
+[p34:0]              −2 3           −1 0 
+[p34:1]  4. If A′ =        and B =         , then find (A + 2B)′
+[p34:2]              1 2            1 2
+[p34:3]  5. For the matrices A and B, verify that (AB)′ = B′A′, where
+[p34:4]                1                                   0 
+[p34:5]                                                     
+[p34:6]        (i) A = −4  , B = [ −1 2 1] (ii) A = 1  , B = [1 5 7 ]
+[p34:7]                 3                                2 
+[p34:8]                  cos α sin α 
+[p34:9]  6. If (i) A =                  , then verify that A′ A = I
+[p34:10]                  − sin α cos α 
+[p34:11]                     sin α cos α 
+[p34:12]        (ii) If A =                 , then verify that A′ A = I
+[p34:13]                     − cos α sin α 
+[p34:14]                                     1       −1 5
+[p34:15]  7.    (i) Show that the matrix A = −1       2 1 is a symmetric matrix.
+[p34:16]                                     
+[p34:17]                                      5      1 3
+[p34:18]                                       0 1 −1 
+[p34:19]        (ii) Show that the matrix A = −1 0 1  is a skew symmetric matrix.
+[p34:20]                                                
+[p34:21]                                       1 −1 0 
+[p34:22]                        1 5 
+[p34:23]  8. For the matrix A =      , verify that
+[p34:24]                        6 7 
+[p34:25]        (i) (A + A′) is a symmetric matrix
+[p34:26]        (ii) (A – A′) is a skew symmetric matrix
+[p34:27]                                              0 a                  b
+[p34:28]          1             1
+[p34:29]  9. Find   (      ′ )
+[p34:30]              A + A and   ( A − A , when A = − a 0
+[p34:31]                                 ′ )                                c 
+[p34:32]          2             2                    
+[p34:33]                                              −b −c               0 
+[p34:34] 10. Express the following matrices as the sum of a symmetric and a skew symmetric
+[p34:35]     matrix:
+[p35:0]                                                    6        −2  2
+[p35:1]              3 5                                
+[p35:2]          (i)                               (ii) −2         3 −1 
+[p35:3]              1 −1
+[p35:4]                                                    2       −1 3 
+[p35:5]                3    3 −1
+[p35:6]               −2 −2 1                           1 5
+[p35:7]         (iii)                             (iv)       
+[p35:8]                                                   −1 2 
+[p35:9]                −4 −5 2
+[p35:10] Choose the correct answer in the Exercises 11 and 12.
+[p35:11]  11. If A, B are symmetric matrices of same order, then AB – BA is a
+[p35:12]      (A) Skew symmetric matrix             (B) Symmetric matrix
+[p35:13]      (C) Zero matrix                       (D) Identity matrix
+[p35:14]             cos α − sin α 
+[p35:15] 12. If A =                   , and A + A′ = I, then the value of α is
+[p35:16]            sin α    cos α 
+[p35:17]              π                                          π
+[p35:18]        (A)                                     (B)
+[p35:19]              6                                          3
+[p35:20]                                                         3π
+[p35:21]        (C) π                                   (D)
+[p35:22]                                                          2

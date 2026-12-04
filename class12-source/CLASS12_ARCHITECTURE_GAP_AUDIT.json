@@ -1,0 +1,471 @@
+{
+ "generatedBy": "tools/class12/architectureGapAudit.py (checkpoints 119–120, c12.11–c12.12)",
+ "status": "PRELIMINARY",
+ "implementsNothing": true,
+ "semanticArchitectureTradeoffsC1213": {
+  "recordedAt": "checkpoint 121",
+  "implementsNothing": true,
+  "decided": true,
+  "decidedIn": "checkpoint 122 (option HYBRID; the record of checkpoint 121 was undecided)",
+  "question": "How should the 10 NEW_MODEL_REQUIRED capabilities (and the notation-node capability in particular) be modelled?",
+  "evidenceFromInspection": [
+   "the c121 errata show defects that only a semantic model would catch: inverted operator in the skew-lines formula (ERR-49), missing integral sign in an integrating factor (ERR-33), C outside the factor (ERR-32), sign errors in an identity (ERR-47), vectors equated to scalars (ERR-39, ERR-40, ERR-42), inverse vs reciprocal and prime vs superscript (ERR-22)",
+   "notation is verified at (page, family) granularity only; no expression-level identity exists yet (CLASS12_NOTATION_INVENTORY.json evidenceContract)"
+  ],
+  "options": [
+   {
+    "option": "SHARED_TYPED_EXPRESSION_ARCHITECTURE",
+    "what": "one typed expression tree (POWER, INVERSE, ROOT, DERIVATIVE(order, wrt), INTEGRAL(var, lower?, upper?), VECTOR/SCALAR, MATRIX(m, n), PIECEWISE, COND_PROB …) shared by every chapter",
+    "for": [
+     "one validator catches type errors such as vector = scalar across Chapters 10–11 and 4",
+     "notation hazards (13 families) map onto node types once",
+     "consistent rendering and checking for practice later"
+    ],
+    "against": [
+     "largest up-front design; risk of over-generalising before any Class XII lesson exists",
+     "every existing narrow contract (relationsFunctions.ts, circularFunctions.ts …) would need adapters"
+    ],
+    "risk": "schedule: blocks all Class XII modelling on one design"
+   },
+   {
+    "option": "NARROW_SEMANTIC_MODELS",
+    "what": "a separate small model per capability (matrix arithmetic, antiderivative family + C, line-in-space, Bayes tree …), as earlier classes did",
+    "for": [
+     "matches the existing code style (EXTENDABLE capabilities extend in place)",
+     "each model can be finished and tested independently"
+    ],
+    "against": [
+     "cross-chapter notation rules (inverse vs reciprocal, vector vs scalar) are re-implemented in each model",
+     "no single place enforces the type distinctions the errata show are error-prone"
+    ],
+    "risk": "drift between models; the same defect class caught in one chapter and missed in another"
+   },
+   {
+    "option": "HYBRID",
+    "what": "a minimal shared notation/type core (scalar, vector, matrix, function, operator nodes and their invariants) plus narrow capability models that use it",
+    "for": [
+     "type distinctions enforced once where the errata cluster",
+     "capability models stay small and incremental"
+    ],
+    "against": [
+     "the boundary of the shared core must be decided and defended",
+     "two layers to maintain"
+    ],
+    "risk": "core creep toward the full shared architecture"
+   }
+  ],
+  "ownerDecisionNeeded": "choose one option (or another) before any Class XII mathematical model is implemented; nothing is implemented in checkpoint 121",
+  "ownerDecisionC1214": {
+   "selected": "HYBRID_TYPED_EXPRESSION_CORE_AND_DOMAIN_SPECIFIC_SEMANTIC_MODELS",
+   "decidedAt": "checkpoint 122 owner brief, section 1",
+   "meaning": "a small, incrementally developed shared typed expression core alongside domain-specific models; preserve proven existing semantic infrastructure",
+   "status": "DESIGN_DIRECTION_ONLY",
+   "implemented": false,
+   "notAuthorized": "no expression engine, matrix model, calculus model or other semantic model is implemented in checkpoint 122",
+   "requirementsMap": "CLASS12_ARCHITECTURE_REQUIREMENTS_MAP.json (decomposition-linked, preliminary)"
+  },
+  "unitToLesson": "the UNRESOLVED capability 'unit-to-lesson decomposition approach' stays UNRESOLVED (policy question C12-Q4 stays OPEN)"
+ },
+ "changesC1212": [
+  {
+   "capability": "notation nodes",
+   "from": "UNRESOLVED",
+   "to": "NEW_MODEL_REQUIRED",
+   "evidence": "src/curriculum/relationsFunctions.ts RealFunctionContract (rule as string); src/components/common/MathText.tsx (display-only KaTeX)"
+  }
+ ],
+ "counts": {
+  "REUSABLE": 4,
+  "EXTENDABLE": 12,
+  "NEW_MODEL_REQUIRED": 10,
+  "UNRESOLVED": 1
+ },
+ "capabilities": [
+  {
+   "capability": "sets as domains/codomains",
+   "sections": [
+    "1.2",
+    "1.3"
+   ],
+   "class": "REUSABLE",
+   "codeEvidence": {
+    "setTheory.ts": {
+     "MathSet": true,
+     "ExplicitSet": true,
+     "IntervalSet": true
+    }
+   },
+   "note": null
+  },
+  {
+   "capability": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+   "sections": [
+    "1.2"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "relationsFunctions.ts": {
+     "Relation": true,
+     "validateRelation": true,
+     "cartesianProduct": true
+    }
+   },
+   "note": "Relation exists; no property predicates or class partition"
+  },
+  {
+   "capability": "one-one / onto / bijective; inverse of a function",
+   "sections": [
+    "1.3",
+    "1.4"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "relationsFunctions.ts": {
+     "checkFunction": true,
+     "isManyToOne": true,
+     "rangeIsProperSubsetOfCodomain": true,
+     "compose": true
+    }
+   },
+   "note": "isManyToOne and range ⊂ codomain exist; inverse construction absent"
+  },
+  {
+   "capability": "principal-value branches of inverse trigonometric functions",
+   "sections": [
+    "2.2"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "circularFunctions.ts": {
+     "FunctionName": true,
+     "FUNCTION_NAMES": true
+    }
+   },
+   "note": "six circular functions modelled; restricted branches and inverse values absent"
+  },
+  {
+   "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+   "sections": [
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+  },
+  {
+   "capability": "determinants, minors, cofactors, adjoint, inverse",
+   "sections": [
+    "4.2",
+    "4.4",
+    "4.5"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": "no determinant model"
+  },
+  {
+   "capability": "area of a triangle by determinant",
+   "sections": [
+    "4.3"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "coordinateSpace.ts": {
+     "point3D": true
+    },
+    "straightLine.ts": {
+     "Line": true
+    }
+   },
+   "note": "points/lines exist; determinant needed (depends on the new matrix model)"
+  },
+  {
+   "capability": "consistency and solution of AX = B",
+   "sections": [
+    "4.6"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "linearSystem.ts": {
+     "LinearSystem": true,
+     "Consistency": true
+    }
+   },
+   "note": "consistency vocabulary exists for 2-variable systems; matrix method absent"
+  },
+  {
+   "capability": "continuity at a point / on a set",
+   "sections": [
+    "5.2"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "limits.ts": {
+     "oneSidedLimit": true,
+     "LimitResult": true
+    }
+   },
+   "note": "one-sided limits exist; continuity judgement and piecewise functions to add"
+  },
+  {
+   "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+   "sections": [
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "derivative.ts": {
+     "chainRule": true,
+     "productRule": true,
+     "quotientRule": true,
+     "DerivativeRule": true
+    }
+   },
+   "note": "rules engine exists; implicit/parametric/higher-order absent"
+  },
+  {
+   "capability": "exp and log functions",
+   "sections": [
+    "5.4"
+   ],
+   "class": "REUSABLE",
+   "codeEvidence": {
+    "relationsFunctions.ts": {
+     "exponentialFunction": true,
+     "logarithmicFunction": true
+    }
+   },
+   "note": null
+  },
+  {
+   "capability": "greatest integer function",
+   "sections": [
+    "5.2"
+   ],
+   "class": "REUSABLE",
+   "codeEvidence": {
+    "relationsFunctions.ts": {
+     "greatestIntegerFunction": true
+    }
+   },
+   "note": null
+  },
+  {
+   "capability": "monotonicity, critical points, extrema tests",
+   "sections": [
+    "6.3",
+    "6.4"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": "no sign-chart or extremum model; derivative.ts gives derivatives only"
+  },
+  {
+   "capability": "rates of change",
+   "sections": [
+    "6.2"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "derivative.ts": {
+     "derivativeAt": true
+    }
+   },
+   "note": "pointwise derivative exists; units/related-rates framing absent"
+  },
+  {
+   "capability": "indefinite integration (antiderivative families + C)",
+   "sections": [
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": "no integral model"
+  },
+  {
+   "capability": "definite integrals, FTC, properties",
+   "sections": [
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": null
+  },
+  {
+   "capability": "area under simple curves",
+   "sections": [
+    "8.2"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": "needs integral model + region geometry"
+  },
+  {
+   "capability": "differential equations: order, degree, solutions, three methods",
+   "sections": [
+    "9.2",
+    "9.3",
+    "9.4"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": "no model"
+  },
+  {
+   "capability": "free vectors, components, section formula",
+   "sections": [
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "coordinateSpace.ts": {
+     "Point3D": true,
+     "sectionPoint3D": true,
+     "distance3D": true
+    }
+   },
+   "note": "3-D points and internal section exist; vectors as free objects absent"
+  },
+  {
+   "capability": "dot product, projection, cross product",
+   "sections": [
+    "10.6"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": "no vector products"
+  },
+  {
+   "capability": "lines in space: DCs/DRs, equations, angle, shortest distance",
+   "sections": [
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {},
+   "note": "3-D points exist (coordinateSpace.ts) but no line object"
+  },
+  {
+   "capability": "linear programming: feasible region, corner points, unbounded/infeasible",
+   "sections": [
+    "12.2"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "inequality.ts": {
+     "HalfPlane": true,
+     "InequalitySystem": true,
+     "systemContains": true,
+     "testPoint": true
+    }
+   },
+   "note": "half-planes and systems exist; objective, corners, boundedness absent"
+  },
+  {
+   "capability": "probability base: rational probabilities, events, complements, partitions",
+   "sections": [
+    "13.2",
+    "13.5"
+   ],
+   "class": "REUSABLE",
+   "codeEvidence": {
+    "sampleSpace.ts": {
+     "Rational": true,
+     "Event": true,
+     "complement": true,
+     "partitionsSampleSpace": true
+    },
+    "probabilitySpace.ts": {
+     "andEvent": true,
+     "orEvent": true,
+     "additionRule": true
+    }
+   },
+   "note": null
+  },
+  {
+   "capability": "conditional probability, independence, total probability, Bayes",
+   "sections": [
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "probabilitySpace.ts": {
+     "andEvent": true,
+     "complementRule": true
+    }
+   },
+   "note": "joint events exist; conditional/Bayes absent"
+  },
+  {
+   "capability": "visual types: shaded area, feasible region, vector/3-D, tree, Venn",
+   "sections": [
+    "2.2",
+    "6.4",
+    "8.2",
+    "10",
+    "11",
+    "12.2",
+    "13"
+   ],
+   "class": "EXTENDABLE",
+   "codeEvidence": {
+    "visualSpecification.ts": {
+     "VISUAL_TYPES": true,
+     "VisualPurpose": true
+    }
+   },
+   "note": "graph, coordinate_plane, number_line, data_table exist; the listed Class XII types do not"
+  },
+  {
+   "capability": "notation nodes INVERSE vs POWER, ROOT, DERIVATIVE(order), INTEGRAL(limits), VECTOR (CLASS12_NOTATION_INVENTORY)",
+   "sections": [
+    "all"
+   ],
+   "class": "NEW_MODEL_REQUIRED",
+   "codeEvidence": {
+    "relationsFunctions.ts": {
+     "RealFunctionContract": true,
+     "RealFunction": true
+    },
+    "../components/common/MathText.tsx": {
+     "MathText": true
+    }
+   },
+   "note": "c12.12 investigation: no shared expression/notation model exists. Functions carry their formula only as a display string ('rule'/'name') beside numeric closures (evaluate, inDomain); MathText renders LaTeX strings with KaTeX and holds no semantics. The KaTeX renderer is reusable for DISPLAY; the semantic distinctions the notation inventory requires (inverse vs power, radical extent, derivative order, integral limits, vector vs scalar, conditioning bar) need a new model. Was UNRESOLVED in c12.11."
+  },
+  {
+   "capability": "unit-to-lesson decomposition approach",
+   "sections": [
+    "all"
+   ],
+   "class": "UNRESOLVED",
+   "codeEvidence": {},
+   "note": "depends on the Class XI human-review gate (AWAITING_HUMAN_REVIEW); a BLOCKING outcome would change it"
+  }
+ ]
+}

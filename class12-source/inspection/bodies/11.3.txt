@@ -1,0 +1,64 @@
+[p5:22] 11.3 Equation of a Line in Space
+[p5:23] We have studied equation of lines in two dimensions in Class XI, we shall now study
+[p5:24] the vector and cartesian equations of a line in space.
+[p5:25]       A line is uniquely determined if
+[p5:26]    (i) it passes through a given point and has given direction, or
+[p5:27]   (ii) it passes through two given points.
+[p5:28] 11.3.1 Equation of a line through a given point and parallel to given vector
+[p5:29] Let be the position vector of the given point A with respect to the origin O of the
+[p5:30] rectangular coordinate system. Let l be the line which passes through the point A and
+[p5:31] is parallel to a given vector . Let be the position vector of an arbitrary point P on the
+[p5:32] line (Fig 11.3).
+[p6:0]            uuur
+[p6:1]       Then AP is parallel to the vector , i.e.,
+[p6:2] uuur
+[p6:3] AP = λ , where λ is some real number.
+[p6:4]                            uuur     uuur uuur
+[p6:5] But                        AP = OP – OA
+[p6:6]                                     r r
+[p6:7] i.e.                      λ = r −a
+[p6:8]      Conversely, for each value of the
+[p6:9] parameter λ, this equation gives the position
+[p6:10] vector of a point P on the line. Hence, the
+[p6:11] vector equation of the line is given by                               Fig 11.3
+[p6:12]                                               r     r
+[p6:13]                                            = a+»b                                      ... (1)
+[p6:14]             r
+[p6:15] Remark If b = aiˆ + bjˆ + ckˆ , then a, b, c are direction ratios of the line and conversely,
+[p6:16]                                                     r
+[p6:17] if a, b, c are direction ratios of a line, then b = aiˆ + bjˆ + ckˆ will be the parallel to
+[p6:18] the line. Here, b should not be confused with | |.
+[p6:19] Derivation of cartesian form from vector form
+[p6:20]      Let the coordinates of the given point A be (x1, y1, z1) and the direction ratios of
+[p6:21] the line be a, b, c. Consider the coordinates of any point P be (x, y, z). Then
+[p6:22]                     r                     r
+[p6:23]                     r = xiˆ + yjˆ + zkˆ ; a = x1 ˆi + y1 ˆj + z1 kˆ
+[p6:24]                     r
+[p6:25] and                 b = a iˆ + b ˆj + c kˆ
+[p6:26] Substituting these values in (1) and equating the coefficients of iˆ, ˆj and k̂ , we get
+[p6:27]                       x = x1 + λ a; y = y1 + λ b; z = z1+ λ c                       ... (2)
+[p6:28]    These are parametric equations of the line. Eliminating the parameter λ from (2),
+[p6:29] we get
+[p6:30]                          x – x1     y – y1 z – z1
+[p6:31]                                  =         =                                        ... (3)
+[p6:32]                             a         b         c
+[p6:33]    This is the Cartesian equation of the line.
+[p6:34]  ANote If l, m, n are the direction cosines of the line, the equation of the line is
+[p6:35]                            x – x1   y – y1 z – z1
+[p6:36]                                   =       =
+[p6:37]                               l       m      n
+[p6:38] Example 6 Find the vector and the Cartesian equations of the line through the point
+[p6:39] (5, 2, – 4) and which is parallel to the vector 3 iˆ + 2 ˆj − 8 kˆ .
+[p6:40] Solution We have
+[p6:41]                                                             r
+[p6:42]                                    = 5 iˆ + 2 ˆj − 4 kˆ and b = 3 iˆ + 2 ˆj − 8 kˆ
+[p7:0] Therefore, the vector equation of the line is
+[p7:1]                                 = 5 iˆ + 2 ˆj − 4 kˆ + λ ( 3 iˆ + 2 ˆj − 8 kˆ )
+[p7:2] Now,   is the position vector of any point P(x, y, z) on the line.
+[p7:3] Therefore,       x iˆ + y ˆj + z kˆ = 5 iˆ + 2 ˆj − 4 kˆ + λ ( 3 iˆ + 2 ˆj − 8 kˆ)
+[p7:4]                                          = (5 + 3λ ) iˆ + (2 + 2λ ) ˆj + ( − 4 − 8λ ) kˆ
+[p7:5] Eliminating λ , we get
+[p7:6]                            x −5      y−2 z+4
+[p7:7]                                  =        =
+[p7:8]                              3        2      −8
+[p7:9] which is the equation of the line in Cartesian form.

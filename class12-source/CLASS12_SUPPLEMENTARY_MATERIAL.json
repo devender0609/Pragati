@@ -1,0 +1,29 @@
+{
+ "generatedBy": "tools/class12/sourceScopeRecords.py (checkpoint 119, c12.11; errata ledger c121)",
+ "segmentId": "SUPPLEMENTARY_MATERIAL",
+ "file": "lemh1an.pdf",
+ "pdfPage": 16,
+ "printedFolio": 223,
+ "distinctIdentity": "an instructional segment, not Answers content, although it is printed inside the Answers file",
+ "content": [
+  "Proof from first principles that d/dx(eˣ) = eˣ, using lim(h→0)(eʰ − 1)/h = 1",
+  "Proof from first principles that d/dx(logₑx) = 1/x, using lim(h→0) log(1 + h)/h = 1"
+ ],
+ "contentEvidence": "rendered and read at checkpoint 117 (back-matter inspection); text-layer heading 'SUPPLEMENTARY MATERIAL' on lemh1an.pdf p16",
+ "relationshipTo5_4": {
+  "at": "5.4 p26:17",
+  "quote": "in the following theorem whose proof we skip",
+  "verified": true
+ },
+ "footnote": {
+  "at": "5.4 p26:36",
+  "quote": "Please see supplementary material on Page 222",
+  "verified": true
+ },
+ "cbseRelationship": "CBSE III.1 requires 'Derivatives of logarithmic and exponential functions' — the results. Where CBSE wants a proof it says so ('proof of the uniqueness of inverse', 'second derivative test given as a provable tool'); it names no proof here, and states the Fundamental Theorem 'without proof'.",
+ "proofStatus": "NOT_REQUIRED_BY_SYLLABUS",
+ "assessmentStatus": "NOT_SUMMATIVE (the derivatives themselves are summative under III.1)",
+ "instructionalDisposition": "OPTIONAL_ENRICHMENT",
+ "prerequisiteRole": "none downstream: Theorem 5* states the results that every later use relies on. The proofs themselves presuppose the standard limits lim (eʰ−1)/h and lim log(1+h)/h (Class XI limits).",
+ "erratum": "ERR-01"
+}

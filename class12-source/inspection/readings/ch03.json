@@ -1,0 +1,298 @@
+{
+ "chapter": 3,
+ "file": "lemh103.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120",
+ "pages": {
+  "1": {
+   "meaning": "§3.1 introduction (uses of matrices); §3.2 opens: [15], [15 6] as a notation for information.",
+   "notation": {
+    "MAT": "[15] and [15 6]: 1×1 and 1×2 bracket arrays printed inline"
+   },
+   "decorative": [],
+   "decorativeNote": "no portrait on this chapter opening (verified on a 50 dpi render, checkpoint 120)"
+  },
+  "2": {
+   "meaning": "Notebooks/pens data tabulated and arranged as a 3×2 and a 2×3 matrix with row/column annotations.",
+   "uncaptionedVisuals": [
+    "L-3.ROWCOL (folio 35): 3×2 matrix [15 6; 10 2; 13 5] annotated '← First/Second/Third row' and '↑ First/Second Column', and 2×3 matrix [15 10 13; 6 2 5] with row and column labels — an instructional layout defining rows and columns"
+   ]
+  },
+  "3": {
+   "meaning": "Definition 1 (matrix); examples A (3×2), B (3×3), C (2×3); §3.2.1 order m × n; general m×n array a_ij; A = [a_ij]m×n.",
+   "notation": {
+    "MAT": "A = [−2 5; 0 √5; 3 6] (3×2); B = [2+i 3 −1/2; 3.5 −1 2; √3 5 5/7] (3×3); C = [1+x x³ 3; cos x sin x+2 tan x] (2×3); general array with dotted rows/columns, subscript m×n — entries are subscripted a_ij, not products"
+   }
+  },
+  "4": {
+   "meaning": "Note (A = [a_ij]m×n; real entries only); points as column/row matrices; quadrilateral ABCD as X (2×4) or Y (4×2); Example 1 statement.",
+   "notation": {
+    "MAT": "[x; y] column; P = [0; 1] or [0 1]; X = [1 3 1 −1; 0 2 3 2]2×4 with column labels A B C D; Y = [1 0; 3 2; 1 3; −1 2]4×2 with row labels A B C D"
+   }
+  },
+  "5": {
+   "meaning": "Example 1 solution (3×2 matrix of workers); Example 2 (orders with 8 elements); Example 3 (a_ij = ½|i − 3j|).",
+   "notation": {
+    "MAT": "A = [30 25; 25 31; 27 26]; general 3×2 [a11 a12; a21 a22; a31 a32]; result [1 5/2; 1/2 2; 0 3/2]; |i − 3j| bars are absolute value"
+   }
+  },
+  "6": {
+   "meaning": "§3.3 types: column (4×1), row (1×4), square (order 3); Note on the diagonal.",
+   "notation": {
+    "MAT": "[0; √3; −1; 1/2] 4×1; [−1/2 √5 2 3]1×4; [3 −1 0; 3/2 3√2 1; 4 3 −1]; diagonal example [1 −3 1; 2 4 −1; 3 5 6] with diagonal 1, 4, 6"
+   }
+  },
+  "7": {
+   "meaning": "Diagonal, scalar, identity matrices with examples; I_n notation.",
+   "notation": {
+    "MAT": "[4], [−1 0; 0 2], [−1.1 0 0; 0 2 0; 0 0 3]; scalar [3], [−1 0; 0 −1], √3·I3; identity [1], I2, I3",
+    "PIECE_OBSERVED": "a_ij = 1 if i = j, 0 if i ≠ j printed with a brace (not flagged by the detector)"
+   }
+  },
+  "8": {
+   "meaning": "Zero matrix; §3.3.1 Definition 2 (equality); equal and unequal 2×2 examples; Example 4 (3×3 equality), Example 5 statement.",
+   "notation": {
+    "MAT": "[0], 2×2 and 2×3 zero matrices, [0, 0]; [2 3; 0 1] vs [3 2; 0 1]; [x y; z a; b c] = [−1.5 0; 2 √6; 3 2]; Example 4 3×3 entries x+3, z+4, 2y−7 / −6, a−1, 0 / b−3, −21, 0 equated to 0, 6, 3y−2 / −6, −3, 2c+2 / 2b+4, −21, 0; Example 5 [2a+b a−2b; 5c−d 4c+3d] = [4 −3; 11 24]"
+   }
+  },
+  "9": {
+   "meaning": "Example 5 solution (a=1, b=2, c=3, d=4); Exercise 3.1 Q1-7.",
+   "notation": {
+    "MAT": "Q1 A = [2 5 19 −7; 35 −2 5/2 12; √3 1 −5 17] (3×4); Q4 a_ij = (i + j)²/2, i/j, (i + 2j)²/2; Q5 ½|−3i + j|, 2i − j; Q6 2×2 and 3×1 equalities; Q7 [a−b 2a+c; 2a−b 3c+d] = [−1 5; 0 13]"
+   }
+  },
+  "10": {
+   "meaning": "Exercise 3.1 Q8-10 (MCQ); §3.4 operations; §3.4.1 addition motivated by two factories.",
+   "notation": {
+    "MAT": "Q9 [3x+7 5; y+1 2−3x] and [0 y−2; 8 4]; factory matrices 3×2 [80 60; 75 65; 90 85], [90 50; 70 55; 75 75] with row labels 1-3 and column heads Boys/Girls; sum matrix of entry-wise sums"
+   }
+  },
+  "11": {
+   "meaning": "Sum of matrices defined (same order, c_ij = a_ij + b_ij); Example 6; Note (different orders not addable; addition as binary operation); §3.4.2 opens.",
+   "notation": {
+    "MAT": "general 2×3 A, B with a_ij, b_ij entries and A + B entrywise; Example 6 A = [√3 1 −1; 2 3 0], B = [2 √5 1; −2 3 1/2], A + B = [2+√3 1+√5 0; 0 6 1/2]; Note A 2×2, B 2×3"
+   }
+  },
+  "12": {
+   "meaning": "Scalar multiple kA (doubling production); example 3A; negative of a matrix −A = (−1)A.",
+   "notation": {
+    "MAT": "[80 60; 75 65; 90 85] → [2×80 2×60; …] = [160 120; 150 130; 180 170]; A = [3 1 1.5; √5 7 −3; 2 0 5], 3A = [9 3 4.5; 3√5 21 −9; 6 0 15]"
+   }
+  },
+  "13": {
+   "meaning": "−A example; difference of matrices; Example 7 (2A − B); §3.4.3 properties of addition: commutative, associative (with proofs).",
+   "notation": {
+    "MAT": "A = [3 1; −5 x], −A = [−3 −1; 5 −x]; Example 7 A = [1 2 3; 2 3 1], B = [3 −1 3; −1 0 2], 2A − B = [−1 5 3; 5 6 0]"
+   }
+  },
+  "14": {
+   "meaning": "Additive identity and inverse; §3.4.4 properties of scalar multiplication with proofs; Example 8 (2A + 3X = 5B).",
+   "notation": {
+    "MAT": "A = [8 0; 4 −2; 3 6], B = [2 −2; 4 2; −5 1]; X = ⅓(5B − 2A) with [10 −10; 20 10; −25 5] + [−16 0; −8 4; −6 −12]"
+   },
+   "findings": [
+    "Labelling inconsistency, folio 47: §3.4.4 lists '(i) k(A + B) = kA + kB, (ii) (k + l)A = kA + lA' and then proves them under labels '(ii)' and '(iii)' (ERR-13)"
+   ]
+  },
+  "15": {
+   "meaning": "Example 8 result X = [−2 −10/3; 4 14/3; −31/3 −7/3]; Example 9 (X + Y, X − Y given); Example 10 statement and start.",
+   "notation": {
+    "MAT": "results with fractional entries −10/3, 14/3, −31/3, −7/3; X = [4 4; 0 4], Y = [1 −2; 0 5]; Example 10 2[x 5; 7 y−3] + [3 −4; 1 2] = [7 6; 15 14]"
+   }
+  },
+  "16": {
+   "meaning": "Example 10 solution (x = 2, y = 9); Example 11 (farmers' September/October sales matrices) parts (i)-(iii) start.",
+   "notation": {
+    "MAT": "2×3 sales matrices A, B with column heads Basmati/Permal/Naura and row labels Ramkishan/Gurcharan Singh; A + B = [15,000 30,000 36,000; 70,000 40,000 20,000]"
+   }
+  },
+  "17": {
+   "meaning": "Example 11 (ii) A − B and (iii) 2% of B; §3.4.5 multiplication motivated (pens and story books).",
+   "notation": {
+    "MAT": "A − B = [5000 10,000 24,000; 30,000 20,000 0]; 0.02B = [100 200 120; 400 200 200]; requirements [2 5; 8 10] × prices [5; 50] = [260; 540]"
+   }
+  },
+  "18": {
+   "meaning": "Combined price matrices; product defined (columns of A = rows of B), c_ik = Σ_j a_ij b_jk; example C (2×3), D (3×2).",
+   "notation": {
+    "MAT": "[2 5; 8 10][5 4; 50 40] = [260 208; 540 432]; column [b1k; b2k; …; bnk]; c_ik = a_i1 b_1k + … + a_in b_nk = Σ_{j=1}^{n} a_ij b_jk (summation with limits j = 1 to n); C = [1 −1 2; 0 3 4], D = [2 7; −1 1; 5 −4]"
+   }
+  },
+  "19": {
+   "meaning": "Row-by-column computation of CD shown entry by entry with highlighted row and column; CD = [13 −2; 17 −13]; Example 12 (AB for 2×2 by 2×3).",
+   "uncaptionedVisuals": [
+    "L-3.ROWBYCOL (folio 52): four panels 'Entry in first/second row, first/second column', each highlighting a row of C and a column of D and the partial product being filled in — an instructional layout for the product rule"
+   ],
+   "notation": {
+    "MAT": "AB = [6 9; 2 3][2 6 0; 7 9 8] = [75 117 72; 25 39 24]"
+   }
+  },
+  "20": {
+   "meaning": "Remark (AB defined does not imply BA defined; both defined iff n = k and l = m); non-commutativity Examples 13-14.",
+   "notation": {
+    "MAT": "A = [1 −2 3; −4 2 5] (2×3), B = [2 3; 4 5; 2 1] (3×2): AB = [0 −4; 10 3], BA = [−10 2 21; −16 2 37; −2 −2 11]; Example 14 A = [1 0; 0 −1], B = [0 1; 1 0], AB = [0 1; −1 0], BA = [0 −1; 1 0]"
+   }
+  },
+  "21": {
+   "meaning": "Note (diagonal matrices commute); zero product of non-zero matrices (Example 15); §3.4.6 properties (associative, distributive, identity) stated without proof; Example 16 statement.",
+   "notation": {
+    "MAT": "A = [1 0; 0 2], B = [3 0; 0 4], AB = BA = [3 0; 0 8]; Example 15 A = [0 −1; 0 2], B = [3 5; 0 0], AB = O; Example 16 A (3×3), B (3×2), C (2×4)"
+   }
+  },
+  "22": {
+   "meaning": "Example 16 solution: AB, (AB)C, BC, A(BC) computed; (AB)C = A(BC).",
+   "notation": {
+    "MAT": "AB = [2 1; −1 18; 1 15]; (AB)C = A(BC) = [4 4 4 −7; 35 −2 −39 22; 31 2 −27 11] (3×4); BC = [7 2 −3 −1; 4 0 −4 2; 7 −2 −11 8]"
+   }
+  },
+  "23": {
+   "meaning": "Example 17 ((A + B)C = AC + BC with 3×3 and 3×1); Example 18 statement and A².",
+   "notation": {
+    "EXP": "A³ − 23A − 40I = O and A² = A·A: superscripts on a MATRIX mean repeated matrix products",
+    "MAT": "A = [0 6 7; −6 0 8; 7 −8 0], B = [0 1 1; 1 0 2; 1 2 0], C = [2; −2; 3]; (A + B)C = [10; 20; 28] = AC + BC = [9; 12; 30] + [1; 8; −2]; Example 18 A = [1 2 3; 3 −2 1; 4 2 1], A² = [19 4 8; 1 12 8; 14 6 15]"
+   }
+  },
+  "24": {
+   "meaning": "Example 18 completed (A³ − 23A − 40I = O); Example 19 statement (campaign cost per contact × contacts).",
+   "notation": {
+    "MAT": "A³ = [63 46 69; 69 −6 23; 92 46 63]; −23A, −40I and the zero result; A = [40; 100; 50] with row labels Telephone/Housecall/Letter (heading 'Cost per contact'); B = [1000 500 5000; 3000 1000 10,000] with column heads and row arrows → X, → Y"
+   }
+  },
+  "25": {
+   "meaning": "Example 19 solution (BA = [340,000; 720,000] paise); Exercise 3.2 Q1-3.",
+   "notation": {
+    "MAT": "Q1 2×2 A, B, C; Q2 sums incl. [a²+b² b²+c²; a²+c² a²+b²] + [2ab 2bc; −2ac −2ab] and [cos²x sin²x; sin²x cos²x] (powers inside entries); Q3 products (2×2)(2×2), (3×1)(1×3), (2×2)(2×3), (3×3)(3×3), (3×2)(2×3), (2×3)(3×2)",
+    "EXP": "Q2(ii) entries a² + b², b² + c², a² + c² and Q2(iv) cos²x, sin²x are entrywise squares printed as superscripts"
+   }
+  },
+  "26": {
+   "meaning": "Exercise 3.2 Q4-12 (3×3 sums, fractional entries, trigonometric matrices, X/Y systems, scalar equations).",
+   "notation": {
+    "MAT": "Q5 A = [2/3 1 5/3; 1/3 2/3 4/3; 7/3 2 2/3], B = [2/5 3/5 1; 1/5 2/5 4/5; 7/5 6/5 2/5]; Q6 cos θ[cos θ sin θ; −sin θ cos θ] + sin θ[sin θ −cos θ; cos θ sin θ]; Q11 x[2; 3] + y[−1; 1] = [10; 5]; Q12 3[x y; z w] = [x 6; −1 2w] + [4 x+y; z+w 3]"
+   }
+  },
+  "27": {
+   "meaning": "Exercise 3.2 Q13-19 (rotation-type F(x), non-commuting products, matrix polynomials, I + A = (I − A)[rotation], trust-fund interest).",
+   "notation": {
+    "MAT": "Q13 F(x) = [cos x −sin x 0; sin x cos x 0; 0 0 1]; Q14 2×2 and 3×3 products shown ≠; Q15-17 A² − 5A + 6I, A³ − 6A² + 7A + 2I = 0 (printed 0 for the zero matrix), A² = kA − 2I; Q18 A = [0 −tan(α/2); tan(α/2) 0]",
+    "EXP": "A², A³ are matrix powers (repeated products), not entrywise powers"
+   }
+  },
+  "28": {
+   "meaning": "Exercise 3.2 Q20-22; §3.5 Definition 3 (transpose A′ or Aᵀ, A′ = [a_ji]n×m); §3.5.1 properties stated without proof; Example 20 statement.",
+   "notation": {
+    "PRIME": "A′, (A′)′, (kA)′, (A + B)′ = A′ + B′, (AB)′ = B′A′ — prime denotes TRANSPOSE throughout Chapter 3, not a derivative; printed alternative (Aᵀ)",
+    "MAT": "A = [3 5; √3 1; 0 −1/5]3×2 → A′ = [3 √3 0; 5 1 −1/5]2×3; Example 20 A = [3 √3 2; 4 2 0], B = [2 −1 2; 1 2 4]"
+   }
+  },
+  "29": {
+   "meaning": "Example 20 solution verifying (A′)′ = A, (A + B)′ = A′ + B′, (kB)′ = kB′.",
+   "notation": {
+    "PRIME": "A′, (A′)′, (A + B)′, B′, (kB)′ — transpose",
+    "MAT": "A′ = [3 4; √3 2; 2 0]; A + B = [5 √3−1 4; 5 4 4]; (A + B)′ = A′ + B′ = [5 5; √3−1 4; 4 4]; kB = [2k −k 2k; k 2k 4k]"
+   }
+  },
+  "30": {
+   "meaning": "Example 21 ((AB)′ = B′A′ with 3×1 and 1×3); §3.6 Definitions 4-5 (symmetric A′ = A; skew-symmetric A′ = −A, hence a_ii = 0).",
+   "notation": {
+    "PRIME": "transpose primes (AB)′, B′A′, A′ = A, A′ = −A",
+    "MAT": "A = [−2; 4; 5], B = [1 3 −6], AB = [−2 −6 12; 4 12 −24; 5 15 −30]; symmetric example [√3 2 3; 2 −1.5 −1; 3 −1 1]"
+   }
+  },
+  "31": {
+   "meaning": "Skew-symmetric example [0 e f; −e 0 g; −f −g 0]; Theorem 1 (A + A′ symmetric, A − A′ skew) with proof; Theorem 2 (A = ½(A + A′) + ½(A − A′)) proof begins.",
+   "notation": {
+    "PRIME": "transpose throughout the proofs; the steps cite (A + B)′ = A′ + B′ and (A′)′ = A (supporting subsection 3.5.1)",
+    "MAT": "B = [0 e f; −e 0 g; −f −g 0]"
+   }
+  },
+  "32": {
+   "meaning": "Theorem 2 concluded; Example 22 (B as P + Q) begins.",
+   "notation": {
+    "PRIME": "B′, P′ transpose",
+    "MAT": "B = [2 −2 −4; −1 3 4; 1 −2 −3], B′ = [2 −1 1; −2 3 −2; −4 4 −3], P = ½(B + B′) = [2 −3/2 −3/2; −3/2 3 1; −3/2 1 −3], Q = ½(B − B′) = [0 −1/2 −5/2; 1/2 0 3; 5/2 −3 0]"
+   }
+  },
+  "33": {
+   "meaning": "Example 22 concluded (Q′ = −Q; P + Q = B); Exercise 3.3 Q1-3.",
+   "notation": {
+    "PRIME": "Q′, A′, (A + B)′, (A − B)′ transpose",
+    "MAT": "Q′ printed [0 1/2 5/3; −1/2 0 −3; −5/2 3 0] (read at 250 dpi); P + Q = B; Q1 (i) [5; 1/2; −1], (ii) [1 −1; 2 3], (iii) [−1 5 6; √3 5 6; 2 3 −1]; Q2 3×3 A, B; Q3 A′ (3×2), B (2×3)"
+   },
+   "findings": [
+    "ERR-14: Example 22, folio 66, Q′ is printed with (1,3) entry 5/3; since Q = ½(B − B′) has (3,1) entry 5/2 and the line asserts Q′ = −Q, the entry must be 5/2 (printed mathematical error)"
+   ]
+  },
+  "34": {
+   "meaning": "Exercise 3.3 Q4-10 (transposes, A′A = I for rotation-type matrices, symmetric/skew checks, decomposition).",
+   "notation": {
+    "PRIME": "A′, (A + 2B)′, (AB)′ = B′A′, A′A = I transpose",
+    "MAT": "Q5 column × row pairs; Q6 [cos α sin α; −sin α cos α], [sin α cos α; −cos α sin α]; Q7 symmetric [1 −1 5; −1 2 1; 5 1 3], skew [0 1 −1; −1 0 1; 1 −1 0]; Q9 [0 a b; −a 0 c; −b −c 0]"
+   }
+  },
+  "35": {
+   "meaning": "Exercise 3.3 Q10 matrices and Q11-12 (MCQ); §3.7 Definition 6 (inverse A⁻¹, AB = BA = I) with 2×2 example.",
+   "notation": {
+    "PRIME": "A + A′ = I in Q12 (transpose)",
+    "INV": "A⁻¹, B⁻¹ superscript −1 on a MATRIX = inverse matrix (never entrywise reciprocal)",
+    "MAT": "Q10 (i) [3 5; 1 −1], (ii) [6 −2 2; −2 3 −1; 2 −1 3], (iii) [3 3 −1; −2 −2 1; −4 −5 2], (iv) [1 5; −1 2]; Q12 rotation [cos α −sin α; sin α cos α]; A = [2 3; 1 2], B = [2 −3; −1 2], AB = BA = I"
+   }
+  },
+  "36": {
+   "meaning": "Note (rectangular matrices have no inverse; inverse relation is mutual); Theorem 3 (uniqueness of inverse) with proof; Theorem 4 ((AB)⁻¹ = B⁻¹A⁻¹) with proof; Exercise 3.4 Q1 (MCQ).",
+   "notation": {
+    "INV": "A⁻¹, B⁻¹, (AB)⁻¹ superscript −1 = matrix inverse; the proof pre-multiplies by A⁻¹ then B⁻¹",
+    "MAT": "identity I and products AB, BA symbolic only"
+   },
+   "observations": [
+    "Theorem 4 proof first line prints (AB)(AB)⁻¹ = I; the text layer reads '= 1' (extraction defect: serif I extracted as digit 1; verified on a 250 dpi crop)"
+   ]
+  },
+  "37": {
+   "meaning": "Miscellaneous Example 23 (Aⁿ for the rotation matrix by induction); Example 24 statement (AB symmetric iff AB = BA).",
+   "notation": {
+    "PRIME": "A′ = A, B′ = B transpose",
+    "MAT": "A = [cos θ sin θ; −sin θ cos θ], Aⁿ = [cos nθ sin nθ; −sin nθ cos nθ]; A^(k+1) = A·A^k with entries cos(θ + kθ) etc."
+   }
+  },
+  "38": {
+   "meaning": "Example 24 proof; Example 25 (find D with CD − AB = O; a = −191, b = −110, c = 77, d = 44).",
+   "notation": {
+    "PRIME": "(AB)′ = B′A′ transpose",
+    "MAT": "A = [2 −1; 3 4], B = [5 2; 7 4], C = [2 5; 3 8], D = [a b; c d]; CD − AB = [2a+5c−3 2b+5d; 3a+8c−43 3b+8d−22] = O"
+   }
+  },
+  "39": {
+   "meaning": "D = [−191 −110; 77 44]; Miscellaneous Exercise Q1-7 (statements; market table).",
+   "notation": {
+    "PRIME": "B′AB, A′A = I transpose",
+    "EXP": "A² − 5A + 7I = 0 matrix power",
+    "MAT": "Q3 A = [0 2y z; x y −z; x −y z]; Q4 [1 2 1][1 2 0; 2 0 1; 1 0 2][0; 2; x] = O; Q5 A = [3 1; −1 2]; Q6 [x −5 −1][1 0 2; 0 2 1; 2 0 3][x; 4; 1] = O; Q7 data table (markets I, II × products)"
+   }
+  },
+  "40": {
+   "meaning": "Miscellaneous Exercise Q7(a)-(b), Q8-11 (MCQ); Summary begins.",
+   "notation": {
+    "MAT": "Q8 X[1 2 3; 4 5 6] = [−7 −8 −9; 2 4 6]; Q9 A = [α β; γ −α] with A² = I; summary bullets [a_ij]m×1, [a_ij]1×n",
+    "EXP_OBSERVED": "α², A², (I + A)³ powers (detector did not flag this page for EXP)"
+   }
+  },
+  "41": {
+   "meaning": "Summary continued (operations, transpose properties, symmetric/skew, inverse uniqueness).",
+   "notation": {
+    "INV": "A⁻¹ inverse matrix",
+    "PRIME": "A′ or Aᵀ = [a_ji]n×m; (A′)′ = A, (kA)′ = kA′, (A + B)′ = A′ + B′, (AB)′ = B′A′",
+    "MAT": "c_ik = Σ_{j=1}^{n} a_ij b_jk"
+   }
+  },
+  "42": {
+   "meaning": "Blank 'Notes' page.",
+   "nonInstructional": "BLANK_NOTES_PAGE"
+  }
+ },
+ "uncaptionedVisuals": [
+  "L-3.ROWCOL",
+  "L-3.ROWBYCOL"
+ ],
+ "chapterFindings": []
+}

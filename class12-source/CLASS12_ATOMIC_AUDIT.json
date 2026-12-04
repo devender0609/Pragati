@@ -1,0 +1,4026 @@
+{
+ "generatedBy": "tools/class12/atomicAuditVerdicts.py (checkpoint 119, c12.11)",
+ "method": "Discovery (keyword) evidence from CLASS12_CBSE_NCERT_CORRESPONDENCE.json is retained but is not accepted as verification. Every child requirement was judged by reading its source body; each verdict quotes the teaching location verbatim (machine-checked) and, where it exists, a worked example or exercise. Notation-sensitive items were checked on rendered pages.",
+ "denominators": {
+  "parents": 83,
+  "children": 185,
+  "childrenAddedByReading": 2
+ },
+ "parentStatusCounts": {
+  "SUBSTANTIVE_SOURCE_MATCH": 79,
+  "PARTIAL_SOURCE_MATCH": 4
+ },
+ "childStatusCounts": {
+  "SUBSTANTIVE_SOURCE_MATCH": 181,
+  "PARTIAL_SOURCE_MATCH": 4
+ },
+ "allQuotesVerified": true,
+ "parents": [
+  {
+   "parent": "I.1#01",
+   "cbseItem": "reflexive, symmetric, transitive relations",
+   "discoveryOwner": "1.2",
+   "children": 4,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "I.1#02",
+   "cbseItem": "equivalence relations",
+   "discoveryOwner": "1.2",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "I.1#03",
+   "cbseItem": "one to one functions",
+   "discoveryOwner": "1.3",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "I.1#04",
+   "cbseItem": "onto functions",
+   "discoveryOwner": "1.3",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "I.2#01",
+   "cbseItem": "definition, range, domain of inverse trigonometric functions",
+   "discoveryOwner": "2.2",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "I.2#02",
+   "cbseItem": "principal value branch",
+   "discoveryOwner": "2.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "I.2#03",
+   "cbseItem": "graphs of inverse trigonometric functions",
+   "discoveryOwner": "2.2",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#01",
+   "cbseItem": "concept, notation, order of a matrix",
+   "discoveryOwner": "3.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#02",
+   "cbseItem": "equality of matrices",
+   "discoveryOwner": "3.3",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#03",
+   "cbseItem": "types of matrices; zero and identity matrix",
+   "discoveryOwner": "3.3",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#04",
+   "cbseItem": "transpose of a matrix",
+   "discoveryOwner": "3.5",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#05",
+   "cbseItem": "symmetric and skew symmetric matrices",
+   "discoveryOwner": "3.6",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#06",
+   "cbseItem": "addition of matrices",
+   "discoveryOwner": "3.4",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#07",
+   "cbseItem": "multiplication of a matrix by a scalar",
+   "discoveryOwner": "3.4",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#08",
+   "cbseItem": "simple properties of addition and scalar multiplication",
+   "discoveryOwner": "3.4",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#09",
+   "cbseItem": "multiplication of matrices",
+   "discoveryOwner": "3.4",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#10",
+   "cbseItem": "non-commutativity of multiplication",
+   "discoveryOwner": "3.4",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#11",
+   "cbseItem": "non-zero matrices whose product is the zero matrix",
+   "discoveryOwner": "3.4",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.1#12",
+   "cbseItem": "invertible matrices and uniqueness of inverse",
+   "discoveryOwner": "3.7",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.2#01",
+   "cbseItem": "determinant of a square matrix (up to 3 x 3)",
+   "discoveryOwner": "4.2",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.2#02",
+   "cbseItem": "minors and co-factors",
+   "discoveryOwner": "4.4",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.2#03",
+   "cbseItem": "area of a triangle",
+   "discoveryOwner": "4.3",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.2#04",
+   "cbseItem": "adjoint and inverse of a square matrix",
+   "discoveryOwner": "4.5",
+   "children": 4,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.2#05",
+   "cbseItem": "consistency/inconsistency of a system of linear equations",
+   "discoveryOwner": "4.6",
+   "children": 3,
+   "status": "PARTIAL_SOURCE_MATCH"
+  },
+  {
+   "parent": "II.2#06",
+   "cbseItem": "solving linear equations using inverse of a matrix",
+   "discoveryOwner": "4.6",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#01",
+   "cbseItem": "continuity",
+   "discoveryOwner": "5.2",
+   "children": 5,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#02",
+   "cbseItem": "differentiability",
+   "discoveryOwner": "5.3",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#03",
+   "cbseItem": "chain rule / derivative of composite functions",
+   "discoveryOwner": "5.3",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#04",
+   "cbseItem": "derivatives of inverse trigonometric functions",
+   "discoveryOwner": "5.3",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#05",
+   "cbseItem": "derivative of implicit functions",
+   "discoveryOwner": "5.3",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#06",
+   "cbseItem": "concept of exponential and logarithmic functions",
+   "discoveryOwner": "5.4",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#07",
+   "cbseItem": "derivatives of logarithmic and exponential functions",
+   "discoveryOwner": "5.4",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#08",
+   "cbseItem": "logarithmic differentiation",
+   "discoveryOwner": "5.5",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#09",
+   "cbseItem": "derivative of functions in parametric form",
+   "discoveryOwner": "5.6",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.1#10",
+   "cbseItem": "second order derivatives",
+   "discoveryOwner": "5.7",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.2#01",
+   "cbseItem": "rate of change of quantities",
+   "discoveryOwner": "6.2",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.2#02",
+   "cbseItem": "increasing/decreasing functions",
+   "discoveryOwner": "6.3",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.2#03",
+   "cbseItem": "maxima and minima",
+   "discoveryOwner": "6.4",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.2#04",
+   "cbseItem": "first derivative test (for local extrema)",
+   "discoveryOwner": "6.4",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.2#05",
+   "cbseItem": "second derivative test",
+   "discoveryOwner": "6.4",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#01",
+   "cbseItem": "integration as inverse process of differentiation",
+   "discoveryOwner": "7.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#02",
+   "cbseItem": "integration by substitution",
+   "discoveryOwner": "7.3",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#03",
+   "cbseItem": "integration by partial fractions",
+   "discoveryOwner": "7.5",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#04",
+   "cbseItem": "integration by parts",
+   "discoveryOwner": "7.6",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#05",
+   "cbseItem": "∫ eˣ[f(x)+f′(x)]dx (a case of integration by parts)",
+   "discoveryOwner": "7.6",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#06",
+   "cbseItem": "integrals of the listed standard types (x²±a², a²−x², ax²+bx+c, px+q)",
+   "discoveryOwner": "7.4",
+   "children": 9,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#07",
+   "cbseItem": "integrals of √(a²±x²), √(x²−a²), √(ax²+bx+c)",
+   "discoveryOwner": "7.6",
+   "children": 4,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#08",
+   "cbseItem": "definite integral: notation, limits, value F(b) − F(a) [presupposed by 'evaluation of definite integrals']",
+   "discoveryOwner": "7.7",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#09",
+   "cbseItem": "Fundamental Theorem of Calculus (without proof)",
+   "discoveryOwner": "7.8",
+   "children": 4,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#10",
+   "cbseItem": "basic properties of definite integrals",
+   "discoveryOwner": "7.10",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.3#11",
+   "cbseItem": "evaluation of definite integrals",
+   "discoveryOwner": "7.9",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.4#01",
+   "cbseItem": "area under simple curves",
+   "discoveryOwner": "8.2",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.4#02",
+   "cbseItem": "area for lines, circles, parabolas, ellipses (standard form)",
+   "discoveryOwner": "8.2",
+   "children": 4,
+   "status": "PARTIAL_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.5#01",
+   "cbseItem": "definition of a differential equation",
+   "discoveryOwner": "9.2",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.5#02",
+   "cbseItem": "order and degree",
+   "discoveryOwner": "9.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.5#03",
+   "cbseItem": "general and particular solutions",
+   "discoveryOwner": "9.3",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.5#04",
+   "cbseItem": "separation of variables",
+   "discoveryOwner": "9.4",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.5#05",
+   "cbseItem": "homogeneous differential equations of first order and first degree",
+   "discoveryOwner": "9.4",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "III.5#06",
+   "cbseItem": "linear differential equations dy/dx + py = q and dx/dy + px = q",
+   "discoveryOwner": "9.4",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#01",
+   "cbseItem": "vectors and scalars; magnitude and direction",
+   "discoveryOwner": "10.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#02",
+   "cbseItem": "direction cosines and direction ratios of a vector",
+   "discoveryOwner": "10.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#03",
+   "cbseItem": "types of vectors (equal, unit, zero, parallel, collinear)",
+   "discoveryOwner": "10.3",
+   "children": 5,
+   "status": "PARTIAL_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#04",
+   "cbseItem": "position vector of a point; negative of a vector",
+   "discoveryOwner": "10.2",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#05",
+   "cbseItem": "components of a vector",
+   "discoveryOwner": "10.5",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#06",
+   "cbseItem": "addition of vectors",
+   "discoveryOwner": "10.4",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#07",
+   "cbseItem": "multiplication of a vector by a scalar",
+   "discoveryOwner": "10.5",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#08",
+   "cbseItem": "section formula (position vector dividing a segment in a ratio)",
+   "discoveryOwner": "10.5",
+   "children": 2,
+   "status": "PARTIAL_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#09",
+   "cbseItem": "scalar (dot) product: definition, geometry, properties, application",
+   "discoveryOwner": "10.6",
+   "children": 4,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.1#10",
+   "cbseItem": "vector (cross) product",
+   "discoveryOwner": "10.6",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.2#01",
+   "cbseItem": "direction cosines and direction ratios of a line joining two points",
+   "discoveryOwner": "11.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.2#02",
+   "cbseItem": "Cartesian and vector equation of a line",
+   "discoveryOwner": "11.3",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.2#03",
+   "cbseItem": "skew lines",
+   "discoveryOwner": "11.5",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.2#04",
+   "cbseItem": "shortest distance between two lines",
+   "discoveryOwner": "11.5",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "IV.2#05",
+   "cbseItem": "angle between two lines",
+   "discoveryOwner": "11.4",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "V.1#01",
+   "cbseItem": "constraints, objective function, optimisation terminology",
+   "discoveryOwner": "12.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "V.1#02",
+   "cbseItem": "graphical method of solution in two variables",
+   "discoveryOwner": "12.2",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "V.1#03",
+   "cbseItem": "feasible and infeasible regions (bounded or unbounded)",
+   "discoveryOwner": "12.2",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "V.1#04",
+   "cbseItem": "feasible and infeasible solutions; optimal feasible solution",
+   "discoveryOwner": "12.2",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "VI.1#01",
+   "cbseItem": "conditional probability",
+   "discoveryOwner": "13.2",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "VI.1#02",
+   "cbseItem": "multiplication theorem on probability",
+   "discoveryOwner": "13.3",
+   "children": 1,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "VI.1#03",
+   "cbseItem": "independent events",
+   "discoveryOwner": "13.4",
+   "children": 3,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "VI.1#04",
+   "cbseItem": "total probability",
+   "discoveryOwner": "13.5",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  },
+  {
+   "parent": "VI.1#05",
+   "cbseItem": "Bayes' theorem",
+   "discoveryOwner": "13.5",
+   "children": 2,
+   "status": "SUBSTANTIVE_SOURCE_MATCH"
+  }
+ ],
+ "children": [
+  {
+   "child": "I.1#01.a",
+   "parent": "I.1#01",
+   "requirement": "reflexive relation: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.2 p2:31",
+    "quote": "reflexive, if (a, a) ∈ R, for every a ∈ A",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.2 p3:4",
+    "quote": "Show that R is an equivalence relation",
+    "verified": true
+   },
+   "rationale": "Definition 3(i); applied in Example 2 and onward.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#01.b",
+   "parent": "I.1#01",
+   "requirement": "symmetric relation: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.2 p2:32",
+    "quote": "symmetric, if (a1, a2) ∈ R implies that (a2, a1) ∈ R",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.2 p3:6",
+    "quote": "R is symmetric",
+    "verified": true
+   },
+   "rationale": "Definition 3(ii); Example 2 checks it separately, not by implication from reflexivity.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#01.c",
+   "parent": "I.1#01",
+   "requirement": "transitive relation: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.2 p2:33",
+    "quote": "transitive, if (a1, a2) ∈ R and (a2, a3) ∈ R implies that (a1, a3) ∈ R",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.2 p3:7",
+    "quote": "Moreover, (T1, T2), (T2, T3) ∈ R",
+    "verified": true
+   },
+   "rationale": "Definition 3(iii); Example 2 verifies it.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#01.d",
+   "parent": "I.1#01",
+   "requirement": "checking each property on given relations",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.2 p3:5",
+    "quote": "Solution R is reflexive, since every triangle is congruent to itself",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.2 p3:6",
+    "quote": "R is symmetric",
+    "verified": true
+   },
+   "rationale": "Each property is checked separately on given relations; 21 candidate occurrences including 'not reflexive/symmetric/transitive' cases.",
+   "probeHits": 21,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#02.a",
+   "parent": "I.1#02",
+   "requirement": "equivalence relation: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.2 p3:1",
+    "quote": "said to be an equivalence relation if R is",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.2 p3:4",
+    "quote": "Show that R is an equivalence relation",
+    "verified": true
+   },
+   "rationale": "Definition 4 = reflexive ∧ symmetric ∧ transitive.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#02.b",
+   "parent": "I.1#02",
+   "requirement": "verifying an equivalence relation",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.2 p3:4",
+    "quote": "Show that R is an equivalence relation",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.2 p3:4",
+    "quote": "Show that R is an equivalence relation",
+    "verified": true
+   },
+   "rationale": "Worked verification in Example 2 (the example is itself the practice evidence).",
+   "probeHits": 11,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#02.c",
+   "parent": "I.1#02",
+   "requirement": "equivalence classes",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.2 p4:10",
+    "quote": "is called the equivalence class containing zero",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.2 p4:11",
+    "quote": "[0] ≠ [1]",
+    "verified": true
+   },
+   "rationale": "Equivalence classes constructed for congruence mod 2 on Z; not named by CBSE but part of 'equivalence relations' treatment.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#03.a",
+   "parent": "I.1#03",
+   "requirement": "one-one (injective): definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.3 p7:25",
+    "quote": "is defined to be one-one (or injective), if the images",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.3 p8:7",
+    "quote": "Show that f is one-one",
+    "verified": true
+   },
+   "rationale": "Definition 5 with explicit domain X and codomain Y.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#03.b",
+   "parent": "I.1#03",
+   "requirement": "deciding one-one on stated domain",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.3 p8:7",
+    "quote": "Show that f is one-one",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.3 p11:13",
+    "quote": "state whether the function is one-one, onto or",
+    "verified": true
+   },
+   "rationale": "Example 7 decides injectivity on a stated domain; Exercise 1.2 Q7 practises it.",
+   "probeHits": 17,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#04.a",
+   "parent": "I.1#04",
+   "requirement": "onto (surjective): definition, codomain",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.3 p7:30",
+    "quote": "is said to be onto (or surjective), if every element",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.3 p8:12",
+    "quote": "Hence, f is not onto",
+    "verified": true
+   },
+   "rationale": "Definition 6; onto relative to the stated codomain (Remark: onto iff Range f = Y).",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#04.b",
+   "parent": "I.1#04",
+   "requirement": "deciding onto for stated codomain",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.3 p8:2",
+    "quote": "onto if and only if Range of f = Y",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.3 p8:12",
+    "quote": "Hence, f is not onto",
+    "verified": true
+   },
+   "rationale": "Codomain dependence made explicit by the Remark and Example 7 (N as codomain).",
+   "probeHits": 9,
+   "addedByReading": false
+  },
+  {
+   "child": "I.1#04.c",
+   "parent": "I.1#04",
+   "requirement": "bijective: one-one and onto",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "1.3 p8:3",
+    "quote": "is said to be one-one and onto (or bijective), if f is",
+    "verified": true
+   },
+   "practice": {
+    "at": "1.3 p11:13",
+    "quote": "state whether the function is one-one, onto or",
+    "verified": true
+   },
+   "rationale": "Definition 7; Exercise 1.2 Q7.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "I.2#01.a",
+   "parent": "I.2#01",
+   "requirement": "inverse trig function as inverse of a restricted trig function",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "2.2 p2:10",
+    "quote": "If we restrict its domain to",
+    "verified": true
+   },
+   "practice": {
+    "at": "2.2 p9:12",
+    "quote": "Example 1 Find the principal value of sin–1",
+    "verified": true
+   },
+   "rationale": "Inverse defined only after restricting sin to a one-one onto branch.",
+   "probeHits": 12,
+   "addedByReading": false
+  },
+  {
+   "child": "I.2#01.b",
+   "parent": "I.2#01",
+   "requirement": "domain and range of each inverse trig function",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "2.2 p2:19",
+    "quote": "domain is [– 1, 1] and range could be any of the intervals",
+    "verified": true
+   },
+   "practice": {
+    "at": "2.2 p9:12",
+    "quote": "Example 1 Find the principal value of sin–1",
+    "verified": true
+   },
+   "rationale": "Domain and range given per function; NCERT tabulates all six (rendered check pending in the notation inventory).",
+   "probeHits": 7,
+   "addedByReading": false
+  },
+  {
+   "child": "I.2#01.c",
+   "parent": "I.2#01",
+   "requirement": "sin^-1 x is not (sin x)^-1 (inverse vs reciprocal)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "2.2 p9:2",
+    "quote": "sin–1x should not be confused with (sin x)–1",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Note 1 states the inverse/reciprocal distinction explicitly. No exercise targets it; a statement-level requirement.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "I.2#02.a",
+   "parent": "I.2#02",
+   "requirement": "principal value branch: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "2.2 p2:25",
+    "quote": "is called the principal value branch",
+    "verified": true
+   },
+   "practice": {
+    "at": "2.2 p9:12",
+    "quote": "Example 1 Find the principal value of sin–1",
+    "verified": true
+   },
+   "rationale": "Principal branch defined; dark portion of graphs marks it.",
+   "probeHits": 9,
+   "addedByReading": false
+  },
+  {
+   "child": "I.2#02.b",
+   "parent": "I.2#02",
+   "requirement": "principal value: finding it",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "2.2 p9:8",
+    "quote": "principal branch is called the principal value of that inverse trigonometric",
+    "verified": true
+   },
+   "practice": {
+    "at": "2.2 p9:12",
+    "quote": "Example 1 Find the principal value of sin–1",
+    "verified": true
+   },
+   "rationale": "Defined in Note 3; Examples 1–2 and Exercise 2.1.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "I.2#03.a",
+   "parent": "I.2#03",
+   "requirement": "graphs of inverse trig functions (reflection in y = x)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "2.2 p2:39",
+    "quote": "Thus, the graph of sin–1 function can be obtained from the graph of original",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Graphs of all six inverse functions drawn (Fig 2.1–2.6, 14 figure references in §2.2) as reflections; no exercise asks for a graph — graph reading is visual, see visual inventory.",
+   "probeHits": 17,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#01.a",
+   "parent": "II.1#01",
+   "requirement": "matrix: definition and notation",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.2 p3:6",
+    "quote": "A matrix is an ordered rectangular array of numbers or functions",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.2 p3:6",
+    "quote": "A matrix is an ordered rectangular array",
+    "verified": true
+   },
+   "rationale": "Definition 1 and the [aij] notation; Examples 1–3.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#01.b",
+   "parent": "II.1#01",
+   "requirement": "order m x n",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.2 p3:22",
+    "quote": "is called a matrix of order m × n",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.2 p3:23",
+    "quote": "have A as 3 × 2 matrix",
+    "verified": true
+   },
+   "rationale": "§3.2.1 Order of a matrix.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#02.a",
+   "parent": "II.1#02",
+   "requirement": "equality of matrices: same order and corresponding entries",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.3 p8:8",
+    "quote": "are said to be equal if",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.3 p8:9",
+    "quote": "they are of the same order",
+    "verified": true
+   },
+   "rationale": "Definition 2: same order AND corresponding entries equal; Example 4 uses it.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#03.a",
+   "parent": "II.1#03",
+   "requirement": "column/row/square/diagonal/scalar matrix types",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.3 p6:4",
+    "quote": "A matrix is said to be a column matrix if it has only one column",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.3 p6:4",
+    "quote": "column matrix if it has only one column",
+    "verified": true
+   },
+   "rationale": "Column, row, square, diagonal, scalar matrices each defined with examples (19 candidates).",
+   "probeHits": 19,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#03.b",
+   "parent": "II.1#03",
+   "requirement": "identity matrix",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.3 p7:23",
+    "quote": "is called an identity matrix",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.3 p7:26",
+    "quote": "We denote the identity matrix of order n by In",
+    "verified": true
+   },
+   "rationale": "Defined with notation In.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#03.c",
+   "parent": "II.1#03",
+   "requirement": "zero matrix",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.3 p8:2",
+    "quote": "A matrix is said to be zero matrix or null matrix if all its elements are zero",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.3 p8:5",
+    "quote": "zero matrix by O",
+    "verified": true
+   },
+   "rationale": "Defined with notation O.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#04.a",
+   "parent": "II.1#04",
+   "requirement": "transpose: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.5 p28:15",
+    "quote": "the matrix obtained by interchanging",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.5 p28:16",
+    "quote": "the rows and columns of A is called the transpose of A",
+    "verified": true
+   },
+   "rationale": "Definition 3; Examples 19–20 in §3.5.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#05.a",
+   "parent": "II.1#05",
+   "requirement": "symmetric matrix: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.6 p30:24",
+    "quote": "Definition 4 A square matrix A = [aij] is said to be symmetric if A′ = A",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.6 p31:21",
+    "quote": "Theorem 2 Any square matrix can be expressed as the sum of a symmetric and a",
+    "verified": true
+   },
+   "rationale": "Definition 4 (checked directly: the probe had surfaced Definition 5).",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#05.b",
+   "parent": "II.1#05",
+   "requirement": "skew symmetric matrix: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.6 p30:32",
+    "quote": "is said to be skew symmetric matrix if",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.6 p30:34",
+    "quote": "Therefore 2aii = 0",
+    "verified": true
+   },
+   "rationale": "Definition 5, with the diagonal-zero consequence derived.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#05.c",
+   "parent": "II.1#05",
+   "requirement": "sum decomposition theorem",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.6 p31:21",
+    "quote": "Any square matrix can be expressed as the sum of a symmetric and a",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.6 p31:24",
+    "quote": "Proof Let A be a square matrix",
+    "verified": true
+   },
+   "rationale": "Theorem 2 proved; Example 22 applies it.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#06.a",
+   "parent": "II.1#06",
+   "requirement": "addition defined only for same order",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4 p11:3",
+    "quote": "the two matrices have to be of the same order",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.4 p11:18",
+    "quote": "Since A, B are of the same order 2 × 3",
+    "verified": true
+   },
+   "rationale": "Compatibility condition stated and used.",
+   "probeHits": 18,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#07.a",
+   "parent": "II.1#07",
+   "requirement": "scalar multiplication: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4 p12:12",
+    "quote": "In general, we may define multiplication of a matrix by a scalar as follows",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.4.4 p14:10",
+    "quote": "k(A +B) = k A + kB",
+    "verified": true
+   },
+   "rationale": "kA defined entrywise; §3.4.4 properties.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#08.a",
+   "parent": "II.1#08",
+   "requirement": "properties of addition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4.3 p13:25",
+    "quote": "The addition of matrices satisfy the following properties",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.4.3 p13:26",
+    "quote": "Commutative Law",
+    "verified": true
+   },
+   "rationale": "Commutative and associative laws proved entrywise; additive identity and inverse.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#08.b",
+   "parent": "II.1#08",
+   "requirement": "properties of scalar multiplication",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4.4 p14:10",
+    "quote": "k(A +B) = k A + kB",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.4.4 p14:11",
+    "quote": "(ii) k (A + B) = k ([aij] + [bij])",
+    "verified": true
+   },
+   "rationale": "Distributive properties of scalar multiplication, proved.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#09.a",
+   "parent": "II.1#09",
+   "requirement": "product defined when columns of A = rows of B",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4 p18:20",
+    "quote": "The product of two matrices A and B is defined if the number of columns of A is",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.4 p20:13",
+    "quote": "Hence AB and BA are both",
+    "verified": true
+   },
+   "rationale": "Dimension compatibility stated before the entry formula.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#09.b",
+   "parent": "II.1#09",
+   "requirement": "properties of multiplication (associative, distributive, identity)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4 p21:21",
+    "quote": "The associative law For any three matrices A, B and C",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.4 p21:23",
+    "quote": "The distributive law For three matrices A, B and C",
+    "verified": true
+   },
+   "rationale": "§3.4.6: associative, distributive, multiplicative identity (stated without proof).",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#10.a",
+   "parent": "II.1#10",
+   "requirement": "non-commutativity, with example",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4 p20:26",
+    "quote": "Clearly AB ≠ BA",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.4 p20:27",
+    "quote": "In the above example both AB and BA are of different order",
+    "verified": true
+   },
+   "rationale": "Example 13 plus the follow-up showing AB ≠ BA even for same-order square matrices.",
+   "probeHits": 12,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#11.a",
+   "parent": "II.1#11",
+   "requirement": "nonzero A, B with AB = O",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4 p21:16",
+    "quote": "if the product of two matrices is a zero matrix, it is not necessary that one of",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.4 p21:11",
+    "quote": "Example 15 Find AB, if A",
+    "verified": true
+   },
+   "rationale": "Example 15: A = [0 −1; 0 2], B = [3 5; 0 0], AB = O.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#11.b",
+   "parent": "II.1#11",
+   "requirement": "CBSE restriction: square matrices of order 2",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.4 p21:11",
+    "quote": "Example 15 Find AB, if A",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "The only AB = O example uses 2 × 2 matrices, within the CBSE restriction 'square matrices of order 2'.",
+   "probeHits": 7,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#12.a",
+   "parent": "II.1#12",
+   "requirement": "invertible matrix: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.7 p35:27",
+    "quote": "matrix of A and it is denoted by A– 1. In that case A is said to be invertible",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.7 p36:14",
+    "quote": "Theorem 4 If A and B are invertible matrices of the same order",
+    "verified": true
+   },
+   "rationale": "Definition with AB = BA = I.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#12.b",
+   "parent": "II.1#12",
+   "requirement": "proof of uniqueness of inverse",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.7 p36:6",
+    "quote": "Theorem 3 (Uniqueness of inverse) Inverse of a square matrix, if it exists, is unique",
+    "verified": true
+   },
+   "practice": {
+    "at": "3.7 p36:7",
+    "quote": "Proof Let A = [aij] be a square matrix of order m",
+    "verified": true
+   },
+   "rationale": "Theorem 3 with proof — CBSE requires the proof.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.1#12.c",
+   "parent": "II.1#12",
+   "requirement": "CBSE restriction: real entries",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "3.2 p4:4",
+    "quote": "We shall consider only those matrices whose elements are real numbers or",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "The CBSE 'real entries' convention is stated by NCERT itself.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#01.a",
+   "parent": "II.2#01",
+   "requirement": "determinant of order 1 and 2",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.2 p2:11",
+    "quote": "Determinant of a matrix of order one",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.2 p2:13",
+    "quote": "Determinant of a matrix of order two",
+    "verified": true
+   },
+   "rationale": "§4.2.1–4.2.2; Example 1.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#01.b",
+   "parent": "II.2#01",
+   "requirement": "determinant of order 3 (expansion)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.2 p2:32",
+    "quote": "Determinant of a matrix of order 3 × 3",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.2 p2:34",
+    "quote": "This is known as expansion of a determinant along",
+    "verified": true
+   },
+   "rationale": "§4.2.3 expansion along any row/column; CBSE bound 'up to 3 × 3' matches NCERT's ceiling.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#01.c",
+   "parent": "II.2#01",
+   "requirement": "determinant only for square matrices",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.2 p2:10",
+    "quote": "Only square matrices have determinants",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Explicit remark.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#02.a",
+   "parent": "II.2#02",
+   "requirement": "minor: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.4 p9:4",
+    "quote": "Minor of an element aij of a determinant is the determinant obtained by",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.4 p9:4",
+    "quote": "Definition 1 Minor",
+    "verified": true
+   },
+   "rationale": "Definition 1; Examples 9–10.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#02.b",
+   "parent": "II.2#02",
+   "requirement": "cofactor: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.4 p9:16",
+    "quote": "Cofactor of an element aij , denoted by Aij is defined by",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.4 p9:16",
+    "quote": "Definition 2 Cofactor",
+    "verified": true
+   },
+   "rationale": "Definition 2, Aij = (−1)^(i+j) Mij.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#02.c",
+   "parent": "II.2#02",
+   "requirement": "determinant via cofactors of a row/column",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.4 p10:26",
+    "quote": "sum of the product of elements of any row (or column) with their",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.4 p10:28",
+    "quote": "A Note If elements of a row (or column) are multiplied with cofactors of any",
+    "verified": true
+   },
+   "rationale": "Expansion by cofactors, and the zero result for alien cofactors.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#03.a",
+   "parent": "II.2#03",
+   "requirement": "area formula via determinant",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.3 p7:16",
+    "quote": "4.3 Area of a Triangle",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.3 p7:33",
+    "quote": "Example 6 Find the area of the triangle whose vertices are",
+    "verified": true
+   },
+   "rationale": "Area as ½|det|; Examples 6–7, Exercise 4.2.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#03.b",
+   "parent": "II.2#03",
+   "requirement": "absolute value of the determinant",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.3 p7:28",
+    "quote": "Since area is a positive quantity, we always take the absolute value of the",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.3 p7:30",
+    "quote": "If area is given, use both positive and negative values of the determinant for",
+    "verified": true
+   },
+   "rationale": "Signed determinant vs area made explicit, including the ± case when area is given.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#03.c",
+   "parent": "II.2#03",
+   "requirement": "collinearity as zero area",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.3 p7:32",
+    "quote": "The area of the triangle formed by three collinear points is zero",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.3 p8:33",
+    "quote": "are collinear",
+    "verified": true
+   },
+   "rationale": "Collinearity test; Exercise 4.2 Q2.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#04.a",
+   "parent": "II.2#04",
+   "requirement": "adjoint: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.5 p12:25",
+    "quote": "Definition 3 The adjoint of a square matrix A = [aij]n × n is defined as the transpose of",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.5 p12:26",
+    "quote": "the matrix [Aij]n × n, where Aij is the cofactor",
+    "verified": true
+   },
+   "rationale": "adj A = transpose of the cofactor matrix.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#04.b",
+   "parent": "II.2#04",
+   "requirement": "A(adj A) = |A| I",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.5 p13:18",
+    "quote": "We state the following theorem without proof",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.5 p13:19",
+    "quote": "Theorem 1 If A be any given square matrix of order n",
+    "verified": true
+   },
+   "rationale": "Theorem 1 A(adj A) = (adj A)A = |A|I, stated without proof (CBSE does not require one).",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#04.c",
+   "parent": "II.2#04",
+   "requirement": "singular / non-singular",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.5 p14:8",
+    "quote": "Definition 4 A square matrix A is said to be singular if",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.5 p14:12",
+    "quote": "Definition 5 A square matrix A is said to be non-singular if",
+    "verified": true
+   },
+   "rationale": "Both definitions with examples.",
+   "probeHits": 10,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#04.d",
+   "parent": "II.2#04",
+   "requirement": "inverse exists iff |A| ≠ 0; A^-1 = adj A / |A|",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.5 p15:8",
+    "quote": "Theorem 4 A square matrix A is invertible if and only if A is nonsingular matrix",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.5 p15:9",
+    "quote": "Proof Let A be invertible matrix of order n",
+    "verified": true
+   },
+   "rationale": "Existence criterion proved; A⁻¹ = adj A / |A| derived.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#05.a",
+   "parent": "II.2#05",
+   "requirement": "consistent / inconsistent: definitions",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.6 p19:1",
+    "quote": "A system of equations is said to be consistent if its solution",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.6 p22:19",
+    "quote": "Examine the consistency of the system of equations in Exercises 1 to 6",
+    "verified": true
+   },
+   "rationale": "Both definitions; Exercise 4.5 Q1–6.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#05.b",
+   "parent": "II.2#05",
+   "requirement": "number of solutions by cases on |A| and (adj A)B",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.6 p19:37",
+    "quote": "In this case, we calculate (adj A) B",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.6 p22:19",
+    "quote": "Examine the consistency of the system of equations in Exercises 1 to 6",
+    "verified": true
+   },
+   "rationale": "Case analysis on |A| and (adj A)B; practised in Exercise 4.5 Q1–6 (Q3 is inconsistent).",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#05.c",
+   "parent": "II.2#05",
+   "requirement": "worked example of a singular (inconsistent / non-unique) system — CBSE 'number of solutions by examples'",
+   "status": "PARTIAL_SOURCE_MATCH",
+   "teach": {
+    "at": "4.6 p19:39",
+    "quote": "If (adj A) B ≠ O, (O being zero matrix), then solution does not exist and the",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.6 p22:19",
+    "quote": "Examine the consistency of the system of equations in Exercises 1 to 6",
+    "verified": true
+   },
+   "rationale": "CBSE says 'number of solutions by examples'. Worked Examples 16–19 all have unique solutions; the singular (inconsistent / infinitely many) case is taught only by the rule and practised only in exercises — no worked example.",
+   "probeHits": null,
+   "addedByReading": true
+  },
+  {
+   "child": "II.2#06.a",
+   "parent": "II.2#06",
+   "requirement": "solving AX = B by X = A^-1 B",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.6 p19:32",
+    "quote": "or X = A–1 B",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.6 p20:3",
+    "quote": "Example 16 Solve the system of equations",
+    "verified": true
+   },
+   "rationale": "Matrix method; Examples 16–18; Exercise 4.5 Q7–14.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "II.2#06.b",
+   "parent": "II.2#06",
+   "requirement": "CBSE restriction: two or three variables, unique solution",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "4.6 p19:6",
+    "quote": "having unique solutions only",
+    "verified": true
+   },
+   "practice": {
+    "at": "4.6 p20:3",
+    "quote": "Example 16 Solve the system of equations",
+    "verified": true
+   },
+   "rationale": "NCERT restricts itself to unique solutions — matches CBSE '(having unique solution)'; two- and three-variable examples.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#01.a",
+   "parent": "III.1#01",
+   "requirement": "continuity at a point via limits",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.2 p2:34",
+    "quote": "continuity as follows: a function is continuous at x = c if the function is defined at",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.2 p5:1",
+    "quote": "Example 7 Is the function defined by f (x) = | x |, a continuous function?",
+    "verified": true
+   },
+   "rationale": "Definition via limit = value; 20 examples.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#01.b",
+   "parent": "III.1#01",
+   "requirement": "left and right hand limits",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.2 p2:1",
+    "quote": "the left (respectively right) hand limit of f at 0",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.2 p5:1",
+    "quote": "Example 7 Is the function defined by f (x) = | x |, a continuous function?",
+    "verified": true
+   },
+   "rationale": "One-sided limits used to test continuity of piecewise functions.",
+   "probeHits": 22,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#01.c",
+   "parent": "III.1#01",
+   "requirement": "continuous function on its domain",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.2 p4:38",
+    "quote": "domain of f is a singleton, f is a continuous function",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.2 p5:1",
+    "quote": "Example 7 Is the function defined by f (x) = | x |, a continuous function?",
+    "verified": true
+   },
+   "rationale": "Continuity on the domain, including the singleton-domain edge case.",
+   "probeHits": 25,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#01.d",
+   "parent": "III.1#01",
+   "requirement": "algebra of continuous functions",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.2 p10:18",
+    "quote": "Theorem 1 Suppose f and g be two real functions continuous at a real number c",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.2 p11:23",
+    "quote": "Example 17 Discuss the continuity of sine function",
+    "verified": true
+   },
+   "rationale": "Algebra of continuous functions.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#01.e",
+   "parent": "III.1#01",
+   "requirement": "composite of continuous functions",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.2 p12:16",
+    "quote": "Theorem 2 Suppose f and g are real valued functions such that (f o g) is defined at c",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.2 p12:22",
+    "quote": "g (x) = sin x and h (x) = x2",
+    "verified": true
+   },
+   "rationale": "Stated without proof; applied.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#02.a",
+   "parent": "III.1#02",
+   "requirement": "differentiability at a point (derivative as limit)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.3 p16:28",
+    "quote": "we say that a function f is differentiable at a point c in its domain if both",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.3 p16:27",
+    "quote": "we say that f is not differentiable at c",
+    "verified": true
+   },
+   "rationale": "Two one-sided difference quotients finite and equal.",
+   "probeHits": 9,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#02.b",
+   "parent": "III.1#02",
+   "requirement": "differentiable implies continuous; converse false",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.3 p17:1",
+    "quote": "Theorem 3 If a function f is differentiable at a point c, then it is also continuous at that",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.3 p17:23",
+    "quote": "We remark that the converse of the above statement is not true",
+    "verified": true
+   },
+   "rationale": "Proved; |x| as counterexample to the converse.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#03.a",
+   "parent": "III.1#03",
+   "requirement": "chain rule statement",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.3 p18:20",
+    "quote": "Theorem 4 (Chain Rule) Let f be a real valued function which is a composite of two",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.3 p17:39",
+    "quote": "f (x) = (2x + 1)3",
+    "verified": true
+   },
+   "rationale": "Chain rule stated after a motivating example.",
+   "probeHits": 10,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#03.b",
+   "parent": "III.1#03",
+   "requirement": "derivatives of composite functions worked",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.3 p17:38",
+    "quote": "5.3.1 Derivatives of composite functions",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.3 p17:39",
+    "quote": "f (x) = (2x + 1)3",
+    "verified": true
+   },
+   "rationale": "§5.3.1 with Examples 21–23.",
+   "probeHits": 12,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#04.a",
+   "parent": "III.1#04",
+   "requirement": "derivatives of sin^-1, cos^-1, tan^-1",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.3 p21:4",
+    "quote": "Example 24 Find the derivative of f given by f (x) = sin–1 x assuming it exists",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.3 p22:20",
+    "quote": "y = cos −1",
+    "verified": true
+   },
+   "rationale": "Derived via chain rule; table for sin⁻¹, cos⁻¹, tan⁻¹; Exercise 5.3 Q9–15.",
+   "probeHits": 14,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#04.b",
+   "parent": "III.1#04",
+   "requirement": "domain restrictions of these derivatives",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.3 p22:20",
+    "quote": "−1 < x < 1",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.3 p22:20",
+    "quote": "y = cos −1",
+    "verified": true
+   },
+   "rationale": "Domain conditions carried with the exercises; existence assumed ('assuming it exists') — recorded as a proof restriction.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#05.a",
+   "parent": "III.1#05",
+   "requirement": "implicit differentiation",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.3 p19:23",
+    "quote": "5.3.2 Derivatives of implicit functions",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.3 p20:1",
+    "quote": "is implicit that y is a function of x",
+    "verified": true
+   },
+   "rationale": "Explicit vs implicit; Examples and Exercise 5.3 Q1–8.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#06.a",
+   "parent": "III.1#06",
+   "requirement": "exponential function: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.4 p23:25",
+    "quote": "The exponential function with positive base b > 1 is the function",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.4 p23:27",
+    "quote": "The graph of y = 10x is given in the Fig 5.9",
+    "verified": true
+   },
+   "rationale": "Definition 3 with graph.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#06.b",
+   "parent": "III.1#06",
+   "requirement": "logarithm: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.4 p24:14",
+    "quote": "Then we say logarithm of a to base b is x if",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.4 p25:1",
+    "quote": "We cannot make a meaningful definition of logarithm of non-positive numbers",
+    "verified": true
+   },
+   "rationale": "Definition 4; domain R+ and range R stated.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#06.c",
+   "parent": "III.1#06",
+   "requirement": "properties of log (laws)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.4 p25:35",
+    "quote": "logb pq = logb p + logb q",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.4 p25:32",
+    "quote": "Another interesting property of the log function is its effect on products",
+    "verified": true
+   },
+   "rationale": "Log laws derived from exponent laws.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#07.a",
+   "parent": "III.1#07",
+   "requirement": "d/dx e^x = e^x and d/dx log x = 1/x (Theorem 5)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.4 p26:19",
+    "quote": "Theorem 5*",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.4 p27:0",
+    "quote": "Let y = cos–1 (ex). Using chain rule, we have",
+    "verified": true
+   },
+   "rationale": "Derivatives of e^x and log x stated and used (Example 26).",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#07.b",
+   "parent": "III.1#07",
+   "requirement": "proof status: proof skipped in §5.4 (supplementary material)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.4 p26:18",
+    "quote": "in the following theorem whose proof we skip",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.4 p26:36",
+    "quote": "Please see supplementary material on Page 222",
+    "verified": true
+   },
+   "rationale": "Proof deferred to the Supplementary Material (actually folio 223 — see errata). CBSE does not require the proof.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#08.a",
+   "parent": "III.1#08",
+   "requirement": "logarithmic differentiation method",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.5 p27:26",
+    "quote": "By taking logarithm (to base e) the above may be rewritten as",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.5 p27:37",
+    "quote": "positive as otherwise their logarithms are not defined",
+    "verified": true
+   },
+   "rationale": "Method with its positivity condition; Examples 27–30.",
+   "probeHits": 10,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#08.b",
+   "parent": "III.1#08",
+   "requirement": "functions of form u^v",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.5 p27:25",
+    "quote": "y = f (x) = [u(x)]v (x)",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.5 p27:26",
+    "quote": "By taking logarithm",
+    "verified": true
+   },
+   "rationale": "Functions of the form u^v.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#09.a",
+   "parent": "III.1#09",
+   "requirement": "dy/dx = (dy/dt)/(dx/dt), dx/dt ≠ 0",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.6 p32:3",
+    "quote": "is said to be parametric form with t as a parameter",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.6 p32:10",
+    "quote": "whenever ≠ 0",
+    "verified": true
+   },
+   "rationale": "dy/dx = (dy/dt)/(dx/dt) with dx/dt ≠ 0; Examples 31–34.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "III.1#10.a",
+   "parent": "III.1#10",
+   "requirement": "second order derivative: definition and notation",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "5.7 p34:28",
+    "quote": "which is called the second order derivative of y w.r.t. x and",
+    "verified": true
+   },
+   "practice": {
+    "at": "5.7 p34:31",
+    "quote": "The second order derivative of f (x) is denoted by f ″(x)",
+    "verified": true
+   },
+   "rationale": "Notations d²y/dx², f″, D²y, y″, y₂.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.2#01.a",
+   "parent": "III.2#01",
+   "requirement": "dy/dx as rate of change",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "6.2 p1:26",
+    "quote": "represents the rate of change",
+    "verified": true
+   },
+   "practice": {
+    "at": "6.2 p1:19",
+    "quote": "rate of change of distance s with",
+    "verified": true
+   },
+   "rationale": "dy/dx and its value at x0 as rates; Examples 1–6.",
+   "probeHits": 11,
+   "addedByReading": false
+  },
+  {
+   "child": "III.2#02.a",
+   "parent": "III.2#02",
+   "requirement": "increasing/decreasing: definitions on an interval",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "6.3 p6:32",
+    "quote": "Let I be an interval contained in the domain of a real valued function f",
+    "verified": true
+   },
+   "practice": {
+    "at": "6.3 p6:34",
+    "quote": "increasing on I if x1 < x2 in I",
+    "verified": true
+   },
+   "rationale": "Definition 1 on an interval.",
+   "probeHits": 21,
+   "addedByReading": false
+  },
+  {
+   "child": "III.2#02.b",
+   "parent": "III.2#02",
+   "requirement": "derivative sign test (Theorem 1)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "6.3 p7:19",
+    "quote": "Theorem 1 Let f be continuous on [a, b] and differentiable on the open interval",
+    "verified": true
+   },
+   "practice": {
+    "at": "6.3 p11:2",
+    "quote": "Therefore, by Theorem 1",
+    "verified": true
+   },
+   "rationale": "Sign test applied. ERRATUM: its proof cites 'Mean Value Theorem (Theorem 8 in Chapter 5)', absent from the 2026-27 Chapter 5.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.2#03.a",
+   "parent": "III.2#03",
+   "requirement": "local maxima/minima: definitions",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "6.4 p17:5",
+    "quote": "points B and D may be regarded as points of local maximum value",
+    "verified": true
+   },
+   "practice": {
+    "at": "6.4 p18:24",
+    "quote": "Theorem 3 (First Derivative Test)",
+    "verified": true
+   },
+   "rationale": "Local maxima/minima defined geometrically and formally.",
+   "probeHits": 50,
+   "addedByReading": false
+  },
+  {
+   "child": "III.2#03.b",
+   "parent": "III.2#03",
+   "requirement": "critical points (f'(c)=0 or not differentiable)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "6.4 p18:17",
+    "quote": "which either f ′(c) = 0 or f is not differentiable is",
+    "verified": true
+   },
+   "practice": {
+    "at": "6.4 p18:24",
+    "quote": "Theorem 3 (First Derivative Test)",
+    "verified": true
+   },
+   "rationale": "Critical point includes non-differentiable points.",
+   "probeHits": 7,
+   "addedByReading": false
+  },
+  {
+   "child": "III.2#03.c",
+   "parent": "III.2#03",
+   "requirement": "absolute max/min on a closed interval",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "6.4 p16:28",
+    "quote": "Every continuous function on a closed interval has a maximum and a minimum",
+    "verified": true
+   },
+   "practice": {
+    "at": "6.4 p16:28",
+    "quote": "Every continuous function on a closed interval",
+    "verified": true
+   },
+   "rationale": "§6.4.1 absolute extrema on a closed interval.",
+   "probeHits": 35,
+   "addedByReading": false
+  },
+  {
+   "child": "III.2#04.a",
+   "parent": "III.2#04",
+   "requirement": "first derivative test (Theorem 3), geometric motivation",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "6.4 p18:23",
+    "quote": "Theorem 3 (First Derivative Test) Let f be a function defined on an open interval I",
+    "verified": true
+   },
+   "practice": {
+    "at": "6.4 p19:2",
+    "quote": "Figures 6.13 and 6.14, geometrically explain Theorem 3",
+    "verified": true
+   },
+   "rationale": "CBSE 'motivated geometrically' is met by Figures 6.13–6.14.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.2#05.a",
+   "parent": "III.2#05",
+   "requirement": "second derivative test (Theorem 4) incl. inconclusive case",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "6.4 p20:17",
+    "quote": "Theorem 4 (Second Derivative Test) Let f be a function defined on an interval I",
+    "verified": true
+   },
+   "practice": {
+    "at": "6.4 p20:23",
+    "quote": "The test fails if f ′(c) = 0 and f ″(c) = 0",
+    "verified": true
+   },
+   "rationale": "Includes the inconclusive case and the fall-back to the first derivative test.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#01.a",
+   "parent": "III.3#01",
+   "requirement": "antiderivative / indefinite integral, constant of integration",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.2 p2:39",
+    "quote": "then for any arbitrary real number C, (also called constant of integration)",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.2 p2:34",
+    "quote": "C is customarily referred to as arbitrary constant",
+    "verified": true
+   },
+   "rationale": "Antiderivative family and constant of integration.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#01.b",
+   "parent": "III.3#01",
+   "requirement": "table of standard integrals",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.2 p4:1",
+    "quote": "We already know the formulae for the derivatives of many important functions",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.2 p4:3",
+    "quote": "referred to as standard formulae",
+    "verified": true
+   },
+   "rationale": "Standard integrals read off from derivatives.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#02.a",
+   "parent": "III.3#02",
+   "requirement": "substitution method",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.3 p11:41",
+    "quote": "In this section, we consider the method of integration by substitution",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.3 p11:42",
+    "quote": "can be transformed into another form by changing",
+    "verified": true
+   },
+   "rationale": "§7.3.1 with examples and Exercise 7.2.",
+   "probeHits": 22,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#03.a",
+   "parent": "III.3#03",
+   "requirement": "partial fractions: proper rational functions",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.5 p28:46",
+    "quote": "is called proper, otherwise, it",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.5 p29:5",
+    "quote": "how to integrate polynomials, the integration of any rational function is reduced to the",
+    "verified": true
+   },
+   "rationale": "Proper/improper, reduction by long division.",
+   "probeHits": 7,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#03.b",
+   "parent": "III.3#03",
+   "requirement": "partial-fraction forms table",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.5 p29:18",
+    "quote": "Table 7.2",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.5 p29:19",
+    "quote": "Form of the rational function",
+    "verified": true
+   },
+   "rationale": "Table 7.2 of partial-fraction forms; Examples 11–16.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#04.a",
+   "parent": "III.3#04",
+   "requirement": "integration by parts rule",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.6 p36:4",
+    "quote": "If we take f as the first function and g as the second function, then this formula",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.6 p36:11",
+    "quote": "Then, integration by parts gives",
+    "verified": true
+   },
+   "rationale": "Rule stated in words and symbols; Examples 18–21.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#04.b",
+   "parent": "III.3#04",
+   "requirement": "choice of first function (ILATE-type guidance)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.6 p36:5",
+    "quote": "may be stated as follows",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.6 p36:25",
+    "quote": "integration by parts is not applicable to product of",
+    "verified": true
+   },
+   "rationale": "Choice of first function and the case where the method fails.",
+   "probeHits": 12,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#05.a",
+   "parent": "III.3#05",
+   "requirement": "∫ e^x[f(x)+f'(x)]dx = e^x f(x) + C",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.6.1 p39:0",
+    "quote": "∫ e [ f ( x ) + f ′( x )] dx = e x f ( x ) + C",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.6.1 p39:0",
+    "quote": "e x f ( x ) + C",
+    "verified": true
+   },
+   "rationale": "§7.6.1 derived and applied (Example 22).",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.a",
+   "parent": "III.3#06",
+   "requirement": "∫ dx/(x²−a²)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p20:31",
+    "quote": "Therefore, ∫ x2 – a 2 = 2a",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.4 p20:31",
+    "quote": "∫ x – a – ∫ x + a",
+    "verified": true
+   },
+   "rationale": "Form ∫dx/(x²−a²), formula (1), proved; Example 8(i). Verified on the rendered folio 244/247.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.b",
+   "parent": "III.3#06",
+   "requirement": "∫ dx/(a²−x²)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p20:1",
+    "quote": "∫ a 2 – x 2 = 2a log a – x + C",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Formula (2), proved on folio 244 (rendered).",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.c",
+   "parent": "III.3#06",
+   "requirement": "∫ dx/(x²+a²)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p20:3",
+    "quote": "∫ x 2 + a 2 = a tan",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Formula (3), folio 244 (rendered); Example 9(i) uses it.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.d",
+   "parent": "III.3#06",
+   "requirement": "∫ dx/√(x²±a²)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p20:15",
+    "quote": "∫ x 2 + a 2 = log x + x + a + C",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Formulae (4) ∫dx/√(x²−a²) and (6) ∫dx/√(x²+a²): radicals lost in extraction, verified on rendered folio 244.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.e",
+   "parent": "III.3#06",
+   "requirement": "∫ dx/√(a²−x²)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p20:12",
+    "quote": "∫ a 2 – x 2 = sin a",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Formula (5) = sin⁻¹(x/a): verified on rendered folio 244; Example 8(ii).",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.f",
+   "parent": "III.3#06",
+   "requirement": "∫ dx/(ax²+bx+c)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p23:3",
+    "quote": "as in (9) and transform the integral into known standard forms",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Formula (7) ∫dx/(ax²+bx+c) by completing the square; Example 9(i)(ii) (rendered folio 247).",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.g",
+   "parent": "III.3#06",
+   "requirement": "∫ dx/√(ax²+bx+c)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p23:3",
+    "quote": "as in (9) and transform the integral into known standard forms",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Formula (8) ∫dx/√(ax²+bx+c); Example 9(iii) (rendered folio 247).",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.h",
+   "parent": "III.3#06",
+   "requirement": "∫ (px+q)/(ax²+bx+c) dx",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p22:33",
+    "quote": "To find the integral of the type",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.4 p22:39",
+    "quote": "px + q = A (ax 2 + bx + c) + B = A (2ax + b) + B",
+    "verified": true
+   },
+   "rationale": "Formula (9) with the A·(derivative)+B split; Example 10(i).",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#06.i",
+   "parent": "III.3#06",
+   "requirement": "∫ (px+q)/√(ax²+bx+c) dx",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.4 p23:2",
+    "quote": "For the evaluation of the integral of the type",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.4 p25:32",
+    "quote": "(i)   ∫ 2 x 2 + 6 x + 5 dx",
+    "verified": true
+   },
+   "rationale": "Formula (10) (rendered folio 247); Example 10(ii).",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#07.a",
+   "parent": "III.3#07",
+   "requirement": "∫ √(x²−a²) dx",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.6 p40:43",
+    "quote": "x2 x2 − a 2 + a2",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "§7.6.2 (i) ∫√(x²−a²)dx derived by parts with 1 as second function (rendered folio 265/266).",
+   "probeHits": 12,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#07.b",
+   "parent": "III.3#07",
+   "requirement": "∫ √(x²+a²) dx",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.6 p41:21",
+    "quote": "∫ x 2 + a 2 dx =",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "§7.6.2 (ii) ∫√(x²+a²)dx.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#07.c",
+   "parent": "III.3#07",
+   "requirement": "∫ √(a²−x²) dx",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.6.2 p40:26",
+    "quote": "Here, we discuss some special types of standard integrals based on the technique of",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "§7.6.2 (iii) ∫√(a²−x²)dx; the radicand is lost in extraction (zero probe hits) and was verified on the rendered page; used in the worked example on folio 266.",
+   "probeHits": 0,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#07.d",
+   "parent": "III.3#07",
+   "requirement": "∫ √(ax²+bx+c) dx",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.6.2 p42:13",
+    "quote": "x2 + 4x + 1",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "∫√(ax²+bx+c)dx: worked example ∫√(3−2x−x²)dx by completing the square 'using 7.6.2 (iii)' and Exercise 7.7 Q3–8 — verified on rendered folio 266 (radicals lost in extraction).",
+   "probeHits": 0,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#08.a",
+   "parent": "III.3#08",
+   "requirement": "definite integral notation, limits, F(b) − F(a)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.7 p43:8",
+    "quote": "lower limit of the integral and b is called the upper limit of the integral",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.7 p43:11",
+    "quote": "points, i.e., F(b) – F(a)",
+    "verified": true
+   },
+   "rationale": "One-paragraph definition presupposed by 'evaluation of definite integrals'.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#09.a",
+   "parent": "III.3#09",
+   "requirement": "area function",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.8 p43:37",
+    "quote": "the area function. Then A′′(x) = f (x), for all x ∈ [a, b]",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Area function defined in §7.8.1 and used in Theorem 1. The extracted 'A′′(x)' is an EXTRACTION defect: the rendered folio 267 prints A′(x) = f(x) (see errata).",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#09.b",
+   "parent": "III.3#09",
+   "requirement": "First FTC statement",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.8 p43:36",
+    "quote": "Theorem 1 Let f be a continuous function on the closed interval [a, b] and let A (x) be",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "First FTC stated.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#09.c",
+   "parent": "III.3#09",
+   "requirement": "Second FTC statement",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.8 p44:4",
+    "quote": "Theorem 2 Let f be continuous function defined on the closed interval [a, b] and F be",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.8 p44:10",
+    "quote": "of f at the upper limit b – value of the same anti derivative at the lower limit a",
+    "verified": true
+   },
+   "rationale": "Second FTC stated and applied (Example 25, Exercise 7.9).",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#09.d",
+   "parent": "III.3#09",
+   "requirement": "CBSE restriction: without proof",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.8 p43:34",
+    "quote": "However, we only state them as their proofs are beyond the scope of this text book",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "NCERT omits the proofs, matching CBSE '(without proof)'.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "III.3#10.a",
+   "parent": "III.3#10",
+   "requirement": "properties P0-P7 of definite integrals",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.10 p49:49",
+    "quote": "P0 : ∫ a f ( x) dx = ∫ a f (t ) dt",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.10 p49:51",
+    "quote": "P1 : ∫ a f ( x) dx = – ∫ b f ( x) dx",
+    "verified": true
+   },
+   "rationale": "Properties P0–P7 (P7: even/odd functions on [−a, a]; corrected c12.15 from a stale P0–P6 label) with Examples 28–42 (15 examples).",
+   "probeHits": 34,
+   "addedByReading": false,
+   "labelHistory": [
+    {
+     "requirement": "properties P0-P6 of definite integrals",
+     "through": "checkpoint 122 (c12.14)",
+     "correctedIn": "checkpoint 123 (c12.15)",
+     "reason": "§7.10 prints eight properties P0–P7 (P7: even/odd on [−a, a]); the c12.11 label stopped at P6"
+    }
+   ]
+  },
+  {
+   "child": "III.3#11.a",
+   "parent": "III.3#11",
+   "requirement": "evaluation via F(b)−F(a) and by substitution (limits change)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "7.9 p48:39",
+    "quote": "with new limits",
+    "verified": true
+   },
+   "practice": {
+    "at": "7.9 p49:2",
+    "quote": "The new limits are, when x = 0, t = 0 and",
+    "verified": true
+   },
+   "rationale": "Evaluation by F(b)−F(a) and by substitution with changed limits.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.4#01.a",
+   "parent": "III.4#01",
+   "requirement": "area bounded by curve, x-axis and ordinates",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "8.2 p1:30",
+    "quote": "y = f (x), x-axis and the ordinates x = a and",
+    "verified": true
+   },
+   "practice": {
+    "at": "8.2 p3:2",
+    "quote": "Example 1 Find the area enclosed by the circle x2 + y2 = a2",
+    "verified": true
+   },
+   "rationale": "Vertical-strip derivation.",
+   "probeHits": 7,
+   "addedByReading": false
+  },
+  {
+   "child": "III.4#01.b",
+   "parent": "III.4#01",
+   "requirement": "area with respect to y (between curve, y-axis, abscissae)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "8.2 p2:9",
+    "quote": "the curve x = g (y), y-axis and the lines y = c",
+    "verified": true
+   },
+   "practice": {
+    "at": "8.2 p5:30",
+    "quote": "Area of the region bounded by the curve y = 4x, y-axis and the line y = 3 is",
+    "verified": true
+   },
+   "rationale": "Horizontal strips; also used in the ellipse 'alternatively' solution.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "III.4#01.c",
+   "parent": "III.4#01",
+   "requirement": "region below the x-axis: area is |integral| (signed vs area)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "8.2 p2:15",
+    "quote": "Remark If the position of the curve under consideration is below the x-axis, then since",
+    "verified": true
+   },
+   "practice": {
+    "at": "8.2 p6:7",
+    "quote": "Area of the region ADEA",
+    "verified": true
+   },
+   "rationale": "Signed integral vs area; Misc Example 3 splits at the axis crossing.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "III.4#02.a",
+   "parent": "III.4#02",
+   "requirement": "circle in standard form",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "8.2 p3:2",
+    "quote": "Example 1 Find the area enclosed by the circle x2 + y2 = a2",
+    "verified": true
+   },
+   "practice": {
+    "at": "8.2 p5:24",
+    "quote": "bounded by the circle x2 + y2 = 4 and the lines",
+    "verified": true
+   },
+   "rationale": "Worked and practised.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "III.4#02.b",
+   "parent": "III.4#02",
+   "requirement": "parabola in standard form",
+   "status": "PARTIAL_SOURCE_MATCH",
+   "teach": {
+    "at": "8.1 p1:19",
+    "quote": "area between lines and arcs of circles, parabolas and",
+    "verified": true
+   },
+   "practice": {
+    "at": "8.2 p5:30",
+    "quote": "Area of the region bounded by the curve y = 4x, y-axis and the line y = 3 is",
+    "verified": true
+   },
+   "rationale": "The general method is taught, but no worked example uses a parabola. Parabolas appear only in practice: Exercise 8.1 Q4 (y² = 4x, verified on the rendered folio 296) and Miscellaneous Exercise Q1(i) (y = x²). The introduction promises them; the section body does not teach one.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.4#02.c",
+   "parent": "III.4#02",
+   "requirement": "ellipse in standard form",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "8.2 p4:16",
+    "quote": "Example 2 Find the area enclosed by the ellipse",
+    "verified": true
+   },
+   "practice": {
+    "at": "8.2 p5:18",
+    "quote": "Find the area of the region bounded by the ellipse",
+    "verified": true
+   },
+   "rationale": "Worked by vertical and horizontal strips; Exercise 8.1 Q1–2.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "III.4#02.d",
+   "parent": "III.4#02",
+   "requirement": "line",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "8.2 p5:36",
+    "quote": "Example 3 Find the area of the region bounded by the line y = 3x + 2, the x-axis and",
+    "verified": true
+   },
+   "practice": {
+    "at": "8.2 p5:24",
+    "quote": "bounded by the circle x2 + y2 = 4 and the lines",
+    "verified": true
+   },
+   "rationale": "Line worked in Misc Example 3.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#01.a",
+   "parent": "III.5#01",
+   "requirement": "differential equation: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.2 p2:9",
+    "quote": "In general, an equation involving derivative (derivatives) of the dependent variable",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.2 p2:11",
+    "quote": "A differential equation involving derivatives of the dependent variable with respect",
+    "verified": true
+   },
+   "rationale": "Definition; ordinary DE.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#02.a",
+   "parent": "III.5#02",
+   "requirement": "order: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.2 p2:32",
+    "quote": "Order of a differential equation is defined as the order of the highest order derivative of",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "§9.2.1 with examples; Exercise 9.1.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#02.b",
+   "parent": "III.5#02",
+   "requirement": "degree: definition, defined only for polynomial equations in derivatives",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.2 p3:12",
+    "quote": "equation must be a polynomial equation in derivatives",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.2 p3:28",
+    "quote": "is a polynomial equation in y′ (not a polynomial in y though)",
+    "verified": true
+   },
+   "rationale": "Degree defined only for polynomial equations in derivatives; non-example given.",
+   "probeHits": 16,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#03.a",
+   "parent": "III.5#03",
+   "requirement": "general solution",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.3 p6:5",
+    "quote": "The solution which contains arbitrary constants is called the general solution",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.3 p7:30",
+    "quote": "The number of arbitrary constants in the particular solution of a differential equation",
+    "verified": true
+   },
+   "rationale": "§9.3; Exercise 9.2.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#03.b",
+   "parent": "III.5#03",
+   "requirement": "particular solution",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.3 p6:4",
+    "quote": "is called a particular solution of the given differential equation",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.3 p7:30",
+    "quote": "The number of arbitrary constants in the particular solution",
+    "verified": true
+   },
+   "rationale": "Particular solutions from initial conditions.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#04.a",
+   "parent": "III.5#04",
+   "requirement": "variables separable method",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.4 p8:7",
+    "quote": "If h (y) ≠ 0, separating the variables, (2) can be rewritten as",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.4 p7:36",
+    "quote": "9.4.1 Differential equations with variables separable",
+    "verified": true
+   },
+   "rationale": "Method with its h(y) ≠ 0 condition; Examples 4–9, Exercise 9.3.",
+   "probeHits": 10,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#05.a",
+   "parent": "III.5#05",
+   "requirement": "homogeneous function of degree n",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.4 p13:31",
+    "quote": "A function F(x, y) is said to be homogeneous function of degree n if",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.4 p14:26",
+    "quote": "Therefore, a function F (x, y) is a homogeneous function of degree n if",
+    "verified": true
+   },
+   "rationale": "Definition with λ-scaling and the x^n g(y/x) form.",
+   "probeHits": 8,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#05.b",
+   "parent": "III.5#05",
+   "requirement": "substitution y = vx",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.4 p16:16",
+    "quote": "To solve it we make the substitution",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.4 p16:17",
+    "quote": "y = vx",
+    "verified": true
+   },
+   "rationale": "Examples 10–12.",
+   "probeHits": 11,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#05.c",
+   "parent": "III.5#05",
+   "requirement": "x = vy for dx/dy form",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.4 p19:40",
+    "quote": "To solve it, we make the substitution",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.4 p19:41",
+    "quote": "x = vy",
+    "verified": true
+   },
+   "rationale": "Both variable conventions (dy/dx and dx/dy forms), Example 13.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#06.a",
+   "parent": "III.5#06",
+   "requirement": "dy/dx + Py = Q, integrating factor",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.4 p24:22",
+    "quote": "is called Integrating Factor",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.4 p25:6",
+    "quote": "Find the Integrating Factor (I.F) =",
+    "verified": true
+   },
+   "rationale": "dy/dx + Py = Q with I.F. = e^∫P dx; Examples 14–19, Exercise 9.4.",
+   "probeHits": 8,
+   "addedByReading": false
+  },
+  {
+   "child": "III.5#06.b",
+   "parent": "III.5#06",
+   "requirement": "dx/dy + P1 x = Q1 (functions of y)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "9.4 p25:11",
+    "quote": "where, P1 and Q1 are constants or functions of y only",
+    "verified": true
+   },
+   "practice": {
+    "at": "9.4 p25:13",
+    "quote": "x . (I.F) = ∫ ( Q1 × I.F ) dy + C",
+    "verified": true
+   },
+   "rationale": "The dx/dy + P1x = Q1 convention CBSE names separately.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#01.a",
+   "parent": "IV.1#01",
+   "requirement": "scalar vs vector quantities",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.1 p1:12",
+    "quote": "is a real number. Such quantities are called scalars",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.1 p1:19",
+    "quote": "quantities, namely, scalar quantities such as length, mass",
+    "verified": true
+   },
+   "rationale": "In §10.1 — the introduction carries this instruction.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#01.b",
+   "parent": "IV.1#01",
+   "requirement": "magnitude of a vector",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.2 p2:4",
+    "quote": "line segment (Fig 10.1(iii)). Thus, a directed line segment has magnitude as well as",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.2 p2:21",
+    "quote": "| |= x2 + y 2 + z2",
+    "verified": true
+   },
+   "rationale": "Magnitude defined and computed.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#02.a",
+   "parent": "IV.1#02",
+   "requirement": "direction cosines l, m, n of a vector",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.2 p3:6",
+    "quote": "cos γ are called direction cosines of the vector",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.2 p3:6",
+    "quote": "direction cosines of the vector",
+    "verified": true
+   },
+   "rationale": "Direction angles and cosines of a vector.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#02.b",
+   "parent": "IV.1#02",
+   "requirement": "direction ratios a, b, c",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.2 p3:29",
+    "quote": "cosines are called as direction ratios of vector",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.2 p4:0",
+    "quote": "ANote One may note that",
+    "verified": true
+   },
+   "rationale": "Direction ratios proportional to the cosines.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#03.a",
+   "parent": "IV.1#03",
+   "requirement": "zero vector",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.3 p4:4",
+    "quote": "A vector whose initial and terminal points coincide, is called a zero vector",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.3 p4:5",
+    "quote": "Zero vector can not be assigned a definite direction",
+    "verified": true
+   },
+   "rationale": "Defined with the no-direction caveat.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#03.b",
+   "parent": "IV.1#03",
+   "requirement": "unit vector",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.3 p4:8",
+    "quote": "A vector whose magnitude is unity (i.e., 1 unit) is called a unit vector",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.3 p4:8",
+    "quote": "unit vector",
+    "verified": true
+   },
+   "rationale": "Defined; Exercise 10.1.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#03.c",
+   "parent": "IV.1#03",
+   "requirement": "coinitial / collinear / equal vectors",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.3 p4:12",
+    "quote": "Collinear Vectors Two or more vectors are said to be collinear if they are parallel to",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.3 p4:14",
+    "quote": "Equal Vectors Two vectors are said to be equal, if they have the same",
+    "verified": true
+   },
+   "rationale": "Collinear, equal, coinitial defined.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#03.d",
+   "parent": "IV.1#03",
+   "requirement": "negative of a vector",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.3 p4:17",
+    "quote": "Negative of a Vector A vector whose magnitude is the same as that of a given vector",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Defined.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#03.e",
+   "parent": "IV.1#03",
+   "requirement": "parallel vectors (as named by CBSE)",
+   "status": "PARTIAL_SOURCE_MATCH",
+   "teach": {
+    "at": "10.3 p4:12",
+    "quote": "Collinear Vectors Two or more vectors are said to be collinear if they are parallel to",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "CBSE lists 'parallel' and 'collinear' vectors as distinct types. NCERT never defines parallel vectors as a type: 'parallel' appears only inside the definition of collinear vectors (and of free vectors). Covered through collinearity only.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#04.a",
+   "parent": "IV.1#04",
+   "requirement": "position vector of a point",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.2 p2:18",
+    "quote": "is called the position vector of the point P with respect",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Position vector and its magnitude by the distance formula; negative of a vector in §10.3.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#05.a",
+   "parent": "IV.1#05",
+   "requirement": "components along i, j, k",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.5 p11:6",
+    "quote": "as the scalar components of",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.5 p11:5",
+    "quote": "This form of any vector is called its component form",
+    "verified": true
+   },
+   "rationale": "§10.5.1 component form; Examples 4–8.",
+   "probeHits": 12,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#06.a",
+   "parent": "IV.1#06",
+   "requirement": "triangle law",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.4 p6:9",
+    "quote": "This is known as the triangle law of vector addition",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Triangle law with figures (Fig 10.8).",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#06.b",
+   "parent": "IV.1#06",
+   "requirement": "parallelogram law",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.4 p7:22",
+    "quote": "the parallelogram law of vector addition",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "Parallelogram law and its equivalence to the triangle law.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#06.c",
+   "parent": "IV.1#06",
+   "requirement": "properties: commutative, associative",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.4 p7:30",
+    "quote": "Property 1 For any two vectors",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.4 p8:12",
+    "quote": "Property 2 For any three vectors a , b and c",
+    "verified": true
+   },
+   "rationale": "Commutative and associative, proved geometrically.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#07.a",
+   "parent": "IV.1#07",
+   "requirement": "scalar multiple: magnitude and direction",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.5 p9:10",
+    "quote": "λ, denoted as λ , is called the multiplication of vector by the scalar λ",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.5 p9:11",
+    "quote": "is also a vector, collinear to t",
+    "verified": true
+   },
+   "rationale": "Magnitude |λ||a|, direction by sign of λ.",
+   "probeHits": 18,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#08.a",
+   "parent": "IV.1#08",
+   "requirement": "internal division formula",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.5 p15:16",
+    "quote": "Case I When R divides PQ internally (Fig 10.16)",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.5 p16:1",
+    "quote": "Case II When R divides PQ externally (Fig 10.17)",
+    "verified": true
+   },
+   "rationale": "Section formula; Example 11.",
+   "probeHits": 14,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#08.b",
+   "parent": "IV.1#08",
+   "requirement": "external division formula",
+   "status": "PARTIAL_SOURCE_MATCH",
+   "teach": {
+    "at": "10.5 p16:1",
+    "quote": "Case II When R divides PQ externally (Fig 10.17)",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.5 p16:2",
+    "quote": "We leave it to the reader as an exercise to verify",
+    "verified": true
+   },
+   "rationale": "External division is stated but its derivation is left to the reader. CBSE names only 'dividing a line segment in a given ratio', so the internal case meets the requirement; recorded as partial only for the external case.",
+   "probeHits": 12,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#09.a",
+   "parent": "IV.1#09",
+   "requirement": "scalar product: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.6 p18:28",
+    "quote": "Definition 2 The scalar product of two nonzero vectors",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.6 p19:8",
+    "quote": "perpendicular to each other",
+    "verified": true
+   },
+   "rationale": "Definition with the angle θ.",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#09.b",
+   "parent": "IV.1#09",
+   "requirement": "geometric interpretation: angle, projection",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.6 p20:12",
+    "quote": "Then the projection of on l is a vector",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.6 p21:1",
+    "quote": "is called the projection vector, and its magnitude",
+    "verified": true
+   },
+   "rationale": "Geometric interpretation via projection (§10.6.2).",
+   "probeHits": 26,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#09.c",
+   "parent": "IV.1#09",
+   "requirement": "properties of dot product",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.6 p19:23",
+    "quote": "Property 1 (Distributivity of scalar product over addition)",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.6 p20:1",
+    "quote": "Property 2 Let be any two vectors, and l be any scalar",
+    "verified": true
+   },
+   "rationale": "Properties and the component formula.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#09.d",
+   "parent": "IV.1#09",
+   "requirement": "applications (angle, perpendicularity)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.6 p19:8",
+    "quote": "perpendicular to each other",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.6 p19:14",
+    "quote": "for mutually perpendicular unit vectors",
+    "verified": true
+   },
+   "rationale": "Angle and perpendicularity applications; Examples 13–21.",
+   "probeHits": 22,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#10.a",
+   "parent": "IV.1#10",
+   "requirement": "vector product: definition (right-handed)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.6 p26:7",
+    "quote": "Definition 3 The vector product of two nonzero vectors",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.6 p31:1",
+    "quote": "Example 25 Find the area of a parallelogram whose adjacent sides are given",
+    "verified": true
+   },
+   "rationale": "Right-handed system (Fig 10.22).",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#10.b",
+   "parent": "IV.1#10",
+   "requirement": "magnitude = area of parallelogram",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.6 p31:1",
+    "quote": "Example 25 Find the area of a parallelogram whose adjacent sides are given",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.6 p31:3",
+    "quote": "Solution The area of a parallelogram with as its adjacent sides is given",
+    "verified": true
+   },
+   "rationale": "Area application.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.1#10.c",
+   "parent": "IV.1#10",
+   "requirement": "component formula of a × b in terms of i, j, k",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "10.6 p29:7",
+    "quote": "= (a1iˆ + a2 ˆj + a3kˆ ) × (b1iˆ + b2 ˆj + b3kˆ )",
+    "verified": true
+   },
+   "practice": {
+    "at": "10.6 p31:3",
+    "quote": "Solution The area of a parallelogram",
+    "verified": true
+   },
+   "rationale": "Component formula derived from the unit-vector products.",
+   "probeHits": 9,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#01.a",
+   "parent": "IV.2#01",
+   "requirement": "direction cosines of a line, l²+m²+n²=1",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.2 p2:20",
+    "quote": "But l2 + m2 + n2 = 1",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.2 p2:21",
+    "quote": "Therefore k (a2 + b2 + c2) = 1",
+    "verified": true
+   },
+   "rationale": "Direction cosines of a line, the identity, and ratios ↔ cosines.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#01.b",
+   "parent": "IV.2#01",
+   "requirement": "direction ratios of a line through two points",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.2 p4:1",
+    "quote": "x2 − x1 y2 − y1 z2 − z1",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.2 p3:25",
+    "quote": "Similarly cos α = and cos β =",
+    "verified": true
+   },
+   "rationale": "§11.2.1 line through two points; Examples 1–5.",
+   "probeHits": 12,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#02.a",
+   "parent": "IV.2#02",
+   "requirement": "vector equation r = a + λb",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.3 p6:8",
+    "quote": "i.e. λ = r −a",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.3 p6:9",
+    "quote": "Conversely, for each value of the",
+    "verified": true
+   },
+   "rationale": "Vector form r = a + λb (arrows lost in extraction; notation inventory).",
+   "probeHits": 2,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#02.b",
+   "parent": "IV.2#02",
+   "requirement": "Cartesian (symmetric) form",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.3 p6:20",
+    "quote": "Derivation of cartesian form from vector form",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.3 p6:21",
+    "quote": "Let the coordinates of the given point A be (x1, y1, z1) and the direction ratios of",
+    "verified": true
+   },
+   "rationale": "Cartesian form derived; Example 6.",
+   "probeHits": 9,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#03.a",
+   "parent": "IV.2#03",
+   "requirement": "skew lines: definition",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.5 p9:43",
+    "quote": "such pair of lines are non coplanar and",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.5 p10:7",
+    "quote": "For skew lines, the line of the shortest distance will be perpendicular to both",
+    "verified": true
+   },
+   "rationale": "Skew lines defined with the room illustration (Fig 11.5).",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#04.a",
+   "parent": "IV.2#04",
+   "requirement": "shortest distance between skew lines",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.5 p10:8",
+    "quote": "11.5.1 Distance between two skew lines",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.5 p12:7",
+    "quote": "Example 9 Find the shortest distance between the lines l1 and l2 whose vector",
+    "verified": true
+   },
+   "rationale": "Vector and Cartesian formulas; Examples 9–10, Exercise 11.2.",
+   "probeHits": 24,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#04.b",
+   "parent": "IV.2#04",
+   "requirement": "distance between parallel lines",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.5 p11:19",
+    "quote": "11.5.2 Distance between parallel lines",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.5 p12:6",
+    "quote": "Hence, the distance between the given parallel lines is",
+    "verified": true
+   },
+   "rationale": "Parallel case derived.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#05.a",
+   "parent": "IV.2#05",
+   "requirement": "angle via direction ratios/cosines",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.4 p7:22",
+    "quote": "cos θ = ... (1)",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.4 p8:7",
+    "quote": "cos θ = | l1 l2 + m1m2 + n1n2 |",
+    "verified": true
+   },
+   "rationale": "Via direction ratios and via cosines; Examples 7–8.",
+   "probeHits": 6,
+   "addedByReading": false
+  },
+  {
+   "child": "IV.2#05.b",
+   "parent": "IV.2#05",
+   "requirement": "perpendicular and parallel conditions",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "11.4 p8:11",
+    "quote": "Two lines with direction ratios a1, b1, c1 and a2, b2, c2 are",
+    "verified": true
+   },
+   "practice": {
+    "at": "11.4 p8:13",
+    "quote": "a1a2 + b1b2 + c1c2 = 0",
+    "verified": true
+   },
+   "rationale": "Perpendicular and parallel conditions.",
+   "probeHits": 3,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#01.a",
+   "parent": "V.1#01",
+   "requirement": "constraints, non-negative restrictions",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p2:27",
+    "quote": "x≥0 ... (1)",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p2:29",
+    "quote": "(Non-negative constraints)",
+    "verified": true
+   },
+   "rationale": "Constraints and non-negativity named.",
+   "probeHits": 28,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#01.b",
+   "parent": "V.1#01",
+   "requirement": "objective function, optimisation",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p3:25",
+    "quote": "Objective function Linear function Z = ax + by, where a, b are constants, which has",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p3:3",
+    "quote": "Z = 250x + 75y (called objective function)",
+    "verified": true
+   },
+   "rationale": "Optimisation terminology.",
+   "probeHits": 11,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#02.a",
+   "parent": "V.1#02",
+   "requirement": "graphical method: corner point method",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p5:12",
+    "quote": "by linear inequalities, this optimal value must occur at a corner point* (vertex) of the",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p6:21",
+    "quote": "Example 1 Solve the following linear programming problem graphically",
+    "verified": true
+   },
+   "rationale": "Corner point method with steps; Examples 1–5, Exercise 12.1.",
+   "probeHits": 23,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#03.a",
+   "parent": "V.1#03",
+   "requirement": "feasible / infeasible region",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p4:17",
+    "quote": "region, therefore, is called the feasible region for the problem",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p4:22",
+    "quote": "feasible region for the problem. The region other than feasible region is called an",
+    "verified": true
+   },
+   "rationale": "Feasible and infeasible regions.",
+   "probeHits": 35,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#03.b",
+   "parent": "V.1#03",
+   "requirement": "bounded vs unbounded region and the open half-plane check",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p5:33",
+    "quote": "A feasible region of a system of linear inequalities is said to be bounded if it can be enclosed within a",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p6:13",
+    "quote": "M is the maximum value of Z, if the open half plane determined by",
+    "verified": true
+   },
+   "rationale": "Bounded/unbounded, with the open-half-plane check for unbounded regions.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#03.c",
+   "parent": "V.1#03",
+   "requirement": "CBSE restriction: up to three non-trivial constraints",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p8:5",
+    "quote": "subject to the constraints: x + 3y ≤ 60",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p11:12",
+    "quote": "subject to x + 2y ≤ 120, x + y ≥ 60, x – 2y ≥ 0, x, y ≥ 0.",
+    "verified": true
+   },
+   "rationale": "Every worked example and exercise read: none exceeds three non-trivial constraints (Examples 3–4 and Exercises 7–9 have exactly three).",
+   "probeHits": 41,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#04.a",
+   "parent": "V.1#04",
+   "requirement": "feasible/infeasible solutions; optimal (feasible) solution",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p5:1",
+    "quote": "Optimal (feasible) solution: Any point in the feasible region that gives the optimal",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p4:18",
+    "quote": "Every point of this",
+    "verified": true
+   },
+   "rationale": "Feasible, infeasible and optimal solutions defined.",
+   "probeHits": 7,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#04.b",
+   "parent": "V.1#04",
+   "requirement": "Theorems 1 and 2 (optimum at a corner; existence when bounded)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p5:9",
+    "quote": "Theorem 1 Let R be the feasible region (convex polygon) for a linear programming",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p5:14",
+    "quote": "Theorem 2 Let R be the feasible region for a linear programming problem, and let",
+    "verified": true
+   },
+   "rationale": "Stated; proofs 'beyond the scope of the book'.",
+   "probeHits": 4,
+   "addedByReading": false
+  },
+  {
+   "child": "V.1#04.c",
+   "parent": "V.1#04",
+   "requirement": "infeasible problem (empty feasible region) — CBSE 'infeasible solutions'",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "12.2 p10:15",
+    "quote": "problem is having no feasible region and",
+    "verified": true
+   },
+   "practice": {
+    "at": "12.2 p11:18",
+    "quote": "10. Maximise Z = x + y, subject to x – y ≤ –1, –x + y ≤ 0, x, y ≥ 0.",
+    "verified": true
+   },
+   "rationale": "Worked Example 5 (x + y ≥ 8, 3x + 5y ≤ 15; Fig 12.6) has no feasible region and hence no feasible solution; Exercise 12.1 Q10 practises it. CORRECTED at checkpoint 119: an earlier verdict called this exercise-only — the probe had searched only for 'optimal', and the figure inspection of folio 403 exposed the error.",
+   "probeHits": null,
+   "addedByReading": true
+  },
+  {
+   "child": "VI.1#01.a",
+   "parent": "VI.1#01",
+   "requirement": "P(E|F) definition with P(F) ≠ 0",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.2 p2:37",
+    "quote": "that F has already occurred, and is denoted by P (E|F)",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.2 p2:39",
+    "quote": "Thus P(E|F) =",
+    "verified": true
+   },
+   "rationale": "Definition with P(F) ≠ 0; Examples 1–7.",
+   "probeHits": 20,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#01.b",
+   "parent": "VI.1#01",
+   "requirement": "properties of conditional probability",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.2 p3:25",
+    "quote": "Property 1 P (S|F) = P(F|F) = 1",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.2 p3:34",
+    "quote": "Property 2 If A and B are any two events of a sample space S and F is an event",
+    "verified": true
+   },
+   "rationale": "Properties with proofs.",
+   "probeHits": 8,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#02.a",
+   "parent": "VI.1#02",
+   "requirement": "P(E∩F) = P(E)P(F|E); extension to three events",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.3 p10:30",
+    "quote": "The above result is known as the multiplication rule of probability",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.3 p11:11",
+    "quote": "By multiplication rule of probability, we have",
+    "verified": true
+   },
+   "rationale": "Two-event rule and the three-event extension; Examples 8–9.",
+   "probeHits": 5,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#03.a",
+   "parent": "VI.1#03",
+   "requirement": "independence: P(E∩F) = P(E)P(F)",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.4 p13:1",
+    "quote": "Definition 2 Two events E and F are said to be independent, if",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.4 p13:30",
+    "quote": "Three events A, B and C are said to be mutually independent, if",
+    "verified": true
+   },
+   "rationale": "Definition via conditional probability and the product form.",
+   "probeHits": 37,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#03.b",
+   "parent": "VI.1#03",
+   "requirement": "independent vs mutually exclusive",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.4 p13:19",
+    "quote": "Moreover, mutually exclusive events never have an outcome common, but",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.4 p13:18",
+    "quote": "whereas mutually exclusive is defined in term of events",
+    "verified": true
+   },
+   "rationale": "Independent vs mutually exclusive contrasted explicitly.",
+   "probeHits": 7,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#03.c",
+   "parent": "VI.1#03",
+   "requirement": "three events mutually independent",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.4 p13:30",
+    "quote": "Three events A, B and C are said to be mutually independent, if",
+    "verified": true
+   },
+   "practice": null,
+   "rationale": "All four conditions stated.",
+   "probeHits": 1,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#04.a",
+   "parent": "VI.1#04",
+   "requirement": "partition of a sample space",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.5 p18:37",
+    "quote": "A set of events E1, E2, ..., En is said to represent a partition of the sample space S if",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.5 p19:4",
+    "quote": "S if they are pairwise disjoint, exhaustive and have nonzero probabilities",
+    "verified": true
+   },
+   "rationale": "§13.5.1.",
+   "probeHits": 17,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#04.b",
+   "parent": "VI.1#04",
+   "requirement": "theorem of total probability",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.5 p19:12",
+    "quote": "13.5.2 Theorem of total probability",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.5 p19:13",
+    "quote": "Let {E1, E2,...,En} be a partition of the sample space S, and suppose that each of the",
+    "verified": true
+   },
+   "rationale": "Proved; used in Bayes examples.",
+   "probeHits": 7,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#05.a",
+   "parent": "VI.1#05",
+   "requirement": "Bayes' theorem statement and use",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.5 p18:31",
+    "quote": "of finding reverse probability b",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.5 p18:20",
+    "quote": "Consider that there are two bags I and II",
+    "verified": true
+   },
+   "rationale": "Bayes' theorem proved; Examples 13–19, Exercise 13.3.",
+   "probeHits": 16,
+   "addedByReading": false
+  },
+  {
+   "child": "VI.1#05.b",
+   "parent": "VI.1#05",
+   "requirement": "prior / posterior terminology",
+   "status": "SUBSTANTIVE_SOURCE_MATCH",
+   "teach": {
+    "at": "13.5 p21:3",
+    "quote": "The probability P(Ei) is called the priori probability of the hypothesis Ei",
+    "verified": true
+   },
+   "practice": {
+    "at": "13.5 p21:4",
+    "quote": "The conditional probability P(Ei |A) is called a posteriori probability of the",
+    "verified": true
+   },
+   "rationale": "Prior/posterior terminology.",
+   "probeHits": 2,
+   "addedByReading": false
+  }
+ ]
+}

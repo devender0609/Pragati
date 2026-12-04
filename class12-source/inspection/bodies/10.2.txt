@@ -1,0 +1,57 @@
+[p1:27] 10.2 Some Basic Concepts
+[p1:28] Let ‘l’ be any straight line in plane or three dimensional space. This line can be given
+[p1:29] two directions by means of arrowheads. A line with one of these directions prescribed
+[p1:30] is called a directed line (Fig 10.1 (i), (ii)).
+[p2:0]                                           Fig 10.1
+[p2:1]      Now observe that if we restrict the line l to the line segment AB, then a magnitude
+[p2:2] is prescribed on the line l with one of the two directions, so that we obtain a directed
+[p2:3] line segment (Fig 10.1(iii)). Thus, a directed line segment has magnitude as well as
+[p2:4] direction.
+[p2:5] Definition 1 A quantity that has magnitude as well as direction is called a vector.
+[p2:6]     Notice that a directed line segment is a vector (Fig 10.1(iii)), denoted as     or
+[p2:7] simply as , and read as ‘vector         ’ or ‘vector ’.
+[p2:8]     The point A from where the vector          starts is called its initial point, and the
+[p2:9] point B where it ends is called its terminal point. The distance between initial and
+[p2:10] terminal points of a vector is called the magnitude (or length) of the vector, denoted as
+[p2:11] |     |, or | |, or a. The arrow indicates the direction of the vector.
+[p2:12]     ANote Since the length is never negative, the notation | | < 0 has no meaning.
+[p2:13] Position Vector
+[p2:14] From Class XI, recall the three dimensional right handed rectangular coordinate system
+[p2:15] (Fig 10.2(i)). Consider a point P in space, having coordinates (x, y, z) with respect to
+[p2:16] the origin O (0, 0, 0). Then, the vector  having O and P as its initial and terminal
+[p2:17] points, respectively, is called the position vector of the point P with respect
+[p2:18] to O. Using distance formula (from Class XI), the magnitude of    (or ) is given by
+[p2:19]                                     |    |=   x2 + y 2 + z2
+[p2:20]       In practice, the position vectors of points A, B, C, etc., with respect to the origin O
+[p2:21] are denoted by , , , etc., respectively (Fig 10.2 (ii)).
+[p3:0]                                                 Fig 10.2
+[p3:1] Direction Cosines
+[p3:2] Consider the position vector            of a point P(x, y, z) as in Fig 10.3. The angles α,
+[p3:3] β, γ made by the vector with the positive directions of x, y and z-axes respectively,
+[p3:4] are called its direction angles. The cosine values of these angles, i.e., cos α, cos β and
+[p3:5] cos γ are called direction cosines of the vector , and usually denoted by l, m and n,
+[p3:6] respectively.                 Z
+[p3:7]                             C
+[p3:8]                             z                                 P(x,y,z)
+[p3:9]                                             r
+[p3:10]                                  g
+[p3:11]                                         b           y
+[p3:12]                             O                                                  Y
+[p3:13]                              a                                           B
+[p3:14]                                                                                        P
+[p3:15]                        x
+[p3:16]                   A
+[p3:17]                                                               O    a
+[p3:18]                                                                          90°
+[p3:19]               X
+[p3:20]                                                                          A
+[p3:21]                                                 Fig 10.3                           X
+[p3:22]       From Fig 10.3, one may note that the triangle OAP is right angled, and in it, we
+[p3:23] have                                 . Similarly, from the right angled triangles OBP and
+[p3:24]                               y               z
+[p3:25] OCP, we may write cos β =        and cos γ = . Thus, the coordinates of the point P may
+[p3:26]                               r               r
+[p3:27] also be expressed as (lr, mr,nr). The numbers lr, mr and nr, proportional to the direction
+[p3:28] cosines are called as direction ratios of vector , and denoted as a, b and c, respectively.
+[p4:0]  ANote One may note that l + m + n = 1 but a + b + c ≠ 1, in general.
+[p4:1]                                    2      2    2          2     2    2

@@ -1,0 +1,1000 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16)",
+ "direction": "HYBRID_TYPED_EXPRESSION_CORE_AND_DOMAIN_SPECIFIC_SEMANTIC_MODELS",
+ "status": "PRELIMINARY_ALLOCATION — not a frozen expression schema; nothing implemented",
+ "implemented": "PILOT_MINIMUM_ONLY",
+ "notAComputerAlgebraSystem": true,
+ "sharedCore": {
+  "responsibility": "represent and type expressions; it is not required to solve problems",
+  "capabilities": [
+   {
+    "capability": "numeric constants and variables",
+    "unitsExercising": [
+     "C12-3DG-01",
+     "C12-3DG-02",
+     "C12-3DG-03",
+     "C12-3DG-04",
+     "C12-3DG-05",
+     "C12-AOD-01",
+     "C12-AOD-06",
+     "C12-CTY-01",
+     "C12-DET-01",
+     "C12-DET-02",
+     "C12-DET-03",
+     "C12-DET-04",
+     "C12-DET-05",
+     "C12-DET-06",
+     "C12-DET-07",
+     "C12-LP-01",
+     "C12-LP-02",
+     "C12-LP-03",
+     "C12-MAT-01",
+     "C12-MAT-02",
+     "C12-MAT-03",
+     "C12-MAT-04",
+     "C12-MAT-05",
+     "C12-MAT-06",
+     "C12-MAT-07",
+     "C12-MAT-08",
+     "C12-MAT-09",
+     "C12-REL-01",
+     "C12-REL-02",
+     "C12-REL-03",
+     "C12-REL-04",
+     "C12-VEC-01",
+     "C12-VEC-02",
+     "C12-VEC-03",
+     "C12-VEC-04",
+     "C12-VEC-05",
+     "C12-VEC-06",
+     "C12-VEC-07",
+     "C12-VEC-08",
+     "C12-VEC-09"
+    ],
+    "unitCount": 40
+   },
+   {
+    "capability": "exact rational values",
+    "unitsExercising": [
+     "C12-DET-01",
+     "C12-DET-02",
+     "C12-DET-03",
+     "C12-DET-05",
+     "C12-DET-06",
+     "C12-DET-07",
+     "C12-INT-08",
+     "C12-LP-02",
+     "C12-MAT-01",
+     "C12-MAT-04",
+     "C12-MAT-05",
+     "C12-MAT-08",
+     "C12-PRB-01",
+     "C12-PRB-02",
+     "C12-PRB-03",
+     "C12-PRB-04",
+     "C12-PRB-05",
+     "C12-PRB-06",
+     "C12-VEC-05",
+     "C12-VEC-06",
+     "C12-VEC-07"
+    ],
+    "unitCount": 21
+   },
+   {
+    "capability": "arithmetic operations",
+    "unitsExercising": [
+     "C12-3DG-02",
+     "C12-3DG-04",
+     "C12-3DG-05",
+     "C12-DET-01",
+     "C12-DET-02",
+     "C12-DET-03",
+     "C12-DET-04",
+     "C12-DET-05",
+     "C12-DET-06",
+     "C12-DET-07",
+     "C12-INT-08",
+     "C12-LP-01",
+     "C12-LP-02",
+     "C12-MAT-03",
+     "C12-MAT-04",
+     "C12-MAT-05",
+     "C12-MAT-06",
+     "C12-MAT-07",
+     "C12-MAT-08",
+     "C12-VEC-04",
+     "C12-VEC-05",
+     "C12-VEC-06",
+     "C12-VEC-07",
+     "C12-VEC-09"
+    ],
+    "unitCount": 24
+   },
+   {
+    "capability": "powers and radicals",
+    "unitsExercising": [
+     "C12-3DG-01",
+     "C12-3DG-03",
+     "C12-AOI-02",
+     "C12-CTY-07",
+     "C12-CTY-08",
+     "C12-DE-01",
+     "C12-INT-02",
+     "C12-INT-05",
+     "C12-INT-06",
+     "C12-INT-07",
+     "C12-INT-11",
+     "C12-VEC-01",
+     "C12-VEC-02"
+    ],
+    "unitCount": 13
+   },
+   {
+    "capability": "function application",
+    "unitsExercising": [
+     "C12-AOD-02",
+     "C12-AOD-03",
+     "C12-AOD-04",
+     "C12-AOD-05",
+     "C12-AOD-06",
+     "C12-AOI-01",
+     "C12-CTY-01",
+     "C12-CTY-02",
+     "C12-CTY-03",
+     "C12-CTY-04",
+     "C12-CTY-05",
+     "C12-CTY-06",
+     "C12-CTY-07",
+     "C12-CTY-08",
+     "C12-CTY-09",
+     "C12-CTY-10",
+     "C12-DE-05",
+     "C12-INT-01",
+     "C12-INT-02",
+     "C12-INT-03",
+     "C12-INT-04",
+     "C12-INT-05",
+     "C12-INT-09",
+     "C12-INT-10",
+     "C12-INT-12",
+     "C12-INT-13",
+     "C12-INT-14",
+     "C12-INT-15",
+     "C12-ITF-01",
+     "C12-ITF-02",
+     "C12-ITF-03",
+     "C12-REL-03",
+     "C12-REL-04",
+     "C12-REL-05",
+     "C12-REL-06"
+    ],
+    "unitCount": 35
+   },
+   {
+    "capability": "inverse functions versus reciprocals",
+    "unitsExercising": [
+     "C12-CTY-06",
+     "C12-DET-05",
+     "C12-DET-07",
+     "C12-INT-05",
+     "C12-ITF-01",
+     "C12-ITF-02",
+     "C12-ITF-03",
+     "C12-MAT-09",
+     "C12-REL-06"
+    ],
+    "unitCount": 9
+   },
+   {
+    "capability": "derivatives with variable and order",
+    "unitsExercising": [
+     "C12-AOD-01",
+     "C12-AOD-02",
+     "C12-AOD-03",
+     "C12-AOD-04",
+     "C12-AOD-05",
+     "C12-AOD-06",
+     "C12-CTY-03",
+     "C12-CTY-04",
+     "C12-CTY-05",
+     "C12-CTY-06",
+     "C12-CTY-07",
+     "C12-CTY-08",
+     "C12-CTY-09",
+     "C12-CTY-10",
+     "C12-DE-01",
+     "C12-DE-02",
+     "C12-DE-03",
+     "C12-DE-04",
+     "C12-DE-05",
+     "C12-INT-01",
+     "C12-INT-09",
+     "C12-INT-10",
+     "C12-INT-13"
+    ],
+    "unitCount": 23
+   },
+   {
+    "capability": "indefinite integrals",
+    "unitsExercising": [
+     "C12-DE-03",
+     "C12-DE-04",
+     "C12-DE-05",
+     "C12-INT-01",
+     "C12-INT-02",
+     "C12-INT-03",
+     "C12-INT-04",
+     "C12-INT-05",
+     "C12-INT-06",
+     "C12-INT-07",
+     "C12-INT-08",
+     "C12-INT-09",
+     "C12-INT-10",
+     "C12-INT-11",
+     "C12-INT-12",
+     "C12-INT-14",
+     "C12-INT-15"
+    ],
+    "unitCount": 17
+   },
+   {
+    "capability": "definite integrals with bounds",
+    "unitsExercising": [
+     "C12-AOI-01",
+     "C12-AOI-02",
+     "C12-INT-12",
+     "C12-INT-13",
+     "C12-INT-14",
+     "C12-INT-15"
+    ],
+    "unitCount": 6
+   },
+   {
+    "capability": "mathematical conditions and restrictions",
+    "unitsExercising": [
+     "C12-3DG-03",
+     "C12-3DG-04",
+     "C12-3DG-05",
+     "C12-AOD-02",
+     "C12-AOD-03",
+     "C12-AOD-04",
+     "C12-AOD-05",
+     "C12-AOD-06",
+     "C12-AOI-01",
+     "C12-AOI-02",
+     "C12-CTY-01",
+     "C12-CTY-02",
+     "C12-CTY-03",
+     "C12-CTY-06",
+     "C12-CTY-07",
+     "C12-CTY-08",
+     "C12-CTY-09",
+     "C12-DE-01",
+     "C12-DE-02",
+     "C12-DE-03",
+     "C12-DE-04",
+     "C12-DE-05",
+     "C12-DET-03",
+     "C12-DET-05",
+     "C12-DET-06",
+     "C12-INT-02",
+     "C12-INT-06",
+     "C12-INT-11",
+     "C12-INT-14",
+     "C12-INT-15",
+     "C12-ITF-01",
+     "C12-ITF-02",
+     "C12-ITF-03",
+     "C12-LP-01",
+     "C12-LP-02",
+     "C12-LP-03",
+     "C12-PRB-01",
+     "C12-PRB-02",
+     "C12-PRB-04",
+     "C12-PRB-05",
+     "C12-PRB-06",
+     "C12-REL-01",
+     "C12-REL-02",
+     "C12-REL-03",
+     "C12-REL-04",
+     "C12-REL-05",
+     "C12-REL-06",
+     "C12-VEC-06",
+     "C12-VEC-07",
+     "C12-VEC-08",
+     "C12-VEC-09"
+    ],
+    "unitCount": 51
+   }
+  ]
+ },
+ "domainModels": [
+  {
+   "model": "relations and functions (properties, injectivity/surjectivity, composition, inverse)",
+   "unitsExercising": [
+    "C12-REL-01",
+    "C12-REL-02",
+    "C12-REL-03",
+    "C12-REL-04",
+    "C12-REL-05",
+    "C12-REL-06"
+   ],
+   "unitCount": 6
+  },
+  {
+   "model": "inverse trigonometric branches",
+   "unitsExercising": [
+    "C12-ITF-01",
+    "C12-ITF-02",
+    "C12-ITF-03"
+   ],
+   "unitCount": 3
+  },
+  {
+   "model": "matrix dimensions and operations",
+   "unitsExercising": [
+    "C12-MAT-01",
+    "C12-MAT-02",
+    "C12-MAT-03",
+    "C12-MAT-04",
+    "C12-MAT-05",
+    "C12-MAT-06",
+    "C12-MAT-07",
+    "C12-MAT-08",
+    "C12-MAT-09"
+   ],
+   "unitCount": 9
+  },
+  {
+   "model": "determinants and linear-system consistency",
+   "unitsExercising": [
+    "C12-DET-01",
+    "C12-DET-02",
+    "C12-DET-03",
+    "C12-DET-04",
+    "C12-DET-05",
+    "C12-DET-06",
+    "C12-DET-07"
+   ],
+   "unitCount": 7
+  },
+  {
+   "model": "continuity and derivative reasoning",
+   "unitsExercising": [
+    "C12-AOD-01",
+    "C12-AOD-02",
+    "C12-AOD-03",
+    "C12-AOD-04",
+    "C12-AOD-05",
+    "C12-AOD-06",
+    "C12-CTY-01",
+    "C12-CTY-02",
+    "C12-CTY-03",
+    "C12-CTY-04",
+    "C12-CTY-05",
+    "C12-CTY-06",
+    "C12-CTY-07",
+    "C12-CTY-08",
+    "C12-CTY-09",
+    "C12-CTY-10"
+   ],
+   "unitCount": 16
+  },
+  {
+   "model": "antiderivative families",
+   "unitsExercising": [
+    "C12-INT-01",
+    "C12-INT-02",
+    "C12-INT-05",
+    "C12-INT-10",
+    "C12-INT-11",
+    "C12-INT-12",
+    "C12-INT-13"
+   ],
+   "unitCount": 7
+  },
+  {
+   "model": "integration transformations",
+   "unitsExercising": [
+    "C12-INT-03",
+    "C12-INT-04",
+    "C12-INT-06",
+    "C12-INT-07",
+    "C12-INT-08",
+    "C12-INT-09",
+    "C12-INT-14",
+    "C12-INT-15"
+   ],
+   "unitCount": 8
+  },
+  {
+   "model": "geometric area regions",
+   "unitsExercising": [
+    "C12-AOI-01",
+    "C12-AOI-02"
+   ],
+   "unitCount": 2
+  },
+  {
+   "model": "differential equations",
+   "unitsExercising": [
+    "C12-DE-01",
+    "C12-DE-02",
+    "C12-DE-03",
+    "C12-DE-04",
+    "C12-DE-05"
+   ],
+   "unitCount": 5
+  },
+  {
+   "model": "vector operations",
+   "unitsExercising": [
+    "C12-VEC-01",
+    "C12-VEC-02",
+    "C12-VEC-03",
+    "C12-VEC-04",
+    "C12-VEC-05",
+    "C12-VEC-06",
+    "C12-VEC-07",
+    "C12-VEC-08",
+    "C12-VEC-09"
+   ],
+   "unitCount": 9
+  },
+  {
+   "model": "three-dimensional line geometry",
+   "unitsExercising": [
+    "C12-3DG-01",
+    "C12-3DG-02",
+    "C12-3DG-03",
+    "C12-3DG-04",
+    "C12-3DG-05"
+   ],
+   "unitCount": 5
+  },
+  {
+   "model": "feasible regions and optimization",
+   "unitsExercising": [
+    "C12-LP-01",
+    "C12-LP-02",
+    "C12-LP-03"
+   ],
+   "unitCount": 3
+  },
+  {
+   "model": "conditional probability and Bayes reasoning",
+   "unitsExercising": [
+    "C12-PRB-01",
+    "C12-PRB-02",
+    "C12-PRB-03",
+    "C12-PRB-04",
+    "C12-PRB-05",
+    "C12-PRB-06"
+   ],
+   "unitCount": 6
+  }
+ ],
+ "preserveExistingInfrastructure": [
+  "../components/common/MathText.tsx",
+  "circularFunctions.ts",
+  "coordinateSpace.ts",
+  "derivative.ts",
+  "inequality.ts",
+  "limits.ts",
+  "linearSystem.ts",
+  "probabilitySpace.ts",
+  "relationsFunctions.ts",
+  "sampleSpace.ts",
+  "setTheory.ts",
+  "straightLine.ts",
+  "visualSpecification.ts"
+ ],
+ "unusedCapabilities": [],
+ "expressionNeed": {
+  "vocabulary": {
+   "SEMANTIC_CHECKING": "typed representation checked for meaning (domain, conditions)",
+   "SYMBOLIC_TRANSFORMATION": "expressions must be transformed (differentiate, integrate, substitute)",
+   "NONE_DOMAIN_MODEL_ONLY": "the domain model carries the semantics; the expression core is not needed",
+   "PRESENTATION_ONLY": "notation must be displayed correctly; no semantic expression model"
+  },
+  "rendering": "rendering of figures and layouts is a separate concern from all four needs",
+  "counts": {
+   "PRESENTATION_ONLY": 10,
+   "SEMANTIC_CHECKING": 10,
+   "NONE_DOMAIN_MODEL_ONLY": 33,
+   "SYMBOLIC_TRANSFORMATION": 33
+  },
+  "byUnit": {
+   "C12-REL-01": "PRESENTATION_ONLY",
+   "C12-REL-02": "PRESENTATION_ONLY",
+   "C12-REL-03": "SEMANTIC_CHECKING",
+   "C12-REL-04": "SEMANTIC_CHECKING",
+   "C12-REL-05": "SEMANTIC_CHECKING",
+   "C12-REL-06": "SEMANTIC_CHECKING",
+   "C12-ITF-01": "SEMANTIC_CHECKING",
+   "C12-ITF-02": "SEMANTIC_CHECKING",
+   "C12-ITF-03": "PRESENTATION_ONLY",
+   "C12-MAT-01": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-MAT-02": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-MAT-03": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-MAT-04": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-MAT-05": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-MAT-06": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-MAT-07": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-MAT-08": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-MAT-09": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-DET-01": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-DET-02": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-DET-03": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-DET-04": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-DET-05": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-DET-06": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-DET-07": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-CTY-01": "SEMANTIC_CHECKING",
+   "C12-CTY-02": "SEMANTIC_CHECKING",
+   "C12-CTY-03": "SEMANTIC_CHECKING",
+   "C12-CTY-04": "SYMBOLIC_TRANSFORMATION",
+   "C12-CTY-05": "SYMBOLIC_TRANSFORMATION",
+   "C12-CTY-06": "SYMBOLIC_TRANSFORMATION",
+   "C12-CTY-07": "SYMBOLIC_TRANSFORMATION",
+   "C12-CTY-08": "SYMBOLIC_TRANSFORMATION",
+   "C12-CTY-09": "SYMBOLIC_TRANSFORMATION",
+   "C12-CTY-10": "SYMBOLIC_TRANSFORMATION",
+   "C12-AOD-01": "SEMANTIC_CHECKING",
+   "C12-AOD-02": "SYMBOLIC_TRANSFORMATION",
+   "C12-AOD-03": "SYMBOLIC_TRANSFORMATION",
+   "C12-AOD-04": "SYMBOLIC_TRANSFORMATION",
+   "C12-AOD-05": "SYMBOLIC_TRANSFORMATION",
+   "C12-AOD-06": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-01": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-02": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-03": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-04": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-05": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-06": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-07": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-08": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-09": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-10": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-11": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-12": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-13": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-14": "SYMBOLIC_TRANSFORMATION",
+   "C12-INT-15": "SYMBOLIC_TRANSFORMATION",
+   "C12-AOI-01": "SYMBOLIC_TRANSFORMATION",
+   "C12-AOI-02": "SYMBOLIC_TRANSFORMATION",
+   "C12-DE-01": "PRESENTATION_ONLY",
+   "C12-DE-02": "SYMBOLIC_TRANSFORMATION",
+   "C12-DE-03": "SYMBOLIC_TRANSFORMATION",
+   "C12-DE-04": "SYMBOLIC_TRANSFORMATION",
+   "C12-DE-05": "SYMBOLIC_TRANSFORMATION",
+   "C12-VEC-01": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-VEC-02": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-VEC-03": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-VEC-04": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-VEC-05": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-VEC-06": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-VEC-07": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-VEC-08": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-VEC-09": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-3DG-01": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-3DG-02": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-3DG-03": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-3DG-04": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-3DG-05": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-LP-01": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-LP-02": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-LP-03": "NONE_DOMAIN_MODEL_ONLY",
+   "C12-PRB-01": "PRESENTATION_ONLY",
+   "C12-PRB-02": "PRESENTATION_ONLY",
+   "C12-PRB-03": "PRESENTATION_ONLY",
+   "C12-PRB-04": "PRESENTATION_ONLY",
+   "C12-PRB-05": "PRESENTATION_ONLY",
+   "C12-PRB-06": "PRESENTATION_ONLY"
+  }
+ },
+ "repositoryEvidenceCheck": {
+  "checked": 47,
+  "claimedAndFound": 47,
+  "claimedAbsent": 0,
+  "records": [
+   {
+    "capability": "sets as domains/codomains",
+    "file": "setTheory.ts",
+    "symbol": "MathSet",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "sets as domains/codomains",
+    "file": "setTheory.ts",
+    "symbol": "ExplicitSet",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "sets as domains/codomains",
+    "file": "setTheory.ts",
+    "symbol": "IntervalSet",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+    "file": "relationsFunctions.ts",
+    "symbol": "Relation",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+    "file": "relationsFunctions.ts",
+    "symbol": "validateRelation",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+    "file": "relationsFunctions.ts",
+    "symbol": "cartesianProduct",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "one-one / onto / bijective; inverse of a function",
+    "file": "relationsFunctions.ts",
+    "symbol": "checkFunction",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "one-one / onto / bijective; inverse of a function",
+    "file": "relationsFunctions.ts",
+    "symbol": "isManyToOne",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "one-one / onto / bijective; inverse of a function",
+    "file": "relationsFunctions.ts",
+    "symbol": "rangeIsProperSubsetOfCodomain",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "one-one / onto / bijective; inverse of a function",
+    "file": "relationsFunctions.ts",
+    "symbol": "compose",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "principal-value branches of inverse trigonometric functions",
+    "file": "circularFunctions.ts",
+    "symbol": "FunctionName",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "principal-value branches of inverse trigonometric functions",
+    "file": "circularFunctions.ts",
+    "symbol": "FUNCTION_NAMES",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "area of a triangle by determinant",
+    "file": "coordinateSpace.ts",
+    "symbol": "point3D",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "area of a triangle by determinant",
+    "file": "straightLine.ts",
+    "symbol": "Line",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "consistency and solution of AX = B",
+    "file": "linearSystem.ts",
+    "symbol": "LinearSystem",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "consistency and solution of AX = B",
+    "file": "linearSystem.ts",
+    "symbol": "Consistency",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "continuity at a point / on a set",
+    "file": "limits.ts",
+    "symbol": "oneSidedLimit",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "continuity at a point / on a set",
+    "file": "limits.ts",
+    "symbol": "LimitResult",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "file": "derivative.ts",
+    "symbol": "chainRule",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "file": "derivative.ts",
+    "symbol": "productRule",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "file": "derivative.ts",
+    "symbol": "quotientRule",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "file": "derivative.ts",
+    "symbol": "DerivativeRule",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "exp and log functions",
+    "file": "relationsFunctions.ts",
+    "symbol": "exponentialFunction",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "exp and log functions",
+    "file": "relationsFunctions.ts",
+    "symbol": "logarithmicFunction",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "greatest integer function",
+    "file": "relationsFunctions.ts",
+    "symbol": "greatestIntegerFunction",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "rates of change",
+    "file": "derivative.ts",
+    "symbol": "derivativeAt",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "free vectors, components, section formula",
+    "file": "coordinateSpace.ts",
+    "symbol": "Point3D",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "free vectors, components, section formula",
+    "file": "coordinateSpace.ts",
+    "symbol": "sectionPoint3D",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "free vectors, components, section formula",
+    "file": "coordinateSpace.ts",
+    "symbol": "distance3D",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "linear programming: feasible region, corner points, unbounded/infeasible",
+    "file": "inequality.ts",
+    "symbol": "HalfPlane",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "linear programming: feasible region, corner points, unbounded/infeasible",
+    "file": "inequality.ts",
+    "symbol": "InequalitySystem",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "linear programming: feasible region, corner points, unbounded/infeasible",
+    "file": "inequality.ts",
+    "symbol": "systemContains",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "linear programming: feasible region, corner points, unbounded/infeasible",
+    "file": "inequality.ts",
+    "symbol": "testPoint",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "probability base: rational probabilities, events, complements, partitions",
+    "file": "sampleSpace.ts",
+    "symbol": "Rational",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "probability base: rational probabilities, events, complements, partitions",
+    "file": "sampleSpace.ts",
+    "symbol": "Event",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "probability base: rational probabilities, events, complements, partitions",
+    "file": "sampleSpace.ts",
+    "symbol": "complement",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "probability base: rational probabilities, events, complements, partitions",
+    "file": "sampleSpace.ts",
+    "symbol": "partitionsSampleSpace",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "probability base: rational probabilities, events, complements, partitions",
+    "file": "probabilitySpace.ts",
+    "symbol": "andEvent",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "probability base: rational probabilities, events, complements, partitions",
+    "file": "probabilitySpace.ts",
+    "symbol": "orEvent",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "probability base: rational probabilities, events, complements, partitions",
+    "file": "probabilitySpace.ts",
+    "symbol": "additionRule",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "conditional probability, independence, total probability, Bayes",
+    "file": "probabilitySpace.ts",
+    "symbol": "andEvent",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "conditional probability, independence, total probability, Bayes",
+    "file": "probabilitySpace.ts",
+    "symbol": "complementRule",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "visual types: shaded area, feasible region, vector/3-D, tree, Venn",
+    "file": "visualSpecification.ts",
+    "symbol": "VISUAL_TYPES",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "visual types: shaded area, feasible region, vector/3-D, tree, Venn",
+    "file": "visualSpecification.ts",
+    "symbol": "VisualPurpose",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "notation nodes INVERSE vs POWER, ROOT, DERIVATIVE(order), INTEGRAL(limits), VECTOR (CLASS12_NOTATION_INVENTORY)",
+    "file": "relationsFunctions.ts",
+    "symbol": "RealFunctionContract",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "notation nodes INVERSE vs POWER, ROOT, DERIVATIVE(order), INTEGRAL(limits), VECTOR (CLASS12_NOTATION_INVENTORY)",
+    "file": "relationsFunctions.ts",
+    "symbol": "RealFunction",
+    "claimedPresent": true,
+    "foundInRepository": true
+   },
+   {
+    "capability": "notation nodes INVERSE vs POWER, ROOT, DERIVATIVE(order), INTEGRAL(limits), VECTOR (CLASS12_NOTATION_INVENTORY)",
+    "file": "../components/common/MathText.tsx",
+    "symbol": "MathText",
+    "claimedPresent": true,
+    "foundInRepository": true
+   }
+  ]
+ },
+ "allocationCorrections": {
+  "C12-REL-05": {
+   "capability": "functions",
+   "class": "REUSABLE",
+   "evidence": {
+    "relationsFunctions.ts": [
+     "compose",
+     "checkFunction"
+    ]
+   },
+   "why": "composition already exists as compose() with domain checking; the unit recalls it"
+  },
+  "C12-CTY-07": {
+   "capability": "derivatives",
+   "secondary": "exp-log",
+   "why": "the objective differentiates eˣ and log x: the derivative model must be extended; exp/log as functions are reused"
+  }
+ },
+ "pilotMinimumSharedExpressionCapabilities": [
+  "numeric constants and variables",
+  "exact rational values",
+  "arithmetic operations",
+  "function application",
+  "mathematical conditions and restrictions"
+ ],
+ "implementedModels": [
+  {
+   "module": "src/curriculum/relationsFunctions.ts",
+   "kind": "REUSE + minimal extension",
+   "adds": [
+    "imageOf",
+    "composeFinite",
+    "finiteFunctionsAgree",
+    "CompositionDiagramSpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/matrix.ts",
+   "kind": "NEW domain model on the shared Rational",
+   "adds": [
+    "matrix",
+    "classify",
+    "compareMatrices",
+    "tryAdd",
+    "scale",
+    "solveEntrywise",
+    "MatrixArraySpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/coordinateSpace.ts",
+   "kind": "EXTENSION",
+   "adds": [
+    "Vector3D",
+    "displacement",
+    "positionVector",
+    "magnitude",
+    "directionDefined",
+    "PositionVectorSpec"
+   ]
+  }
+ ],
+ "implementedHistory": [
+  {
+   "through": "checkpoint 123",
+   "implemented": false
+  }
+ ]
+}

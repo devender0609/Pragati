@@ -1,0 +1,1228 @@
+{
+ "generatedBy": "src/curriculum/__tests__/helpers/class12PilotLedger.ts (checkpoint 124, c12.16)",
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+ "authorizedUnits": [
+  "C12-REL-05",
+  "C12-MAT-01",
+  "C12-MAT-02",
+  "C12-MAT-03",
+  "C12-MAT-04",
+  "C12-VEC-01"
+ ],
+ "artifacts": [
+  {
+   "contentArtifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+   "chapter": "ncert_lemh1_ch01",
+   "canonicalUnitIds": [
+    "C12-REL-05"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "scope_fragment",
+   "sourceScope": "1.4/F1",
+   "sourceLabel": null,
+   "sourceReference": "lemh101 p12 (Definition 8, Fig 1.5, Examples 15–16); class12-source/inspection/readings/ch01.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-REL-05",
+     "objective": "Form g ∘ f (order of composition)",
+     "requirements": [],
+     "explanations": 3,
+     "workedExamples": [
+      "rel05.we1"
+     ],
+     "checks": [
+      "rel05.g1",
+      "rel05.g2"
+     ]
+    },
+    {
+     "unitId": "C12-REL-05",
+     "objective": "State where the composite is defined (range inside domain; otherwise the restricted domain)",
+     "requirements": [],
+     "explanations": 2,
+     "workedExamples": [
+      "rel05.we2"
+     ],
+     "checks": [
+      "rel05.g3",
+      "rel05.i3",
+      "rel05.i5"
+     ]
+    },
+    {
+     "unitId": "C12-REL-05",
+     "objective": "Show that g ∘ f and f ∘ g generally differ",
+     "requirements": [],
+     "explanations": 1,
+     "workedExamples": [
+      "rel05.we3"
+     ],
+     "checks": [
+      "rel05.i1",
+      "rel05.i2"
+     ]
+    },
+    {
+     "unitId": "C12-REL-05",
+     "objective": "Distinguish composition from multiplication of function values",
+     "requirements": [],
+     "explanations": 1,
+     "workedExamples": [
+      "rel05.we4"
+     ],
+     "checks": [
+      "rel05.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "diagram:composition"
+   ],
+   "contract": [
+    {
+     "family": "diagram:composition",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "rel05_fig_compose",
+     "type": "composition_diagram",
+     "modelValid": true
+    },
+    {
+     "id": "rel05_fig_fail",
+     "type": "composition_diagram",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-05",
+     "appliedAs": "TEXT",
+     "evidence": "the range of f must lie inside the domain of g"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 1.5",
+     "appliedAs": "VISUAL",
+     "evidence": "rel05_fig_compose"
+    }
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-01"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.2",
+   "sourceLabel": "§3.2 with §3.2.1 (order); §3.1 as context",
+   "sourceReference": "lemh103 pp1–5 (folios 34–38): §3.2, Definition 1, §3.2.1, Examples 1–3; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-01",
+     "objective": "Represent information as a matrix of rows and columns",
+     "requirements": [
+      "II.1#01.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat01.we1"
+     ],
+     "checks": [
+      "mat01.g2"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-01",
+     "objective": "State the order m × n and count entries",
+     "requirements": [
+      "II.1#01.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat01.we2",
+      "mat01.we4"
+     ],
+     "checks": [
+      "mat01.g1",
+      "mat01.g3",
+      "mat01.i2"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-01",
+     "objective": "Name entries aᵢⱼ and construct a matrix from a rule",
+     "requirements": [
+      "II.1#01.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat01.we3"
+     ],
+     "checks": [
+      "mat01.i1",
+      "mat01.i3",
+      "mat01.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-01",
+     "objective": "Respect the real-entries restriction",
+     "requirements": [
+      "II.1#12.c"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat01.we3"
+     ],
+     "checks": [
+      "mat01.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 5
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat01_fig_rowcol",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat01_fig_names",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-01",
+     "appliedAs": "TEXT",
+     "evidence": "every entry of a matrix is a real number"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-3.ROWCOL",
+     "appliedAs": "VISUAL",
+     "evidence": "mat01_fig_rowcol"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: matrix, orderOf, entry, matrixFromRule"
+    }
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_types_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-02"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.3",
+   "sourceLabel": null,
+   "sourceReference": "lemh103 pp6–8 (folios 39–41): §3.3 (i)–(vii); class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-02",
+     "objective": "Recognise row, column, square, diagonal and scalar matrices",
+     "requirements": [
+      "II.1#03.a"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "mat02.we1",
+      "mat02.we3"
+     ],
+     "checks": [
+      "mat02.g2",
+      "mat02.g3",
+      "mat02.i2"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-02",
+     "objective": "Recognise the identity matrix",
+     "requirements": [
+      "II.1#03.b"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat02.we4"
+     ],
+     "checks": [
+      "mat02.g1",
+      "mat02.i3",
+      "mat02.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-02",
+     "objective": "Recognise zero matrices of any order",
+     "requirements": [
+      "II.1#03.c"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat02.we2"
+     ],
+     "checks": [
+      "mat02.i1"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-02",
+     "objective": "Treat the types as overlapping properties",
+     "requirements": [],
+     "explanations": 2,
+     "workedExamples": [
+      "mat02.we1",
+      "mat02.we2"
+     ],
+     "checks": [
+      "mat02.g1",
+      "mat02.i1"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 8
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat02_fig_square",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat02_fig_diag",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat02_fig_zero",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat02_fig_one",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: classify, propertiesOf, diagonalEntries"
+    }
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-03"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.3.1",
+   "sourceLabel": "§3.3.1 Equality of matrices (folio 41)",
+   "sourceReference": "lemh103 pp8–9 (folios 41–42): §3.3.1, Definition 2, Examples 4–5; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-03",
+     "objective": "Decide equality: same order and equal corresponding entries",
+     "requirements": [
+      "II.1#02.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat03.we4"
+     ],
+     "checks": [
+      "mat03.g1",
+      "mat03.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-03",
+     "objective": "Find unknown entries from an equality: entry by entry, and together when entries share unknowns",
+     "requirements": [
+      "II.1#02.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat03.we1",
+      "mat03.we2",
+      "mat03.we5"
+     ],
+     "checks": [
+      "mat03.g2",
+      "mat03.g3",
+      "mat03.i1",
+      "mat03.i2",
+      "mat03.i5"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-03",
+     "objective": "Recognise when no values make two matrices equal",
+     "requirements": [
+      "II.1#02.a"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat03.we3"
+     ],
+     "checks": [
+      "mat03.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat03_fig_left",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat03_fig_right",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat03_fig_chain",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-03",
+     "appliedAs": "TEXT",
+     "evidence": "Matrices of different orders are never equal"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: compareMatrices, solveEntrywise, lin, symbolicMatrix"
+    }
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-04"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.4.1",
+   "sourceLabel": "§3.4.1 Addition of matrices, with the negative and difference (§3.4.2) and §3.4.3 properties of addition",
+   "sourceReference": "lemh103 pp10–14 (folios 43–47): §3.4.1, Example 6, Note; negative and difference; §3.4.3; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Add matrices of the same order; recognise when addition is undefined",
+     "requirements": [
+      "II.1#06.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat04a.we1",
+      "mat04a.we2"
+     ],
+     "checks": [
+      "mat04a.g1",
+      "mat04a.g2",
+      "mat04a.i3"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Form the negative and the difference",
+     "requirements": [
+      "II.1#06.a"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat04a.we3"
+     ],
+     "checks": [
+      "mat04a.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Use and justify the properties of addition",
+     "requirements": [
+      "II.1#08.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat04a.we4"
+     ],
+     "checks": [
+      "mat04a.g3",
+      "mat04a.i1",
+      "mat04a.i2"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 4
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat04_fig_sum",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-04",
+     "appliedAs": "TEXT",
+     "evidence": "Addition is defined only for matrices of the same order"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: tryAdd, add, subtract, negate, scale"
+    }
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-04"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.4.2",
+   "sourceLabel": "§3.4.2 Multiplication of a matrix by a scalar, with §3.4.4 properties of scalar multiplication",
+   "sourceReference": "lemh103 pp11–15 (folios 44–48): §3.4.2, §3.4.4, Examples 7–8; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Multiply a matrix by a scalar (including 0, negative and fractional scalars)",
+     "requirements": [
+      "II.1#07.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat04s.we1",
+      "mat04s.we2"
+     ],
+     "checks": [
+      "mat04s.g1",
+      "mat04s.g3",
+      "mat04s.i1",
+      "mat04s.i2",
+      "mat04s.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Use the properties of scalar multiplication with addition",
+     "requirements": [
+      "II.1#08.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat04s.we3",
+      "mat04s.we4"
+     ],
+     "checks": [
+      "mat04s.g2",
+      "mat04s.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat04_fig_p",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat04_fig_scaled",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-13",
+     "appliedAs": "TEXT",
+     "evidence": "rather than by the labels printed beside the proofs"
+    }
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh2_s10_2_vectors_lesson",
+   "chapter": "ncert_lemh2_ch10",
+   "canonicalUnitIds": [
+    "C12-VEC-01"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "10.2",
+   "sourceLabel": "§10.2 (directed line segment, vector, magnitude, position vector) with §10.1 (scalars and vectors) as its introduction",
+   "sourceReference": "lemh204 pp1–3 (folios 338–340): §10.1, §10.2, Definition 1, Fig 10.1, Fig 10.2; class12-source/inspection/readings/ch10.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part II (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-VEC-01",
+     "objective": "Distinguish scalar quantities from vector quantities",
+     "requirements": [
+      "IV.1#01.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "vec01.we1"
+     ],
+     "checks": [
+      "vec01.g1",
+      "vec01.i1"
+     ]
+    },
+    {
+     "unitId": "C12-VEC-01",
+     "objective": "Describe a vector as a directed line segment whose magnitude is a non-negative scalar",
+     "requirements": [
+      "IV.1#01.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "vec01.we2"
+     ],
+     "checks": [
+      "vec01.g2",
+      "vec01.i4"
+     ]
+    },
+    {
+     "unitId": "C12-VEC-01",
+     "objective": "Write the position vector of a point relative to a stated origin",
+     "requirements": [
+      "IV.1#04.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "vec01.we2",
+      "vec01.we4"
+     ],
+     "checks": [
+      "vec01.i3",
+      "vec01.td1"
+     ]
+    },
+    {
+     "unitId": "C12-VEC-01",
+     "objective": "Find the magnitude of a position vector exactly",
+     "requirements": [
+      "IV.1#01.b",
+      "IV.1#04.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "vec01.we3",
+      "vec01.we4"
+     ],
+     "checks": [
+      "vec01.g3",
+      "vec01.i2",
+      "vec01.i5"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 8,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 5
+   },
+   "representationFamilies": [
+    "vector:position"
+   ],
+   "contract": [
+    {
+     "family": "vector:position",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "vec01_fig_position",
+     "type": "position_vector_3d",
+     "modelValid": true
+    },
+    {
+     "id": "vec01_fig_several",
+     "type": "position_vector_3d",
+     "modelValid": true
+    },
+    {
+     "id": "vec01_fig_origin",
+     "type": "position_vector_3d",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-40",
+     "appliedAs": "TEXT",
+     "evidence": "|OP⃗| = √(x² + y² + z²)"
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-07",
+     "appliedAs": "TEXT",
+     "evidence": "the arrow alone separates a⃗ from the number a"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 10.2",
+     "appliedAs": "VISUAL",
+     "evidence": "vec01_fig_position"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "free vectors, components, section formula",
+     "appliedAs": "MODEL",
+     "evidence": "coordinateSpace: positionVector, displacement, magnitude, magnitudeSquared, directionDefined, isZeroVector"
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "unitId": "C12-REL-05",
+   "title": "Composition of functions (prerequisite)",
+   "instructionalStatus": "REQUIRED_PREREQUISITE",
+   "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+   "artifacts": [
+    "ncert_lemh1_s1_4_f1_composition_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "objective": "Form g ∘ f (order of composition)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "objective": "State where the composite is defined (range inside domain; otherwise the restricted domain)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "objective": "Show that g ∘ f and f ∘ g generally differ"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "objective": "Distinguish composition from multiplication of function values"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [],
+    "covered": []
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "Fig 1.5",
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "visualId": "rel05_fig_compose",
+     "visualKind": "composition_diagram",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-05",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 1.5",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-01",
+   "title": "Matrices: notation and order",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_2_matrix_order_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "objective": "Represent information as a matrix of rows and columns"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "objective": "State the order m × n and count entries"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "objective": "Name entries aᵢⱼ and construct a matrix from a rule"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "objective": "Respect the real-entries restriction"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#01.a",
+     "II.1#01.b",
+     "II.1#12.c"
+    ],
+    "covered": [
+     "II.1#01.a",
+     "II.1#01.b",
+     "II.1#12.c"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "L-3.ROWCOL",
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "visualId": "mat01_fig_rowcol",
+     "visualKind": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-01",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-3.ROWCOL",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-02",
+   "title": "Types of matrices",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_3_types_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_3_types_lesson",
+     "objective": "Recognise row, column, square, diagonal and scalar matrices"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_types_lesson",
+     "objective": "Recognise the identity matrix"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_types_lesson",
+     "objective": "Recognise zero matrices of any order"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_types_lesson",
+     "objective": "Treat the types as overlapping properties"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#03.a",
+     "II.1#03.b",
+     "II.1#03.c"
+    ],
+    "covered": [
+     "II.1#03.a",
+     "II.1#03.b",
+     "II.1#03.c"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-03",
+   "title": "Equality of matrices",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_3_1_equality_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+     "objective": "Decide equality: same order and equal corresponding entries"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+     "objective": "Find unknown entries from an equality: entry by entry, and together when entries share unknowns"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+     "objective": "Recognise when no values make two matrices equal"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#02.a"
+    ],
+    "covered": [
+     "II.1#02.a"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-03",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-04",
+   "title": "Addition and scalar multiplication of matrices and their properties",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_4_1_addition_lesson",
+    "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+     "objective": "Add matrices of the same order; recognise when addition is undefined"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+     "objective": "Form the negative and the difference"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+     "objective": "Use and justify the properties of addition"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+     "objective": "Multiply a matrix by a scalar (including 0, negative and fractional scalars)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+     "objective": "Use the properties of scalar multiplication with addition"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#06.a",
+     "II.1#07.a",
+     "II.1#08.a",
+     "II.1#08.b"
+    ],
+    "covered": [
+     "II.1#06.a",
+     "II.1#07.a",
+     "II.1#08.a",
+     "II.1#08.b"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-13",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-04",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-13",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-VEC-01",
+   "title": "Vectors and scalars; magnitude and position vector",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh2_s10_2_vectors_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "objective": "Distinguish scalar quantities from vector quantities"
+    },
+    {
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "objective": "Describe a vector as a directed line segment whose magnitude is a non-negative scalar"
+    },
+    {
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "objective": "Write the position vector of a point relative to a stated origin"
+    },
+    {
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "objective": "Find the magnitude of a position vector exactly"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "IV.1#01.a",
+     "IV.1#01.b",
+     "IV.1#04.a"
+    ],
+    "covered": [
+     "IV.1#01.a",
+     "IV.1#01.b",
+     "IV.1#04.a"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "Fig 10.2",
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "visualId": "vec01_fig_position",
+     "visualKind": "position_vector_3d",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-40",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 10.2",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "free vectors, components, section formula",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-07",
+     "applied": true
+    },
+    {
+     "erratum": "ERR-40",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  }
+ ],
+ "implementedModels": [
+  {
+   "module": "src/curriculum/relationsFunctions.ts",
+   "kind": "REUSE + minimal extension",
+   "adds": [
+    "imageOf",
+    "composeFinite",
+    "finiteFunctionsAgree",
+    "CompositionDiagramSpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/matrix.ts",
+   "kind": "NEW domain model on the shared Rational",
+   "adds": [
+    "matrix",
+    "classify",
+    "compareMatrices",
+    "tryAdd",
+    "scale",
+    "solveEntrywise",
+    "MatrixArraySpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/coordinateSpace.ts",
+   "kind": "EXTENSION",
+   "adds": [
+    "Vector3D",
+    "displacement",
+    "positionVector",
+    "magnitude",
+    "directionDefined",
+    "PositionVectorSpec"
+   ]
+  }
+ ],
+ "humanReviewed": 0,
+ "published": 0
+}

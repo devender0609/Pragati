@@ -1,0 +1,42 @@
+{
+ "generatedBy": "src/curriculum/__tests__/helpers/class12PilotHardening.ts (checkpoint 125, c12.17)",
+ "scope": "The matrix (matrix.ts), vector (coordinateSpace.ts) and composition (relationsFunctions.ts) models used by the six pilot units, against the owner-selected hybrid direction.",
+ "establishes": [
+  "Exact arithmetic on ONE Rational type (coordinateGeometry) across matrices, vectors and points; no floats in any pilot number shown to students.",
+  "Entrywise matrix semantics (order, equality, addition, scalar multiples) with rejection codes, immutable values (frozen in c12.17) and a safe-integer guard.",
+  "Linear unknown entries (LinearExpr) sufficient for the textbook's equality examples, including an unknown on both sides; solving stops at entrywise substitution and checks hand solutions by substitution.",
+  "A Vector3D type distinct from Point3D, position vectors that carry their origin, displacement as endpoint difference, exact radical magnitudes, and an explicit \"no direction\" for the zero vector.",
+  "Finite composition on Relations, with the strict whole-domain composite and (c12.17) the explicit natural-domain composite, consistent with the real-function compose.",
+  "Representations registered by family with a model-level validator, renderer consumption via data-visual-kind, and browser visibility."
+ ],
+ "doesNotEstablish": [
+  "Any symbolic expression system: LinearExpr is linear, single-letter, matrix-local. It is not evidence that the calculus expression architecture is solved.",
+  "Irrational or function-valued matrix entries (the textbook uses √6 and, later, entries such as cos x): entries are rational only.",
+  "Elimination or any general solver (deliberately absent; simultaneous pairs are taught, not computed).",
+  "Real-function composition with exact values: RealFunction evaluates in floating point; the lesson prints values from it only where they are exact small integers or a named expression (log 2).",
+  "Vector algebra beyond position vectors and magnitude (no addition, scalar multiples, components î ĵ k̂, direction cosines or products)."
+ ],
+ "reusable": [
+  "Rational (coordinateGeometry)",
+  "Matrix value + entrywise operations",
+  "LinearExpr substitution/formatting",
+  "composeFiniteOnNaturalDomain",
+  "Vector3D/PositionVector/magnitude",
+  "labelPlacement (generic SVG label placement)",
+  "keepMathTogether (prose line-break control)"
+ ],
+ "narrowAssumptions": [
+  "Matrix entries are Rationals within the safe-integer range.",
+  "Unknown names are single lower-case letters; expressions are linear.",
+  "Vector components are rational; magnitudes are coefficient·√radicand."
+ ],
+ "avoidableDuplication": [
+  "Rational add/sub/mul are re-implemented privately in coordinateGeometry, coordinateSpace, circleRegion, probabilitySpace, conicSections, straightLine and matrix; only matrix has an overflow guard. Consolidating them into one exact-number module is a candidate BEFORE calculus work; it was not done here because the other modules serve frozen prior-class content."
+ ],
+ "extensionPoints": [
+  "matrix product/transpose/determinant would extend matrix.ts (not authorized)",
+  "vector addition would extend coordinateSpace Vector3D (not authorized)",
+  "entries beyond rationals would need an exact-number type with radicals (not designed)"
+ ],
+ "sharedExpressionRequirementsObserved": "Only linear forms in matrix entries (MAT-03). No pilot unit required a shared expression representation across models."
+}

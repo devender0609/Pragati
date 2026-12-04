@@ -1,0 +1,1418 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16)",
+ "consumed": false,
+ "rule": "topological order over REQUIRED Class 12 edges only, ties broken by source order; HELPFUL edges are documented preferences and never eligibility blockers; an entry leaves NOT_STARTED only when the owner-authorized pilot ledger records its unit as materially authored (state AUTHORED_DRAFT — never reviewed or published)",
+ "stateCounts": {
+  "NOT_STARTED": 80,
+  "AUTHORED_DRAFT": 6
+ },
+ "entries": 86,
+ "readinessCounts": {
+  "READY_FOR_AUTHORING_WITH_SAFEGUARDS": 49,
+  "READY_FOR_AUTHORING": 37
+ },
+ "mandatoryCheckCounts": {
+  "ERRATUM": 65,
+  "DOMAIN_RESTRICTION": 62,
+  "ARCHITECTURE_DEPENDENCY": 85,
+  "UNRESOLVED_SOURCE_ELEMENT": 10,
+  "REQUIRED_REPRESENTATION": 47,
+  "PARTIAL_CBSE_REQUIREMENT": 4,
+  "MATHEMATICAL_FIXTURE": 3,
+  "OWNER_SCOPE_DECISION": 1
+ },
+ "helpfulPreferences": {
+  "edges": 13,
+  "honoured": 13,
+  "notHonoured": []
+ },
+ "queue": [
+  {
+   "position": 1,
+   "unitId": "C12-REL-01",
+   "title": "Types of relations: empty, universal, reflexive, symmetric, transitive",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 2,
+   "unitId": "C12-REL-02",
+   "title": "Equivalence relations and equivalence classes",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-REL-01"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 3,
+   "unitId": "C12-REL-03",
+   "title": "One-one (injective) functions",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "UNRESOLVED_SOURCE_ELEMENT": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 4,
+   "unitId": "C12-REL-04",
+   "title": "Onto (surjective) and bijective functions",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-REL-03"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "UNRESOLVED_SOURCE_ELEMENT": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 5,
+   "unitId": "C12-REL-05",
+   "title": "Composition of functions (prerequisite)",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1
+   },
+   "architecture": "A",
+   "state": "AUTHORED_DRAFT",
+   "artifacts": [
+    "ncert_lemh1_s1_4_f1_composition_lesson"
+   ]
+  },
+  {
+   "position": 6,
+   "unitId": "C12-REL-06",
+   "title": "Invertible functions (prerequisite)",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-REL-04",
+    "C12-REL-05"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 7,
+   "unitId": "C12-ITF-01",
+   "title": "Inverse trigonometric functions: domains and ranges",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-REL-06"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 3,
+    "UNRESOLVED_SOURCE_ELEMENT": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 8,
+   "unitId": "C12-ITF-02",
+   "title": "Principal value branches and principal values",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-ITF-01"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 2,
+    "UNRESOLVED_SOURCE_ELEMENT": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 9,
+   "unitId": "C12-ITF-03",
+   "title": "Graphs of inverse trigonometric functions",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-ITF-01"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 6,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 10,
+   "unitId": "C12-MAT-01",
+   "title": "Matrices: notation and order",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "AUTHORED_DRAFT",
+   "artifacts": [
+    "ncert_lemh1_s3_2_matrix_order_lesson"
+   ]
+  },
+  {
+   "position": 11,
+   "unitId": "C12-MAT-02",
+   "title": "Types of matrices",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-MAT-01"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "AUTHORED_DRAFT",
+   "artifacts": [
+    "ncert_lemh1_s3_3_types_lesson"
+   ]
+  },
+  {
+   "position": 12,
+   "unitId": "C12-MAT-03",
+   "title": "Equality of matrices",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-MAT-01"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "AUTHORED_DRAFT",
+   "artifacts": [
+    "ncert_lemh1_s3_3_1_equality_lesson"
+   ]
+  },
+  {
+   "position": 13,
+   "unitId": "C12-MAT-04",
+   "title": "Addition and scalar multiplication of matrices and their properties",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-MAT-01"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "AUTHORED_DRAFT",
+   "artifacts": [
+    "ncert_lemh1_s3_4_1_addition_lesson",
+    "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+   ]
+  },
+  {
+   "position": 14,
+   "unitId": "C12-MAT-05",
+   "title": "Multiplication of matrices",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-MAT-01"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 15,
+   "unitId": "C12-MAT-06",
+   "title": "Properties of matrix multiplication; non-commutativity and zero products",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-MAT-05"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 16,
+   "unitId": "C12-MAT-07",
+   "title": "Transpose of a matrix and its properties",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-MAT-05"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 17,
+   "unitId": "C12-MAT-08",
+   "title": "Symmetric and skew-symmetric matrices",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-MAT-07"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 18,
+   "unitId": "C12-MAT-09",
+   "title": "Invertible matrices and uniqueness of the inverse",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-MAT-06"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 19,
+   "unitId": "C12-DET-01",
+   "title": "Determinants of order 1 and 2",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-MAT-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 20,
+   "unitId": "C12-DET-02",
+   "title": "Determinant of order 3 by expansion",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-DET-01"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 21,
+   "unitId": "C12-DET-03",
+   "title": "Area of a triangle by determinants; collinearity",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-DET-02"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 22,
+   "unitId": "C12-DET-04",
+   "title": "Minors and cofactors",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-DET-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 23,
+   "unitId": "C12-DET-05",
+   "title": "Adjoint and inverse of a matrix",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-DET-04",
+    "C12-MAT-09",
+    "C12-MAT-07"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 24,
+   "unitId": "C12-DET-06",
+   "title": "Consistency and number of solutions of a linear system",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-DET-05"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "PARTIAL_CBSE_REQUIREMENT": 1,
+    "MATHEMATICAL_FIXTURE": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 25,
+   "unitId": "C12-DET-07",
+   "title": "Solving a linear system by the inverse-matrix method",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-DET-05",
+    "C12-MAT-05"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 2,
+    "UNRESOLVED_SOURCE_ELEMENT": 2,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 26,
+   "unitId": "C12-CTY-01",
+   "title": "Continuity at a point",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "ERRATUM": 2,
+    "UNRESOLVED_SOURCE_ELEMENT": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 2,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 27,
+   "unitId": "C12-CTY-02",
+   "title": "Continuous functions; algebra and composition of continuous functions",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-CTY-01",
+    "C12-REL-05"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 28,
+   "unitId": "C12-CTY-03",
+   "title": "Differentiability and its relation to continuity",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-CTY-01"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 29,
+   "unitId": "C12-CTY-04",
+   "title": "Chain rule: derivatives of composite functions",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-REL-05"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 30,
+   "unitId": "C12-CTY-05",
+   "title": "Implicit differentiation",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-CTY-04"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 31,
+   "unitId": "C12-CTY-06",
+   "title": "Derivatives of inverse trigonometric functions",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-CTY-05",
+    "C12-ITF-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 2,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 32,
+   "unitId": "C12-CTY-07",
+   "title": "Exponential and logarithmic functions and their derivatives",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 33,
+   "unitId": "C12-CTY-08",
+   "title": "Logarithmic differentiation",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-CTY-07",
+    "C12-CTY-05"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 34,
+   "unitId": "C12-CTY-09",
+   "title": "Derivatives of parametric functions",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-CTY-04"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 35,
+   "unitId": "C12-CTY-10",
+   "title": "Second order derivatives",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-CTY-04"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 36,
+   "unitId": "C12-AOD-01",
+   "title": "Derivative as a rate of change",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-CTY-04"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 37,
+   "unitId": "C12-AOD-02",
+   "title": "Increasing and decreasing functions",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-CTY-03"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 2,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 38,
+   "unitId": "C12-AOD-03",
+   "title": "Local extrema, critical points and the first derivative test",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-AOD-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 2,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 39,
+   "unitId": "C12-AOD-04",
+   "title": "Second derivative test",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-AOD-03",
+    "C12-CTY-10"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 40,
+   "unitId": "C12-AOD-05",
+   "title": "Absolute maximum and minimum on a closed interval",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-AOD-03"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 41,
+   "unitId": "C12-AOD-06",
+   "title": "Applied optimisation problems",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-AOD-04",
+    "C12-AOD-05"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 42,
+   "unitId": "C12-INT-01",
+   "title": "Antiderivatives and the indefinite integral",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 43,
+   "unitId": "C12-INT-02",
+   "title": "Standard integrals and properties of indefinite integrals",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-01",
+    "C12-CTY-07",
+    "C12-CTY-06"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 44,
+   "unitId": "C12-INT-03",
+   "title": "Integration by substitution",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-02",
+    "C12-CTY-04"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 45,
+   "unitId": "C12-INT-04",
+   "title": "Integration using trigonometric identities",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-INT-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 46,
+   "unitId": "C12-INT-05",
+   "title": "Standard integrals of forms 1/(x² ± a²), 1/(a² − x²) and 1/√(x² ± a²), 1/√(a² − x²)",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-03",
+    "C12-ITF-01"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 47,
+   "unitId": "C12-INT-06",
+   "title": "Integrals with ax² + bx + c by completing the square",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-INT-05"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 48,
+   "unitId": "C12-INT-07",
+   "title": "Integrals of (px + q)/(ax² + bx + c) and (px + q)/√(ax² + bx + c)",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-06",
+    "C12-INT-03"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 49,
+   "unitId": "C12-INT-08",
+   "title": "Integration by partial fractions",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-INT-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 2,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 50,
+   "unitId": "C12-INT-09",
+   "title": "Integration by parts",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-02"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 51,
+   "unitId": "C12-INT-10",
+   "title": "Integrals of the type ∫eˣ[f(x) + f′(x)] dx",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-09"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 52,
+   "unitId": "C12-INT-11",
+   "title": "Integrals of √(x² ± a²), √(a² − x²) and √(ax² + bx + c)",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-09",
+    "C12-INT-06"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 53,
+   "unitId": "C12-INT-12",
+   "title": "The definite integral and its evaluation",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-02"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 54,
+   "unitId": "C12-INT-13",
+   "title": "Area function and the fundamental theorems of calculus",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-12"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 55,
+   "unitId": "C12-INT-14",
+   "title": "Definite integrals by substitution",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-INT-03",
+    "C12-INT-12"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 56,
+   "unitId": "C12-INT-15",
+   "title": "Properties of definite integrals",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-INT-14"
+   ],
+   "mandatoryChecks": {
+    "MATHEMATICAL_FIXTURE": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 57,
+   "unitId": "C12-AOI-01",
+   "title": "Area under a curve with respect to x or y",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-INT-12"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 3,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 58,
+   "unitId": "C12-AOI-02",
+   "title": "Areas of regions bounded by circles, parabolas and ellipses in standard form",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-AOI-01",
+    "C12-INT-11"
+   ],
+   "mandatoryChecks": {
+    "PARTIAL_CBSE_REQUIREMENT": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 2,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 59,
+   "unitId": "C12-DE-01",
+   "title": "Differential equations: order and degree",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-CTY-10"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 60,
+   "unitId": "C12-DE-02",
+   "title": "General and particular solutions",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-DE-01",
+    "C12-CTY-10"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 61,
+   "unitId": "C12-DE-03",
+   "title": "Variables separable equations",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-DE-02",
+    "C12-INT-02"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 62,
+   "unitId": "C12-DE-04",
+   "title": "Homogeneous differential equations",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-DE-03"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 63,
+   "unitId": "C12-DE-05",
+   "title": "Linear first-order differential equations",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-DE-02",
+    "C12-INT-02",
+    "C12-CTY-07"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 4,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 64,
+   "unitId": "C12-VEC-01",
+   "title": "Vectors and scalars; magnitude and position vector",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "AUTHORED_DRAFT",
+   "artifacts": [
+    "ncert_lemh2_s10_2_vectors_lesson"
+   ]
+  },
+  {
+   "position": 65,
+   "unitId": "C12-VEC-02",
+   "title": "Direction cosines and direction ratios of a vector",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-VEC-01"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 66,
+   "unitId": "C12-VEC-03",
+   "title": "Types of vectors: zero, unit, coinitial, collinear, parallel, equal and negative",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-VEC-01"
+   ],
+   "mandatoryChecks": {
+    "PARTIAL_CBSE_REQUIREMENT": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 67,
+   "unitId": "C12-VEC-04",
+   "title": "Addition of vectors",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-VEC-03"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "UNRESOLVED_SOURCE_ELEMENT": 1,
+    "REQUIRED_REPRESENTATION": 2,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 68,
+   "unitId": "C12-VEC-05",
+   "title": "Scalar multiples and components of a vector; vector joining two points",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-VEC-04",
+    "C12-VEC-01"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 69,
+   "unitId": "C12-VEC-06",
+   "title": "Section formula: internal and external division",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-VEC-05"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "PARTIAL_CBSE_REQUIREMENT": 1,
+    "OWNER_SCOPE_DECISION": 1,
+    "MATHEMATICAL_FIXTURE": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 2,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 70,
+   "unitId": "C12-VEC-07",
+   "title": "Scalar (dot) product",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-VEC-05"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 4,
+    "UNRESOLVED_SOURCE_ELEMENT": 2,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 71,
+   "unitId": "C12-VEC-08",
+   "title": "Projection of a vector on a line",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-VEC-07"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 72,
+   "unitId": "C12-VEC-09",
+   "title": "Vector (cross) product",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-VEC-05",
+    "C12-DET-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 3,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 73,
+   "unitId": "C12-3DG-01",
+   "title": "Direction cosines and direction ratios of a line",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-VEC-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 74,
+   "unitId": "C12-3DG-02",
+   "title": "Vector and Cartesian equations of a line",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-3DG-01",
+    "C12-VEC-05"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 75,
+   "unitId": "C12-3DG-03",
+   "title": "Angle between two lines",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-3DG-02",
+    "C12-VEC-07"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 3,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 76,
+   "unitId": "C12-3DG-04",
+   "title": "Skew lines and the shortest distance between them",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-3DG-02",
+    "C12-VEC-09",
+    "C12-VEC-07"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 77,
+   "unitId": "C12-3DG-05",
+   "title": "Distance between parallel lines",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-3DG-02",
+    "C12-VEC-09"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "C",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 78,
+   "unitId": "C12-LP-01",
+   "title": "Formulating a linear programming problem",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 79,
+   "unitId": "C12-LP-02",
+   "title": "Graphical corner-point method for bounded feasible regions",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-LP-01"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 2,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 80,
+   "unitId": "C12-LP-03",
+   "title": "Unbounded feasible regions and infeasible problems",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-LP-02"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 3,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 81,
+   "unitId": "C12-PRB-01",
+   "title": "Conditional probability",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 82,
+   "unitId": "C12-PRB-02",
+   "title": "Properties of conditional probability",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-PRB-01"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 83,
+   "unitId": "C12-PRB-03",
+   "title": "Multiplication theorem on probability",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-PRB-01"
+   ],
+   "mandatoryChecks": {
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 84,
+   "unitId": "C12-PRB-04",
+   "title": "Independent events",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-PRB-03"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 85,
+   "unitId": "C12-PRB-05",
+   "title": "Partitions and the theorem of total probability",
+   "readiness": "READY_FOR_AUTHORING",
+   "awaitsRequiredUnits": [
+    "C12-PRB-03"
+   ],
+   "mandatoryChecks": {
+    "DOMAIN_RESTRICTION": 1,
+    "REQUIRED_REPRESENTATION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  },
+  {
+   "position": 86,
+   "unitId": "C12-PRB-06",
+   "title": "Bayes' theorem",
+   "readiness": "READY_FOR_AUTHORING_WITH_SAFEGUARDS",
+   "awaitsRequiredUnits": [
+    "C12-PRB-05"
+   ],
+   "mandatoryChecks": {
+    "ERRATUM": 1,
+    "DOMAIN_RESTRICTION": 1,
+    "ARCHITECTURE_DEPENDENCY": 1
+   },
+   "architecture": "B",
+   "state": "NOT_STARTED"
+  }
+ ]
+}

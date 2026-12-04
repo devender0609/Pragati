@@ -1,0 +1,64 @@
+[p17:37] 5.3.1 Derivatives of composite functions
+[p17:38] To study derivative of composite functions, we start with an illustrative example. Say,
+[p17:39] we want to find the derivative of f, where
+[p17:40]                                  f (x) = (2x + 1)3
+[p18:0]     One way is to expand (2x + 1)3 using binomial theorem and find the derivative as
+[p18:1] a polynomial function as illustrated below.
+[p18:2]                                  d           d
+[p18:3]                                     f ( x) =    (2 x + 1)3 
+[p18:4]                                  dx          dx
+[p18:5]                                         d
+[p18:6]                                            (8 x 3 + 12 x 2 + 6 x + 1)
+[p18:7]                                            =
+[p18:8]                                        dx
+[p18:9]                                     = 24x2 + 24x + 6
+[p18:10]                                     = 6 (2x + 1)2
+[p18:11] Now, observe that             f (x) = (h o g) (x)
+[p18:12] where g(x) = 2x + 1 and h(x) = x3. Put t = g(x) = 2x + 1. Then f(x) = h(t) = t3. Thus
+[p18:13]           df                                            dh dt
+[p18:14]              = 6 (2x + 1)2 = 3(2x + 1)2 . 2 = 3t2 . 2 =   ⋅
+[p18:15]           dx                                            dt dx
+[p18:16]     The advantage with such observation is that it simplifies the calculation in finding
+[p18:17] the derivative of, say, (2x + 1)100. We may formalise this observation in the following
+[p18:18] theorem called the chain rule.
+[p18:19] Theorem 4 (Chain Rule) Let f be a real valued function which is a composite of two
+[p18:20]                                                                      dt     dv
+[p18:21] functions u and v ; i.e., f = v o u. Suppose t = u (x) and if both      and    exist, we have
+[p18:22]                                                                      dx     dt
+[p18:23]                                         df dv dt
+[p18:24]                                            = ⋅
+[p18:25]                                         dx dt dx
+[p18:26]      We skip the proof of this theorem. Chain rule may be extended as follows. Suppose
+[p18:27] f is a real valued function which is a composite of three functions u, v and w ; i.e.,
+[p18:28]      f = (w o u) o v. If t = v (x) and s = u (t), then
+[p18:29]                              df d ( w o u ) dt dw ds dt
+[p18:30]                                 =          ⋅   =  ⋅ ⋅
+[p18:31]                              dx     dt       dx ds dt dx
+[p18:32] provided all the derivatives in the statement exist. Reader is invited to formulate chain
+[p18:33] rule for composite of more functions.
+[p18:34] Example 21 Find the derivative of the function given by f (x) = sin (x2).
+[p18:35] Solution Observe that the given function is a composite of two functions. Indeed, if
+[p18:36] t = u(x) = x2 and v(t) = sin t, then
+[p18:37]                        f (x) = (v o u) (x) = v(u(x)) = v(x2) = sin x2
+[p19:0]                                   dv             dt
+[p19:1] Put t = u(x) = x2. Observe that      = cos t and    = 2 x exist. Hence, by chain rule
+[p19:2]                                   dt             dx
+[p19:3]                                    df      dv dt
+[p19:4]                                         =     ⋅    = cos t ⋅ 2 x
+[p19:5]                                    dx      dt dx
+[p19:6] It is normal practice to express the final result only in terms of x. Thus
+[p19:7]                                     df
+[p19:8]                                        = cos t ⋅ 2 x = 2 x cos x 2
+[p19:9]                                     dx
+[p19:10]                                     EXERCISE 5.2
+[p19:11] Differentiate the functions with respect to x in Exercises 1 to 8.
+[p19:12]  1. sin (x2 + 5)            2. cos (sin x)            3. sin (ax + b)
+[p19:13]                                  sin (ax + b)
+[p19:14]   4. sec (tan ( x ))          5. cos (cx + d )           6. cos x3 . sin2 (x5)
+[p19:15]   7. 2 cot ( x 2 )         8. cos ( x )
+[p19:16]   9. Prove that the function f given by
+[p19:17]                                  f (x) = | x – 1 |, x ∈ R
+[p19:18]     is not differentiable at x = 1.
+[p19:19] 10. Prove that the greatest integer function defined by
+[p19:20]                                    f (x) = [x], 0 < x < 3
+[p19:21]       is not differentiable at x = 1 and x = 2.

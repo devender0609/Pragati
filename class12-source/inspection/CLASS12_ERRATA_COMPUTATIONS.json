@@ -1,0 +1,615 @@
+{
+ "generatedBy": "tools/class12/errataComputations.py",
+ "checkpoint": 121,
+ "rule": "each corrected reading is a Pragati-authored correction verified by derivation or computation; it is not an official NCERT erratum and does not claim NCERT intent",
+ "checkCount": 15,
+ "allHold": true,
+ "checks": [
+  {
+   "errId": "ERR-10",
+   "title": "Signum function, third case (Exercise 1.2 Q5, folio 11)",
+   "printed": "rendered/extracted \"1, if x < 0\" (minus position holds undefined code 0x13 in a non-embedded font)",
+   "correctedReading": "f(x) = −1 for x < 0 (signum function as named)",
+   "computations": [
+    {
+     "claim": "as rendered, f(−2) = f(2), so f is not the signum function and is not one-one on its own terms",
+     "value": [
+      1,
+      1
+     ],
+     "expected": "equal",
+     "holds": true
+    },
+    {
+     "claim": "signum: f(−2) = −1",
+     "value": -1,
+     "expected": -1,
+     "holds": true
+    },
+    {
+     "claim": "signum range is {−1, 0, 1}",
+     "value": [
+      -1,
+      0,
+      1
+     ],
+     "expected": [
+      -1,
+      0,
+      1
+     ],
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "corrected reading is mathematically required; physical print status is undeterminable from the digital file",
+   "verificationBasis": "computation + font-encoding analysis (renderer-dependent glyph)"
+  },
+  {
+   "errId": "ERR-16",
+   "title": "Example 18 coefficient matrix (folio 96)",
+   "printed": "third row rendered [1 2 1] (minus position holds undefined code 0x13)",
+   "correctedReading": "third row [1 −2 1], from the equation x − 2y + z = 0",
+   "computations": [
+    {
+     "claim": "|A| with corrected row",
+     "value": 9,
+     "expected": 9,
+     "holds": true
+    },
+    {
+     "claim": "|A| with rendered row",
+     "value": -3,
+     "expected": "not 9",
+     "holds": true
+    },
+    {
+     "claim": "A · adj A = |A| I with corrected row",
+     "value": [
+      [
+       9,
+       0,
+       0
+      ],
+      [
+       0,
+       9,
+       0
+      ],
+      [
+       0,
+       0,
+       9
+      ]
+     ],
+     "expected": [
+      [
+       9,
+       0,
+       0
+      ],
+      [
+       0,
+       9,
+       0
+      ],
+      [
+       0,
+       0,
+       9
+      ]
+     ],
+     "holds": true
+    },
+    {
+     "claim": "X = A⁻¹B gives the printed answer (1, 2, 3)",
+     "value": [
+      "1",
+      "2",
+      "3"
+     ],
+     "expected": [
+      "1",
+      "2",
+      "3"
+     ],
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "corrected reading is the only one consistent with the printed equation, |A| and adj A",
+   "verificationBasis": "exact integer/rational computation + font-encoding analysis"
+  },
+  {
+   "errId": "ERR-17",
+   "title": "Miscellaneous Example 19 matrices (folios 98–99)",
+   "printed": "both matrices rendered with every minus sign missing (undefined code 0x13 at 11 positions)",
+   "correctedReading": "[1 −1 2; 0 2 −3; 3 −2 4] and [−2 0 1; 9 2 −3; 6 1 −2]",
+   "computations": [
+    {
+     "claim": "corrected product is I",
+     "value": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "expected": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "holds": true
+    },
+    {
+     "claim": "rendered product is not I",
+     "value": [
+      [
+       23,
+       4,
+       8
+      ],
+      [
+       36,
+       7,
+       12
+      ],
+      [
+       48,
+       8,
+       17
+      ]
+     ],
+     "expected": "not I",
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "corrected reading is the one the solution's own products and result require",
+   "verificationBasis": "exact integer computation + font-encoding analysis"
+  },
+  {
+   "errId": "ERR-56",
+   "title": "Branch interval for sin⁻¹ (§2.2, folio 19)",
+   "printed": "rendered \"[−3π/2, π/2]\" (second minus position holds undefined code 0x13)",
+   "correctedReading": "[−3π/2, −π/2]",
+   "computations": [
+    {
+     "claim": "sin is monotone on [−3π/2, −π/2] (step π/2000)",
+     "value": true,
+     "expected": true,
+     "holds": true
+    },
+    {
+     "claim": "endpoint values sin(−3π/2), sin(−π/2)",
+     "value": [
+      1.0,
+      -1.0
+     ],
+     "expected": [
+      1.0,
+      -1.0
+     ],
+     "holds": true
+    },
+    {
+     "claim": "sin is not one-one on the rendered interval [−3π/2, π/2] (length 2π)",
+     "value": true,
+     "expected": true,
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "the rendered interval cannot be a branch; the corrected one is",
+   "verificationBasis": "numerical monotonicity / injectivity check + font-encoding analysis"
+  },
+  {
+   "errId": "ERR-25",
+   "title": "Definition 3, maximum/minimum value (folio 160)",
+   "printed": "\"f(c) > f(x), for all x ∈ I\" and \"f(c) < f(x), for all x ∈ I\"",
+   "correctedReading": "absolute (global) maximum at c ∈ I: f(c) ≥ f(x) for all x ∈ I; absolute minimum: f(c) ≤ f(x) for all x ∈ I. Strict (unique) extremum: f(c) > f(x) [resp. <] for all x ∈ I with x ≠ c. Local extremum: the same inequality only for x in some (c − h, c + h) ∩ I, h > 0.",
+   "computations": [
+    {
+     "claim": "printed strict form (x = c not excluded) admits no c for f(x) = x² on [−1, 1]",
+     "value": [],
+     "expected": [],
+     "holds": true
+    },
+    {
+     "claim": "corrected ≤ form gives c = 0",
+     "value": [
+      "0"
+     ],
+     "expected": [
+      "0"
+     ],
+     "holds": true
+    },
+    {
+     "claim": "strict form with x ≠ c gives c = 0 (unique minimum)",
+     "value": [
+      "0"
+     ],
+     "expected": [
+      "0"
+     ],
+     "holds": true
+    },
+    {
+     "claim": "constant function: every point is an absolute max under ≥",
+     "value": 21,
+     "expected": 21,
+     "holds": true
+    },
+    {
+     "claim": "constant function: no strict (unique) max exists",
+     "value": 0,
+     "expected": 0,
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed definition is self-contradictory (x = c makes both strict inequalities false); corrected global, strict and local forms are distinguished",
+   "verificationBasis": "exact rational enumeration on a grid of I = [−1, 1]"
+  },
+  {
+   "errId": "ERR-32",
+   "title": "General solution of dy/dx + Py = Q (folio 323)",
+   "printed": "y = e^(−∫P dx)·∫(Q·e^(∫P dx)) dx + C  (C outside the factor e^(−∫P dx))",
+   "correctedReading": "y = e^(−∫P dx)·[∫(Q·e^(∫P dx)) dx + C], i.e. y·(I.F.) = ∫(Q × I.F.) dx + C (the form folio 324 Step (iii) and the worked examples use)",
+   "computations": [
+    {
+     "claim": "test equation dy/dx + y = 1, C = 2: printed form residual (max |y′ + y − 1|)",
+     "value": 2.0,
+     "expected": 2.0,
+     "holds": true
+    },
+    {
+     "claim": "printed form solves only for C = 0 (residual)",
+     "value": 0.0,
+     "expected": 0.0,
+     "holds": true
+    },
+    {
+     "claim": "corrected form y = 1 + Ce^(−x), C = 2: residual",
+     "value": 0.0,
+     "expected": 0.0,
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed form is not a general solution; the corrected form follows from multiplying by I.F. and integrating",
+   "verificationBasis": "integrating-factor derivation + numerical residual on a test ODE"
+  },
+  {
+   "errId": "ERR-33",
+   "title": "Integrating factor for dx/dy + P₁x = Q₁ (folio 324)",
+   "printed": "\"I.F = e^(P₁ dy)\" — no integral sign (400 dpi: no glyph, outline or character code in the gap)",
+   "correctedReading": "I.F. = e^(∫P₁ dy)",
+   "computations": [
+    {
+     "claim": "P₁ = 2y: e^(∫P₁ dy) = e^(y²) is an integrating factor (residual)",
+     "value": 0.0,
+     "expected": 0.0,
+     "holds": true
+    },
+    {
+     "claim": "literal e^(P₁) = e^(2y) is not (residual)",
+     "value": 3.06116,
+     "expected": "nonzero",
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed omission confirmed renderer-independent; corrected form verified",
+   "verificationBasis": "integrating-factor identity check on a non-constant P₁"
+  },
+  {
+   "errId": "ERR-36",
+   "title": "Exercise 10.2 Q18 options (folio 355; stem \"which of the following is not true\")",
+   "printed": "(A) AB⃗+BC⃗+CA⃗=0⃗ (B) AB⃗+BC⃗−AC⃗=0⃗ (C) AB⃗+BC⃗−AC⃗=0⃗ (D) AB⃗−CB⃗+CA⃗=0⃗ — (B) and (C) identical",
+   "correctedReading": "item has no correct answer as printed. A Pragati-authored replacement (NOT NCERT intent) may set (C) to AB⃗+BC⃗−CA⃗=0⃗, making (C) the unique untrue option",
+   "computations": [
+    {
+     "claim": "option (A) is the zero vector for every test triangle",
+     "value": [
+      true,
+      true
+     ],
+     "expected": [
+      true,
+      true
+     ],
+     "holds": true
+    },
+    {
+     "claim": "option (B) is the zero vector for every test triangle",
+     "value": [
+      true,
+      true
+     ],
+     "expected": [
+      true,
+      true
+     ],
+     "holds": true
+    },
+    {
+     "claim": "option (C) is the zero vector for every test triangle",
+     "value": [
+      true,
+      true
+     ],
+     "expected": [
+      true,
+      true
+     ],
+     "holds": true
+    },
+    {
+     "claim": "option (D) is the zero vector for every test triangle",
+     "value": [
+      true,
+      true
+     ],
+     "expected": [
+      true,
+      true
+     ],
+     "holds": true
+    },
+    {
+     "claim": "Pragati-proposed replacement AB⃗ + BC⃗ − CA⃗ = 0⃗ is false (it equals 2AC⃗)",
+     "value": [
+      false,
+      false
+     ],
+     "expected": [
+      false,
+      false
+     ],
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "every printed option is true; the item is unanswerable as printed",
+   "verificationBasis": "exact vector arithmetic on two non-degenerate triangles"
+  },
+  {
+   "errId": "ERR-49",
+   "title": "Shortest distance between skew lines, boxed formula (folio 387)",
+   "printed": "d = |(b⃗₁ × b⃗₂)·(a⃗₂ × a⃗₁)| / |b⃗₁ × b⃗₂|  (cross product in the second factor; 300 dpi crop)",
+   "correctedReading": "d = |(b⃗₁ × b⃗₂)·(a⃗₂ − a⃗₁)| / |b⃗₁ × b⃗₂|  (projection of a⃗₂ − a⃗₁ on the common normal)",
+   "computations": [
+    {
+     "claim": "corrected formula equals the independently minimised distance (3 line pairs)",
+     "value": [
+      [
+       2.121320344,
+       2.121320344
+      ],
+      [
+       1.414213562,
+       1.414213562
+      ],
+      [
+       5.715476066,
+       5.715476066
+      ]
+     ],
+     "expected": "pairwise equal",
+     "holds": true
+    },
+    {
+     "claim": "printed cross-product formula disagrees for at least one pair",
+     "value": [
+      2.828427125,
+      0.0,
+      8.5732141
+     ],
+     "expected": "differs from true distance",
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed operator is wrong; corrected formula derived independently (normal equations) and matches",
+   "verificationBasis": "independent derivation by least-distance normal equations + numerical comparison"
+  },
+  {
+   "errId": "ERR-45",
+   "title": "Vector equation of a line, equation (1) (folio 382)",
+   "printed": "r⃗ = a⃗ + » b⃗  — \"»\" is code 0xBB drawn by the EMBEDDED font CJFCZI+TimesNewRomanPS-BoldMT (a real glyph in the file)",
+   "correctedReading": "r⃗ = a⃗ + λb⃗ (the preceding line has λb⃗ = r⃗ − a⃗; λ elsewhere is code \"l\" in an embedded Symbol subset)",
+   "computations": [
+    {
+     "claim": "glyph is renderer-independent (embedded font, defined code)",
+     "value": true,
+     "expected": true,
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed notation error in the source file (not a viewer artefact); the corrected reading is the parameter λ",
+   "verificationBasis": "content-stream font analysis + 300 dpi crop; no arithmetic involved"
+  },
+  {
+   "errId": "ERR-54",
+   "title": "Miscellaneous Exercise 13 Q4 (folio 435): at most 6 of 10 right-handed, p = 0.9",
+   "printed": "item set in a chapter that (2026-27) ends at Bayes' theorem and does not teach the binomial distribution",
+   "correctedReading": "solvable WITHOUT the binomial distribution as a named topic: independence (multiplication rule, §13.3) gives the probability of any specific arrangement as 0.9^k·0.1^(10−k); Class XI combinations count the C(10,k) arrangements; complement over k = 7..10. Answer 1 − Σ_{k=7}^{10} C(10,k)(0.9)^k(0.1)^(10−k)",
+   "computations": [
+    {
+     "claim": "complement form equals direct sum over k = 0..6",
+     "value": "True",
+     "expected": "True",
+     "holds": true
+    },
+    {
+     "claim": "P(at most 6) (exact)",
+     "value": "7996999/625000000",
+     "expected": "rational in (0, 1)",
+     "holds": true
+    },
+    {
+     "claim": "P(at most 6) ≈",
+     "value": 0.012795,
+     "expected": 0.012795,
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "not an out-of-scope item: solvable from earlier knowledge (Class XI combinations + Class XII independence) but the chapter supplies no worked bridge (missing derivation / worked example), so it is a TEACHING GAP; binomial distribution is NOT added to required scope",
+   "verificationBasis": "exact rational computation"
+  },
+  {
+   "errId": "ERR-39",
+   "title": "Observation 3, vector product at θ = π/2 (folio 364)",
+   "printed": "a⃗ × b⃗ = |a⃗||b⃗|  (vector equated to a scalar)",
+   "correctedReading": "|a⃗ × b⃗| = |a⃗||b⃗|, equivalently a⃗ × b⃗ = |a⃗||b⃗| n̂",
+   "computations": [
+    {
+     "claim": "a⃗ = 2î, b⃗ = 3ĵ: a⃗ × b⃗ is the vector 6k̂, not the scalar 6",
+     "value": [
+      "0",
+      "0",
+      "6"
+     ],
+     "expected": [
+      "0",
+      "0",
+      "6"
+     ],
+     "holds": true
+    },
+    {
+     "claim": "|a⃗ × b⃗| = |a⃗||b⃗| = 6",
+     "value": "36",
+     "expected": "36",
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed statement is a type error; corrected magnitude statement verified",
+   "verificationBasis": "exact vector computation"
+  },
+  {
+   "errId": "ERR-44",
+   "title": "Chapter 10 Summary, determinant form of a⃗ × b⃗ (folio 375)",
+   "printed": "a⃗ × b⃗ = |î ĵ k̂; a₁ b₁ c₁; a₂ b₂ c₂|  (c₁, c₂ undefined; rows mix the two vectors' components)",
+   "correctedReading": "a⃗ × b⃗ = |î ĵ k̂; a₁ a₂ a₃; b₁ b₂ b₃|  (as on folio 366)",
+   "computations": [
+    {
+     "claim": "a⃗ = (1,2,3), b⃗ = (4,5,6): corrected determinant gives (−3, 6, −3)",
+     "value": [
+      "-3",
+      "6",
+      "-3"
+     ],
+     "expected": [
+      "-3",
+      "6",
+      "-3"
+     ],
+     "holds": true
+    },
+    {
+     "claim": "corrected result is orthogonal to a⃗ and b⃗",
+     "value": [
+      "0",
+      "0"
+     ],
+     "expected": [
+      "0",
+      "0"
+     ],
+     "holds": true
+    },
+    {
+     "claim": "printed row pattern (with undefined c's set to 0) does not give a⃗ × b⃗",
+     "value": [
+      "0",
+      "0",
+      "-3"
+     ],
+     "expected": "not (−3, 6, −3)",
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed rows are inconsistent with the definitions two lines above; corrected form verified",
+   "verificationBasis": "exact vector computation"
+  },
+  {
+   "errId": "ERR-47",
+   "title": "sin θ from direction cosines, equation (4) (folio 384)",
+   "printed": "sin θ = √((l₁m₂ − l₂m₁)² − (m₁n₂ − m₂n₁)² + (n₁l₂ − n₂l₁)²)  (minus before the second square; 300 dpi crop)",
+   "correctedReading": "sin θ = √((l₁m₂ − l₂m₁)² + (m₁n₂ − m₂n₁)² + (n₁l₂ − n₂l₁)²)  (Lagrange identity; = |b̂₁ × b̂₂|)",
+   "computations": [
+    {
+     "claim": "sum-of-squares form equals 1 − cos²θ for 200 random unit-vector pairs (mismatches)",
+     "value": 0,
+     "expected": 0,
+     "holds": true
+    },
+    {
+     "claim": "printed form for direction cosines (0,1,0), (0,0,1) (θ = π/2, sin²θ = 1) gives sin²θ =",
+     "value": -1.0,
+     "expected": "not 1",
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed sign is wrong; corrected identity verified numerically",
+   "verificationBasis": "numerical identity check (seeded random sample)"
+  },
+  {
+   "errId": "ERR-53",
+   "title": "Example 20, the label of P(E|T₁) (folio 429)",
+   "printed": "\"P(E|T₁) = Probability that the doctor arriving late comes by train = 1/4\"",
+   "correctedReading": "P(E|T₁) = probability that the doctor is late given that he comes by train = 1/4; \"the doctor arriving late comes by train\" is P(T₁|E) = 1/2",
+   "computations": [
+    {
+     "claim": "P(T₁|E) by Bayes' theorem with the example's data",
+     "value": "1/2",
+     "expected": "1/2",
+     "holds": true
+    },
+    {
+     "claim": "the two conditionals differ, so the verbal label cannot describe both",
+     "value": [
+      "1/4",
+      "1/2"
+     ],
+     "expected": "unequal",
+     "holds": true
+    }
+   ],
+   "allComputationsHold": true,
+   "verdict": "printed verbal label inverts the conditional; the numeric value and the final answer are correct",
+   "verificationBasis": "exact rational computation (Bayes' theorem)"
+  }
+ ]
+}

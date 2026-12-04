@@ -1,0 +1,1426 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16) from tools/class12/decompositionAudit.py (authored judgments)",
+ "kind": "INDEPENDENT_DECOMPOSITION_HARDENING_AUDIT",
+ "checkpoint": 123,
+ "notExhaustive": "sample-based re-derivation from source evidence; it is NOT an exhaustive independent mathematical review",
+ "unitsAudited": 35,
+ "perChapter": {
+  "1": 3,
+  "2": 2,
+  "3": 4,
+  "4": 3,
+  "5": 2,
+  "6": 3,
+  "7": 5,
+  "8": 2,
+  "9": 2,
+  "10": 3,
+  "11": 2,
+  "12": 2,
+  "13": 2
+ },
+ "selectionCounts": {
+  "MULTI_SECTION": 7,
+  "EXTENSION": 7,
+  "BRIEF_NAMED": 22,
+  "PREREQ_FRAGMENT": 2,
+  "REUSE": 2,
+  "HIGH_MATH_RISK": 17,
+  "SHARED_KEY": 9,
+  "NEW_MODEL": 9,
+  "OBLIGATION": 4
+ },
+ "verdictCounts": {
+  "RETAIN": 25,
+  "CORRECTED": 10
+ },
+ "records": [
+  {
+   "unitId": "C12-REL-01",
+   "selection": [
+    "MULTI_SECTION",
+    "EXTENSION",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "1.2",
+     "1.1"
+    ],
+    "pagesReread": [
+     2,
+     3
+    ],
+    "evidence": "Definitions 1–3 and Example 1 (§1.2, p2) define empty, universal, reflexive, symmetric, transitive; p3 begins equivalence"
+   },
+   "objective": "decide each property with proof or counterexample",
+   "cbseCorrespondence": "I.1#01.a–d taught at 1.2 p2",
+   "boundary": "RETAIN: §1.1 merged as its definitional introduction; equivalence split off (new object)",
+   "prerequisiteDemand": "C11-RF-02 relation as subset of A × B",
+   "representationDemand": "roster / set-builder; Fig 1.1 optional",
+   "restrictions": "properties are relative to the stated set",
+   "verdict": "RETAIN",
+   "currentObjective": "Decide, with a proof or a counterexample, whether a given relation on a set is empty, universal, reflexive, symmetric or transitive.",
+   "currentPrimaryRequirements": [
+    "I.1#01.a",
+    "I.1#01.b",
+    "I.1#01.c",
+    "I.1#01.d"
+   ]
+  },
+  {
+   "unitId": "C12-REL-05",
+   "selection": [
+    "PREREQ_FRAGMENT",
+    "REUSE"
+   ],
+   "sourceScope": {
+    "cited": [
+     "1.4/F1"
+    ],
+    "pagesReread": [
+     12
+    ],
+    "evidence": "Definition 8 (gof) with Examples 15–16 inside §1.4 (p12); no exercise set in §1.4"
+   },
+   "objective": "form g∘f and its domain condition; g∘f ≠ f∘g",
+   "cbseCorrespondence": "no CBSE child (NOT_SUMMATIVE); required by §5.2 Theorem 2 and the chain rule",
+   "boundary": "RETAIN as REQUIRED_PREREQUISITE",
+   "prerequisiteDemand": "Class 11 composition is helpful review only (edge downgraded to HELPFUL): §1.4 re-teaches it",
+   "representationDemand": "Fig 1.5 arrow diagram REQUIRED",
+   "restrictions": "range(f) ⊆ domain(g)",
+   "verdict": "RETAIN",
+   "currentObjective": "Form g∘f, state when it is defined, and show by example that g∘f and f∘g generally differ.",
+   "currentPrimaryRequirements": []
+  },
+  {
+   "unitId": "C12-REL-06",
+   "selection": [
+    "PREREQ_FRAGMENT",
+    "EXTENSION"
+   ],
+   "sourceScope": {
+    "cited": [
+     "1.4/F2"
+    ],
+    "pagesReread": [
+     12,
+     13
+    ],
+    "evidence": "Definition 9 (invertible ⇔ one-one and onto) with Example 17 (§1.4)"
+   },
+   "objective": "explain invertibility; find a simple inverse",
+   "cbseCorrespondence": "no CBSE child; required by §2.2 (2.2 p2:0 quote)",
+   "boundary": "RETAIN",
+   "prerequisiteDemand": "REL-04 (bijectivity) is a genuine REQUIRED prerequisite: invertibility is characterised by it",
+   "representationDemand": "f⁻¹ notation (INV family)",
+   "restrictions": "inverse exists only for bijections",
+   "verdict": "RETAIN",
+   "currentObjective": "Explain that f is invertible exactly when it is one-one and onto, and find the inverse of a simple bijection.",
+   "currentPrimaryRequirements": []
+  },
+  {
+   "unitId": "C12-ITF-01",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "SHARED_KEY",
+    "EXTENSION"
+   ],
+   "sourceScope": {
+    "cited": [
+     "2.2",
+     "2.1"
+    ],
+    "pagesReread": [
+     1,
+     2,
+     9
+    ],
+    "evidence": "§2.1 recall and §2.2 restriction of each trig function; Note on p9 that sin⁻¹x ≠ (sin x)⁻¹"
+   },
+   "objective": "define each inverse trig function on its branch; state domain and range",
+   "cbseCorrespondence": "I.2#01.a–c",
+   "boundary": "RETAIN: definitions/domains vs principal values vs graphs are three actions",
+   "prerequisiteDemand": "REL-06, C11-TRG-05",
+   "representationDemand": "table L-2.TABLE required",
+   "restrictions": "branch intervals; ERR-56 rendered interval defect",
+   "verdict": "RETAIN",
+   "currentObjective": "Define each inverse trigonometric function as the inverse of a restricted trigonometric function and state its domain and range, distinguishing sin⁻¹x from (sin x)⁻¹.",
+   "currentPrimaryRequirements": [
+    "I.2#01.a",
+    "I.2#01.b",
+    "I.2#01.c"
+   ]
+  },
+  {
+   "unitId": "C12-ITF-02",
+   "selection": [
+    "SHARED_KEY",
+    "HIGH_MATH_RISK"
+   ],
+   "sourceScope": {
+    "cited": [
+     "2.2",
+     "2.3/F1",
+     "2.MISC_EXAMPLES"
+    ],
+    "pagesReread": [
+     2,
+     9,
+     13
+    ],
+    "evidence": "principal branches (§2.2), §2.3/F1 recall, Misc Example 6 on p13 (sin⁻¹(sin 3π/5))"
+   },
+   "objective": "find principal values incl. compositions on restricted ranges",
+   "cbseCorrespondence": "I.2#02.a–b",
+   "boundary": "RETAIN; the §2.3 properties stay OPTIONAL_ENRICHMENT",
+   "prerequisiteDemand": "ITF-01, C11-TRG-04",
+   "representationDemand": "branch table",
+   "restrictions": "sin⁻¹(sin x) = x only on [−π/2, π/2]",
+   "verdict": "RETAIN",
+   "currentObjective": "Identify the principal value branch of each inverse trigonometric function and find principal values, including expressions such as sin⁻¹(sin 3π/5).",
+   "currentPrimaryRequirements": [
+    "I.2#02.a",
+    "I.2#02.b"
+   ]
+  },
+  {
+   "unitId": "C12-MAT-02",
+   "selection": [
+    "SHARED_KEY",
+    "NEW_MODEL"
+   ],
+   "sourceScope": {
+    "cited": [
+     "3.3"
+    ],
+    "pagesReread": [
+     6,
+     7,
+     8
+    ],
+    "evidence": "column, row, square, diagonal, scalar, identity, zero (pp6–8)"
+   },
+   "objective": "classify matrices by shape and entry pattern",
+   "cbseCorrespondence": "II.1#03.a–c",
+   "boundary": "RETAIN as a canonical unit; whether it shares an artifact with MAT-03 is a pilot question (C12-Q4)",
+   "prerequisiteDemand": "MAT-01",
+   "representationDemand": "arrays only",
+   "restrictions": "none",
+   "verdict": "RETAIN",
+   "currentObjective": "Classify a matrix as row, column, square, diagonal, scalar, identity or zero.",
+   "currentPrimaryRequirements": [
+    "II.1#03.a",
+    "II.1#03.b",
+    "II.1#03.c"
+   ]
+  },
+  {
+   "unitId": "C12-MAT-03",
+   "selection": [
+    "SHARED_KEY",
+    "NEW_MODEL"
+   ],
+   "sourceScope": {
+    "cited": [
+     "3.3.1",
+     "3.3"
+    ],
+    "pagesReread": [
+     8,
+     9
+    ],
+    "evidence": "§3.3.1 Definition 2 (equality) and Examples 4–5 (solve entry equations)"
+   },
+   "objective": "use equality to solve for unknown entries",
+   "cbseCorrespondence": "II.1#02.a",
+   "boundary": "RETAIN: a solving action distinct from classification",
+   "prerequisiteDemand": "MAT-01",
+   "representationDemand": "arrays with unknown entries",
+   "restrictions": "orders must match",
+   "verdict": "RETAIN",
+   "currentObjective": "Use equality of matrices (same order, equal corresponding entries) to solve for unknown entries.",
+   "currentPrimaryRequirements": [
+    "II.1#02.a"
+   ]
+  },
+  {
+   "unitId": "C12-MAT-04",
+   "selection": [
+    "MULTI_SECTION",
+    "NEW_MODEL",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "3.4",
+     "3.4.1",
+     "3.4.2",
+     "3.4.3",
+     "3.4.4"
+    ],
+    "pagesReread": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "evidence": "§3.4.1–3.4.4: sum, scalar multiple, negative, difference and their properties (pp11–15)"
+   },
+   "objective": "linear operations on matrices and their properties",
+   "cbseCorrespondence": "II.1#06.a, #07.a, #08.a, #08.b",
+   "boundary": "RETAIN: one linear-structure objective; multiplication split off",
+   "prerequisiteDemand": "MAT-01",
+   "representationDemand": "arrays",
+   "restrictions": "addition only for equal orders",
+   "verdict": "RETAIN",
+   "currentObjective": "Add matrices of the same order and multiply by a scalar, and use the properties of these operations.",
+   "currentPrimaryRequirements": [
+    "II.1#06.a",
+    "II.1#07.a",
+    "II.1#08.a",
+    "II.1#08.b"
+   ]
+  },
+  {
+   "unitId": "C12-MAT-06",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "NEW_MODEL",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "3.4.6",
+     "3.4"
+    ],
+    "pagesReread": [
+     20,
+     21,
+     22,
+     23
+    ],
+    "evidence": "non-commutativity Examples 13–14, zero product Example 15, §3.4.6 properties (pp20–23)"
+   },
+   "objective": "use product properties; construct counterexamples",
+   "cbseCorrespondence": "II.1#09.b, #10.a, #11.a, #11.b",
+   "boundary": "RETAIN: misconception load justifies separation from computing products",
+   "prerequisiteDemand": "MAT-05",
+   "representationDemand": "2 × 2 arrays",
+   "restrictions": "zero-divisor examples restricted to order 2 (CBSE)",
+   "verdict": "RETAIN",
+   "currentObjective": "Use associativity, distributivity and the identity for matrix products, and show that AB ≠ BA and AB = O with A, B ≠ O can occur for 2 × 2 matrices.",
+   "currentPrimaryRequirements": [
+    "II.1#09.b",
+    "II.1#10.a",
+    "II.1#11.a",
+    "II.1#11.b"
+   ]
+  },
+  {
+   "unitId": "C12-DET-05",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "MULTI_SECTION",
+    "NEW_MODEL",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "4.5",
+     "4.5.1"
+    ],
+    "pagesReread": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "evidence": "§4.5.1 adjoint, Theorem 1 A(adj A) = |A|I, singular/non-singular, Theorem 4 with proof, Examples 12–15"
+   },
+   "objective": "adjoint and inverse by formula",
+   "cbseCorrespondence": "II.2#04.a–d",
+   "boundary": "RETAIN: the adjoint exists only to reach the inverse",
+   "prerequisiteDemand": "DET-04, MAT-09, MAT-07",
+   "representationDemand": "arrays; L-4.ADJ2 optional",
+   "restrictions": "inverse iff |A| ≠ 0",
+   "verdict": "RETAIN",
+   "currentObjective": "Form the adjoint, use A(adj A) = |A|I, decide singularity, and compute A⁻¹ = adj A / |A| when |A| ≠ 0.",
+   "currentPrimaryRequirements": [
+    "II.2#04.a",
+    "II.2#04.b",
+    "II.2#04.c",
+    "II.2#04.d"
+   ]
+  },
+  {
+   "unitId": "C12-DET-06",
+   "selection": [
+    "OBLIGATION",
+    "HIGH_MATH_RISK",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "4.6"
+    ],
+    "pagesReread": [
+     19,
+     20,
+     22
+    ],
+    "evidence": "§4.6 definitions, Case I, Case II: (adj A)B ≠ O inconsistent; (adj A)B = O 'may be either consistent or inconsistent' (p20, folio 95); Exercise 4.5 Q1–6"
+   },
+   "objective": "classify a system as unique / none / infinitely many; decide the inconclusive case by elimination",
+   "cbseCorrespondence": "II.2#05.a–c (c partial: no worked singular example)",
+   "boundary": "CORRECT: objective over-claimed the adjugate test; now distinguishes four cases and adds elimination (no rank theory)",
+   "prerequisiteDemand": "DET-05 (|A|, adj A); elimination of simple systems is assumed prior knowledge",
+   "representationDemand": "system ↔ matrix equation",
+   "restrictions": "(adj A)B = O is inconclusive",
+   "verdict": "CORRECTED",
+   "currentObjective": "Decide by examples whether a system AX = B has a unique solution, no solution or infinitely many solutions: |A| ≠ 0 gives a unique solution; |A| = 0 with (adj A)B ≠ O gives no solution; |A| = 0 with (adj A)B = O is INCONCLUSIVE and is decided by elimination (a contradiction such as 0 = 1 means no solution, otherwise infinitely many).",
+   "currentPrimaryRequirements": [
+    "II.2#05.a",
+    "II.2#05.b",
+    "II.2#05.c"
+   ]
+  },
+  {
+   "unitId": "C12-DET-07",
+   "selection": [
+    "HIGH_MATH_RISK"
+   ],
+   "sourceScope": {
+    "cited": [
+     "4.6.1",
+     "4.6"
+    ],
+    "pagesReread": [
+     19,
+     20,
+     21,
+     22
+    ],
+    "evidence": "§4.6.1 Case I and Examples 16–18 (unique solutions only; Note p19)"
+   },
+   "objective": "solve AX = B by X = A⁻¹B",
+   "cbseCorrespondence": "II.2#06.a–b",
+   "boundary": "RETAIN; DET-06 → DET-07 downgraded to HELPFUL (|A| ≠ 0 from DET-05 suffices for uniqueness)",
+   "prerequisiteDemand": "DET-05, MAT-05",
+   "representationDemand": "matrix equation",
+   "restrictions": "two or three variables, unique solution",
+   "verdict": "RETAIN",
+   "currentObjective": "Solve a system of linear equations in two or three variables with a unique solution by X = A⁻¹B.",
+   "currentPrimaryRequirements": [
+    "II.2#06.a",
+    "II.2#06.b"
+   ]
+  },
+  {
+   "unitId": "C12-CTY-01",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "MULTI_SECTION",
+    "EXTENSION"
+   ],
+   "sourceScope": {
+    "cited": [
+     "5.2",
+     "5.1"
+    ],
+    "pagesReread": [
+     1,
+     2,
+     3,
+     7,
+     8
+    ],
+    "evidence": "§5.2 informal step examples, Definition 1, Examples 1–13 incl. piecewise (pp1–9)"
+   },
+   "objective": "continuity at a point via one-sided limits",
+   "cbseCorrespondence": "III.1#01.a–b",
+   "boundary": "RETAIN; global/algebraic continuity split (CTY-02)",
+   "prerequisiteDemand": "C11-LIM-02, C11-LIM-03",
+   "representationDemand": "Figs 5.1–5.2 required; 5.3–5.5 optional",
+   "restrictions": "c in the domain; ERR-19/ERR-20 figures",
+   "verdict": "RETAIN",
+   "currentObjective": "Decide whether a function is continuous at a point by comparing the left-hand limit, right-hand limit and value, including piecewise functions.",
+   "currentPrimaryRequirements": [
+    "III.1#01.a",
+    "III.1#01.b"
+   ]
+  },
+  {
+   "unitId": "C12-CTY-07",
+   "selection": [
+    "REUSE",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "5.4"
+    ],
+    "pagesReread": [
+     23,
+     24,
+     25,
+     26
+    ],
+    "evidence": "§5.4 Definitions 3–4, log properties (1)–(6), Theorem 5* stated (proof skipped, footnote to folio 223)"
+   },
+   "objective": "use exp/log definitions and laws and the two derivatives",
+   "cbseCorrespondence": "III.1#06.a–c, #07.a–b",
+   "boundary": "RETAIN as one canonical objective; lesson-level split (concept vs derivatives) is a C12-Q4 pilot question. ARCHITECTURE CORRECTED: primary capability is derivatives (EXTENDABLE), exp/log reuse is secondary",
+   "prerequisiteDemand": "C11-LIM-06 REQUIRED (added); chain rule HELPFUL (downgraded)",
+   "representationDemand": "Figs 5.9–5.11 optional",
+   "restrictions": "log x needs x > 0",
+   "verdict": "CORRECTED",
+   "currentObjective": "Use the definitions and laws of eˣ and logₑx and the results d/dx eˣ = eˣ and d/dx log x = 1/x.",
+   "currentPrimaryRequirements": [
+    "III.1#06.a",
+    "III.1#06.b",
+    "III.1#06.c",
+    "III.1#07.a",
+    "III.1#07.b"
+   ]
+  },
+  {
+   "unitId": "C12-AOD-03",
+   "selection": [
+    "SHARED_KEY",
+    "HIGH_MATH_RISK"
+   ],
+   "sourceScope": {
+    "cited": [
+     "6.4"
+    ],
+    "pagesReread": [
+     14,
+     17,
+     18,
+     19
+    ],
+    "evidence": "Definition 4 local extrema with h > 0 (p17), Theorem 2, first derivative test, Example 17 with sign table"
+   },
+   "objective": "find and classify local extrema by the first test",
+   "cbseCorrespondence": "III.2#03.a–b, #04.a",
+   "boundary": "RETAIN",
+   "prerequisiteDemand": "AOD-02",
+   "representationDemand": "L-6.FDT required",
+   "restrictions": "local: inequality only near c (ERR-25)",
+   "verdict": "RETAIN",
+   "currentObjective": "Find critical points and classify local maxima and minima with the first derivative test, motivated geometrically.",
+   "currentPrimaryRequirements": [
+    "III.2#03.a",
+    "III.2#03.b",
+    "III.2#04.a"
+   ]
+  },
+  {
+   "unitId": "C12-AOD-05",
+   "selection": [
+    "SHARED_KEY",
+    "HIGH_MATH_RISK"
+   ],
+   "sourceScope": {
+    "cited": [
+     "6.4.1",
+     "6.4"
+    ],
+    "pagesReread": [
+     25,
+     26,
+     27,
+     28
+    ],
+    "evidence": "§6.4.1, Fig 6.19, Theorems 5–6, working rule, Examples 27–28"
+   },
+   "objective": "absolute extrema on closed intervals",
+   "cbseCorrespondence": "III.2#03.c",
+   "boundary": "RETAIN; it carries the global (≥/≤) vs strict vs local distinction of ERR-25",
+   "prerequisiteDemand": "AOD-03",
+   "representationDemand": "Fig 6.19 REQUIRED",
+   "restrictions": "closed bounded interval; continuity",
+   "verdict": "RETAIN",
+   "currentObjective": "Find the absolute maximum and minimum of a continuous function on a closed interval by comparing values at critical points and endpoints.",
+   "currentPrimaryRequirements": [
+    "III.2#03.c"
+   ]
+  },
+  {
+   "unitId": "C12-AOD-06",
+   "selection": [
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "6.4",
+     "6.MISC_EXAMPLES"
+    ],
+    "pagesReread": [
+     22,
+     23,
+     24,
+     25,
+     36,
+     37
+    ],
+    "evidence": "Examples 22–26 inside §6.4 and Misc Examples 36–37 (optimisation in context)"
+   },
+   "objective": "model a context, restrict the domain, justify the global optimum",
+   "cbseCorrespondence": "no child; CBSE III.2 topic text 'Simple problems … real-life situations'",
+   "boundary": "CORRECT: assessment SUMMATIVE_CORE → SUMMATIVE_SUPPORTING (no owned child); objective refined so it applies, not repeats, the tests; AOD-05 prerequisite upgraded to REQUIRED",
+   "prerequisiteDemand": "AOD-04, AOD-05",
+   "representationDemand": "Figs 6.16–6.18, 6.23 optional",
+   "restrictions": "physical domain",
+   "verdict": "CORRECTED",
+   "currentObjective": "Translate a real-life optimisation situation into a function of one variable with its physically admissible domain, and justify that the critical value found is the GLOBAL maximum or minimum on that domain (endpoints, a single critical point, or the second derivative used as a tool) — the derivative tests are applied, not re-taught.",
+   "currentPrimaryRequirements": []
+  },
+  {
+   "unitId": "C12-INT-04",
+   "selection": [
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "7.3.2"
+    ],
+    "pagesReread": [
+     17,
+     18
+    ],
+    "evidence": "§7.3.2 Example 7: cos²x, sin 2x cos 3x, sin³x by identities (p18 also shows the substitution alternative)"
+   },
+   "objective": "rewrite with an identity, then use standard integrals; no change of variable",
+   "cbseCorrespondence": "supporting III.3 (no child)",
+   "boundary": "CORRECT: objective refined to exclude substitution; INT-02 added as REQUIRED",
+   "prerequisiteDemand": "C11-TRG-07, INT-02",
+   "representationDemand": "none",
+   "restrictions": "none",
+   "verdict": "CORRECTED",
+   "currentObjective": "Rewrite a trigonometric integrand with an identity (power reduction such as cos²x = (1 + cos 2x)/2, product-to-sum such as sin 2x cos 3x, sin³x = (3 sin x − sin 3x)/4) so that it becomes a sum of standard integrals — no change of variable is made.",
+   "currentPrimaryRequirements": []
+  },
+  {
+   "unitId": "C12-INT-05",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "SHARED_KEY",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "7.4"
+    ],
+    "pagesReread": [
+     19,
+     20,
+     21,
+     22
+    ],
+    "evidence": "§7.4 formulae (1)–(6) and their proofs (pp19–22)"
+   },
+   "objective": "derive and apply six standard forms",
+   "cbseCorrespondence": "III.3#06.a–e",
+   "boundary": "RETAIN: one family (standard reciprocal/radical denominators); the 5 children are forms of one objective, not 5 objectives",
+   "prerequisiteDemand": "INT-03, ITF-01",
+   "representationDemand": "radical extent (ERR-05)",
+   "restrictions": "a > 0; |x| conditions",
+   "verdict": "RETAIN",
+   "currentObjective": "Derive and apply the six standard integrals of §7.4 (1)–(6).",
+   "currentPrimaryRequirements": [
+    "III.3#06.a",
+    "III.3#06.b",
+    "III.3#06.c",
+    "III.3#06.d",
+    "III.3#06.e"
+   ]
+  },
+  {
+   "unitId": "C12-INT-11",
+   "selection": [
+    "MULTI_SECTION",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "7.6",
+     "7.6.2"
+    ],
+    "pagesReread": [
+     40,
+     41,
+     42
+    ],
+    "evidence": "§7.6 (first two radical forms) and §7.6.2 (iii), Examples 23–24, Exercise 7.7"
+   },
+   "objective": "the radical-integrand family",
+   "cbseCorrespondence": "III.3#07.a–d",
+   "boundary": "RETAIN",
+   "prerequisiteDemand": "INT-09, INT-06",
+   "representationDemand": "radicals",
+   "restrictions": "|x| ≤ a for √(a² − x²)",
+   "verdict": "RETAIN",
+   "currentObjective": "Use the standard results for ∫√(x² ± a²) dx, ∫√(a² − x²) dx and, by completing the square, ∫√(ax² + bx + c) dx.",
+   "currentPrimaryRequirements": [
+    "III.3#07.a",
+    "III.3#07.b",
+    "III.3#07.c",
+    "III.3#07.d"
+   ]
+  },
+  {
+   "unitId": "C12-INT-13",
+   "selection": [
+    "MULTI_SECTION",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "7.8",
+     "7.8.1",
+     "7.8.2",
+     "7.8.3"
+    ],
+    "pagesReread": [
+     43,
+     44
+    ],
+    "evidence": "§7.8.1 area function with Fig 7.1; Theorems 1–2 stated without proof"
+   },
+   "objective": "state and use FTC",
+   "cbseCorrespondence": "III.3#09.a–d",
+   "boundary": "RETAIN; redundant edge INT-01 → INT-13 removed (implied through INT-12)",
+   "prerequisiteDemand": "INT-12",
+   "representationDemand": "Fig 7.1 REQUIRED",
+   "restrictions": "f continuous on [a, b]; without proof",
+   "verdict": "RETAIN",
+   "currentObjective": "State the area function A(x) = ∫ₐˣ f(t) dt and the first and second fundamental theorems (without proof) and use them to evaluate definite integrals.",
+   "currentPrimaryRequirements": [
+    "III.3#09.a",
+    "III.3#09.b",
+    "III.3#09.c",
+    "III.3#09.d"
+   ]
+  },
+  {
+   "unitId": "C12-INT-15",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "7.10"
+    ],
+    "pagesReread": [
+     50,
+     51,
+     52
+    ],
+    "evidence": "P0–P7 printed on pp49–50 with proofs pp51–52 (P7 even/odd on [−a, a])"
+   },
+   "objective": "apply the properties with their conditions",
+   "cbseCorrespondence": "III.3#10.a — label corrected P0–P6 → P0–P7 (history kept)",
+   "boundary": "RETAIN; no extra unit",
+   "prerequisiteDemand": "INT-14",
+   "representationDemand": "bounds",
+   "restrictions": "each property's condition (fixture-verified)",
+   "verdict": "CORRECTED",
+   "currentObjective": "Prove and apply the basic properties P₀–P₇ of definite integrals, checking each property's condition before use.",
+   "currentPrimaryRequirements": [
+    "III.3#10.a"
+   ]
+  },
+  {
+   "unitId": "C12-AOI-01",
+   "selection": [
+    "MULTI_SECTION",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "8.2",
+     "8.1"
+    ],
+    "pagesReread": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "evidence": "§8.2 vertical/horizontal strips, Remark on curves below the axis, Fig 8.4, Misc Example 3 (line)"
+   },
+   "objective": "set up and evaluate areas; |∫| below the axis",
+   "cbseCorrespondence": "III.4#01.a–c, #02.d",
+   "boundary": "RETAIN; prerequisite corrected: INT-12 REQUIRED, INT-13 HELPFUL",
+   "prerequisiteDemand": "INT-12",
+   "representationDemand": "Figs 8.1–8.3 REQUIRED",
+   "restrictions": "simple curves only",
+   "verdict": "CORRECTED",
+   "currentObjective": "Set up and evaluate the area bounded by a curve and the x-axis (or y-axis) between given lines, taking the absolute value of integrals over regions below the axis.",
+   "currentPrimaryRequirements": [
+    "III.4#01.a",
+    "III.4#01.b",
+    "III.4#01.c",
+    "III.4#02.d"
+   ]
+  },
+  {
+   "unitId": "C12-AOI-02",
+   "selection": [
+    "OBLIGATION",
+    "HIGH_MATH_RISK",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "8.2",
+     "8.1"
+    ],
+    "pagesReread": [
+     3,
+     4,
+     5
+    ],
+    "evidence": "Examples 1–2 circle and ellipse (Figs 8.5–8.8); parabola only in Exercise 8.1 Q4 (y² = 4x, folio 296)"
+   },
+   "objective": "conic regions in standard form",
+   "cbseCorrespondence": "III.4#02.a–c (b partial)",
+   "boundary": "RETAIN; obligation III.4#02 needs a NEW parabola figure — the source has none",
+   "prerequisiteDemand": "AOI-01, INT-11, C11-CON-03/04/05",
+   "representationDemand": "Figs 8.5, 8.7 REQUIRED; a parabola region figure must be authored",
+   "restrictions": "standard form only",
+   "verdict": "RETAIN",
+   "currentObjective": "Find areas of regions bounded by a circle, a parabola or an ellipse in standard form (and lines), using symmetry where appropriate.",
+   "currentPrimaryRequirements": [
+    "III.4#02.a",
+    "III.4#02.b",
+    "III.4#02.c"
+   ]
+  },
+  {
+   "unitId": "C12-DE-04",
+   "selection": [
+    "NEW_MODEL",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "9.4.2"
+    ],
+    "pagesReread": [
+     14,
+     15,
+     18,
+     21
+    ],
+    "evidence": "homogeneity test, y = vx (and x = vy) method, Examples 10–13"
+   },
+   "objective": "test homogeneity and solve",
+   "cbseCorrespondence": "III.5#05.a–c",
+   "boundary": "RETAIN",
+   "prerequisiteDemand": "DE-03",
+   "representationDemand": "symbolic",
+   "restrictions": "none",
+   "verdict": "RETAIN",
+   "currentObjective": "Test whether a first-order equation is homogeneous and solve it with y = vx (or x = vy).",
+   "currentPrimaryRequirements": [
+    "III.5#05.a",
+    "III.5#05.b",
+    "III.5#05.c"
+   ]
+  },
+  {
+   "unitId": "C12-DE-05",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "NEW_MODEL",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "9.4.3"
+    ],
+    "pagesReread": [
+     24,
+     25,
+     27
+    ],
+    "evidence": "integrating-factor derivation (p24), Steps (p25), dx/dy form Example 16 (p27)"
+   },
+   "objective": "solve linear first-order DEs in both forms",
+   "cbseCorrespondence": "III.5#06.a–b",
+   "boundary": "RETAIN; prerequisites corrected (INT-02 REQUIRED, INT-09 HELPFUL)",
+   "prerequisiteDemand": "DE-02, INT-02, CTY-07",
+   "representationDemand": "e^(∫P dx)",
+   "restrictions": "C inside the bracket (ERR-32); ∫ in I.F. (ERR-33)",
+   "verdict": "CORRECTED",
+   "currentObjective": "Solve dy/dx + Py = Q and dx/dy + P₁x = Q₁ with the integrating factor e^(∫P dx), keeping the arbitrary constant inside the bracket multiplied by e^(−∫P dx).",
+   "currentPrimaryRequirements": [
+    "III.5#06.a",
+    "III.5#06.b"
+   ]
+  },
+  {
+   "unitId": "C12-VEC-03",
+   "selection": [
+    "OBLIGATION",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "10.3"
+    ],
+    "pagesReread": [
+     4,
+     5
+    ],
+    "evidence": "§10.3 types incl. collinear 'parallel to the same line' (p4); Example 3 with Fig 10.5"
+   },
+   "objective": "classify vector types; parallel = collinear explained",
+   "cbseCorrespondence": "IV.1#03.a–e (e partial)",
+   "boundary": "RETAIN",
+   "prerequisiteDemand": "VEC-01",
+   "representationDemand": "Fig 10.5 REQUIRED",
+   "restrictions": "none",
+   "verdict": "RETAIN",
+   "currentObjective": "Classify vectors as zero, unit, coinitial, collinear (parallel), equal or negative, explaining that parallel and collinear vectors are those with the same or opposite direction.",
+   "currentPrimaryRequirements": [
+    "IV.1#03.a",
+    "IV.1#03.b",
+    "IV.1#03.c",
+    "IV.1#03.d",
+    "IV.1#03.e"
+   ]
+  },
+  {
+   "unitId": "C12-VEC-06",
+   "selection": [
+    "OBLIGATION",
+    "EXTENSION",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "10.5.3"
+    ],
+    "pagesReread": [
+     15,
+     16
+    ],
+    "evidence": "§10.5.3 internal division (Fig 10.16, p15) and Case II external (Fig 10.17, p16, derivation left to reader); Example 11"
+   },
+   "objective": "derive and apply both formulas with their conditions",
+   "cbseCorrespondence": "IV.1#08.a explicit; IV.1#08.b owner interpretation (C12-Q7)",
+   "boundary": "CORRECT: figure linkage restored (Figs 10.16–10.17 were indexed under §10.5); assessment recorded per fragment",
+   "prerequisiteDemand": "VEC-05",
+   "representationDemand": "Figs 10.16–10.17 REQUIRED",
+   "restrictions": "m, n > 0; m ≠ n for external",
+   "verdict": "CORRECTED",
+   "currentObjective": "Find the position vector of the point dividing a segment internally or externally in a given ratio, with a valid derivation of both formulas.",
+   "currentPrimaryRequirements": [
+    "IV.1#08.a",
+    "IV.1#08.b"
+   ]
+  },
+  {
+   "unitId": "C12-VEC-09",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "NEW_MODEL",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "10.6.3"
+    ],
+    "pagesReread": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "evidence": "Definition 3, Observations, component determinant (p29)"
+   },
+   "objective": "define and compute a × b; areas",
+   "cbseCorrespondence": "IV.1#10.a–c",
+   "boundary": "RETAIN; prerequisite corrected: VEC-05 REQUIRED, VEC-07 HELPFUL",
+   "prerequisiteDemand": "VEC-05, DET-02",
+   "representationDemand": "Fig 10.23 REQUIRED",
+   "restrictions": "right-handed system",
+   "verdict": "CORRECTED",
+   "currentObjective": "Define a⃗ × b⃗ = |a⃗||b⃗| sin θ n̂, compute it with the determinant formula, and use |a⃗ × b⃗| as the area of a parallelogram or triangle.",
+   "currentPrimaryRequirements": [
+    "IV.1#10.a",
+    "IV.1#10.b",
+    "IV.1#10.c"
+   ]
+  },
+  {
+   "unitId": "C12-3DG-02",
+   "selection": [
+    "HIGH_MATH_RISK"
+   ],
+   "sourceScope": {
+    "cited": [
+     "11.3",
+     "11.3.1"
+    ],
+    "pagesReread": [
+     6,
+     7
+    ],
+    "evidence": "vector equation r = a + λb (with ERR-45 glyph) and Cartesian form, Example 6"
+   },
+   "objective": "write and convert line equations",
+   "cbseCorrespondence": "IV.2#02.a–b",
+   "boundary": "RETAIN",
+   "prerequisiteDemand": "3DG-01, VEC-05",
+   "representationDemand": "Fig 11.3 REQUIRED",
+   "restrictions": "parameter λ (ERR-45)",
+   "verdict": "RETAIN",
+   "currentObjective": "Write the vector equation r⃗ = a⃗ + λb⃗ and the Cartesian form of a line through a point (or two points) and convert between them.",
+   "currentPrimaryRequirements": [
+    "IV.2#02.a",
+    "IV.2#02.b"
+   ]
+  },
+  {
+   "unitId": "C12-3DG-04",
+   "selection": [
+    "HIGH_MATH_RISK",
+    "NEW_MODEL",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "11.5",
+     "11.5.1"
+    ],
+    "pagesReread": [
+     10,
+     11
+    ],
+    "evidence": "skew lines (Fig 11.5–11.6), shortest distance derivation and the boxed formula (ERR-49)"
+   },
+   "objective": "compute the skew distance",
+   "cbseCorrespondence": "IV.2#03.a, #04.a",
+   "boundary": "RETAIN",
+   "prerequisiteDemand": "3DG-02, VEC-09, VEC-07",
+   "representationDemand": "Fig 11.6 REQUIRED",
+   "restrictions": "b⃗₁ × b⃗₂ ≠ 0⃗",
+   "verdict": "RETAIN",
+   "currentObjective": "Recognise skew lines and compute the shortest distance |(b⃗₁ × b⃗₂)·(a⃗₂ − a⃗₁)|/|b⃗₁ × b⃗₂|.",
+   "currentPrimaryRequirements": [
+    "IV.2#03.a",
+    "IV.2#04.a"
+   ]
+  },
+  {
+   "unitId": "C12-LP-02",
+   "selection": [
+    "SHARED_KEY",
+    "EXTENSION",
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "12.2.2"
+    ],
+    "pagesReread": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "evidence": "§12.2.2 graphical method, Theorems 1–2, corner point method, Examples 1–3"
+   },
+   "objective": "corner-point method on bounded regions",
+   "cbseCorrespondence": "V.1#02.a, #03.a, #04.a–b",
+   "boundary": "RETAIN",
+   "prerequisiteDemand": "LP-01, C11-INQ-FO6",
+   "representationDemand": "Fig 12.2 and L-12.CORNER REQUIRED",
+   "restrictions": "bounded region",
+   "verdict": "RETAIN",
+   "currentObjective": "Graph the feasible region, list its corner points and find the optimal value of the objective function when the region is bounded.",
+   "currentPrimaryRequirements": [
+    "V.1#02.a",
+    "V.1#03.a",
+    "V.1#04.a",
+    "V.1#04.b"
+   ]
+  },
+  {
+   "unitId": "C12-LP-03",
+   "selection": [
+    "SHARED_KEY",
+    "EXTENSION"
+   ],
+   "sourceScope": {
+    "cited": [
+     "12.2.2"
+    ],
+    "pagesReread": [
+     9,
+     10
+    ],
+    "evidence": "Example 4 unbounded (Fig 12.5 with open half-plane test) and Example 5 infeasible (Fig 12.6)"
+   },
+   "objective": "existence check on unbounded regions; infeasibility",
+   "cbseCorrespondence": "V.1#03.b, #04.c",
+   "boundary": "CORRECT: required figure linkage (Figs 12.5–12.6, L-12.CORNER.EX4) was absent",
+   "prerequisiteDemand": "LP-02",
+   "representationDemand": "Figs 12.5–12.6 REQUIRED",
+   "restrictions": "check needed only when unbounded",
+   "verdict": "CORRECTED",
+   "currentObjective": "Decide whether an optimum exists on an unbounded feasible region using the open half-plane check, and recognise an infeasible problem.",
+   "currentPrimaryRequirements": [
+    "V.1#03.b",
+    "V.1#04.c"
+   ]
+  },
+  {
+   "unitId": "C12-PRB-04",
+   "selection": [
+    "BRIEF_NAMED"
+   ],
+   "sourceScope": {
+    "cited": [
+     "13.4"
+    ],
+    "pagesReread": [
+     12,
+     13,
+     14,
+     16
+    ],
+    "evidence": "Definition 2 via P(F|E) = P(F); three events; Example 14; Note on complements"
+   },
+   "objective": "test and use independence",
+   "cbseCorrespondence": "VI.1#03.a–c",
+   "boundary": "RETAIN; ERR-54 bridge stays an authoring safeguard (no binomial unit)",
+   "prerequisiteDemand": "PRB-03, C11-PRB-03",
+   "representationDemand": "Fig 13.3 optional",
+   "restrictions": "four conditions for three events",
+   "verdict": "RETAIN",
+   "currentObjective": "Decide whether events are independent using P(E ∩ F) = P(E)P(F), distinguish independence from mutual exclusivity, and extend to three events.",
+   "currentPrimaryRequirements": [
+    "VI.1#03.a",
+    "VI.1#03.b",
+    "VI.1#03.c"
+   ]
+  },
+  {
+   "unitId": "C12-PRB-06",
+   "selection": [
+    "HIGH_MATH_RISK"
+   ],
+   "sourceScope": {
+    "cited": [
+     "13.5"
+    ],
+    "pagesReread": [
+     21,
+     22,
+     23,
+     26
+    ],
+    "evidence": "Remark on priors/posteriors (p21), Examples 16–21; p26 also holds a random-variables Remark"
+   },
+   "objective": "apply Bayes' theorem",
+   "cbseCorrespondence": "VI.1#05.a–b",
+   "boundary": "RETAIN; the random-variables Remark is recorded as a NON_REQUIRED_REMARK sub-scope of §13.5 (no unit)",
+   "prerequisiteDemand": "PRB-05",
+   "representationDemand": "L-13.BOXES optional",
+   "restrictions": "P(A) ≠ 0",
+   "verdict": "RETAIN",
+   "currentObjective": "Use Bayes' theorem to compute posterior probabilities P(Eᵢ|A) from priors and likelihoods, naming each.",
+   "currentPrimaryRequirements": [
+    "VI.1#05.a",
+    "VI.1#05.b"
+   ]
+  }
+ ],
+ "decompositionDefects": [
+  {
+   "id": "DD-01",
+   "unit": "C12-DET-06",
+   "kind": "MATHEMATICAL",
+   "defect": "objective said consistency is decided 'using |A| and (adj A)B' — the test is inconclusive when (adj A)B = O (A = diag(1,0,0), B = (1,1,0)ᵀ is inconsistent)",
+   "resolution": "objective, restrictions, misconceptions and safeguards corrected; ERR-57 added; exact fixtures"
+  },
+  {
+   "id": "DD-02",
+   "unit": "C12-AOD-06",
+   "kind": "ASSESSMENT_METADATA",
+   "defect": "SUMMATIVE_CORE without any owned CBSE child, contradicting the vocabulary",
+   "resolution": "SUMMATIVE_SUPPORTING with the CBSE topic quote; builder now enforces SUMMATIVE_CORE ⇔ owned child"
+  },
+  {
+   "id": "DD-03",
+   "unit": "C12-VEC-06",
+   "kind": "SCOPE_GOVERNANCE",
+   "defect": "unit-level SUMMATIVE_CORE treated the external-division fragment as explicitly prescribed",
+   "resolution": "per-fragment and per-child scope basis and summative eligibility recorded"
+  },
+  {
+   "id": "DD-04",
+   "unit": "C12-INT-15",
+   "kind": "EVIDENCE_LABEL",
+   "defect": "atomic child III.3#10.a still said P0–P6",
+   "resolution": "label corrected to P0–P7 at the generator, history kept; properties fixture-verified"
+  },
+  {
+   "id": "DD-05",
+   "unit": "C12-VEC-06",
+   "kind": "REPRESENTATION_LINKAGE",
+   "defect": "figuresInSourceScope empty although Figs 10.16–10.17 are on its pages (figures were indexed at section level only)",
+   "resolution": "figure presence now derived from page extents of every cited scope; required/optional links authored and validated for all units"
+  },
+  {
+   "id": "DD-06",
+   "unit": "C12-LP-03",
+   "kind": "REPRESENTATION_LINKAGE",
+   "defect": "visually dependent unit had no required figure link",
+   "resolution": "Figs 12.5–12.6 and L-12.CORNER.EX4 linked as REQUIRED"
+  },
+  {
+   "id": "DD-07",
+   "unit": "(graph)",
+   "kind": "PREREQUISITE",
+   "defect": "REQUIRED edges that were helpful, redundant or wrong (see edge audit)",
+   "resolution": "13 edge changes; queue now ordered by REQUIRED edges only"
+  },
+  {
+   "id": "DD-08",
+   "unit": "C12-DET-03",
+   "kind": "PREREQUISITE",
+   "defect": "HELPFUL edge from C11-STL-01 (slope) justified as 'coordinates of points' — wrong object",
+   "resolution": "edge removed"
+  },
+  {
+   "id": "DD-09",
+   "unit": "C12-REL-05 / C12-CTY-07",
+   "kind": "ARCHITECTURE",
+   "defect": "REL-05 classed EXTENDABLE though compose() exists; CTY-07 classed REUSABLE though it differentiates",
+   "resolution": "REL-05 → REUSABLE, CTY-07 → EXTENDABLE (derivatives), verified against src/curriculum"
+  },
+  {
+   "id": "DD-10",
+   "unit": "(readiness)",
+   "kind": "READINESS",
+   "defect": "readiness derived from errataRefs only; units with obligations, owner decisions, restrictions or required representations looked unconditioned",
+   "resolution": "typed mandatory checks per unit; readiness derived from all check types"
+  },
+  {
+   "id": "DD-11",
+   "unit": "§13.5",
+   "kind": "SOURCE_ACCOUNTING",
+   "defect": "random-variables Remark inside §13.5 not accounted",
+   "resolution": "recorded as NON_REQUIRED_REMARK sub-scope; no unit"
+  },
+  {
+   "id": "DD-12",
+   "unit": "(tests)",
+   "kind": "TEST_QUALITY",
+   "defect": "c12.14 test asserted that 86 differs from unrelated denominators",
+   "resolution": "replaced by rationale and accounting checks"
+  }
+ ],
+ "defectsVsSourceErrors": "DD-xx are decomposition defects (our records); ERR-xx are source findings in CLASS12_SOURCE_ERRATA.json",
+ "multiArtifactReview": [
+  {
+   "unitId": "C12-REL-01",
+   "riskSources": [
+    "MULTIPLE_OBJECTS"
+   ],
+   "decision": "RETAIN",
+   "why": "five properties of one object (a relation) with one reasoning pattern (quantified test vs counterexample); a lesson may need two passes, the canonical objective is one"
+  },
+  {
+   "unitId": "C12-MAT-04",
+   "riskSources": [
+    "HIGH_REQUIREMENT_COUNT_ONLY"
+   ],
+   "decision": "RETAIN",
+   "why": "four children are two operations and their properties: one linear-structure objective"
+  },
+  {
+   "unitId": "C12-MAT-06",
+   "riskSources": [
+    "MISCONCEPTION_LOAD",
+    "PROOF_APPLICATION_SEPARATION"
+   ],
+   "decision": "RETAIN",
+   "why": "properties and the two counterexample phenomena share one goal (what matrix products do and do not obey)"
+  },
+  {
+   "unitId": "C12-DET-05",
+   "riskSources": [
+    "PROCEDURAL_BREADTH"
+   ],
+   "decision": "RETAIN",
+   "why": "adjoint, singularity and inverse are one algorithm; lesson split possible at pilot"
+  },
+  {
+   "unitId": "C12-CTY-07",
+   "riskSources": [
+    "MULTIPLE_OBJECTS",
+    "MULTIPLE_DISTINCT_OBJECTIVES"
+   ],
+   "decision": "RETAIN_WITH_PILOT_QUESTION",
+   "why": "CBSE lists 'concept of exp/log' and 'derivatives of exp/log' separately; kept as one canonical unit because §5.4 teaches them as one sequence, but this is the strongest split candidate for C12-Q4"
+  },
+  {
+   "unitId": "C12-AOD-06",
+   "riskSources": [
+    "REPRESENTATION_CHANGE",
+    "PROCEDURAL_BREADTH"
+   ],
+   "decision": "RETAIN",
+   "why": "modelling contexts vary (geometry, cost, volume) but the objective is one modelling-and-justification pattern"
+  },
+  {
+   "unitId": "C12-INT-05",
+   "riskSources": [
+    "HIGH_REQUIREMENT_COUNT_ONLY",
+    "PROOF_APPLICATION_SEPARATION"
+   ],
+   "decision": "RETAIN",
+   "why": "six forms of one family; derivation vs application may need two artifacts"
+  },
+  {
+   "unitId": "C12-INT-11",
+   "riskSources": [
+    "HIGH_REQUIREMENT_COUNT_ONLY"
+   ],
+   "decision": "RETAIN",
+   "why": "four radical forms of one family"
+  },
+  {
+   "unitId": "C12-INT-13",
+   "riskSources": [
+    "PROOF_APPLICATION_SEPARATION"
+   ],
+   "decision": "RETAIN",
+   "why": "the theorems are stated without proof; one conceptual link"
+  },
+  {
+   "unitId": "C12-AOI-01",
+   "riskSources": [
+    "REPRESENTATION_CHANGE"
+   ],
+   "decision": "RETAIN",
+   "why": "vertical and horizontal strips are two representations of one method"
+  },
+  {
+   "unitId": "C12-AOI-02",
+   "riskSources": [
+    "MULTIPLE_OBJECTS",
+    "REPRESENTATION_CHANGE"
+   ],
+   "decision": "RETAIN",
+   "why": "three conics share the symmetry-and-radical method; the parabola needs a new worked example (obligation), not a new unit"
+  },
+  {
+   "unitId": "C12-DE-04",
+   "riskSources": [
+    "PROCEDURAL_BREADTH"
+   ],
+   "decision": "RETAIN",
+   "why": "test + substitution + separation is one method"
+  },
+  {
+   "unitId": "C12-DE-05",
+   "riskSources": [
+    "PROCEDURAL_BREADTH",
+    "MISCONCEPTION_LOAD"
+   ],
+   "decision": "RETAIN",
+   "why": "two forms (in x and in y) of one method; four source defects are safeguards, not objectives"
+  },
+  {
+   "unitId": "C12-VEC-03",
+   "riskSources": [
+    "HIGH_REQUIREMENT_COUNT_ONLY",
+    "MULTIPLE_OBJECTS"
+   ],
+   "decision": "RETAIN",
+   "why": "a classification objective; five children are five type names"
+  },
+  {
+   "unitId": "C12-VEC-09",
+   "riskSources": [
+    "REPRESENTATION_CHANGE",
+    "MULTIPLE_OBJECTS"
+   ],
+   "decision": "RETAIN",
+   "why": "definition, orientation, component formula and area belong to one product"
+  },
+  {
+   "unitId": "C12-3DG-04",
+   "riskSources": [
+    "PROOF_APPLICATION_SEPARATION"
+   ],
+   "decision": "RETAIN",
+   "why": "derivation and computation of one distance"
+  },
+  {
+   "unitId": "C12-LP-02",
+   "riskSources": [
+    "PROCEDURAL_BREADTH",
+    "REPRESENTATION_CHANGE"
+   ],
+   "decision": "RETAIN",
+   "why": "graph + corner table is one method"
+  }
+ ],
+ "overlapReview": [
+  {
+   "units": [
+    "C12-AOD-05",
+    "C12-AOD-06"
+   ],
+   "classification": "DELIBERATE_APPLICATION",
+   "why": "AOD-06 applies endpoint/global reasoning to modelled domains; AOD-05 teaches it on given intervals"
+  },
+  {
+   "units": [
+    "C12-AOD-03",
+    "C12-AOD-06"
+   ],
+   "classification": "DELIBERATE_APPLICATION",
+   "why": "the first derivative test is used as a tool in AOD-06; its objective is modelling and justification, not the test"
+  },
+  {
+   "units": [
+    "C12-AOD-04",
+    "C12-AOD-06"
+   ],
+   "classification": "DELIBERATE_APPLICATION",
+   "why": "the second derivative test is used as a tool; the refined objective forbids re-teaching it"
+  },
+  {
+   "units": [
+    "C12-INT-03",
+    "C12-INT-04"
+   ],
+   "classification": "COMPLEMENTARY_REASONING",
+   "why": "INT-04 rewrites with identities and makes no change of variable; INT-03 changes the variable (the source shows both routes for sin³x)"
+  },
+  {
+   "units": [
+    "C12-MAT-02",
+    "C12-MAT-03"
+   ],
+   "classification": "UNDECIDED_PENDING_PILOT",
+   "why": "classification vs solving: two canonical units; whether they share one artifact is tested by the pilot, not decided here"
+  }
+ ],
+ "learnArtifactDenominator": null
+}

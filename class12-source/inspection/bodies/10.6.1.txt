@@ -1,0 +1,35 @@
+[p18:26] 10.6.1 Scalar (or dot) product of two vectors
+[p18:27] Definition 2 The scalar product of two nonzero vectors                  , denoted by         , is
+[p19:0]       defined as                                =
+[p19:1] where, θ is the angle between                                      (Fig 10.19).
+[p19:2] If either                   then θ is not defined, and in this case, we                 Fig 10.19
+[p19:3] define
+[p19:4] Observations
+[p19:5]   1.         is a real number.
+[p19:6]   2. Let                 be two nonzero vectors, then                       if and only if          are
+[p19:7]         perpendicular to each other. i.e.
+[p19:8]   3. If θ = 0, then
+[p19:9]         In particular,           as θ in this case is 0.
+[p19:10]                     r   r       r r
+[p19:11]   4. If θ = π, then a ⋅ b = − | a | | b |
+[p19:12]         In particular,                    , as θ in this case is π.
+[p19:13]   5. In view of the Observations 2 and 3, for mutually perpendicular unit vectors
+[p19:14]          iˆ, ˆj and kˆ, we have
+[p19:15]                                 iˆ ⋅ iˆ = ˆj ⋅ ˆj = kˆ ⋅ kˆ = 1,
+[p19:16]                                 iˆ ⋅ ˆj = ˆj ⋅ kˆ = kˆ ⋅ iˆ = 0
+[p19:17]   6. The angle between two nonzero vectors                              is given by
+[p19:18]                                                or
+[p19:19]   7. The scalar product is commutative. i.e.
+[p19:20]                                                                    (Why?)
+[p19:21] Two important properties of scalar product
+[p19:22] Property 1 (Distributivity of scalar product over addition) Let                                     be
+[p19:23] any three vectors, then
+[p20:0]        Property 2 Let                        be any two vectors, and l be any scalar. Then
+[p20:1]     If two vectors                       are given in component form as a1iˆ + a2 ˆj + a3kˆ and
+[p20:2] b1iˆ + b2 ˆj + b3 kˆ , then their scalar product is given as
+[p20:3]              = (a1iˆ + a2 ˆj + a3kˆ ) ⋅ (b1iˆ + b2 ˆj + b3kˆ )
+[p20:4]              = a1iˆ ⋅ (b1iˆ + b2 ˆj + b3kˆ ) + a2 ˆj ⋅ (b1iˆ + b2 ˆj + b3 kˆ ) + a3kˆ ⋅ (b1iˆ + b2 ˆj + b3 kˆ)
+[p20:5]              = a1b1 (iˆ ⋅ iˆ) + a1b2 (iˆ ⋅ ˆj ) + a1b3 (iˆ ⋅ kˆ ) + a2b1 ( ˆj ⋅ iˆ) + a2b2 ( ˆj ⋅ ˆj ) + a2b3 ( ˆj ⋅ kˆ)
+[p20:6]                + a3b1 ( kˆ ⋅ iˆ) + a3b2 (kˆ ⋅ ˆj ) + a3b3 ( kˆ ⋅ kˆ ) (Using the above Properties 1 and 2)
+[p20:7]              = a1b1 + a2b2 + a3b3                                                  (Using Observation 5)
+[p20:8] Thus                      = a1b1 + a2b2 + a3b3

@@ -1,0 +1,186 @@
+{
+ "checkpoint": "121",
+ "canonicalVersion": "0.84.0-c12.13-inspection-hardened",
+ "archiveClass": "HARDENED (source inspection)",
+ "verdict": "CLASS_12_SOURCE_INSPECTION_HARDENED — AWAITING_OWNER_DECOMPOSITION_AUTHORIZATION",
+ "verdictScope": "source inspection only. Canonical decomposition is NOT authorized (CLASS12_SEQUENCING_EXCEPTION.json decompositionAuthorization; policy question C12-Q8). Class 12 canonical units and Learn artifacts: 0.",
+ "base": {
+  "archive": "pragati-c12_12-inspection-FIRST-GREEN.zip",
+  "sha256": "a3f2aa54b81a1d0b97e0517c6698a39b12f6cd5a5bc0855085513a88561e6f59",
+  "bytes": 131005982,
+  "preserved": true
+ },
+ "denominators": {
+  "chapters": 13,
+  "sections": 65,
+  "subsections": 47,
+  "pdfPages": 484,
+  "printedFolios": 458,
+  "miscExercises": 12,
+  "status": "preserved, not reopened"
+ },
+ "visual": {
+  "required": 120,
+  "labelsVerified": 101,
+  "layoutContentsVerified": 19,
+  "complete": true,
+  "change": "labels, relationships and layout contents must now be substantive (generic text rejected); counts unchanged"
+ },
+ "notation": {
+  "required": 289,
+  "visuallyVerified": 289,
+  "recordPageOccurrences": 976,
+  "recordPageOccurrencesRead": 976,
+  "detectorFalsePositivePageOccurrences": 19,
+  "detectorFalsePositiveChange": "18 → 19: lemh202 p8 (Historical Note quotes '∫' only) now carries an explicit FALSE POSITIVE account",
+  "evidenceContract": {
+   "granularity": "PAGE_FAMILY",
+   "expressionLevel": false,
+   "familyReadingsAssessed": 743,
+   "familyReadingsRejected": 0,
+   "evidenceReasons": {
+    "FALSE_POSITIVE_ACCOUNTED": 19,
+    "FAMILY_SEMANTICS_STATED": 957
+   }
+  },
+  "pagesReReadUnderContract": 39,
+  "complete": true
+ },
+ "pageAccounting": {
+  "instructionalPagesRequiringMeaningInspection": 413,
+  "instructionalPagesMeaningInspected": 413,
+  "nonInstructionalNarrativePagesReadAndAccounted": 9,
+  "referenceOrNonInstructionalPagesAccounted": 62,
+  "unresolvedPages": 0,
+  "reconciles": true
+ },
+ "orphanReadings": 0,
+ "provenanceAudit": {
+  "inheritedPages": 226,
+  "auditedPages": 36,
+  "auditedPerChapter": {
+   "1": 3,
+   "2": 5,
+   "3": 4,
+   "4": 6,
+   "5": 6,
+   "6": 6,
+   "7": 6
+  },
+  "claimsChecked": 128,
+  "claimsMatched": 122,
+  "discrepanciesBySeverity": {
+   "MEDIUM": 5,
+   "LOW": 1
+  },
+  "pagesWithDiscrepancy": 6,
+  "exhaustive": false
+ },
+ "encodingScan": "exactly 7 pages, 18 occurrences: lemh101 p11 (ERR-10), lemh102 p2 (ERR-56, new), lemh104 p14 (no visible loss), lemh104 p21 (ERR-16), lemh104 p23 (ERR-17), lemh104 p24 (ERR-17), lemh1an p3 (Answers, reference only)",
+ "mutationTests": {
+  "mutations": 11,
+  "allBreakClosure": true,
+  "baselineCloses": true,
+  "productionUntouched": true
+ },
+ "errata": {
+  "total": 56,
+  "new": [
+   "ERR-56"
+  ],
+  "byClassification": {
+   "EXTRACTION_DEFECT": 4,
+   "PRINTED_FIGURE_ERROR": 3,
+   "PRINTED_MATHEMATICAL_ERROR": 19,
+   "PRINTED_NOTATION_ERROR": 11,
+   "REFERENCE_MISMATCH": 12,
+   "SOURCE_ENCODING_DEFECT": 4,
+   "TEACHING_GAP": 2,
+   "UNRESOLVED_AMBIGUITY": 1
+  },
+  "bySourceStatus": {
+   "CONTENT_LEVEL": 5,
+   "PRINTED_IN_SOURCE_FILE": 43,
+   "RENDERED_ONLY_ENCODING_DEFECT": 4,
+   "TEXT_LAYER_ONLY": 4
+  },
+  "byConfidence": {
+   "HIGH": 53,
+   "MEDIUM": 3
+  },
+  "confirmedPrintedErrors": 33,
+  "reverifiedC121": 47,
+  "computationallyVerified": 15,
+  "computationChecksAllHold": true,
+  "reclassified": {
+   "ERR-10/16/17": "PRINTED_MATHEMATICAL_ERROR → SOURCE_ENCODING_DEFECT",
+   "ERR-08": "NOTATION_AMBIGUITY → TEACHING_GAP",
+   "ERR-37": "PRINTED_MATHEMATICAL_ERROR → UNRESOLVED_AMBIGUITY",
+   "ERR-55": "REFERENCE_MISMATCH → PRINTED_NOTATION_ERROR",
+   "ERR-19": "tick-label part downgraded to unresolved; point label confirmed",
+   "ERR-54": "'cannot be solved' → solvable from earlier knowledge, missing bridge (still TEACHING_GAP)"
+  }
+ },
+ "atomicAudit": {
+  "parents": 83,
+  "children": 185,
+  "changed": false
+ },
+ "authoringObligations": {
+  "count": 4,
+  "gapKinds": {
+   "CONCEPT_ABSENT": 0,
+   "STATED_BUT_UNDER_EXPLAINED": 2,
+   "MISSING_WORKED_EXAMPLE": 2,
+   "OPTIONAL_EXPANSION": 0
+  },
+  "allOpenRequired": true
+ },
+ "architectureGapAudit": {
+  "REUSABLE": 4,
+  "EXTENDABLE": 12,
+  "NEW_MODEL_REQUIRED": 10,
+  "UNRESOLVED": 1
+ },
+ "architectureTradeoffs": [
+  "SHARED_TYPED_EXPRESSION_ARCHITECTURE",
+  "NARROW_SEMANTIC_MODELS",
+  "HYBRID"
+ ],
+ "policy": {
+  "C12-Q1": "RESOLVED",
+  "C12-Q2": "RESOLVED",
+  "C12-Q3": "RESOLVED",
+  "C12-Q4": "OPEN",
+  "C12-Q5": "RESOLVED_FOR_CORE_SOURCE_SET",
+  "C12-Q6": "OWNER_SCOPE_DECISION_RECORDED",
+  "C12-Q7": "OPEN_OWNER_DECISION",
+  "C12-Q8": "OPEN_OWNER_DECISION"
+ },
+ "class11": {
+  "gate": "AWAITING_HUMAN_REVIEW",
+  "units": 93,
+  "artifacts": 90,
+  "coverage": "93 / 93",
+  "queue": 0,
+  "sent": 0,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0,
+  "packets": 25,
+  "frozenTreeDigest": "f3d2f242b5752487cee74e1c19d7acfde44b5df15f990484485c18f531b9b4aa (test-pinned, unchanged)"
+ },
+ "class12CanonicalUnits": 0,
+ "class12LearnArtifacts": 0,
+ "tests": "159 files / 3370 tests / 0 failures / 0 skipped, exit 0; 159 discovered = 159 run, each once (+1 file, +18 tests vs 158 / 3352); tsc exit 0",
+ "readingsProvenance": "chapters 1–7 pages 1–40 remain ACCEPTED_WITH_DISCLOSED_PROVENANCE; c121 re-compared 36 of 226 inherited pages (risk-stratified, not exhaustive) and exhaustively scanned every page for the undefined-glyph defect class; the hidden-turn draft audit is preserved under inspection/history and not counted",
+ "notDone": [
+  "no source acquisition",
+  "no canonical units, lessons or Learn artifacts",
+  "no mathematical models implemented",
+  "no practice, CAT or Growth content",
+  "no deployment",
+  "no human review manufactured",
+  "PDFs unaltered"
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "generatedBy": "tools/class12/sequencingException.py (checkpoint 119, c12.11; authorization record c121; decomposition authorized c122; consequence reconciled c123; pilot authorization recorded c124)",
+ "class11Gate": {
+  "file": "class11-review/CLASS12_GATE.json",
+  "sha256": "00e5ece45b174c3f62099a84b2b2173f2e87c2290b1b0e983675e784829f6bc9",
+  "gate": "CLASS_12_DECOMPOSITION_START",
+  "stateAsRead": "AWAITING_HUMAN_REVIEW"
+ },
+ "exception": "OWNER_AUTHORIZED_SEQUENCING_EXCEPTION",
+ "scope": "Class XII SOURCE INSPECTION (checkpoints 116–121) and, by owner authorization in checkpoint 122, CANONICAL INSTRUCTIONAL DECOMPOSITION and its verification. No lessons, Learn artifacts or semantic models are created under this exception.",
+ "scopeHistory": [
+  {
+   "through": "checkpoint 121",
+   "scope": "Class XII SOURCE INSPECTION only (checkpoints 116–121)"
+  },
+  {
+   "from": "checkpoint 122",
+   "scope": "source inspection + canonical decomposition and decomposition verification"
+  },
+  {
+   "from": "checkpoint 124",
+   "scope": "unchanged for this exception; a SEPARATE owner authorization (learnAuthoringPilotAuthorization) covers Learn authoring of six named pilot units"
+  }
+ ],
+ "notAJudgement": "The Class XI gate is not classified CLEAR, MANAGEABLE or BLOCKING by this record or by any automation; it stays as read.",
+ "consequenceIfBlocking": "A future BLOCKING Class 11 human-review outcome may require revisiting completed Class 12 decomposition and future artifact-granularity decisions.",
+ "consequenceIfBlockingHistory": [
+  {
+   "through": "checkpoint 122 (c12.14)",
+   "text": "A BLOCKING human outcome would require revisiting the decomposition approach before Class XII canonical decomposition begins (architecture audit capability 'unit-to-lesson decomposition approach' is UNRESOLVED for this reason).",
+   "supersededIn": "checkpoint 123 (c12.15)",
+   "why": "decomposition has begun and reached first-green; the wording described a state that no longer exists"
+  }
+ ],
+ "hardeningCheckpoint": "checkpoint 123 hardened the decomposition under the same exception (verification only)",
+ "humanReviewCounts": {
+  "sent": 0,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0,
+  "source": "frozen Class XI record; not re-derived here"
+ },
+ "scopeExtendedThrough": "checkpoint 122 (canonical decomposition)",
+ "decompositionAuthorization": {
+  "status": "AUTHORIZED",
+  "record": "OWNER_AUTHORIZED_CLASS_12_CANONICAL_DECOMPOSITION_WITH_CLASS_11_REVIEW_DEFERRED",
+  "decidedAt": "checkpoint 122 owner brief, section 1",
+  "registerQuestion": "see CLASS12_POLICY_REGISTER.json question C12-Q8",
+  "covers": [
+   "canonical instructional decomposition",
+   "decomposition verification"
+  ],
+  "doesNotAuthorize": [
+   "Class 12 Learn authoring",
+   "implementation of semantic models",
+   "Class 11 publication",
+   "fabricated human-review outcomes",
+   "deployment"
+  ],
+  "class11ReviewDeferred": true,
+  "acceptedRisk": "a future BLOCKING Class 11 human-review outcome may require revisiting Class 12 decomposition or artifact-granularity decisions",
+  "notDecidedByAutomation": true,
+  "history": [
+   {
+    "checkpoint": "121",
+    "status": "NOT_AUTHORIZED",
+    "exactOwnerDecisionNeeded": "(a) complete the Class XI human review so the gate clears, or (b) explicitly extend this exception to canonical decomposition"
+   },
+   {
+    "checkpoint": "122",
+    "status": "AUTHORIZED",
+    "optionChosen": "(b) exception extended; Class XI review deliberately deferred"
+   }
+  ]
+ },
+ "learnAuthoringPilotAuthorization": {
+  "status": "AUTHORIZED",
+  "record": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+  "decidedAt": "checkpoint 124 owner brief, section 1",
+  "authorizedUnits": [
+   "C12-REL-05",
+   "C12-MAT-01",
+   "C12-MAT-02",
+   "C12-MAT-03",
+   "C12-MAT-04",
+   "C12-VEC-01"
+  ],
+  "covers": [
+   "Learn artifacts for the authorized units only",
+   "the minimum semantic models those units need",
+   "their mathematical representations",
+   "application integration",
+   "local verification"
+  ],
+  "doesNotAuthorize": [
+   "authoring of the remaining Class 12 units",
+   "publication",
+   "deployment",
+   "fabricated human-review outcomes",
+   "a universal expression engine or general symbolic system",
+   "matrix-by-matrix multiplication, determinants, inverses, rank or linear-system solving",
+   "vector addition, dot or cross products, section formula or external division",
+   "CAT, Growth, Exemplar or Lab Manual development"
+  ],
+  "class11Review": "remains deliberately deferred; Class 11 stays AWAITING_HUMAN_REVIEW",
+  "acceptedRisk": "possible future rework arising from Class 11 human-review findings, accepted by the owner",
+  "authorizedModules": [
+   "class12PilotSections.ts",
+   "class12Pilot.ts"
+  ],
+  "proposal": "class12-source/CLASS12_AUTHORING_PILOT_PROPOSAL.json",
+  "notDecidedByAutomation": true,
+  "history": [
+   {
+    "checkpoint": "123",
+    "status": "NOT_AUTHORIZED",
+    "recordNeeded": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+    "why": "this exception covers canonical decomposition and its verification only; Learn authoring and semantic-model implementation need a separate, explicit owner decision",
+    "mustName": [
+     "the exact pilot units",
+     "the minimum semantic support that may be implemented for them",
+     "that Class 11 human review stays deferred (or is completed first)",
+     "that nothing is published or deployed"
+    ]
+   },
+   {
+    "checkpoint": "124",
+    "status": "AUTHORIZED",
+    "record": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT"
+   }
+  ]
+ }
+}

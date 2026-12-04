@@ -1,0 +1,310 @@
+[p34:20] 5.7 Second Order Derivative
+[p34:21] Let             y = f (x). Then
+[p34:22]                  dy
+[p34:23]                      = f ′(x)                                                             ... (1)
+[p34:24]                  dx
+[p34:25]       If f ′(x) is differentiable, we may differentiate (1) again w.r.t. x. Then, the left hand
+[p34:26]                   d  dy 
+[p34:27] side becomes           which is called the second order derivative of y w.r.t. x and
+[p34:28]                   dx  dx 
+[p34:29]                d2y
+[p34:30] is denoted by        . The second order derivative of f (x) is denoted by f ″(x). It is also
+[p34:31]                 dx 2
+[p34:32] denoted by D2 y or y″ or y2 if y = f (x). We remark that higher order derivatives may be
+[p34:33] defined similarly.
+[p35:0]                   d2y
+[p35:1] Example 35 Find        , if y = x3 + tan x.
+[p35:2]                   dx 2
+[p35:3] Solution Given that y = x3 + tan x. Then
+[p35:4]                                   dy
+[p35:5]                                      = 3x2 + sec2 x
+[p35:6]                                   dx
+[p35:7]                                 d2y     d ( 2
+[p35:8] Therefore                          2 =
+[p35:9]                                             3x + sec2 x )
+[p35:10]                                 dx      dx
+[p35:11]                                      = 6x + 2 sec x . sec x tan x = 6x + 2 sec2 x tan x
+[p35:12]                                                         d2y
+[p35:13] Example 36 If y = A sin x + B cos x, then prove that         + y=0.
+[p35:14]                                                         dx 2
+[p35:15] Solution We have
+[p35:16]                                   dy
+[p35:17]                                      = A cos x – B sin x
+[p35:18]                                   dx
+[p35:19]                                 d2y     d
+[p35:20] and                                2 =     (A cos x – B sin x)
+[p35:21]                                 dx     dx
+[p35:22]                                      = – A sin x – B cos x = – y
+[p35:23]                             d2y
+[p35:24] Hence                            +y=0
+[p35:25]                             dx 2
+[p35:26]                                               d2y     dy
+[p35:27] Example 37 If y = 3e2x + 2e3x, prove that        2
+[p35:28]                                                    − 5 + 6y = 0 .
+[p35:29]                                               dx      dx
+[p35:30] Solution Given that y = 3e2x + 2e3x. Then
+[p35:31]                                   dy
+[p35:32]                                      = 6e2x + 6e3x = 6 (e2x + e3x)
+[p35:33]                                   dx
+[p35:34]                                 d2y
+[p35:35] Therefore                            = 12e2x + 18e3x = 6 (2e2x + 3e3x)
+[p35:36]                                 dx 2
+[p35:37]                     d2y     dy
+[p35:38] Hence                  2
+[p35:39]                          −5    + 6y = 6 (2e2x + 3e3x)
+[p35:40]                     dx      dx
+[p35:41]                                       – 30 (e2x + e3x) + 6 (3e2x + 2e3x) = 0
+[p36:0]                                                               d2y    dy
+[p36:1] Example 38 If y = sin–1 x, show that (1 – x2)                    2
+[p36:2]                                                                    −x =0.
+[p36:3]                                                               dx     dx
+[p36:4] Solution We have y = sin–1 x. Then
+[p36:5]                               dy                 1
+[p36:6]                                  =
+[p36:7]                               dx           (1 − x 2 )
+[p36:8]                                                dy
+[p36:9] or                                (1 − x 2 )      =1
+[p36:10]                                                dx
+[p36:11]                               d             dy 
+[p36:12]                                   (1 − x ) .  = 0
+[p36:13]                                          2
+[p36:14] So
+[p36:15]                               dx            dx 
+[p36:16] or                                (1 − x 2 ) ⋅
+[p36:17]                                                  d 2 y dy d
+[p36:18]                                                       + ⋅
+[p36:19]                                                  dx 2 dx dx
+[p36:20]                                                                    ( (1 − x ) ) = 0
+[p36:21]                                                                            2
+[p36:22]                                                  d 2 y dy    2x
+[p36:23] or                                (1 − x 2 ) ⋅       2
+[p36:24]                                                        − ⋅           =0
+[p36:25]                                                  dx     dx 2 1 − x 2
+[p36:26]                         d2y      dy
+[p36:27] Hence            (1 − x 2 )2
+[p36:28]                              −x =0
+[p36:29]                         dx       dx
+[p36:30] Alternatively, Given that y = sin–1 x, we have
+[p36:31]                               1
+[p36:32]                  y1 =                 , i.e., (1 − x 2 ) y 2 = 1
+[p36:33]                          1 − x2                           1
+[p36:34] So              (1 − x 2 ) . 2 y1 y2 + y12 (0 − 2 x) = 0
+[p36:35] Hence           (1 – x2) y2 – xy1 = 0
+[p36:36]                                            EXERCISE 5.7
+[p36:37] Find the second order derivatives of the functions given in Exercises 1 to 10.
+[p36:38]   1. x2 + 3x + 2                   2. x 20                            3. x . cos x
+[p36:39]   4. log x                         5. x3 log x                        6. ex sin 5x
+[p36:40]  7. e6x cos 3x             8. tan–1 x              9. log (log x)
+[p36:41] 10. sin (log x)
+[p36:42]                                          d2y
+[p36:43] 11. If y = 5 cos x – 3 sin x, prove that      + y=0
+[p36:44]                                          dx 2
+[p37:0]                                 d2y
+[p37:1] 12. If y = cos–1 x, Find             in terms of y alone.
+[p37:2]                                 dx 2
+[p37:3] 13. If y = 3 cos (log x) + 4 sin (log x), show that x2 y2 + xy1 + y = 0
+[p37:4]                                d2y           dy
+[p37:5]                 mx         nx
+[p37:6] 14. If y = Ae + Be , show that    2
+[p37:7]                                     − (m + n) + mny = 0
+[p37:8]                                dx            dx
+[p37:9]                                                     d2y
+[p37:10] 15. If y = 500e7x + 600e– 7x, show that                  = 49 y
+[p37:11]                                                     dx 2
+[p37:12]                                                          2
+[p37:13]                                           d 2 y  dy 
+[p37:14] 16. If ey (x + 1) = 1, show that               = 
+[p37:15]                                           dx 2  dx 
+[p37:16] 17. If y = (tan–1 x)2, show that (x2 + 1)2 y2 + 2x (x2 + 1) y1 = 2
+[p37:17]                                  Miscellaneous Examples
+[p37:18] Example 39 Differentiate w.r.t. x, the following function:
+[p37:19]                        1
+[p37:20]  (i)     3x + 2 +                        (ii) log7 (log x)
+[p37:21]                      2x2 + 4
+[p37:22] Solution
+[p37:23]                                                         1                 1
+[p37:24]                                      1                                −
+[p37:25]  (i) Let y =     3x + 2 +                  = (3x + 2) 2 + (2 x + 4) 2
+[p37:26]                                                                   2
+[p37:27]                                 2 x2 + 4
+[p37:28]                                                                    2
+[p37:29]        Note that this function is defined at all real numbers x > − . Therefore
+[p37:30]                                                                    3
+[p37:31]                                  1                                            1
+[p37:32]             dy  1           −1 d            1           − −1 d
+[p37:33]                = (3 x + 2) 2 ⋅ (3 x + 2) +  −  (2 x + 4) 2 ⋅ (2 x + 4)
+[p37:34]                                                      2             2
+[p37:35]             dx  2              dx           2                dx
+[p37:36]                                      1                        3
+[p37:37]                 1        −            1          −
+[p37:38]                = (3x + 2) 2 ⋅ (3) −   (2 x + 4) 2 ⋅ 4 x
+[p37:39]                                               2
+[p37:40]                 2                      2
+[p37:41]                         3                2x
+[p37:42]                =              −                 3
+[p37:43]                      2 3x + 2
+[p37:44]                                      ( 2x2 + 4) 2
+[p37:45]                                                  2
+[p37:46]        This is defined for all real numbers x > − .
+[p37:47]                                                  3
+[p38:0]                             log (log x)
+[p38:1]  (ii) Let y = log7 (log x) =             (by change of base formula).
+[p38:2]                                log 7
+[p38:3]       The function is defined for all real numbers x > 1. Therefore
+[p38:4]                                 dy     1 d
+[p38:5]                                    =          (log (log x))
+[p38:6]                                 dx   log 7 dx
+[p38:7]                                           1     1   d
+[p38:8]                                     =              ⋅ (log x)
+[p38:9]                                         log 7 log x dx
+[p38:10]                                               1
+[p38:11]                                     =
+[p38:12]                                         x log 7 log x
+[p38:13] Example 40 Differentiate the following w.r.t. x.
+[p38:14]                                        sin x                           2 x +1 
+[p38:15]   (i) cos – 1 (sin x)     (ii) tan −1                    (iii) sin −1         
+[p38:16]                                        1 + cos x                       1 + 4x 
+[p38:17] Solution
+[p38:18]  (i) Let f (x) = cos – 1 (sin x). Observe that this function is defined for all real numbers.
+[p38:19]       We may rewrite this function as
+[p38:20]                                f (x) = cos – 1 (sin x)
+[p38:21]                                               π       
+[p38:22]                                     = cos −1  cos  − x 
+[p38:23]                                                    2  
+[p38:24]                                          π
+[p38:25]                                     =      −x
+[p38:26]                                          2
+[p38:27]       Thus                    f ′(x) = – 1.
+[p38:28]                              sin x 
+[p38:29]  (ii) Let f (x) = tan – 1             . Observe that this function is defined for all real
+[p38:30]                            1 + cos x 
+[p38:31]       numbers, where cos x ≠ – 1; i.e., at all odd multiplies of π. We may rewrite this
+[p38:32]       function as
+[p38:33]                                           −1  sin x 
+[p38:34]                                f (x) = tan              
+[p38:35]                                               1 + cos x 
+[p38:36]                                                      x      x 
+[p38:37]                                               2 sin   cos   
+[p38:38]                                          −1          2      2
+[p38:39]                                     = tan                         
+[p38:40]                                                          2 x      
+[p38:41]                                                     2cos
+[p38:42]                                                           2      
+[p39:0]                                         −1     x  x
+[p39:1]                                    = tan  tan    =
+[p39:2]                                              2  2
+[p39:3]                                         x
+[p39:4]       Observe that we could cancel cos   in both numerator and denominator as it
+[p39:5]                                        2
+[p39:6]                                              1.
+[p39:7]       is not equal to zero. Thus f ′(x) =
+[p39:8]                                              2
+[p39:9]                            2x + 1 
+[p39:10] (iii) Let f (x) = sin – 1          . To find the domain of this function we need to find all
+[p39:11]                            1 + 4x 
+[p39:12]                           2 x +1
+[p39:13]       x such that −1 ≤           ≤ 1 . Since the quantity in the middle is always positive,
+[p39:14]                          1 + 4x
+[p39:15]                                          2 x +1
+[p39:16]       we need to find all x such that            ≤ 1 , i.e., all x such that 2x + 1 ≤ 1 + 4x. We
+[p39:17]                                         1+ 4   x
+[p39:18]                                 1
+[p39:19]       may rewrite this as 2 ≤      + 2x which is true for all x. Hence the function
+[p39:20]                                 2x
+[p39:21]       is defined at every real number. By putting 2x = tan θ, this function may be
+[p39:22]       rewritten as
+[p39:23]                                                      x +1
+[p39:24]                                               −1  2      
+[p39:25]                                    f (x) = sin         x
+[p39:26]                                                  1 + 4 
+[p39:27]                                                −1  2 ⋅ 2 
+[p39:28]                                                         x
+[p39:29]                                          = sin                2
+[p39:30]                                                   1 + ( 2 x ) 
+[p39:31]                                               −1  2 tan θ 
+[p39:32]                                          = sin 
+[p39:33]                                                  1 + tan 2 θ 
+[p39:34]                                          = sin – 1 [sin 2θ]
+[p39:35]                                          = 2θ = 2 tan – 1 (2x)
+[p39:36]                                                       1             d x
+[p39:37]       Thus                         f ′(x) = 2 ⋅                 ⋅      (2 )
+[p39:38]                                                   1 + (2 )x 2       dx
+[p39:39]                                                 2
+[p39:40]                                          =          ⋅ (2 x )log 2
+[p39:41]                                              1 + 4x
+[p39:42]                                            2 x + 1 log 2
+[p39:43]                                          =
+[p39:44]                                               1 + 4x
+[p40:0] Example 41 Find f ′(x) if f (x) = (sin x)sin x for all 0 < x < π.
+[p40:1] Solution The function y = (sin x)sin x is defined for all positive real numbers. Taking
+[p40:2] logarithms, we have
+[p40:3]                                 log y = log (sin x)sin x = sin x log (sin x)
+[p40:4]                                 1 dy   d
+[p40:5] Then                                 =    (sin x log (sin x))
+[p40:6]                                 y dx   dx
+[p40:7]                                                                               1 d
+[p40:8]                                             = cos x log (sin x) + sin x .        ⋅ (sin x)
+[p40:9]                                                                             sin x dx
+[p40:10]                                             = cos x log (sin x) + cos x
+[p40:11]                                             = (1 + log (sin x)) cos x
+[p40:12]                  dy
+[p40:13] Thus                = y((1 + log (sin x)) cos x) = (1 + log (sin x)) ( sin x)sin x cos x
+[p40:14]                  dx
+[p40:15]                                                       dy
+[p40:16] Example 42 For a positive constant a find                , where
+[p40:17]                                                       dx
+[p40:18]                                          1                           a
+[p40:19]                                     t+         1
+[p40:20]                               y=a     and x =  t + 
+[p40:21]                                          t,
+[p40:22]                                                t
+[p40:23] Solution Observe that both y and x are defined for all real t ≠ 0. Clearly
+[p40:24]                          ( )
+[p40:25]                                             1
+[p40:26]                 dy   d t +1     t+ d       1
+[p40:27]                    =    a t = a   t
+[p40:28]                                         t +  ⋅ log a
+[p40:29]                 dt   dt             dt  t 
+[p40:30]                                             1
+[p40:31]                                             t 1 −
+[p40:32]                                        t+          1
+[p40:33]                                  = a              2 
+[p40:34]                                                        log a
+[p40:35]                                                    t 
+[p40:36]                                                     a −1
+[p40:37]                              dx      1                       d  1
+[p40:38] Similarly                       = a t +                  ⋅      t + 
+[p40:39]                              dt      t                       dt  t 
+[p40:40]                                                     a −1
+[p40:41]                                       1                        1
+[p40:42]                                  = a t +                 ⋅ 1 − 2 
+[p40:43]                                       t                     t 
+[p40:44] dx
+[p40:45]    ≠ 0 only if t ≠ ± 1. Thus for t ≠ ± 1,
+[p40:46] dt
+[p41:0]                                                        1
+[p41:1]                                              t+       1
+[p41:2]                                     dy     a t  1 − 2  log a
+[p41:3]                                 dy dt            t 
+[p41:4]                                   =    =          a −1
+[p41:5]                                 dx dx       1             1
+[p41:6]                                          a t +  ⋅  1 − 2 
+[p41:7]                                     dt      t          t 
+[p41:8]                                                        1
+[p41:9]                                                   t+
+[p41:10]                                               a        t log a
+[p41:11]                                           =                 a −1
+[p41:12]                                           1
+[p41:13]                                        at + 
+[p41:14]                                           t
+[p41:15]                             2           cos x
+[p41:16] Example 43 Differentiate sin x w.r.t. e .
+[p41:17] Solution Let u (x) = sin2 x and v (x) = e cos x. We want to find du = du / dx . Clearly
+[p41:18]                                                                  dv dv / dx
+[p41:19]        du                     dv
+[p41:20]           = 2 sin x cos x and    = e cos x (– sin x) = – (sin x) e cos x
+[p41:21]        dx                     dx
+[p41:22]                                       du   2sin x cos x       2cos x
+[p41:23] Thus                                     =                 = − cos x
+[p41:24]                                       dv   − sin x e cos x
+[p41:25]                                                                e

@@ -1,0 +1,220 @@
+{
+ "checkpoint": "124",
+ "version": "0.84.0-c12.16-authoring-pilot",
+ "verdict": "CLASS_12_AUTHORIZED_AUTHORING_PILOT_FIRST_GREEN",
+ "qualification": [
+  "six-unit pilot only: C12-REL-05, C12-MAT-01..04, C12-VEC-01 (7 artifacts)",
+  "core textbook scope",
+  "no human review",
+  "nothing published or deployed",
+  "80 units outside the authorization, not authored"
+ ],
+ "base": {
+  "archive": "pragati-c12_15-decomposition-HARDENED.zip",
+  "sha256": "426448cd2c655ada0ffdcc0766e895ff767c91742398938dcbe6ddf9d35fa89a",
+  "bytes": 131317572
+ },
+ "authorization": {
+  "record": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+  "units": [
+   "C12-REL-05",
+   "C12-MAT-01",
+   "C12-MAT-02",
+   "C12-MAT-03",
+   "C12-MAT-04",
+   "C12-VEC-01"
+  ],
+  "history": [
+   "c123 NOT_AUTHORIZED",
+   "c124 AUTHORIZED"
+  ]
+ },
+ "artifacts": {
+  "C12-REL-05": [
+   "ncert_lemh1_s1_4_f1_composition_lesson"
+  ],
+  "C12-MAT-01": [
+   "ncert_lemh1_s3_2_matrix_order_lesson"
+  ],
+  "C12-MAT-02": [
+   "ncert_lemh1_s3_3_types_lesson"
+  ],
+  "C12-MAT-03": [
+   "ncert_lemh1_s3_3_1_equality_lesson"
+  ],
+  "C12-MAT-04": [
+   "ncert_lemh1_s3_4_1_addition_lesson",
+   "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+  ],
+  "C12-VEC-01": [
+   "ncert_lemh2_s10_2_vectors_lesson"
+  ]
+ },
+ "coverage": {
+  "canonicalUnits": 86,
+  "authored": 6,
+  "remaining": 80,
+  "artifacts": 7,
+  "queue": {
+   "AUTHORED_DRAFT": 6,
+   "NOT_STARTED": 80
+  }
+ },
+ "preserved": {
+  "units": 86,
+  "core": 84,
+  "prerequisite": 2,
+  "children": 185,
+  "edgesRequired": 132,
+  "edgesHelpful": 25,
+  "ready": 37,
+  "readyWithSafeguards": 49,
+  "findings": 57,
+  "openObligations": 4
+ },
+ "class11": {
+  "units": 93,
+  "artifacts": 90,
+  "coverage": "93/93",
+  "queue": 0,
+  "sent": 0,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0,
+  "packets": 25,
+  "status": "AWAITING_HUMAN_REVIEW",
+  "frozenDigest": "f3d2f242b5752487cee74e1c19d7acfde44b5df15f990484485c18f531b9b4aa"
+ },
+ "srcPinMinusFootprint": {
+  "files": 381,
+  "sha256": "fb18cbd21de3b42bcb9cb2af36970f171620d4dc929bec8200dab5a319b37368",
+  "computedFrom": "pragati-c12_15-decomposition-HARDENED.zip"
+ },
+ "qa": {
+  "fullSuite": {
+   "filesDiscovered": 164,
+   "filesExecuted": 164,
+   "tests": 3452,
+   "passed": 3452,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "tsc": {
+   "exit": 0
+  },
+  "newTestFiles": {
+   "v0840C1216Class12Pilot.test.tsx": 13,
+   "v0840C1216Class12Matrix.test.tsx": 15,
+   "v0840C1216Class12Vector.test.tsx": 12
+  },
+  "mutationHarness": {
+   "cases": 21,
+   "passed": 21,
+   "realEvidenceUnchanged": true
+  },
+  "browserWalk": {
+   "file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.stageC.json",
+   "runs": 35,
+   "problems": 0,
+   "viewports": [
+    "320x700",
+    "390x844",
+    "768x1024",
+    "1024x768",
+    "1440x900"
+   ]
+  },
+  "allFamilyPresence": {
+   "file": "class12-source/inspection/CLASS12_PILOT_ALL_FAMILY_PRESENCE.stageC.txt",
+   "familiesWithNoFigure": 0
+  },
+  "publicSafe": {
+   "file": "class12-source/inspection/CLASS12_PILOT_PUBLIC_SAFE.json",
+   "problems": 0,
+   "negativeControl": "CLASS12_PILOT_PUBLIC_SAFE.negative-control.json (preview build, 4 problems: detector works)",
+   "envLocal": "absent",
+   "buildFlag": "VITE_ENABLE_AUTHORED_LEARN_PREVIEW unset",
+   "deployed": false
+  },
+  "environment": "headless Google Chrome (Linux) via Puppeteer; no Safari/Firefox/real devices"
+ },
+ "stageArchives": {
+  "A": {
+   "name": "pragati-c12_16-pilot-stageA-FIRST-GREEN.zip",
+   "bytes": 131377410,
+   "sha256": "266f2b32ce8609895529e09f1c5a794d2acd24efde30d591f5ad896039ffcf29"
+  },
+  "B": {
+   "name": "pragati-c12_16-pilot-stageB-FIRST-GREEN.zip",
+   "bytes": 131408614,
+   "sha256": "f09da3adf1f84864aacdffcd6a9ec10aa1937b8f69e6e4862f32313b0c849488"
+  },
+  "final": {
+   "name": "pragati-c12_16-authoring-pilot-FIRST-GREEN.zip",
+   "sizeAndSha": "sidecar .sha256 file and delivery note (cannot be stored inside the archive)"
+  }
+ },
+ "lifecycleEditsToHistoricalTests": [
+  "v0840Decomposition",
+  "v083MasterMap",
+  "v0840C1164Class11Immutability",
+  "v0840C1211/C1212/C1213 (class12 filenames = authorizedModules)",
+  "v0840C1214 tests 16-18 (queue, learnArtifacts, implemented + pin)",
+  "v0840C1215 tests 12, 16, 19"
+ ],
+ "reproduce": "bash tools/class12/regenerate.sh; python3 -I tools/class12/checkpoint124Manifest.py --verify",
+ "checksums": {
+  "trees": {
+   "src": {
+    "files": 564,
+    "sha256": "746bf73048426113450b401c10dda94d18910dbf59239a18b3ff3e13b52689a5"
+   },
+   "class12-source": {
+    "files": 230,
+    "sha256": "cb0aa41d68fa554715e5c949c7382d15cd00bf3270ff825e914afee7a52b556b"
+   },
+   "tools": {
+    "files": 102,
+    "sha256": "3018490f8130e23931e83d88521d39f835418434758c86e90c1f5a8adababa5a"
+   },
+   "class11-source": {
+    "files": 43,
+    "sha256": "275edc86c8b1a1bc491df7cfca77be89982acb94ca84c8da1d5dc24e1a867768"
+   },
+   "class11-review": {
+    "files": 37,
+    "sha256": "c8b1f403f7799eac04c8cf5a25654f2ae3f2695fc319e9ab9ed21fa8edc829cc"
+   },
+   "docs": {
+    "files": 27,
+    "sha256": "daa32b059e8794622dd167c73f9a0e936024d878667093eb9d9e83b486813bb0"
+   }
+  },
+  "files": {
+   "package.json": "9f6f0a41579355aaff51e770131337d57879f939cf92666768b42caa9581d5e0",
+   "package-lock.json": "b7c9b29f77db92554e4f14979309b0699b9968182a173520e411e9eff89f8326",
+   "V0.84.0_C12_16_CHECKPOINT_REPORT.md": "f40ea46ee0d8870c317fc483bfb54f99cfd99f3d3a026f730b87c6fefae4e05a",
+   "CHECKPOINT_124_STAGE_A.json": "c0d1f1edad72df52889c81d291b2a06d3bea5fe180342b57c6be32e55efda6f8",
+   "CHECKPOINT_124_STAGE_B.json": "9142d46c9702dfaa94452fde08acb61542148c7629505764f151565e39a7751e",
+   "src/index.css": "38981bffb3ce996a2f8875205481e527133dd69fc31e82e0f16ae824e25bcd94",
+   "src/design/LessonBlocks.tsx": "503902c823c9eef3bf8b7915c88d1698ec6c6d26d6275e2c2e8f95ea09342c5f",
+   "src/curriculum/matrix.ts": "8fbb3553405dce3e642c4fbc6a8f5da47196c4f3520cfc77a90f048ef912542e",
+   "src/curriculum/coordinateSpace.ts": "95e00d29ea212963c8073c92f86cee83eaae8f52d15c5babe6991ce3277a412f",
+   "src/curriculum/relationsFunctions.ts": "7b46a237f55eb461081029f0f59aae090e72d025931e268b1f010cc812d5bbba",
+   "src/curriculum/class12Pilot.ts": "2442d401dfe3c5966c9a2accfa740cc60767538aa5713cbaea6ff9639bfbf8b8",
+   "src/curriculum/class12PilotSections.ts": "469c9350f62e4a6f6f6cf90ed1eabae87d959bc78a5ab99a76d9a87c71c91862",
+   "src/features/learn/CompositionDiagram.tsx": "4e93202de1a3575b8c04c7c3b0a9a89929b6d01792e8fffde86ab4f0d94fa1f7",
+   "src/features/learn/MatrixArrayFigure.tsx": "52296c6dcae38a2db8d29b6f3dfc2a7577cd010c5335d45f1ea793de9f6949b4",
+   "src/features/learn/PositionVectorFigure.tsx": "d067b93c639463fce562cbadb509a96de35c339c6017e93ea59c9e634778f0e7",
+   "src/features/learn/LearnSectionView.tsx": "a94339b30045b424d59431433f64560ab92f02075bc7727385a7786807834bd7",
+   "class12-source/CLASS12_PILOT_ARTIFACT_LEDGER.json": "7547dd5697e2e2ef45380b7e4f398da50e21122d10ca4520bf1e11b369d33174",
+   "class12-source/CLASS12_PILOT_GRANULARITY_LEDGER.json": "feaa08f69888ccefa14497b2167ecc61022353b227ca65781da5c7d400732158",
+   "class12-source/CLASS12_LEARN_COVERAGE.json": "918db3fa3b488760245654db6e7016393f7719d7b1cdef81b1e0feb5d836009d",
+   "class12-source/CLASS12_AUTHORING_QUEUE.json": "8f26343b8550eb0e71bc899245bc84d8d2cb787aca68a4f03b485cc8bdec067c",
+   "class12-source/CLASS12_DECOMPOSITION.json": "a89cbf753ee87cab65cb5619ccdd7285a22539812f12c118cb5d4fa5b0fcc6d8",
+   "class12-source/CLASS12_POLICY_REGISTER.json": "5c4c04e3a2ccc319c8380e41e08065f70289edde5894c00e47c5c8c230fb6116",
+   "class12-source/CLASS12_SEQUENCING_EXCEPTION.json": "fd38251a686290c8872c206d5e94e665680b0e3d2d40df9b667725fad4c56670"
+  }
+ }
+}

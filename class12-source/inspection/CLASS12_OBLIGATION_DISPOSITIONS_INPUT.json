@@ -1,0 +1,56 @@
+{
+ "authoredBy": "checkpoint 121 obligation dispositions (Claude); merged by tools/class12/authoringObligations.py",
+ "rule": "No obligation is removed or downgraded here. gapKind says what is missing; where the syllabus basis is uncertain an owner decision question is recorded instead of a silent change.",
+ "gapKindVocabulary": {
+  "CONCEPT_ABSENT": "the source never states the concept",
+  "STATED_BUT_UNDER_EXPLAINED": "stated (formula, rule or definition) but not explained or derived as the syllabus wording needs",
+  "MISSING_WORKED_EXAMPLE": "taught as a rule and practised, but no worked example models it",
+  "OPTIONAL_EXPANSION": "beyond the syllabus wording; never required"
+ },
+ "dispositions": {
+  "II.2#05": {
+   "syllabusTopic": "Unit II, topic 2 (Determinants)",
+   "syllabusQuote": "Consistency, inconsistency and number of solutions of system of linear equations by examples, solving system of linear equations in two or three variables (having unique solution) using inverse of a matrix.",
+   "syllabusReading": "the syllabus asks for consistency/inconsistency and the number of solutions 'by examples'; SOLVING is limited to unique-solution systems, so the obligation is to decide consistency of a singular system by example, not to solve it",
+   "sourceTreatment": "§4.6 (folios 94–95): definitions of consistent/inconsistent, Case II rule for |A| = 0 ((adj A)B ≠ O inconsistent; (adj A)B = O infinitely many or none); worked Examples 16–19 are all unique-solution; Exercise 4.5 Q1–6 practise consistency",
+   "gapKind": "MISSING_WORKED_EXAMPLE",
+   "cbseExplicit": true,
+   "decisionQuestion": null
+  },
+  "III.4#02": {
+   "syllabusTopic": "Unit III, topic 4 (Application of the Integrals)",
+   "syllabusQuote": "Applications in finding the area under simple curves, especially lines, circles/ parabolas/ellipses (in standard form only)",
+   "syllabusReading": "parabolas in standard form are named explicitly",
+   "sourceTreatment": "§8.2: worked examples for the circle (Example 1) and ellipse (Example 2) and for lines; parabolas appear only in practice (Exercise 8.1 Q4 y² = 4x, folio 296; Miscellaneous Exercise Q1)",
+   "gapKind": "MISSING_WORKED_EXAMPLE",
+   "cbseExplicit": true,
+   "decisionQuestion": null
+  },
+  "IV.1#03": {
+   "syllabusTopic": "Unit IV, topic 1 (Vectors)",
+   "syllabusQuote": "Types of vectors (equal, unit, zero, parallel and collinear vectors)",
+   "syllabusReading": "'parallel' is listed as a type alongside 'collinear'",
+   "sourceTreatment": "§10.3 defines collinear vectors as vectors parallel to the same line (folio 341); folio 349 Remark: b⃗ = λa⃗ and component ratios; folio 363: a⃗ × b⃗ = 0⃗ ⇔ a⃗ ∥ b⃗. 'Parallel' is used but never defined as its own type, and its identity with collinearity is not explained",
+   "gapKind": "STATED_BUT_UNDER_EXPLAINED",
+   "cbseExplicit": true,
+   "decisionQuestion": null
+  },
+  "IV.1#08": {
+   "syllabusTopic": "Unit IV, topic 1 (Vectors)",
+   "syllabusQuote": "position vector of a point dividing a line segment in a given ratio",
+   "syllabusReading": "the CBSE text does NOT name external division (verified: the word 'external' does not occur in the CBSE syllabus records); 'dividing … in a given ratio' covers the internal case and may or may not include the external one",
+   "sourceTreatment": "§10.5 Case II states OR⃗ = (mb⃗ − na⃗)/(m − n) and leaves the derivation to the reader (folio 353, ERR-08); Example 11 works a 2:1 external division (4b⃗ − a⃗) and Exercise 10.2 practises it; the Summary restates the formula",
+   "gapKind": "STATED_BUT_UNDER_EXPLAINED",
+   "cbseExplicit": false,
+   "decisionQuestion": "see CLASS12_POLICY_REGISTER.json question C12-Q7 — OWNER_DECISION_RECORDED in checkpoint 122: required scope by owner-approved conservative interpretation; CBSE does not name external division",
+   "ownerDecision": {
+    "decidedAt": "checkpoint 122 owner brief, section 1",
+    "scope": "REQUIRED (internal and external division)",
+    "basis": "owner-approved conservative interpretation of 'dividing a line segment in a given ratio', supported by NCERT §10.5 Case II, Example 11 and Exercise 10.2",
+    "cbseExplicit": false,
+    "obligationKept": "a mathematically valid explanation or derivation must be authored, not merely the formula"
+   }
+  }
+ },
+ "decisionsC1214": "IV.1#08 external-division scope decided by the owner (checkpoint 122); unit assignments come from tools/class12/decompositionUnits.py"
+}

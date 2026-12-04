@@ -1,0 +1,429 @@
+[p25:24] 6.4.1 Maximum and Minimum Values of a Function in a Closed Interval
+[p25:25] Let us consider a function f given by
+[p25:26]                                    f (x) = x + 2, x ∈ (0, 1)
+[p25:27]     Observe that the function is continuous on (0, 1) and neither has a maximum value
+[p25:28] nor has a minimum value. Further, we may note that the function even has neither a
+[p25:29] local maximum value nor a local minimum value.
+[p25:30]      However, if we extend the domain of f to the closed interval [0, 1], then f still may
+[p25:31] not have a local maximum (minimum) values but it certainly does have maximum value
+[p25:32] 3 = f (1) and minimum value 2 = f (0). The maximum value 3 of f at x = 1 is called
+[p25:33] absolute maximum value (global maximum or greatest value) of f on the interval
+[p25:34] [0, 1]. Similarly, the minimum value 2 of f at x = 0 is called the absolute minimum
+[p25:35] value (global minimum or least value) of f on [0, 1].
+[p25:36]     Consider the graph given in Fig 6.19 of a continuous function defined on a closed
+[p25:37] interval [a, d]. Observe that the function f has a local minima at x = b and local
+[p26:0]                                           Fig 6.19
+[p26:1] minimum value is f (b). The function also has a local maxima at x = c and local maximum
+[p26:2] value is f (c).
+[p26:3]     Also from the graph, it is evident that f has absolute maximum value f (a) and
+[p26:4] absolute minimum value f (d). Further note that the absolute maximum (minimum)
+[p26:5] value of f is different from local maximum (minimum) value of f .
+[p26:6]     We will now state two results (without proof) regarding absolute maximum and
+[p26:7] absolute minimum values of a function on a closed interval I.
+[p26:8] Theorem 5 Let f be a continuous function on an interval I = [a, b]. Then f has the
+[p26:9] absolute maximum value and f attains it at least once in I. Also, f has the absolute
+[p26:10] minimum value and attains it at least once in I.
+[p26:11] Theorem 6 Let f be a differentiable function on a closed interval I and let c be any
+[p26:12] interior point of I. Then
+[p26:13]       (i) f ′(c) = 0 if f attains its absolute maximum value at c.
+[p26:14]      (ii) f ′(c) = 0 if f attains its absolute minimum value at c.
+[p26:15]     In view of the above results, we have the following working rule for finding absolute
+[p26:16] maximum and/or absolute minimum values of a function in a given closed interval
+[p26:17] [a, b].
+[p26:18] Working Rule
+[p26:19] Step 1: Find all critical points of f in the interval, i.e., find points x where either
+[p26:20]          f ′ ( x) = 0 or f is not differentiable.
+[p26:21] Step 2: Take the end points of the interval.
+[p26:22] Step 3: At all these points (listed in Step 1 and 2), calculate the values of f .
+[p26:23] Step 4: Identify the maximum and minimum values of f out of the values calculated in
+[p26:24]         Step 3. This maximum value will be the absolute maximum (greatest) value of
+[p26:25]         f and the minimum value will be the absolute minimum (least) value of f .
+[p27:0] Example 27 Find the absolute maximum and minimum values of a function f given by
+[p27:1]                               f (x) = 2x3 – 15x2 + 36x +1 on the interval [1, 5].
+[p27:2] Solution We have
+[p27:3]                                        f (x) = 2x3 – 15x2 + 36x + 1
+[p27:4] or                                   f ′(x) = 6x2 – 30x + 36 = 6 (x – 3) (x – 2)
+[p27:5] Note that f ′(x) = 0 gives x = 2 and x = 3.
+[p27:6]     We shall now evaluate the value of f at these points and at the end points of the
+[p27:7] interval [1, 5], i.e., at x = 1, x = 2, x = 3 and at x = 5. So
+[p27:8]                                        f (1) = 2 (13) – 15 (12) + 36 (1) + 1 = 24
+[p27:9]                                        f (2) = 2 (23) – 15 (22) + 36 (2) + 1 = 29
+[p27:10]                                        f (3) = 2 (33) – 15 (32) + 36 (3) + 1 = 28
+[p27:11]                                        f (5) = 2 (53) – 15 (52) + 36 (5) + 1 = 56
+[p27:12]     Thus, we conclude that absolute maximum value of f on [1, 5] is 56, occurring at
+[p27:13] x =5, and absolute minimum value of f on [1, 5] is 24 which occurs at x = 1.
+[p27:14] Example 28 Find absolute maximum and minimum values of a function f given by
+[p27:15]                                             4           1
+[p27:16]                               f ( x) = 12 x 3 − 6 x 3 , x ∈ [−1, 1]
+[p27:17] Solution We have
+[p27:18]                                                     4               1
+[p27:19]                                      f (x) = 12 x 3 − 6 x 3
+[p27:20]                                                      1
+[p27:21]                                                                 2           2(8 x − 1)
+[p27:22] or                                  f ′(x) =    16 x 3 −     2
+[p27:23]                                                                         =          2
+[p27:24]                                                             x3                 x3
+[p27:25]                                   1
+[p27:26]      Thus, f ′(x) = 0 gives x =     . Further note that f ′(x) is not defined at x = 0. So the
+[p27:27]                                   8
+[p27:28]                                  1
+[p27:29] critical points are x = 0 and x = . Now evaluating the value of f at critical points
+[p27:30]                                  8
+[p27:31]          1
+[p27:32] x = 0,     and at end points of the interval x = –1 and x = 1, we have
+[p27:33]          8
+[p27:34]                                                             4                  1
+[p27:35]                                    f (–1) = 12(−1) 3 − 6( −1) 3 = 18
+[p27:36]                                      f (0) = 12 (0) – 6 (0) = 0
+[p28:0]                                                         4          1
+[p28:1]                                      1
+[p28:2]                                    f   = 12  1  − 6  1  = − 9
+[p28:3]                                                      3           3
+[p28:4]                                       
+[p28:5]                                       8        8        8        4
+[p28:6]                                                    4       1
+[p28:7]                                       f (1) = 12(1) − 6(1) 3 = 6
+[p28:8]                                                    3
+[p28:9]       Hence, we conclude that absolute maximum value of f is 18 that occurs at x = – 1
+[p28:10]                                            −9                   1
+[p28:11] and absolute minimum value of f is            that occurs at x = .
+[p28:12]                                             4                   8
+[p28:13] Example 29 An Apache helicopter of enemy is flying along the curve given by
+[p28:14] y = x2 + 7. A soldier, placed at (3, 7), wants to shoot down the helicopter when it is
+[p28:15] nearest to him. Find the nearest distance.
+[p28:16] Solution For each value of x, the helicopter’s position is at point (x, x 2 + 7).
+[p28:17] Therefore, the distance between the helicopter and the soldier placed at (3,7) is
+[p28:18]                        ( x − 3) 2 + ( x 2 + 7 − 7) 2 , i.e.,   ( x − 3) 2 + x 4 .
+[p28:19] Let                                 f (x) = (x – 3)2 + x4
+[p28:20] or                                f ′(x) = 2(x – 3) + 4x3 = 2 (x – 1) (2x2 + 2x + 3)
+[p28:21]      Thus, f ′(x) = 0 gives x = 1 or 2x2 + 2x + 3 = 0 for which there are no real roots.
+[p28:22] Also, there are no end points of the interval to be added to the set for which f ′ is zero,
+[p28:23] i.e., there is only one point, namely, x = 1. The value of f at this point is given by
+[p28:24] f (1) = (1 – 3)2 + (1)4 = 5. Thus, the distance between the solider and the helicopter is
+[p28:25]   f (1) = 5 .
+[p28:26] Note that    5 is either a maximum value or a minimum value. Since
+[p28:27]                                      f (0) =      (0 − 3) 2 + (0) 4 = 3 > 5 ,
+[p28:28] it follows that 5 is the minimum value of        f ( x ) . Hence,                   5 is the minimum
+[p28:29] distance between the soldier and the helicopter.
+[p28:30]                                        EXERCISE 6.3
+[p28:31]   1. Find the maximum and minimum values, if any, of the following functions
+[p28:32]      given by
+[p28:33]         (i) f (x) = (2x – 1)2 + 3    (ii) f (x) = 9x2 + 12x + 2
+[p28:34]       (iii) f (x) = – (x – 1)2 + 10 (iv) g (x) = x3 + 1
+[p29:0]  2. Find the maximum and minimum values, if any, of the following functions
+[p29:1]     given by
+[p29:2]         (i) f (x) = | x + 2 | – 1       (ii) g (x) = – | x + 1| + 3
+[p29:3]       (iii) h (x) = sin (2x) + 5       (iv) f (x) = | sin 4x + 3|
+[p29:4]        (v) h (x) = x + 1, x ∈ (– 1, 1)
+[p29:5]  3. Find the local maxima and local minima, if any, of the following functions. Find
+[p29:6]     also the local maximum and the local minimum values, as the case may be:
+[p29:7]         (i) f (x) = x2                  (ii) g (x) = x3 – 3x
+[p29:8]                                            π
+[p29:9]        (iii) h (x) = sin x + cos x, 0 < x <
+[p29:10]                                            2
+[p29:11]        (iv) f (x) = sin x – cos x, 0 < x < 2 π
+[p29:12]                                                                x 2
+[p29:13]        (v) f (x) = x3 – 6x2 + 9x + 15         (vi) g ( x ) =    + , x>0
+[p29:14]                                                                2 x
+[p29:15]                         1
+[p29:16]       (vii) g ( x) =                  (viii) f ( x ) = x 1 − x , 0 < x < 1
+[p29:17]                      x +2
+[p29:18]                        2
+[p29:19]  4. Prove that the following functions do not have maxima or minima:
+[p29:20]         (i) f (x) = ex                  (ii) g (x) = log x
+[p29:21]                       3    2
+[p29:22]       (iii) h (x) = x + x + x +1
+[p29:23]  5. Find the absolute maximum value and the absolute minimum value of the following
+[p29:24]     functions in the given intervals:
+[p29:25]         (i) f (x) = x3, x ∈ [– 2, 2]    (ii) f (x) = sin x + cos x , x ∈ [0, π]
+[p29:26]                           1           9
+[p29:27]        (iii) f (x) = 4 x − x 2 , x ∈  −2,  (iv) f ( x ) = ( x − 1) 2 + 3, x ∈[ −3,1]
+[p29:28]                           2              2
+[p29:29]  6. Find the maximum profit that a company can make, if the profit function is
+[p29:30]     given by
+[p29:31]                                 p (x) = 41 – 72x – 18x2
+[p29:32]  7. Find both the maximum value and the minimum value of
+[p29:33]     3x4 – 8x3 + 12x2 – 48x + 25 on the interval [0, 3].
+[p29:34]  8. At what points in the interval [0, 2π], does the function sin 2x attain its maximum
+[p29:35]     value?
+[p29:36]  9. What is the maximum value of the function sin x + cos x?
+[p29:37] 10. Find the maximum value of 2x3 – 24x + 107 in the interval [1, 3]. Find the
+[p29:38]     maximum value of the same function in [–3, –1].
+[p30:0] 11. It is given that at x = 1, the function x4 – 62x2 + ax + 9 attains its maximum value,
+[p30:1]     on the interval [0, 2]. Find the value of a.
+[p30:2] 12. Find the maximum and minimum values of x + sin 2x on [0, 2π].
+[p30:3] 13. Find two numbers whose sum is 24 and whose product is as large as possible.
+[p30:4] 14. Find two positive numbers x and y such that x + y = 60 and xy3 is maximum.
+[p30:5] 15. Find two positive numbers x and y such that their sum is 35 and the product x2 y5
+[p30:6]     is a maximum.
+[p30:7] 16. Find two positive numbers whose sum is 16 and the sum of whose cubes is
+[p30:8]     minimum.
+[p30:9] 17. A square piece of tin of side 18 cm is to be made into a box without top, by
+[p30:10]     cutting a square from each corner and folding up the flaps to form the box. What
+[p30:11]     should be the side of the square to be cut off so that the volume of the box is the
+[p30:12]     maximum possible.
+[p30:13] 18. A rectangular sheet of tin 45 cm by 24 cm is to be made into a box without top,
+[p30:14]     by cutting off square from each corner and folding up the flaps. What should be
+[p30:15]     the side of the square to be cut off so that the volume of the box is maximum ?
+[p30:16] 19. Show that of all the rectangles inscribed in a given fixed circle, the square has
+[p30:17]     the maximum area.
+[p30:18] 20. Show that the right circular cylinder of given surface and maximum volume is
+[p30:19]     such that its height is equal to the diameter of the base.
+[p30:20] 21. Of all the closed cylindrical cans (right circular), of a given volume of 100 cubic
+[p30:21]     centimetres, find the dimensions of the can which has the minimum surface
+[p30:22]     area?
+[p30:23] 22. A wire of length 28 m is to be cut into two pieces. One of the pieces is to be
+[p30:24]     made into a square and the other into a circle. What should be the length of the
+[p30:25]     two pieces so that the combined area of the square and the circle is minimum?
+[p30:26] 23. Prove that the volume of the largest cone that can be inscribed in a sphere of
+[p30:27]                   8
+[p30:28]     radius R is        of the volume of the sphere.
+[p30:29]                   27
+[p30:30] 24. Show that the right circular cone of least curved surface and given volume has
+[p30:31]     an altitude equal to 2 time the radius of the base.
+[p30:32] 25. Show that the semi-vertical angle of the cone of the maximum volume and of
+[p30:33]     given slant height is tan −1 2 .
+[p30:34] 26. Show that semi-vertical angle of right circular cone of given surface area and
+[p30:35]                            −1  1 
+[p30:36]       maximum volume is sin   .
+[p30:37]                                3
+[p31:0] Choose the correct answer in Questions 27 and 29.
+[p31:1] 27. The point on the curve x2 = 2y which is nearest to the point (0, 5) is
+[p31:2]       (A) (2 2,4)         (B) (2 2,0)         (C) (0, 0)        (D) (2, 2)
+[p31:3]                                                            1 − x + x2
+[p31:4] 28. For all real values of x, the minimum value of                    is
+[p31:5]                                                            1 + x + x2
+[p31:6]                                                                         1
+[p31:7]       (A) 0               (B) 1               (C) 3             (D)
+[p31:8]                                                                         3
+[p31:9]                                                1
+[p31:10] 29. The maximum value of [ x( x − 1) + 1]3 , 0 ≤ x ≤ 1 is
+[p31:11]                 1
+[p31:12]            1 3                1
+[p31:13]       (A)               (B)                 (C) 1             (D) 0
+[p31:14]            3                  2
+[p31:15]                              Miscellaneous Examples
+[p31:16] Example 30 A car starts from a point P at time t = 0 seconds and stops at point Q. The
+[p31:17] distance x, in metres, covered by it, in t seconds is given by
+[p31:18]                                                    t
+[p31:19]                                         x = t2  2 − 
+[p31:20]                                                    3
+[p31:21] Find the time taken by it to reach Q and also find distance between P and Q.
+[p31:22] Solution Let v be the velocity of the car at t seconds.
+[p31:23]                                                    t
+[p31:24] Now                                     x = t2  2 − 
+[p31:25]                                                    3
+[p31:26]                                              dx
+[p31:27] Therefore                               v=      = 4t – t2 = t (4 – t)
+[p31:28]                                              dt
+[p31:29] Thus, v = 0 gives t = 0 and/or t = 4.
+[p31:30]     Now v = 0 at P as well as at Q and at P, t = 0. So, at Q, t = 4. Thus, the car will
+[p31:31] reach the point Q after 4 seconds. Also the distance travelled in 4 seconds is given by
+[p31:32]                                              2    4       2  32
+[p31:33]                                   x]t = 4 = 4  2 −  = 16   = m
+[p31:34]                                                   3      3 3
+[p32:0] Example 31 A water tank has the shape of an inverted right circular cone with its axis
+[p32:1] vertical and vertex lowermost. Its semi-vertical angle is tan–1 (0.5). Water is poured
+[p32:2] into it at a constant rate of 5 cubic metre per hour. Find the rate at which the level of
+[p32:3] the water is rising at the instant when the depth of water in the tank is 4 m.
+[p32:4]                                                        r
+[p32:5] Solution Let r, h and α be as in Fig 6.20. Then tan α = .
+[p32:6]                                                        h
+[p32:7]                                             −1  r 
+[p32:8] So                                  α = tan   .
+[p32:9]                                                h
+[p32:10] But                                 α = tan–1 (0.5) (given)
+[p32:11]                                     r
+[p32:12] or                                    = 0.5
+[p32:13]                                     h
+[p32:14]                                             h
+[p32:15] or                                    r=
+[p32:16]                                             2
+[p32:17] Let V be the volume of the cone. Then
+[p32:18]                                                            2             Fig 6.20
+[p32:19]                                        1 2    1 h      πh3
+[p32:20]                                     V = πr h = π   h =
+[p32:21]                                        3      3 2      12
+[p32:22]                                   dV   d  πh3  dh
+[p32:23] Therefore                            =        ⋅                       (by Chain Rule)
+[p32:24]                                   dt   dh  12  dt
+[p32:25]                                             π 2 dh
+[p32:26]                                         =    h
+[p32:27]                                             4 dt
+[p32:28]                                        dV
+[p32:29] Now rate of change of volume, i.e.,       = 5 m3/h and h = 4 m.
+[p32:30]                                        dt
+[p32:31]                                             π 2 dh
+[p32:32] Therefore                             5=      (4) ⋅
+[p32:33]                                             4       dt
+[p32:34]                                    dh    5 35         22 
+[p32:35] or                                    =   =   m/h  π = 
+[p32:36]                                    dt   4π 88         7 
+[p32:37]                                                 35
+[p32:38] Thus, the rate of change of water level is         m/h .
+[p32:39]                                                 88
+[p32:40] Example 32 A man of height 2 metres walks at a uniform speed of 5 km/h away from
+[p32:41] a lamp post which is 6 metres high. Find the rate at which the length of his shadow
+[p32:42] increases.
+[p33:0] Solution In Fig 6.21, Let AB be the lamp-post, the
+[p33:1] lamp being at the position B and let MN be the man at
+[p33:2] a particular time t and let AM = l metres. Then, MS is
+[p33:3] the shadow of the man. Let MS = s metres.
+[p33:4] Note that                      ∆MSN ~ ∆ASB
+[p33:5]                                     MS   MN
+[p33:6] or                                     =
+[p33:7]                                     AS   AB
+[p33:8]                                                                             Fig 6.21
+[p33:9] or                                   AS = 3s (as MN =
+[p33:10] 2 and AB = 6 (given))
+[p33:11] Thus                                AM = 3s – s = 2s. But AM = l
+[p33:12] So                                    l = 2s
+[p33:13]                                       dl     ds
+[p33:14] Therefore                                = 2
+[p33:15]                                       dt     dt
+[p33:16]         dl                                                                5
+[p33:17] Since      = 5 km/h. Hence, the length of the shadow increases at the rate km/h.
+[p33:18]         dt                                                                2
+[p33:19] Example 33 Find intervals in which the function given by
+[p33:20]                                                 3 4 4 3         36
+[p33:21]                                     f (x) =       x − x − 3x 2 + x + 11
+[p33:22]                                                10    5           5
+[p33:23] is (a) increasing (b) decreasing.
+[p33:24] Solution We have
+[p33:25]                                                 3 4 4 3         36
+[p33:26]                                     f (x) =       x − x − 3x 2 + x + 11
+[p33:27]                                                10    5           5
+[p33:28]                                                 3           4                   36
+[p33:29] Therefore                           f ′(x) =      (4 x 3 ) − (3x 2 ) − 3(2 x) +
+[p33:30]                                                10           5                   5
+[p33:31]                                                6
+[p33:32]                                           =      ( x − 1)( x + 2)( x − 3)    (on simplification)
+[p33:33]                                                5
+[p34:0]     Now f ′(x) = 0 gives x = 1, x = – 2, or x = 3. The
+[p34:1] points x = 1, – 2, and 3 divide the real line into four
+[p34:2] disjoint intervals namely, (– ∞, – 2), (– 2, 1), (1, 3)                    Fig 6.22
+[p34:3] and (3, ∞) (Fig 6.22).
+[p34:4] Consider the interval (– ∞, – 2), i.e., when – ∞ < x < – 2.
+[p34:5] In this case, we have x – 1 < 0, x + 2 < 0 and x – 3 < 0.
+[p34:6]     (In particular, observe that for x = –3, f ′(x) = (x – 1) (x + 2) (x – 3) = (– 4) (– 1)
+[p34:7] (– 6) < 0)
+[p34:8] Therefore,       f ′(x) < 0 when – ∞ < x < – 2.
+[p34:9] Thus, the function f is decreasing in (– ∞, – 2).
+[p34:10] Consider the interval (– 2, 1), i.e., when – 2 < x < 1.
+[p34:11] In this case, we have x – 1 < 0, x + 2 > 0 and x – 3 < 0
+[p34:12]     (In particular, observe that for x = 0, f ′(x) = (x – 1) (x + 2) (x – 3) = (–1) (2) (–3)
+[p34:13] = 6 > 0)
+[p34:14] So               f ′(x) > 0 when – 2 < x < 1.
+[p34:15] Thus,            f is increasing in (– 2, 1).
+[p34:16]     Now consider the interval (1, 3), i.e., when 1 < x < 3. In this case, we have
+[p34:17] x – 1 > 0, x + 2 > 0 and x – 3 < 0.
+[p34:18] So,              f ′(x) < 0 when 1 < x < 3.
+[p34:19] Thus,             f is decreasing in (1, 3).
+[p34:20]     Finally, consider the interval (3, ∞), i.e., when x > 3. In this case, we have x – 1 > 0,
+[p34:21] x + 2 > 0 and x – 3 > 0. So f ′(x) > 0 when x > 3.
+[p34:22] Thus, f is increasing in the interval (3, ∞).
+[p34:23] Example 34 Show that the function f given by
+[p34:24]                                    f (x) = tan–1(sin x + cos x), x > 0
+[p34:25]                                      π
+[p34:26] is always an increasing function in  0,  .
+[p34:27]                                      4
+[p34:28] Solution We have
+[p34:29]                                    f (x) = tan–1(sin x + cos x), x > 0
+[p34:30]                                                        1
+[p34:31] Therefore                         f ′(x) =                         (cos x − sin x )
+[p34:32]                                              1 + (sin x + cos x) 2
+[p35:0]                                            cos x − sin x
+[p35:1]                                        =                                (on simplification)
+[p35:2]                                             2 + sin 2 x
+[p35:3]                                            π
+[p35:4] Note that 2 + sin 2x > 0 for all x in 0,     .
+[p35:5]                                            4
+[p35:6] Therefore                f ′(x) > 0 if cos x – sin x > 0
+[p35:7] or                       f ′(x) > 0 if cos x > sin x or cot x > 1
+[p35:8]                                                                     π
+[p35:9] Now                      cot x > 1 if tan x < 1, i.e., if 0 < x <
+[p35:10]                                                                     4
+[p35:11]                                         π
+[p35:12] Thus                     f ′(x) > 0 in  0, 
+[p35:13]                                         4
+[p35:14]                                     π
+[p35:15] Hence f is increasing function in  0,  .
+[p35:16]                                     4
+[p35:17] Example 35 A circular disc of radius 3 cm is being heated. Due to expansion, its
+[p35:18] radius increases at the rate of 0.05 cm/s. Find the rate at which its area is increasing
+[p35:19] when radius is 3.2 cm.
+[p35:20] Solution Let r be the radius of the given disc and A be its area. Then
+[p35:21]                                      A = πr 2
+[p35:22]                                   dA       dr
+[p35:23] or                                   = 2πr                               (by Chain Rule)
+[p35:24]                                   dt       dt
+[p35:25]                                                      dr
+[p35:26] Now approximate rate of increase of radius = dr =       ∆t = 0.05 cm/s.
+[p35:27]                                                      dt
+[p35:28] Therefore, the approximate rate of increase in area is given by
+[p35:29]                                            dA               dr 
+[p35:30]                                    dA =       ( ∆t ) = 2πr  ∆t 
+[p35:31]                                            dt               dt 
+[p35:32]                                        = 2π (3.2) (0.05) = 0.320π cm2/s (r = 3.2 cm)
+[p35:33] Example 36 An open topped box is to be constructed by removing equal squares from
+[p35:34] each corner of a 3 metre by 8 metre rectangular sheet of aluminium and folding up the
+[p35:35] sides. Find the volume of the largest such box.
+[p36:0] Solution Let x metre be the length of a side of the removed squares. Then, the height
+[p36:1] of the box is x, length is 8 – 2x and breadth is 3 – 2x (Fig 6.23). If V(x) is the volume
+[p36:2] of the box, then
+[p36:3]                                           Fig 6.23
+[p36:4]                                   V (x) = x (3 – 2x) (8 – 2x)
+[p36:5]                                          = 4x3 – 22x2 + 24x
+[p36:6]                            V′( x ) = 12 x − 44 x + 24 = 4( x − 3)(3x − 2)
+[p36:7]                                             2
+[p36:8] Therefore                   
+[p36:9]                             V′′( x) = 24 x − 44
+[p36:10]                                              2
+[p36:11] Now              V′(x) = 0 gives x = 3,        . But x ≠ 3 (Why?)
+[p36:12]                                              3
+[p36:13]                        2           2      2
+[p36:14] Thus, we have x =        . Now V′′   = 24   − 44 = − 28 < 0 .
+[p36:15]                        3           3      3
+[p36:16]                    2                                                              2
+[p36:17]       Therefore, x =  is the point of maxima, i.e., if we remove a square of side
+[p36:18]                    3                                                              3
+[p36:19] metre from each corner of the sheet and make a box from the remaining sheet, then
+[p36:20] the volume of the box such obtained will be the largest and it is given by
+[p36:21]                                                    3         2
+[p36:22]                                   2
+[p36:23]                                 V   = 4   − 22   + 24  
+[p36:24]                                             2          2          2
+[p36:25]                                   3      3       3        3
+[p36:26]                                               200 3
+[p36:27]                                          =       m
+[p36:28]                                               27
+[p36:29]                                                                      x 
+[p36:30] Example 37 Manufacturer can sell x items at a price of rupees  5 −      each. The
+[p36:31]                                                                      100 
+[p36:32]                              x      
+[p36:33] cost price of x items is Rs  + 500 . Find the number of items he should sell to earn
+[p36:34]                               5
+[p36:35] maximum profit.
+[p37:0] Solution Let S (x) be the selling price of x items and let C (x) be the cost price of x
+[p37:1] items. Then, we have
+[p37:2]                                                x             x2
+[p37:3]                                    S(x) =  5 −    x = 5 x −
+[p37:4]                                            100              100
+[p37:5]                                            x
+[p37:6] and                                C (x) = + 500
+[p37:7]                                            5
+[p37:8] Thus, the profit function P (x) is given by
+[p37:9]                                                                       x2 x
+[p37:10]                                     P(x) = S( x) − C ( x ) = 5 x −      − − 500
+[p37:11]                                                                      100 5
+[p37:12]                                            24      x2
+[p37:13] i.e.                                P(x) =    x −     − 500
+[p37:14]                                             5     100
+[p37:15]                                                 24 x
+[p37:16] or                                 P′(x) =        −
+[p37:17]                                                 5 50
+[p37:18]                                                    −1                 −1
+[p37:19] Now P′(x) = 0 gives x = 240. Also P′′( x) =           . So P′′(240) =    <0
+[p37:20]                                                    50                 50
+[p37:21]     Thus, x = 240 is a point of maxima. Hence, the manufacturer can earn maximum
+[p37:22] profit, if he sells 240 items.

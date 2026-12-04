@@ -1,0 +1,108 @@
+{
+ "chapter": 12,
+ "file": "lemh206.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120 (continuation)",
+ "pages": {
+  "1": {
+   "meaning": "§12.1 introduction: systems of linear inequalities applied to optimisation; furniture dealer: Rs 50,000, storage 60 pieces, table Rs 2500 (profit Rs 250), chair Rs 500 (profit Rs 75); optimisation problems; linear programming problems solved by the graphical method only.",
+   "decorative": [
+    "portrait: L. Kantorovich"
+   ]
+  },
+  "2": {
+   "meaning": "§12.2 dealer analysis: tables only 20 (Rs 5000), chairs only 60 by storage (Rs 4500), 10 tables + 50 chairs (Rs 6250); §12.2.1 x tables, y chairs: x ≥ 0 (1), y ≥ 0 (2) non-negative constraints; 2500x + 500y ≤ 50000 i.e. 5x + y ≤ 100 (3) investment; x + y ≤ 60 (4) storage.",
+   "otherNotation": "inequality signs ≥, ≤ read on the page; a brace groups (1) and (2) under 'Non-negative constraints' (a grouping brace, not a piecewise definition); ÷ printed for division"
+  },
+  "3": {
+   "meaning": "Objective function Z = 250x + 75y (5); maximise subject to 5x + y ≤ 100, x + y ≤ 60, x ≥ 0, y ≥ 0; definitions: linear programming problem (optimal value of a linear objective under non-negativity and linear constraints; 'programme' = plan), objective function Z = ax + by, decision variables, constraints (non-negative restrictions), optimisation problem."
+  },
+  "4": {
+   "meaning": "§12.2.2 graphical method: constraints (1)–(4) graphed; feasible region OABC (Fig 12.1); feasible region, infeasible region, feasible solutions (e.g. (10, 50), (0, 60), (20, 0)), infeasible solution (25, 40).",
+   "figures": {
+    "Fig 12.1": {
+     "labels": "read on a 250 dpi crop: axes X′OX, Y′OY with ticks 10–70 (x) and 10–100 (y); lines 5x + y = 100 (through (0, 100) and A(20, 0)) and x + y = 60 (through C(0, 60) and (60, 0)); shaded quadrilateral OABC with A(20, 0) (pointer label '(20,0)'), B(10, 50) at the intersection, C(0, 60) (pointer label '(0,60)')",
+     "relationship": "feasible region of the dealer problem; corners O, A, B, C"
+    }
+   },
+   "otherNotation": "pointer-arrow labels attach coordinates to A and C away from the points"
+  },
+  "5": {
+   "meaning": "Optimal (feasible) solution; Theorem 1 (optimal value of Z = ax + by over a convex polygonal feasible region occurs at a corner point) and Theorem 2 (bounded R: both max and min exist at corner points) — proofs beyond scope; Remark: unbounded R — max/min may not exist, if they exist they occur at a corner; dealer corner table O(0,0) 0, C(0,60) 4500, B(10,50) 6250 ← Maximum, A(20,0) 5000; footnotes: corner point = intersection of two boundary lines; bounded = enclosable in a circle.",
+   "layouts": {
+    "L-12.DEALER": "uncaptioned table, folio 398: 'Vertex of the Feasible Region | Corresponding value of Z (in Rs)': O (0,0) → 0; C (0,60) → 4500; B (10,50) → 6250 (bold, arrow '← Maximum'); A (20,0) → 5000 (all checked against Z = 250x + 75y)"
+   }
+  },
+  "6": {
+   "meaning": "Maximum profit at (10, 50); Corner Point Method steps: 1 find the feasible region and corners; 2 evaluate Z, M largest and m smallest; 3 (i) bounded: M, m are max and min; (ii) unbounded: 4 (a) M is the max iff the open half plane ax + by > M has no point in common with the feasible region, otherwise no max; (b) m is the min iff ax + by < m has no common point, otherwise no min; Example 1 maximise Z = 4x + y subject to x + y ≤ 50, 3x + y ≤ 90, x, y ≥ 0: bounded region OABC with corners (0, 0), (30, 0), (20, 30), (0, 50).",
+   "otherNotation": "strict inequalities > M and < m for the OPEN half planes (read on the page) — the strictness is essential to the unboundedness test"
+  },
+  "7": {
+   "meaning": "Example 1 corner table and Fig 12.2: max Z = 120 at (30, 0); Example 2 minimise Z = 200x + 500y subject to x + 2y ≥ 10, 3x + 4y ≤ 24, x, y ≥ 0: bounded feasible region ABC (Fig 12.3), corners (0, 5), (4, 3), (0, 6); table with minimum 2300.",
+   "figures": {
+    "Fig 12.2": {
+     "labels": "axes with ticks 10–70 (x) and 10–100 (y); lines 3x + y = 90 (through (0, 90) and A(30, 0)) and x + y = 50 (through C(0, 50) and (50, 0)); shaded OABC with A(30, 0), B(20, 30), C(0, 50)",
+     "relationship": "bounded feasible region of Example 1"
+    },
+    "Fig 12.3": {
+     "labels": "axes with ticks 1–9 (x), 1–7 (y); lines x + 2y = 10 (through A(0, 5) labelled '(0,5)' and (10, 0)) and 3x + 4y = 24 (through C(0, 6) and (8, 0)); shaded thin triangle ABC with A(0, 5), B(4, 3), C(0, 6)",
+     "relationship": "bounded feasible region of Example 2 between the two lines and the y-axis"
+    }
+   },
+   "layouts": {
+    "L-12.CORNER": "Example 1 table 'Corner Point | Corresponding value of Z': (0, 0) 0; (30, 0) 120 (bold, ← Maximum); (20, 30) 110; (0, 50) 50. Example 2 table: (0, 5) 2500; (4, 3) 2300 (bold, ← Minimum); (0, 6) 3000. All values checked against Z = 4x + y and Z = 200x + 500y; the Example 3 table on folio 401 is read on that page"
+   }
+  },
+  "8": {
+   "meaning": "Example 2 conclusion: min 2300 at (4, 3); Example 3 minimise and maximise Z = 3x + 9y subject to x + 3y ≤ 60, x + y ≥ 10, x ≤ y, x, y ≥ 0: bounded region ABCD (Fig 12.4), corners A(0, 10), B(5, 5), C(15, 15), D(0, 20); table A 90, B 60 (minimum), C 180, D 180 (maximum, multiple optimal solutions) — checked; Remark: every point of segment CD is optimal.",
+   "figures": {
+    "Fig 12.4": {
+     "labels": "axes with ticks 5, 20, 35, 50 (x) and 5, 15, 25 (y); lines x = y (through O), x + y = 10 (through (10, 0) and A(0, 10) labelled '(0,10)'), x + 3y = 60 (through D(0, 20) and (60, 0)); shaded quadrilateral ABCD with A(0, 10), B(5, 5), C(15, 15), D(0, 20)",
+     "relationship": "bounded region with the maximum attained on the whole edge CD"
+    }
+   },
+   "layouts": {
+    "L-12.CORNER.EX3": "uncaptioned table on folio 401 'Corner Point | Corresponding value of Z = 3x + 9y': A (0, 10) 90; B (5, 5) 60 (← Minimum); C (15, 15) 180 and D (0, 20) 180 joined by a brace with '← Maximum (Multiple optimal solutions)'"
+   }
+  },
+  "9": {
+   "meaning": "Example 4 minimise Z = −50x + 20y subject to 2x − y ≥ −5, 3x + y ≥ 3, 2x − 3y ≤ 12, x, y ≥ 0: UNBOUNDED feasible region (Fig 12.5); corner table (0, 5) 100, (0, 3) 60, (1, 0) −50, (6, 0) −300 ← smallest (checked); since the region is unbounded, test the open half plane −50x + 20y < −300, i.e. −5x + 2y < −30.",
+   "figures": {
+    "Fig 12.5": {
+     "labels": "read on a 250 dpi crop: ticks 1–10 on both axes; lines 2x − y = −5 (through (0, 5) and (1, 7)), 3x + y = 3 (through B(0, 3) and A(1, 0)), 2x − 3y = 12 (through (6, 0) and (9, 2)); dotted line −5x + 2y = −30 (through (6, 0) and (8, 5)); light-shaded unbounded feasible region beyond the corners (0, 5), B(0, 3), A(1, 0), (6, 0); darker shading where the open half plane −5x + 2y < −30 overlaps the feasible region",
+     "relationship": "the darker overlap shows the half plane shares points with the region, so −300 is NOT the minimum: Z has no minimum"
+    }
+   },
+   "layouts": {
+    "L-12.CORNER.EX4": "uncaptioned table beside Fig 12.5, folio 402: 'Corner Point | Z = −50x + 20y': (0, 5) 100; (0, 3) 60; (1, 0) −50; (6, 0) −300 (← smallest) — the arrow says 'smallest', deliberately NOT 'Minimum'"
+   },
+   "findings": [
+    "ERR-51: Fig 12.5, folio 402 (read on a 250 dpi crop) — the negative axis labels are swapped: Y′ is printed at the left end of the horizontal axis and X′ at the bottom of the vertical axis (should be X′ on the negative x-axis and Y′ on the negative y-axis; Figs 12.1–12.4 and 12.6 label them correctly). Printed figure-labelling error"
+   ]
+  },
+  "10": {
+   "meaning": "Example 4 conclusion: the half plane has common points, so Z has no minimum; question whether z = −50x + 20y has maximum 100 at (0, 5) — check −50x + 20y > 100 (Why?); Example 5 minimise Z = 3x + 2y subject to x + y ≥ 8, 3x + 5y ≤ 15, x, y ≥ 0: no feasible region (Fig 12.6), hence no feasible solution; Remarks (i) the feasible region is always convex, (ii) optimum at a vertex; equal optimal corners give the whole segment; Exercise 12.1 Q1 maximise Z = 3x + 4y subject to x + y ≤ 4, x, y ≥ 0.",
+   "figures": {
+    "Fig 12.6": {
+     "labels": "axes with ticks 1–7; line x + y = 8 through (0, 8) and (8, 0), the half plane x + y ≥ 8 shaded beyond it (light); line 3x + 5y = 15 through (0, 3) and (5, 0) with the region 3x + 5y ≤ 15 shaded (dark) near O; the two shaded regions do not overlap in the first quadrant",
+     "relationship": "constraints with no common point: no feasible region (Example 5) — the fact that corrected atomic-audit child V.1#04.c in c12.11"
+    }
+   },
+   "otherNotation": "'z = −50x + 20y' printed with lower-case z in one sentence (observation; same objective Z)"
+  },
+  "11": {
+   "meaning": "Exercise 12.1 Q2–10 (Q6: show the minimum occurs at more than two points; Q7–8 minimise and maximise; Q9 maximise Z = −x + 2y over an unbounded region; Q10 maximise Z = x + y with x − y ≤ −1, −x + y ≤ 0 — no feasible region); Chapter Summary (LPP definition); Historical Note begins (WWII, Kantorovich and Hitchcock 1941 transportation problem).",
+   "otherNotation": "inequalities ≥, ≤ read on the page; Q10's constraints x − y ≤ −1 and −x + y ≤ 0 are contradictory (y ≥ x + 1 and y ≤ x) — the practice item for an infeasible LPP"
+  },
+  "12": {
+   "meaning": "Historical Note concluded (Stigler 1945 optimal diet; Dantzig 1947 simplex method; Kantorovich and Koopmans Nobel 1975). Non-instructional narrative.",
+   "otherNotation": "'L. Katorovich' (Kantorovich) — non-mathematical typo"
+  }
+ },
+ "uncaptionedVisuals": [
+  "L-12.DEALER",
+  "L-12.CORNER.EX3",
+  "L-12.CORNER.EX4"
+ ],
+ "chapterFindings": []
+}

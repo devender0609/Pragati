@@ -1,0 +1,51 @@
+[p2:23] 12.2.1 Mathematical formulation of the problem
+[p2:24] Let x be the number of tables and y be the number of chairs that the dealer buys.
+[p2:25] Obviously, x and y must be non-negative, i.e.,
+[p2:26]             x≥0                                                                   ... (1)
+[p2:27]                    (Non-negative constraints)
+[p2:28]             y≥0                                                                   ... (2)
+[p2:29]     The dealer is constrained by the maximum amount he can invest (Here it is
+[p2:30] Rs 50,000) and by the maximum number of items he can store (Here it is 60).
+[p2:31] Stated mathematically,
+[p2:32]                         2500x + 500y ≤ 50000 (investment constraint)
+[p2:33] or                            5x + y ≤ 100                                         ... (3)
+[p2:34] and                              x + y ≤ 60 (storage constraint)                   ... (4)
+[p3:0]      The dealer wants to invest in such a way so as to maximise his profit, say, Z which
+[p3:1] stated as a function of x and y is given by
+[p3:2] Z = 250x + 75y (called objective function)                                         ... (5)
+[p3:3] Mathematically, the given problems now reduces to:
+[p3:4] Maximise Z = 250x + 75y
+[p3:5] subject to the constraints:
+[p3:6]                                 5x + y ≤ 100
+[p3:7]                                  x + y ≤ 60
+[p3:8]                               x ≥ 0, y ≥ 0
+[p3:9]     So, we have to maximise the linear function Z subject to certain conditions determined
+[p3:10] by a set of linear inequalities with variables as non-negative. There are also some other
+[p3:11] problems where we have to minimise a linear function subject to certain conditions
+[p3:12] determined by a set of linear inequalities with variables as non-negative. Such problems
+[p3:13] are called Linear Programming Problems.
+[p3:14]     Thus, a Linear Programming Problem is one that is concerned with finding the
+[p3:15] optimal value (maximum or minimum value) of a linear function (called objective
+[p3:16] function) of several variables (say x and y), subject to the conditions that the variables
+[p3:17] are non-negative and satisfy a set of linear inequalities (called linear constraints).
+[p3:18] The term linear implies that all the mathematical relations used in the problem are
+[p3:19] linear relations while the term programming refers to the method of determining a
+[p3:20] particular programme or plan of action.
+[p3:21]     Before we proceed further, we now formally define some terms (which have been
+[p3:22] used above) which we shall be using in the linear programming problems:
+[p3:23] Objective function Linear function Z = ax + by, where a, b are constants, which has
+[p3:24] to be maximised or minimized is called a linear objective function.
+[p3:25]     In the above example, Z = 250x + 75y is a linear objective function. Variables x and
+[p3:26] y are called decision variables.
+[p3:27] Constraints The linear inequalities or equations or restrictions on the variables of a
+[p3:28] linear programming problem are called constraints. The conditions x ≥ 0, y ≥ 0 are
+[p3:29] called non-negative restrictions. In the above example, the set of inequalities (1) to (4)
+[p3:30] are constraints.
+[p3:31] Optimisation problem A problem which seeks to maximise or minimise a linear
+[p3:32] function (say of two variables x and y) subject to certain constraints as determined by
+[p3:33] a set of linear inequalities is called an optimisation problem. Linear programming
+[p3:34] problems are special type of optimisation problems. The above problem of investing a
+[p4:0] given sum by the dealer in purchasing chairs and tables is an example of an optimisation
+[p4:1] problem as well as of a linear programming problem.
+[p4:2]     We will now discuss how to find solutions to a linear programming problem. In this
+[p4:3] chapter, we will be concerned only with the graphical method.

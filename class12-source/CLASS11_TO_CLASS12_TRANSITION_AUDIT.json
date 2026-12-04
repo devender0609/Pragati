@@ -1,0 +1,2850 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16)",
+ "implementsNothing": true,
+ "units": 86,
+ "counts": {
+  "reuse": 1,
+  "extension": 37,
+  "newModel": 48,
+  "withClass11Prerequisites": 28
+ },
+ "records": [
+  {
+   "unitId": "C12-REL-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-RF-02",
+     "title": "Relations",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-SET-01",
+     "title": "Sets and their representations",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "relationsFunctions.ts": {
+      "Relation": true,
+      "validateRelation": true,
+      "cartesianProduct": true
+     }
+    },
+    "note": "Relation exists; no property predicates or class partition"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "property predicates over a relation",
+   "representationDiscontinuity": "none beyond Class 11 relation notation",
+   "domainAndNotationRisks": {
+    "restrictions": "properties are relative to the stated set A",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-REL-02",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-SET-09",
+     "title": "Union and intersection of sets",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-REL-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "relationsFunctions.ts": {
+      "Relation": true,
+      "validateRelation": true,
+      "cartesianProduct": true
+     }
+    },
+    "note": "Relation exists; no property predicates or class partition"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "equivalence class; partition of a set",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-REL-03",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-RF-03",
+     "title": "Functions as a special kind of relation",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "one-one / onto / bijective; inverse of a function",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "relationsFunctions.ts": {
+      "checkFunction": true,
+      "isManyToOne": true,
+      "rangeIsProperSubsetOfCodomain": true,
+      "compose": true
+     }
+    },
+    "note": "isManyToOne and range ⊂ codomain exist; inverse construction absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "injectivity predicate",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "injectivity depends on the stated domain",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "GREATEST_INTEGER_BRACKET",
+     "PIECEWISE_BRACE"
+    ],
+    "notationErrata": [
+     "ERR-10"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-REL-04",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-RF-03",
+     "title": "Functions as a special kind of relation",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-REL-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "one-one / onto / bijective; inverse of a function",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "relationsFunctions.ts": {
+      "checkFunction": true,
+      "isManyToOne": true,
+      "rangeIsProperSubsetOfCodomain": true,
+      "compose": true
+     }
+    },
+    "note": "isManyToOne and range ⊂ codomain exist; inverse construction absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "surjectivity predicate",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "surjectivity depends on the stated codomain",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "GREATEST_INTEGER_BRACKET",
+     "PIECEWISE_BRACE"
+    ],
+    "notationErrata": [
+     "ERR-10"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-REL-05",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-RF-FO2",
+     "title": "Composition of functions",
+     "strength": "HELPFUL"
+    },
+    {
+     "unitId": "C11-RF-03",
+     "title": "Functions as a special kind of relation",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "one-one / onto / bijective; inverse of a function",
+    "class": "REUSABLE",
+    "codeEvidence": {
+     "relationsFunctions.ts": {
+      "checkFunction": true,
+      "isManyToOne": true,
+      "rangeIsProperSubsetOfCodomain": true,
+      "compose": true
+     }
+    },
+    "note": "isManyToOne and range ⊂ codomain exist; inverse construction absent"
+   },
+   "reuse": true,
+   "extension": false,
+   "newModel": false,
+   "genuinelyNew": "none (recall)",
+   "representationDiscontinuity": "composition ring printed as the letter o",
+   "domainAndNotationRisks": {
+    "restrictions": "g∘f needs the range of f inside the domain of g",
+    "notationFamilies": [],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-REL-06",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-REL-04",
+    "C12-REL-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "one-one / onto / bijective; inverse of a function",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "relationsFunctions.ts": {
+      "checkFunction": true,
+      "isManyToOne": true,
+      "rangeIsProperSubsetOfCodomain": true,
+      "compose": true
+     }
+    },
+    "note": "isManyToOne and range ⊂ codomain exist; inverse construction absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "inverse function",
+   "representationDiscontinuity": "superscript −1 meaning inverse",
+   "domainAndNotationRisks": {
+    "restrictions": "inverse exists only for bijections",
+    "notationFamilies": [],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-ITF-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-TRG-05",
+     "title": "Domain, range and graphs of the trigonometric functions",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-REL-06"
+   ],
+   "existingInfrastructure": {
+    "capability": "principal-value branches of inverse trigonometric functions",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "circularFunctions.ts": {
+      "FunctionName": true,
+      "FUNCTION_NAMES": true
+     }
+    },
+    "note": "six circular functions modelled; restricted branches and inverse values absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "inverse trigonometric function objects",
+   "representationDiscontinuity": "restricted branches as intervals",
+   "domainAndNotationRisks": {
+    "restrictions": "domains [−1, 1], R or R − (−1, 1) as appropriate",
+    "notationFamilies": [
+     "COMPOSITION_RING",
+     "INVERSE_SUPERSCRIPT"
+    ],
+    "notationErrata": [
+     "ERR-56"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-ITF-02",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-TRG-04",
+     "title": "Signs of the trigonometric functions by quadrant",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-ITF-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "principal-value branches of inverse trigonometric functions",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "circularFunctions.ts": {
+      "FunctionName": true,
+      "FUNCTION_NAMES": true
+     }
+    },
+    "note": "six circular functions modelled; restricted branches and inverse values absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "principal value computation",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "sin⁻¹(sin x) = x only for x ∈ [−π/2, π/2] (and analogues)",
+    "notationFamilies": [
+     "COMPOSITION_RING",
+     "INVERSE_SUPERSCRIPT"
+    ],
+    "notationErrata": [
+     "ERR-56"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-ITF-03",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-TRG-05",
+     "title": "Domain, range and graphs of the trigonometric functions",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-ITF-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "principal-value branches of inverse trigonometric functions",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "circularFunctions.ts": {
+      "FunctionName": true,
+      "FUNCTION_NAMES": true
+     }
+    },
+    "note": "six circular functions modelled; restricted branches and inverse values absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "reflected graph family",
+   "representationDiscontinuity": "graphs of inverse functions",
+   "domainAndNotationRisks": {
+    "restrictions": "only the principal branch is drawn",
+    "notationFamilies": [
+     "COMPOSITION_RING",
+     "INVERSE_SUPERSCRIPT"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-01",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "matrix as an object",
+   "representationDiscontinuity": "2-D array representation",
+   "domainAndNotationRisks": {
+    "restrictions": "real entries only (CBSE)",
+    "notationFamilies": [
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-02",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "matrix type predicates",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "entrywise equality",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "orders must match",
+    "notationFamilies": [
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-04",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-01",
+    "C12-MAT-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "matrix addition and scaling",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "addition only for equal order",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-05",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-01",
+    "C12-MAT-04"
+   ],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "row-by-column product",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "columns of A = rows of B",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-06",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "non-commutative algebra",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "zero-divisor examples restricted to square matrices of order 2 (CBSE)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-07",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "transpose",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "MATRIX_OR_DETERMINANT_ARRAY",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-08",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-07"
+   ],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "symmetric/skew decomposition",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "square matrices",
+    "notationFamilies": [
+     "MATRIX_OR_DETERMINANT_ARRAY",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-MAT-09",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-06",
+    "C12-REL-06"
+   ],
+   "existingInfrastructure": {
+    "capability": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no MATRIX type in src/curriculum (mentions are catalogue text)"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "matrix inverse as an object",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "square matrices; real entries",
+    "notationFamilies": [
+     "INVERSE_SUPERSCRIPT",
+     "MATRIX_OR_DETERMINANT_ARRAY",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DET-01",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-MAT-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "determinants, minors, cofactors, adjoint, inverse",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no determinant model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "determinant",
+   "representationDiscontinuity": "bars meaning determinant",
+   "domainAndNotationRisks": {
+    "restrictions": "square matrices only",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DET-02",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DET-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "determinants, minors, cofactors, adjoint, inverse",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no determinant model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "cofactor-style expansion",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "up to 3 × 3 (CBSE); properties of determinants are no longer in the syllabus or chapter",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DET-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DET-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "area of a triangle by determinant",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "coordinateSpace.ts": {
+      "point3D": true
+     },
+     "straightLine.ts": {
+      "Line": true
+     }
+    },
+    "note": "points/lines exist; determinant needed (depends on the new matrix model)"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "determinant area",
+   "representationDiscontinuity": "geometry through a determinant",
+   "domainAndNotationRisks": {
+    "restrictions": "area is the absolute value",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DET-04",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DET-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "determinants, minors, cofactors, adjoint, inverse",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no determinant model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "minor/cofactor",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DET-05",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DET-04",
+    "C12-MAT-09",
+    "C12-MAT-07"
+   ],
+   "existingInfrastructure": {
+    "capability": "determinants, minors, cofactors, adjoint, inverse",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no determinant model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "adjoint",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "inverse exists iff |A| ≠ 0",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DET-06",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DET-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "consistency and solution of AX = B",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "linearSystem.ts": {
+      "LinearSystem": true,
+      "Consistency": true
+     }
+    },
+    "note": "consistency vocabulary exists for 2-variable systems; matrix method absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "consistency decision",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "consistency analysis only; SOLVING is limited to unique-solution systems (DET-07); (adj A)B = O never by itself establishes consistency (A = diag(1,0,0), B = (1,1,0)ᵀ is inconsistent); no rank theory is required",
+    "notationFamilies": [
+     "INVERSE_SUPERSCRIPT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DET-07",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DET-05",
+    "C12-DET-06",
+    "C12-MAT-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "consistency and solution of AX = B",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "linearSystem.ts": {
+      "LinearSystem": true,
+      "Consistency": true
+     }
+    },
+    "note": "consistency vocabulary exists for 2-variable systems; matrix method absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "matrix method",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "two or three variables; unique solution (CBSE)",
+    "notationFamilies": [
+     "INVERSE_SUPERSCRIPT",
+     "MATRIX_OR_DETERMINANT_ARRAY"
+    ],
+    "notationErrata": [
+     "ERR-16",
+     "ERR-17"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-CTY-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-LIM-02",
+     "title": "The intuitive idea of a limit",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-LIM-03",
+     "title": "Limits of polynomials and rational functions",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-RF-04",
+     "title": "The standard real functions and their graphs",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "continuity at a point / on a set",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "limits.ts": {
+      "oneSidedLimit": true,
+      "LimitResult": true
+     }
+    },
+    "note": "one-sided limits exist; continuity judgement and piecewise functions to add"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "continuity predicate",
+   "representationDiscontinuity": "open/filled points on graphs",
+   "domainAndNotationRisks": {
+    "restrictions": "c must be in the domain",
+    "notationFamilies": [
+     "COMPOSITION_RING",
+     "FLATTENED_EXPONENT",
+     "GREATEST_INTEGER_BRACKET",
+     "LIMIT_SUBSCRIPT",
+     "PIECEWISE_BRACE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-CTY-02",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-01",
+    "C12-REL-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "continuity at a point / on a set",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "limits.ts": {
+      "oneSidedLimit": true,
+      "LimitResult": true
+     }
+    },
+    "note": "one-sided limits exist; continuity judgement and piecewise functions to add"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "continuity on a domain",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "f/g needs g ≠ 0",
+    "notationFamilies": [
+     "COMPOSITION_RING",
+     "FLATTENED_EXPONENT",
+     "GREATEST_INTEGER_BRACKET",
+     "LIMIT_SUBSCRIPT",
+     "PIECEWISE_BRACE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-CTY-03",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-LIM-05",
+     "title": "The derivative from first principles",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "chainRule": true,
+      "productRule": true,
+      "quotientRule": true,
+      "DerivativeRule": true
+     }
+    },
+    "note": "rules engine exists; implicit/parametric/higher-order absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "differentiability predicate",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "endpoint derivatives are one-sided",
+    "notationFamilies": [
+     "COMPOSITION_RING",
+     "FLATTENED_EXPONENT",
+     "GREATEST_INTEGER_BRACKET",
+     "INVERSE_SUPERSCRIPT",
+     "LIMIT_SUBSCRIPT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-CTY-04",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-LIM-06",
+     "title": "Algebra of derivatives",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-LIM-FO11",
+     "title": "Derivatives of composite functions",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-REL-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "chainRule": true,
+      "productRule": true,
+      "quotientRule": true,
+      "DerivativeRule": true
+     }
+    },
+    "note": "rules engine exists; implicit/parametric/higher-order absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "chain-rule procedure (formal)",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "COMPOSITION_RING",
+     "FLATTENED_EXPONENT",
+     "GREATEST_INTEGER_BRACKET",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-CTY-05",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-04"
+   ],
+   "existingInfrastructure": {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "chainRule": true,
+      "productRule": true,
+      "quotientRule": true,
+      "DerivativeRule": true
+     }
+    },
+    "note": "rules engine exists; implicit/parametric/higher-order absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "implicit differentiation",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-CTY-06",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-05",
+    "C12-ITF-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "chainRule": true,
+      "productRule": true,
+      "quotientRule": true,
+      "DerivativeRule": true
+     }
+    },
+    "note": "rules engine exists; implicit/parametric/higher-order absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "inverse-trig derivatives",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "−1 < x < 1 for sin⁻¹ and cos⁻¹",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": [
+     "ERR-22"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-CTY-07",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-LIM-04",
+     "title": "Limits of trigonometric, exponential and logarithmic functions",
+     "strength": "HELPFUL"
+    },
+    {
+     "unitId": "C11-LIM-06",
+     "title": "Algebra of derivatives",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-04"
+   ],
+   "existingInfrastructure": {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "chainRule": true,
+      "productRule": true,
+      "quotientRule": true,
+      "DerivativeRule": true
+     }
+    },
+    "note": "rules engine exists; implicit/parametric/higher-order absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "none (exp/log modelled)",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "log x needs x > 0",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-CTY-08",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-07",
+    "C12-CTY-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "chainRule": true,
+      "productRule": true,
+      "quotientRule": true,
+      "DerivativeRule": true
+     }
+    },
+    "note": "rules engine exists; implicit/parametric/higher-order absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "log differentiation",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "u(x) > 0",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-CTY-09",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-04"
+   ],
+   "existingInfrastructure": {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "chainRule": true,
+      "productRule": true,
+      "quotientRule": true,
+      "DerivativeRule": true
+     }
+    },
+    "note": "rules engine exists; implicit/parametric/higher-order absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "parametric derivative",
+   "representationDiscontinuity": "parametric representation",
+   "domainAndNotationRisks": {
+    "restrictions": "dx/dt ≠ 0",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "PIECEWISE_BRACE",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-CTY-10",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-04",
+    "C12-CTY-09"
+   ],
+   "existingInfrastructure": {
+    "capability": "chain, implicit, inverse-trig, log, parametric, second derivatives",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "chainRule": true,
+      "productRule": true,
+      "quotientRule": true,
+      "DerivativeRule": true
+     }
+    },
+    "note": "rules engine exists; implicit/parametric/higher-order absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "derivative order 2",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-AOD-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-LIM-01",
+     "title": "The derivative as a rate of change",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-04"
+   ],
+   "existingInfrastructure": {
+    "capability": "rates of change",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "derivative.ts": {
+      "derivativeAt": true
+     }
+    },
+    "note": "pointwise derivative exists; units/related-rates framing absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "applied rates",
+   "representationDiscontinuity": "word-problem modelling",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "PIECEWISE_BRACE",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-AOD-02",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-INQ-02",
+     "title": "Algebraic solution of a linear inequality in one variable",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "monotonicity, critical points, extrema tests",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no sign-chart or extremum model; derivative.ts gives derivatives only"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "monotonicity test",
+   "representationDiscontinuity": "sign charts",
+   "domainAndNotationRisks": {
+    "restrictions": "the derivative test needs differentiability on the open interval",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": [
+     "ERR-24"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-AOD-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-AOD-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "monotonicity, critical points, extrema tests",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no sign-chart or extremum model; derivative.ts gives derivatives only"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "critical-point classification",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "local: inequality only on (c − h, c + h)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "PIECEWISE_BRACE",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-AOD-04",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-AOD-03",
+    "C12-CTY-10"
+   ],
+   "existingInfrastructure": {
+    "capability": "monotonicity, critical points, extrema tests",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no sign-chart or extremum model; derivative.ts gives derivatives only"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "second derivative test",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "test inconclusive when f″(c) = 0",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "PIECEWISE_BRACE",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-AOD-05",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-AOD-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "monotonicity, critical points, extrema tests",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no sign-chart or extremum model; derivative.ts gives derivatives only"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "global extremum procedure",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "closed bounded interval; continuity",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "PIECEWISE_BRACE",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-AOD-06",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-AOD-04",
+    "C12-AOD-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "monotonicity, critical points, extrema tests",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no sign-chart or extremum model; derivative.ts gives derivatives only"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "optimisation modelling",
+   "representationDiscontinuity": "context → function",
+   "domainAndNotationRisks": {
+    "restrictions": "the physical domain of the variable",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "PIECEWISE_BRACE",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-LIM-06",
+     "title": "Algebra of derivatives",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "antiderivative family",
+   "representationDiscontinuity": "∫ notation",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-02",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-01",
+    "C12-CTY-07",
+    "C12-CTY-06"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "∫xⁿ dx needs n ≠ −1",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-02",
+    "C12-CTY-04"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "change of variable",
+   "representationDiscontinuity": "differential as an object",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-04",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-TRG-07",
+     "title": "Identities for multiple and half angles",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-02",
+    "C12-INT-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT"
+    ],
+    "notationErrata": [
+     "ERR-30"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-INT-05",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-03",
+    "C12-ITF-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "radical extent",
+   "domainAndNotationRisks": {
+    "restrictions": "a > 0; |x| conditions inside logs",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "RADICAL_OR_SQUARE_FORM",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": [
+     "ERR-05"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-INT-06",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "sign of c/a − b²/4a² selects the form",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "RADICAL_OR_SQUARE_FORM",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": [
+     "ERR-05"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-INT-07",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-06",
+    "C12-INT-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "RADICAL_OR_SQUARE_FORM",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": [
+     "ERR-05"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-INT-08",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-05",
+    "C12-INT-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "partial fractions",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "denominators factorised into linear and irreducible quadratic factors",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-09",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-LIM-06",
+     "title": "Algebra of derivatives",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "by parts",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "RADICAL_OR_SQUARE_FORM",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-10",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-09"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-11",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-09",
+    "C12-INT-06"
+   ],
+   "existingInfrastructure": {
+    "capability": "indefinite integration (antiderivative families + C)",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no integral model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "radical extent",
+   "domainAndNotationRisks": {
+    "restrictions": "|x| ≤ a for √(a² − x²)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "RADICAL_OR_SQUARE_FORM",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": [
+     "ERR-05"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-INT-12",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "definite integrals, FTC, properties",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": null
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "definite integral",
+   "representationDiscontinuity": "bounds and evaluation brackets",
+   "domainAndNotationRisks": {
+    "restrictions": "continuity on [a, b]",
+    "notationFamilies": [
+     "INTEGRAL_WITH_LIMITS",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-13",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-12"
+   ],
+   "existingInfrastructure": {
+    "capability": "definite integrals, FTC, properties",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": null
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "area function",
+   "representationDiscontinuity": "variable upper limit",
+   "domainAndNotationRisks": {
+    "restrictions": "f continuous on [a, b]; without proof (CBSE)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": [
+     "ERR-04"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-INT-14",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-03",
+    "C12-INT-12"
+   ],
+   "existingInfrastructure": {
+    "capability": "definite integrals, FTC, properties",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": null
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "the substitution must be valid on the interval",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-INT-15",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-14"
+   ],
+   "existingInfrastructure": {
+    "capability": "definite integrals, FTC, properties",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": null
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "property-based evaluation",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "each property has its own condition (even/odd, interval symmetry)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "GREATEST_INTEGER_BRACKET",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-AOI-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-STL-04",
+     "title": "Slope-intercept, two-point and intercept forms",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-INT-12",
+    "C12-INT-13"
+   ],
+   "existingInfrastructure": {
+    "capability": "area under simple curves",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "needs integral model + region geometry"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "region model",
+   "representationDiscontinuity": "shaded regions",
+   "domainAndNotationRisks": {
+    "restrictions": "simple curves only (CBSE)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-AOI-02",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-CON-03",
+     "title": "The circle",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-CON-04",
+     "title": "The parabola and its standard equations",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-CON-05",
+     "title": "The ellipse and its standard equations",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-AOI-01",
+    "C12-INT-11"
+   ],
+   "existingInfrastructure": {
+    "capability": "area under simple curves",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "needs integral model + region geometry"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "conic area",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "standard form only (CBSE)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": [
+     "ERR-06"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-DE-01",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-CTY-10"
+   ],
+   "existingInfrastructure": {
+    "capability": "differential equations: order, degree, solutions, three methods",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "differential equation object",
+   "representationDiscontinuity": "equations in derivatives",
+   "domainAndNotationRisks": {
+    "restrictions": "degree defined only for polynomial equations in derivatives",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DE-02",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DE-01",
+    "C12-CTY-10"
+   ],
+   "existingInfrastructure": {
+    "capability": "differential equations: order, degree, solutions, three methods",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "solution families",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DE-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DE-02",
+    "C12-INT-02",
+    "C12-INT-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "differential equations: order, degree, solutions, three methods",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "separation",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "h(y) ≠ 0 when dividing",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DE-04",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DE-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "differential equations: order, degree, solutions, three methods",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "homogeneity test",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-DE-05",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-DE-02",
+    "C12-INT-02",
+    "C12-INT-09",
+    "C12-CTY-07"
+   ],
+   "existingInfrastructure": {
+    "capability": "differential equations: order, degree, solutions, three methods",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no model"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "integrating factor",
+   "representationDiscontinuity": "integral in an exponent",
+   "domainAndNotationRisks": {
+    "restrictions": "P, Q functions of x (or of y in the second form) or constants",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INTEGRAL_WITH_LIMITS",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "STACKED_FRACTION_OR_LEIBNIZ"
+    ],
+    "notationErrata": [
+     "ERR-34"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-VEC-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-3DG-02",
+     "title": "Coordinates of a point in space",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-3DG-03",
+     "title": "Distance between two points in space",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "free vectors, components, section formula",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "coordinateSpace.ts": {
+      "Point3D": true,
+      "sectionPoint3D": true,
+      "distance3D": true
+     }
+    },
+    "note": "3-D points and internal section exist; vectors as free objects absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "vector object",
+   "representationDiscontinuity": "arrow notation",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-07",
+     "ERR-40"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-VEC-02",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "free vectors, components, section formula",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "coordinateSpace.ts": {
+      "Point3D": true,
+      "sectionPoint3D": true,
+      "distance3D": true
+     }
+    },
+    "note": "3-D points and internal section exist; vectors as free objects absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "direction cosines",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "ratios are not unique; cosines are (up to sign)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-07",
+     "ERR-35"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-VEC-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "free vectors, components, section formula",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "coordinateSpace.ts": {
+      "Point3D": true,
+      "sectionPoint3D": true,
+      "distance3D": true
+     }
+    },
+    "note": "3-D points and internal section exist; vectors as free objects absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "vector types",
+   "representationDiscontinuity": "free vectors",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-07"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-VEC-04",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "free vectors, components, section formula",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "coordinateSpace.ts": {
+      "Point3D": true,
+      "sectionPoint3D": true,
+      "distance3D": true
+     }
+    },
+    "note": "3-D points and internal section exist; vectors as free objects absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "vector addition",
+   "representationDiscontinuity": "geometric construction",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-07"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-VEC-05",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-04",
+    "C12-VEC-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "free vectors, components, section formula",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "coordinateSpace.ts": {
+      "Point3D": true,
+      "sectionPoint3D": true,
+      "distance3D": true
+     }
+    },
+    "note": "3-D points and internal section exist; vectors as free objects absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "component form",
+   "representationDiscontinuity": "unit-vector hats",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-07",
+     "ERR-35"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-VEC-06",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-3DG-FO10",
+     "title": "Section formula in three dimensions",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "free vectors, components, section formula",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "coordinateSpace.ts": {
+      "Point3D": true,
+      "sectionPoint3D": true,
+      "distance3D": true
+     }
+    },
+    "note": "3-D points and internal section exist; vectors as free objects absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "vector section formula",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "external division needs m ≠ n",
+    "notationFamilies": [
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-VEC-07",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-TRG-03",
+     "title": "Trigonometric functions on the unit circle",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "dot product, projection, cross product",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no vector products"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "scalar product",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "0 ≤ θ ≤ π",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-38"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-VEC-08",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-07"
+   ],
+   "existingInfrastructure": {
+    "capability": "dot product, projection, cross product",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no vector products"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "projection",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "b⃗ ≠ 0⃗",
+    "notationFamilies": [
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-VEC-09",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-05",
+    "C12-DET-02",
+    "C12-VEC-07"
+   ],
+   "existingInfrastructure": {
+    "capability": "dot product, projection, cross product",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "no vector products"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "cross product",
+   "representationDiscontinuity": "right-handed orientation",
+   "domainAndNotationRisks": {
+    "restrictions": "right-handed system",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-3DG-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-3DG-03",
+     "title": "Distance between two points in space",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-VEC-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "lines in space: DCs/DRs, equations, angle, shortest distance",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "3-D points exist (coordinateSpace.ts) but no line object"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "line direction",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-07"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-3DG-02",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-3DG-01",
+    "C12-VEC-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "lines in space: DCs/DRs, equations, angle, shortest distance",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "3-D points exist (coordinateSpace.ts) but no line object"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "line equations in space",
+   "representationDiscontinuity": "parameter λ",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "STACKED_FRACTION_OR_LEIBNIZ",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-07",
+     "ERR-45"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-3DG-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-3DG-02",
+    "C12-VEC-07"
+   ],
+   "existingInfrastructure": {
+    "capability": "lines in space: DCs/DRs, equations, angle, shortest distance",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "3-D points exist (coordinateSpace.ts) but no line object"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "angle between lines",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "acute angle",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "INVERSE_SUPERSCRIPT",
+     "PRIME_DERIVATIVE",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-48"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-3DG-04",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-3DG-02",
+    "C12-VEC-09",
+    "C12-VEC-07"
+   ],
+   "existingInfrastructure": {
+    "capability": "lines in space: DCs/DRs, equations, angle, shortest distance",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "3-D points exist (coordinateSpace.ts) but no line object"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "skew-line distance",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "b⃗₁ × b⃗₂ ≠ 0⃗ (non-parallel)",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-3DG-05",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-3DG-02",
+    "C12-VEC-09",
+    "C12-3DG-04"
+   ],
+   "existingInfrastructure": {
+    "capability": "lines in space: DCs/DRs, equations, angle, shortest distance",
+    "class": "NEW_MODEL_REQUIRED",
+    "codeEvidence": {},
+    "note": "3-D points exist (coordinateSpace.ts) but no line object"
+   },
+   "reuse": false,
+   "extension": false,
+   "newModel": true,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "common direction b⃗",
+    "notationFamilies": [
+     "FLATTENED_EXPONENT",
+     "VECTOR_ARROW_HAT"
+    ],
+    "notationErrata": [
+     "ERR-50"
+    ]
+   }
+  },
+  {
+   "unitId": "C12-LP-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-INQ-FO6",
+     "title": "Graphical solution of linear inequalities in two variables",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "linear programming: feasible region, corner points, unbounded/infeasible",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "inequality.ts": {
+      "HalfPlane": true,
+      "InequalitySystem": true,
+      "systemContains": true,
+      "testPoint": true
+     }
+    },
+    "note": "half-planes and systems exist; objective, corners, boundedness absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "LPP formulation",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "up to three non-trivial constraints (CBSE)",
+    "notationFamilies": [],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-LP-02",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-INQ-FO6",
+     "title": "Graphical solution of linear inequalities in two variables",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-STL-04",
+     "title": "Slope-intercept, two-point and intercept forms",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-LP-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "linear programming: feasible region, corner points, unbounded/infeasible",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "inequality.ts": {
+      "HalfPlane": true,
+      "InequalitySystem": true,
+      "systemContains": true,
+      "testPoint": true
+     }
+    },
+    "note": "half-planes and systems exist; objective, corners, boundedness absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "corner-point method",
+   "representationDiscontinuity": "feasible-region graphs",
+   "domainAndNotationRisks": {
+    "restrictions": "Theorems 1–2 stated",
+    "notationFamilies": [],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-LP-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-LP-02"
+   ],
+   "existingInfrastructure": {
+    "capability": "linear programming: feasible region, corner points, unbounded/infeasible",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "inequality.ts": {
+      "HalfPlane": true,
+      "InequalitySystem": true,
+      "systemContains": true,
+      "testPoint": true
+     }
+    },
+    "note": "half-planes and systems exist; objective, corners, boundedness absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "unbounded check",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "the check is needed only when the region is unbounded",
+    "notationFamilies": [],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-PRB-01",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-PRB-06",
+     "title": "Probability of not, and, or events",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-PRB-05",
+     "title": "Probabilities of equally likely outcomes",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [],
+   "existingInfrastructure": {
+    "capability": "conditional probability, independence, total probability, Bayes",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "probabilitySpace.ts": {
+      "andEvent": true,
+      "complementRule": true
+     }
+    },
+    "note": "joint events exist; conditional/Bayes absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "conditional probability",
+   "representationDiscontinuity": "bar inside P( )",
+   "domainAndNotationRisks": {
+    "restrictions": "P(F) ≠ 0",
+    "notationFamilies": [
+     "CONDITIONAL_PROBABILITY_BAR",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-PRB-02",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-PRB-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "conditional probability, independence, total probability, Bayes",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "probabilitySpace.ts": {
+      "andEvent": true,
+      "complementRule": true
+     }
+    },
+    "note": "joint events exist; conditional/Bayes absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "CONDITIONAL_PROBABILITY_BAR",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-PRB-03",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-PRB-01"
+   ],
+   "existingInfrastructure": {
+    "capability": "conditional probability, independence, total probability, Bayes",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "probabilitySpace.ts": {
+      "andEvent": true,
+      "complementRule": true
+     }
+    },
+    "note": "joint events exist; conditional/Bayes absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "none",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": null,
+    "notationFamilies": [
+     "CONDITIONAL_PROBABILITY_BAR"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-PRB-04",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-PRB-03",
+     "title": "Exhaustive and mutually exclusive events",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C11-PNC-05",
+     "title": "Combinations",
+     "strength": "HELPFUL"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-PRB-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "conditional probability, independence, total probability, Bayes",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "probabilitySpace.ts": {
+      "andEvent": true,
+      "complementRule": true
+     }
+    },
+    "note": "joint events exist; conditional/Bayes absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "independence predicate",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "mutual independence of three needs all four conditions",
+    "notationFamilies": [
+     "CONDITIONAL_PROBABILITY_BAR",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-PRB-05",
+   "priorKnowledge": [
+    {
+     "unitId": "C11-PRB-03",
+     "title": "Exhaustive and mutually exclusive events",
+     "strength": "REQUIRED"
+    }
+   ],
+   "priorKnowledgeWithinClass12": [
+    "C12-PRB-03"
+   ],
+   "existingInfrastructure": {
+    "capability": "conditional probability, independence, total probability, Bayes",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "probabilitySpace.ts": {
+      "andEvent": true,
+      "complementRule": true
+     }
+    },
+    "note": "joint events exist; conditional/Bayes absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "partition reasoning",
+   "representationDiscontinuity": "tree diagrams",
+   "domainAndNotationRisks": {
+    "restrictions": "events pairwise disjoint, exhaustive, P(Eᵢ) > 0",
+    "notationFamilies": [
+     "CONDITIONAL_PROBABILITY_BAR",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  },
+  {
+   "unitId": "C12-PRB-06",
+   "priorKnowledge": [],
+   "priorKnowledgeWithinClass12": [
+    "C12-PRB-05"
+   ],
+   "existingInfrastructure": {
+    "capability": "conditional probability, independence, total probability, Bayes",
+    "class": "EXTENDABLE",
+    "codeEvidence": {
+     "probabilitySpace.ts": {
+      "andEvent": true,
+      "complementRule": true
+     }
+    },
+    "note": "joint events exist; conditional/Bayes absent"
+   },
+   "reuse": false,
+   "extension": true,
+   "newModel": false,
+   "genuinelyNew": "Bayes reasoning",
+   "representationDiscontinuity": "none",
+   "domainAndNotationRisks": {
+    "restrictions": "P(A) ≠ 0",
+    "notationFamilies": [
+     "CONDITIONAL_PROBABILITY_BAR",
+     "PRIME_DERIVATIVE"
+    ],
+    "notationErrata": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+[p40:25] 7.6.2 Integrals of some more types
+[p40:26] Here, we discuss some special types of standard integrals based on the technique of
+[p40:27] integration by parts :
+[p40:28]                                      ∫ x + a dx                        ∫ a − x dx
+[p40:29]                                                                           2   2
+[p40:30]        ∫ x − a dx
+[p40:31]                 2   2                    2        2
+[p40:32]  (i)                          (ii)                             (iii)
+[p40:33]        Let I = ∫ x − a dx
+[p40:34]                   2   2
+[p40:35]  (i)
+[p40:36]    Taking constant function 1 as the second function and integrating by parts, we
+[p40:37] have
+[p40:38]                                              1        2x
+[p40:39]                         I = x x −a −∫
+[p40:40]                                2  2
+[p40:41]                                                               x dx
+[p40:42]                                              2     x2 − a 2
+[p40:43]                                                   x2                              x2 − a 2 + a2
+[p40:44]                                                             dx = x x − a − ∫
+[p40:45]                                                                     2   2
+[p40:46]                          = x x −a −∫
+[p40:47]                                2     2                                                            dx
+[p40:48]                                                  x2 − a 2                            x 2 − a2
+[p41:0]                                                                                dx
+[p41:1]                              = x x − a − ∫ x − a dx − a ∫
+[p41:2]                                   2   2     2   2      2
+[p41:3]                                                                               x2 − a2
+[p41:4]                                                                      dx
+[p41:5]                              = x x −a −I−a ∫
+[p41:6]                                   2  2    2
+[p41:7]                                                                    x2 − a 2
+[p41:8]                                                                 dx
+[p41:9]                           2I = x x − a − a ∫
+[p41:10]                                   2   2   2
+[p41:11] or
+[p41:12]                                                               x − a2
+[p41:13]                                                                2
+[p41:14]                                           x                a2
+[p41:15] or                         I = ∫ x 2 – a 2 dx =x2 – a2 –      log x + x 2 – a 2 + C
+[p41:16]                                           2                2
+[p41:17]     Similarly, integrating other two integrals by parts, taking constant function 1 as the
+[p41:18] second function, we get
+[p41:19]                                   1                       a2
+[p41:20]  (ii)    ∫       x 2 + a 2 dx =
+[p41:21]                                   2
+[p41:22]                                     x    x2 + a2 +
+[p41:23]                                                           2
+[p41:24]                                                              log x + x 2 + a 2 + C
+[p41:25] (iii)
+[p41:26] Alternatively, integrals (i), (ii) and (iii) can also be found by making trigonometric
+[p41:27] substitution x = a secθ in (i), x = a tanθ in (ii) and x = a sinθ in (iii) respectively.
+[p41:28] Example 23 Find ∫ x + 2 x + 5 dx
+[p41:29]                    2
+[p41:30] Solution Note that
+[p41:31]         ∫ x + 2 x + 5 dx = ∫ (x + 1) + 4 dx
+[p41:32]              2                                     2
+[p41:33]      Put x + 1 = y, so that dx = dy. Then
+[p41:34]         ∫ x + 2 x + 5 dx = ∫ y + 2 dy
+[p41:35]              2                              2      2
+[p41:36]                                       1                    4
+[p41:37]                                   =     y       y2 + 4 +     log y + y 2 + 4 + C         [using 7.6.2 (ii)]
+[p41:38]                                       2                    2
+[p41:39]                                       1
+[p41:40]                                   =     (x + 1) x 2 + 2 x + 5 + 2 log x + 1 + x 2 + 2 x + 5 + C
+[p41:41]                                       2
+[p41:42] Example 24 Find ∫ 3 − 2x − x 2 dx
+[p41:43] Solution Note that ∫ 3 − 2 x − x dx = ∫ 4 − (x + 1) dx
+[p41:44]                                 2                  2
+[p42:0] Put x + 1 = y so that dx = dy.
+[p42:1]                  ∫ 3 − 2x − x dx = ∫ 4 − y dy
+[p42:2]                                   2                       2
+[p42:3] Thus
+[p42:4]                                                1            4      y
+[p42:5]                                            =     y 4 − y 2 + sin –1 + C                  [using 7.6.2 (iii)]
+[p42:6]                                                2            2      2
+[p42:7]                                                1                                   x +1 
+[p42:8]                                            =     (x + 1) 3 − 2 x − x 2 + 2 sin –1       +C
+[p42:9]                                                2                                   2 
+[p42:10]                                                EXERCISE 7.7
+[p42:11] Integrate the functions in Exercises 1 to 9.
+[p42:12]   1.     4 − x2                       2.       1 − 4x 2                3.    x2 + 4 x + 6
+[p42:13]   4.     x2 + 4x + 1                  5.       1 − 4x − x 2            6.    x2 + 4 x − 5
+[p42:14]                                                                                  x2
+[p42:15]   7.     1 + 3x − x   2               8.       x + 3x
+[p42:16]                                                 2                      9.   1+
+[p42:17]                                                                                  9
+[p42:18] Choose the correct answer in Exercises 10 to 11.
+[p42:19]        ∫ 1 + x dx is equal to
+[p42:20]                   2
+[p42:21] 10.
+[p42:22]        (A)
+[p42:23]              x
+[p42:24]              2
+[p42:25]                         1
+[p42:26]                                       (
+[p42:27]                1 + x 2 + log x + 1 + x 2
+[p42:28]                         2
+[p42:29]                                                           ) +C
+[p42:30]                           3                                                      3
+[p42:31]            2                                                      2
+[p42:32]        (B) (1 + x 2 ) 2 + C                                   (C)   x (1 + x 2 ) 2 + C
+[p42:33]            3                                                      3
+[p42:34]              x2          1
+[p42:35]        (D)      1 + x 2 + x 2 log x + 1 + x 2 + C
+[p42:36]              2           2
+[p42:37]        ∫ x − 8x + 7 dx is equal to
+[p42:38]              2
+[p42:39] 11.
+[p42:40]            1
+[p42:41]        (A)   ( x − 4)         x 2 − 8 x + 7 + 9log x − 4 + x 2 − 8 x + 7 + C
+[p42:42]            2
+[p42:43]            1
+[p42:44]        (B)   ( x + 4)         x 2 − 8 x + 7 + 9log x + 4 + x 2 − 8 x + 7 + C
+[p42:45]            2
+[p42:46]            1
+[p42:47]        (C)   ( x − 4)         x 2 − 8 x + 7 − 3 2 log x − 4 + x 2 − 8 x + 7 + C
+[p42:48]            2
+[p42:49]            1                                     9
+[p42:50]        (D)   ( x − 4)         x 2 − 8x + 7 −       log x − 4 + x 2 − 8 x + 7 + C
+[p42:51]            2                                     2

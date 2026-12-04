@@ -1,0 +1,311 @@
+{
+ "generatedBy": "tools/class12/buildPolicyRegister.py (checkpoint 119, c12.11)",
+ "authoritative": true,
+ "checkpoint": "119",
+ "version": "0.84.0-c12.17-pilot-hardening",
+ "scope": "The single current-state register for Class 12 policy questions. CLASS12_POLICY_RESOLUTIONS.json is the checkpoint-118 evidence snapshot it draws on; history/ holds superseded files verbatim.",
+ "sourceSetStatus": "SOURCE_SET_COMPLETE",
+ "coreLearnSourceSetComplete": true,
+ "cbseProgrammeComplete": false,
+ "cbseProgrammeCompleteWhyNot": "the required Lab Manual activity component is deferred, not waived (C12-Q6)",
+ "questions": [
+  {
+   "id": "C12-Q1",
+   "question": "Which NCERT Class 12 edition/reprint is canonical for this project?",
+   "status": "RESOLVED",
+   "current": "Reprint 2026-27, read from both prelims. Matches the CBSE 041 syllabus year. Rationalised reformatted edition.",
+   "basis": "prelims of both NCERT parts",
+   "history": [
+    {
+     "recordedIn": "checkpoints 108-109 (history/CLASS12_OPEN_POLICY_QUESTIONS.c108-c109.json)",
+     "status": "RESOLVED",
+     "resolution": "Reprint 2026-27, read from both prelims. Matches the CBSE 041 syllabus year. Rationalised reformatted edition."
+    }
+   ]
+  },
+  {
+   "id": "C12-Q2",
+   "question": "Does the current CBSE Class XII syllabus contain required scope with no clear NCERT owner?",
+   "status": "RESOLVED",
+   "current": "NO — every CBSE-required component has NCERT instructional treatment; 4 component(s) are taught more thinly than the syllabus wording (authoring obligations)",
+   "cbseOnlyScope": [],
+   "unresolved": [],
+   "thinTreatment": [
+    {
+     "child": "II.2#05.c",
+     "requirement": "worked example of a singular (inconsistent / non-unique) system — CBSE 'number of solutions by examples'",
+     "rationale": "CBSE says 'number of solutions by examples'. Worked Examples 16–19 all have unique solutions; the singular (inconsistent / infinitely many) case is taught only by the rule and practised only in exercises — no worked example."
+    },
+    {
+     "child": "III.4#02.b",
+     "requirement": "parabola in standard form",
+     "rationale": "The general method is taught, but no worked example uses a parabola. Parabolas appear only in practice: Exercise 8.1 Q4 (y² = 4x, verified on the rendered folio 296) and Miscellaneous Exercise Q1(i) (y = x²). The introduction promises them; the section body does not teach one."
+    },
+    {
+     "child": "IV.1#03.e",
+     "requirement": "parallel vectors (as named by CBSE)",
+     "rationale": "CBSE lists 'parallel' and 'collinear' vectors as distinct types. NCERT never defines parallel vectors as a type: 'parallel' appears only inside the definition of collinear vectors (and of free vectors). Covered through collinearity only."
+    },
+    {
+     "child": "IV.1#08.b",
+     "requirement": "external division formula",
+     "rationale": "External division is stated but its derivation is left to the reader. CBSE names only 'dividing a line segment in a given ratio', so the internal case meets the requirement; recorded as partial only for the external case."
+    }
+   ],
+   "verifiedBy": "CLASS12_ATOMIC_AUDIT.json: 83 parents / 185 children judged from source bodies, every quote machine-checked",
+   "ownerRuling": {
+    "decision": "C12-Q2 stands subject to material source verification in checkpoint 119; C12-Q3 stands subject to verification of the component classification",
+    "decidedAt": "checkpoint 119 owner brief, section 3"
+   },
+   "history": [
+    {
+     "recordedIn": "checkpoints 108-109 (history/CLASS12_OPEN_POLICY_QUESTIONS.c108-c109.json)",
+     "status": "OPEN",
+     "resolution": null
+    },
+    {
+     "recordedIn": "checkpoint 118 (CLASS12_POLICY_RESOLUTIONS.json)",
+     "status": "RESOLVED"
+    },
+    {
+     "recordedIn": "checkpoint 119 owner brief",
+     "status": "RESOLVED_SUBJECT_TO_VERIFICATION"
+    }
+   ]
+  },
+  {
+   "id": "C12-Q3",
+   "question": "Does Class 12 have formative-only topics, and does the Class 11 policy carry over?",
+   "status": "RESOLVED",
+   "current": "NO formative-only TOPIC scope. One required non-summative COMPONENT exists: activity work.",
+   "componentClassification": {
+    "assessmentStatus": "INTERNAL_ASSESSMENT_ONLY",
+    "instructionalStatus": "REQUIRED_ACTIVITY_WORK",
+    "contentScope": "no new topic: activities are drawn from a separate NCERT book and practise the 13 summative topics"
+   },
+   "verification": {
+    "classXIIFormativeOrExcludedPhrases": [],
+    "formativeClauseLocatedUnderClass": [
+     "XI"
+    ],
+    "internalAssessmentSplitMatchesBytes": true,
+    "labManualStatus": "DEFERRED_NOT_WAIVED (CLASS12_DEFERRED_SOURCES.json)",
+    "materialUncertainty": "Activity content cannot be inspected until the Lab Manual is acquired; the component's existence and weight are certain, its topics are not."
+   },
+   "ownerRuling": {
+    "decision": "C12-Q2 stands subject to material source verification in checkpoint 119; C12-Q3 stands subject to verification of the component classification",
+    "decidedAt": "checkpoint 119 owner brief, section 3"
+   },
+   "history": [
+    {
+     "recordedIn": "checkpoints 108-109 (history/CLASS12_OPEN_POLICY_QUESTIONS.c108-c109.json)",
+     "status": "OPEN",
+     "resolution": null
+    },
+    {
+     "recordedIn": "checkpoint 118 (CLASS12_POLICY_RESOLUTIONS.json)",
+     "status": "RESOLVED"
+    },
+    {
+     "recordedIn": "checkpoint 119 owner brief",
+     "status": "RESOLVED_SUBJECT_TO_VERIFICATION"
+    }
+   ]
+  },
+  {
+   "id": "C12-Q4",
+   "question": "Should the many-to-many unit-to-lesson mapping be carried into Class 12?",
+   "status": "OPEN",
+   "current": "future artifact granularity; arrives at authoring, not decomposition. remains OPEN until representative authoring pilots; one canonical unit is not forced to equal one Learn artifact",
+   "ownerDecision": "review deferred deliberately",
+   "evidencePlan": {
+    "checkpoint": 123,
+    "proposal": "class12-source/CLASS12_AUTHORING_PILOT_PROPOSAL.json",
+    "note": "the representative pilot gathers granularity evidence; it does not decide this question, and pilot authoring itself needs a separate owner authorization",
+    "pilotEvidence": "class12-source/CLASS12_PILOT_GRANULARITY_LEDGER.json (checkpoint 124); the question stays OPEN pending pilot hardening"
+   },
+   "history": [
+    {
+     "recordedIn": "checkpoints 108-109 (history/CLASS12_OPEN_POLICY_QUESTIONS.c108-c109.json)",
+     "status": "OPEN",
+     "resolution": null
+    },
+    {
+     "recordedIn": "checkpoint 122 owner brief, section 1",
+     "status": "OPEN",
+     "note": "remains OPEN until representative authoring pilots; one canonical unit is not forced to equal one Learn artifact"
+    }
+   ]
+  },
+  {
+   "id": "C12-Q5",
+   "question": "How should the project obtain NCERT and CBSE primary sources when their hosts are unreachable from the build environment?",
+   "status": "RESOLVED_FOR_CORE_SOURCE_SET",
+   "current": "all 19 NCERT files and the CBSE syllabus are archived and valid; manifest status SOURCE_SET_COMPLETE",
+   "derivedFrom": "CLASS12_SOURCE_MANIFEST.json status",
+   "scopeNote": "resolved for the core textbook + syllabus set only; supplementary sources are C12-Q6",
+   "history": [
+    {
+     "recordedIn": "checkpoints 108-109 (history/CLASS12_OPEN_POLICY_QUESTIONS.c108-c109.json)",
+     "status": "PARTIALLY_RESOLVED",
+     "resolution": "14 of 15 files arrived valid. lemh201.pdf (Chapter 7) is truncated, and the Part I appendices, Answers and Supplementary Material were never part of the 15. Re-download lemh201 and obtain the appendix files from NCERT."
+    }
+   ]
+  },
+  {
+   "id": "C12-Q6",
+   "question": "The CBSE prescribed-book list also names NCERT Exemplar Problems XII and the NCERT Lab Manual XII. Are they part of the canonical instructional source set?",
+   "status": "OWNER_SCOPE_DECISION_RECORDED",
+   "current": "CORE_LEARN_SOURCE_SET_COMPLETE — SUPPLEMENTARY_SOURCE_ACQUISITION_DEFERRED",
+   "ownerDecision": {
+    "decision": "CORE_LEARN_SOURCE_SET_COMPLETE — SUPPLEMENTARY_SOURCE_ACQUISITION_DEFERRED",
+    "decidedAt": "checkpoint 119 owner brief, section 2",
+    "coreLearnSourceSet": [
+     "NCERT Mathematics Part I",
+     "NCERT Mathematics Part II",
+     "their complete back matter",
+     "official CBSE Mathematics 041 syllabus"
+    ]
+   },
+   "deferredWork": "CLASS12_DEFERRED_SOURCES.json",
+   "history": [
+    {
+     "recordedIn": "checkpoint 118 (CLASS12_POLICY_RESOLUTIONS.json)",
+     "status": "OPEN — OWNER DECISION"
+    }
+   ]
+  },
+  {
+   "id": "C12-Q7",
+   "question": "Does the CBSE requirement 'position vector of a point dividing a line segment in a given ratio' include EXTERNAL division as required scope?",
+   "status": "OWNER_DECISION_RECORDED",
+   "current": "REQUIRED — internal and external division using vectors stay in required Pragati Class 12 instructional scope as an owner-approved conservative interpretation of the CBSE division-in-a-given-ratio requirement",
+   "ownerDecision": {
+    "decision": "REQUIRED — internal and external division using vectors stay in required Pragati Class 12 instructional scope as an owner-approved conservative interpretation of the CBSE division-in-a-given-ratio requirement",
+    "decidedAt": "checkpoint 122 owner brief, section 1",
+    "support": "NCERT §10.5 Case II, Example 11 and Exercise 10.2",
+    "notClaimed": "the CBSE syllabus does not explicitly name external division",
+    "obligationPreserved": "IV.1#08 stays OPEN: a mathematically valid explanation or derivation must be authored, not just the formula"
+   },
+   "cbseExplicitlyNamesExternalDivision": false,
+   "evidence": "CLASS12_AUTHORING_OBLIGATIONS.json IV.1#08 dispositionC1213; NCERT §10.5 Case II states the external formula, Example 11 works it, Exercise 10.2 practises it, the derivation is left to the reader (ERR-08)",
+   "raisedAt": "checkpoint 121",
+   "history": [
+    {
+     "recordedIn": "checkpoint 121 (source-inspection hardening)",
+     "status": "OPEN_OWNER_DECISION"
+    },
+    {
+     "recordedIn": "checkpoint 122 owner brief, section 1",
+     "status": "OWNER_DECISION_RECORDED"
+    }
+   ]
+  },
+  {
+   "id": "C12-Q8",
+   "question": "May Class XII canonical instructional decomposition begin while the Class XI gate CLASS_12_DECOMPOSITION_START is AWAITING_HUMAN_REVIEW?",
+   "status": "OWNER_DECISION_RECORDED",
+   "current": "OWNER_AUTHORIZED_CLASS_12_CANONICAL_DECOMPOSITION_WITH_CLASS_11_REVIEW_DEFERRED",
+   "ownerDecision": {
+    "decision": "OWNER_AUTHORIZED_CLASS_12_CANONICAL_DECOMPOSITION_WITH_CLASS_11_REVIEW_DEFERRED",
+    "decidedAt": "checkpoint 122 owner brief, section 1",
+    "covers": [
+     "canonical instructional decomposition",
+     "decomposition verification"
+    ],
+    "doesNotAuthorize": [
+     "Class 12 Learn authoring",
+     "implementation of semantic models",
+     "Class 11 publication",
+     "fabricated human-review outcomes",
+     "deployment"
+    ],
+    "acceptedRisk": "a future BLOCKING Class 11 human-review outcome may require revisiting Class 12 decomposition or artifact-granularity decisions",
+    "class11Gate": "remains AWAITING_HUMAN_REVIEW; not classified CLEAR, MANAGEABLE or BLOCKING"
+   },
+   "class11GateUnchanged": "AWAITING_HUMAN_REVIEW",
+   "raisedAt": "checkpoint 121",
+   "history": [
+    {
+     "recordedIn": "checkpoint 121 (source-inspection hardening)",
+     "status": "OPEN_OWNER_DECISION"
+    },
+    {
+     "recordedIn": "checkpoint 122 owner brief, section 1",
+     "status": "OWNER_DECISION_RECORDED"
+    }
+   ]
+  },
+  {
+   "id": "C12-Q9",
+   "question": "Which mathematical-architecture direction should Class XII semantic modelling follow?",
+   "status": "OWNER_DECISION_RECORDED",
+   "current": "HYBRID_TYPED_EXPRESSION_CORE_AND_DOMAIN_SPECIFIC_SEMANTIC_MODELS",
+   "ownerDecision": {
+    "decision": "HYBRID_TYPED_EXPRESSION_CORE_AND_DOMAIN_SPECIFIC_SEMANTIC_MODELS",
+    "decidedAt": "checkpoint 122 owner brief, section 1",
+    "scope": "architectural direction only: a small, incrementally developed shared typed expression core alongside domain-specific models, preserving proven existing semantic infrastructure",
+    "notAuthorized": "implementation of an expression engine, matrix model, calculus model or any other semantic model in checkpoint 122"
+   },
+   "implemented": "PILOT_MINIMUM_ONLY",
+   "implementedScope": "checkpoint 124: only the minimum domain support for the six authorized pilot units (finite composition reusing relationsFunctions, an exact matrix model on the shared Rational, a vector extension of coordinateSpace); no expression engine",
+   "implementedHistory": [
+    {
+     "through": "checkpoint 123",
+     "implemented": false
+    }
+   ],
+   "raisedAt": "checkpoint 121 (CLASS12_ARCHITECTURE_GAP_AUDIT.json semanticArchitectureTradeoffsC1213)",
+   "history": [
+    {
+     "recordedIn": "checkpoint 121 (architecture tradeoffs recorded, undecided)",
+     "status": "UNDECIDED"
+    },
+    {
+     "recordedIn": "checkpoint 122 owner brief, section 1",
+     "status": "OWNER_DECISION_RECORDED"
+    }
+   ]
+  },
+  {
+   "id": "C12-Q10",
+   "question": "May Learn authoring begin for a representative Class 12 pilot while Class 11 human review stays deferred?",
+   "status": "OWNER_DECISION_RECORDED",
+   "current": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+   "ownerDecision": {
+    "decision": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+    "decidedAt": "checkpoint 124 owner brief, section 1",
+    "authorizedUnits": [
+     "C12-REL-05",
+     "C12-MAT-01",
+     "C12-MAT-02",
+     "C12-MAT-03",
+     "C12-MAT-04",
+     "C12-VEC-01"
+    ],
+    "covers": [
+     "the minimum semantic models, Learn artifacts, representations, application integration and local verification for those six units"
+    ],
+    "doesNotAuthorize": [
+     "authoring of the remaining 80 Class 12 units",
+     "publication",
+     "deployment",
+     "fabricated human-review outcomes"
+    ],
+    "class11Review": "remains deliberately deferred",
+    "acceptedRisk": "possible future rework arising from Class 11 human-review findings"
+   },
+   "raisedAt": "checkpoint 123 (CLASS12_AUTHORING_PILOT_PROPOSAL.json)",
+   "history": [
+    {
+     "recordedIn": "checkpoint 123 (pilot proposal)",
+     "status": "NOT_AUTHORIZED"
+    },
+    {
+     "recordedIn": "checkpoint 124 owner brief, section 1",
+     "status": "OWNER_DECISION_RECORDED"
+    }
+   ]
+  }
+ ]
+}

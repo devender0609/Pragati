@@ -1,0 +1,100 @@
+{
+ "checkpoint": "117",
+ "canonicalVersion": "0.84.0-c12.09-back-matter-WIP",
+ "archiveClass": "WIP-NOT-FIRST-GREEN",
+ "verdict": "CLASS_12_SOURCE_SET_INCOMPLETE",
+ "verdictReason": "only the CBSE 041 2026-27 PDF bytes are absent; every NCERT file, back-matter item and folio is accounted",
+ "base": {
+  "archive": "pragati-c12_08-wip.zip",
+  "sha256": "63033db1b916e8169d43a36cad3d889d487d4f14215b725068adad83400684e3"
+ },
+ "upload": {
+  "name": "NCERT_Class12_Maths_Official_Downloader__2_.zip",
+  "sha256": "d6d19413c0079a85a0d4d9236036773fdb6d1468f335d804f51f5c36f534d861",
+  "newValidFiles": [
+   {
+    "file": "lemh1a1.pdf",
+    "bytes": 707655,
+    "sha256": "12f02928bac3e568be62a89702cff0a1ae846bd55ece758e3a4c757a076cb392",
+    "pdfPages": 9,
+    "firstFolio": 187,
+    "lastFolio": 195
+   },
+   {
+    "file": "lemh1a2.pdf",
+    "bytes": 1099978,
+    "sha256": "af5ae35358b05ab9fd3ea8b255e3837d4aa698cdb6875dabdca2fc35e72d23c0",
+    "pdfPages": 12,
+    "firstFolio": 196,
+    "lastFolio": 207
+   },
+   {
+    "file": "lemh1an.pdf",
+    "bytes": 1263154,
+    "sha256": "6953f1a7117fbd87aa493743e345531db1caeeec0fb16197ecbbae426543a191",
+    "pdfPages": 17,
+    "firstFolio": 208,
+    "lastFolio": 224
+   },
+   {
+    "file": "lemh2an.pdf",
+    "bytes": 2259848,
+    "sha256": "013d71aa59a91b2fc61c93163fc6dc2fabb13c94b9b35d4b95c0f21467f8efc6",
+    "pdfPages": 20,
+    "firstFolio": 439,
+    "lastFolio": 458
+   }
+  ],
+  "notSupplied": [
+   "Maths_SecP2_2026-27.pdf (README: deliberately omitted)"
+  ],
+  "alsoContained": "the 15 core PDFs (byte-identical to the archive), the valid lemh201.pdf, the known-invalid truncated lemh201.pdf (rejected by checksum), a PowerShell downloader, and five NCERT HTML pages saved as probes"
+ },
+ "supplementaryMaterial": "WITHIN_ANSWERS_BACK_MATTER",
+ "denominators": {
+  "chapters": {
+   "value": 13,
+   "status": "PRIMARY_SOURCE_VERIFIED"
+  },
+  "sections": {
+   "value": 65,
+   "status": "PRIMARY_SOURCE_VERIFIED"
+  },
+  "subsections": {
+   "value": 47,
+   "status": "PRIMARY_SOURCE_VERIFIED"
+  },
+  "pages": {
+   "value": 484,
+   "status": "PRIMARY_SOURCE_VERIFIED"
+  }
+ },
+ "printedFolioRuns": {
+  "partI": {
+   "chapters": "1-186",
+   "appendix1": "187-195",
+   "appendix2": "196-207",
+   "answers": "208-222",
+   "supplementaryMaterial": "223-223",
+   "notes": "224-224",
+   "total": "1-224"
+  },
+  "partII": {
+   "chapters": "225-438",
+   "answers": "439-457",
+   "notes": "458-458",
+   "total": "225-458"
+  },
+  "prelimFoliosAreRoman": true
+ },
+ "hierarchyFilesUnchangedFromC1208": true,
+ "testCountReconciliation": {
+  "c1204": "152/3236 (last full run before c12.08)",
+  "c1207Archive": "152/3248",
+  "c1205_to_c1207": "+12 in v0840C1204Class12SourceEvidence.test.ts: +6 at c12.06 ('denominator statuses are recorded separately'), +6 at c12.07 ('the hierarchy is reconciled, not regex-derived'); no full run was recorded at c12.05-c12.07",
+  "c1208": "153/3270: +1 file, +22 tests (v0840C1208Class12WholeBook.test.ts); every other file unchanged",
+  "c1209": "154/3289: +1 file, +19 tests (v0840C1209Class12BackMatter.test.ts); every other file unchanged"
+ },
+ "decompositionGate": "CLOSED",
+ "class11": "frozen; not mutated"
+}
