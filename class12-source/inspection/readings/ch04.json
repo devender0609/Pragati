@@ -1,0 +1,263 @@
+{
+ "chapter": 4,
+ "file": "lemh104.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120",
+ "pages": {
+  "1": {
+   "meaning": "§4.1 introduction: system a1x + b1y = c1, a2x + b2y = c2 as a matrix equation; a1b2 − a2b1 as det A; scope (order ≤ 3, area, adjoint, inverse, consistency); §4.2 opens.",
+   "decorative": [
+    "portrait: P.S. Laplace (1749-1827)"
+   ],
+   "notation": {
+    "MAT": "[a1 b1; a2 b2][x; y] = [c1; c2] (subscripts 1, 2 are indices); A = [a1 b1; a2 b2]",
+    "EXP": "FALSE POSITIVE for powers: a1, b2, c1 are SUBSCRIPTS; condition a1/a2 ≠ b1/b2 stacked fractions"
+   }
+  },
+  "2": {
+   "meaning": "Determinant as a function M → K; |A|, det A, Δ; Remarks (|A| is not modulus; square only); §4.2.1 order 1; §4.2.2 order 2 with cross-product arrows; Examples 1-2; §4.2.3 opens.",
+   "uncaptionedVisuals": [
+    "L-4.CROSS (folio 77): 2×2 determinant |a11 a12; a21 a22| with dotted arrows a11→a22 and a12→a21 showing the two diagonal products in a11a22 − a21a12"
+   ],
+   "notation": {
+    "MAT": "matrix [a b; c d] vs determinant |a b; c d| — brackets vs vertical bars distinguish matrix from determinant; |2 4; −1 2| = 8; |x x+1; x−1 x| = 1",
+    "EXP": "x(x) − (x + 1)(x − 1) = x² − (x² − 1) = 1: genuine squares"
+   }
+  },
+  "3": {
+   "meaning": "Expansion of a 3×3 determinant along R1 in four steps with sign (−1)^(i+j) and minors.",
+   "notation": {
+    "MAT": "|a11 a12 a13; a21 a22 a23; a31 a32 a33| with row R1 in bold; (−1)^(1+1) a11|a22 a23; a32 a33| etc.; superscript '(1 + 1)' and 'sum of suffixes in a11' are exponents of −1"
+   }
+  },
+  "4": {
+   "meaning": "Expansion (1) completed; Note; expansion along R2 and along C1 with the emphasised row/column in bold.",
+   "notation": {
+    "MAT": "expansions with (−1)^(2+1), (−1)^(2+2), (−1)^(2+3) and (−1)^(1+1), (−1)^(2+1), (−1)^(3+1); the second-row and first-column entries printed bold/italic to show the expansion line"
+   }
+  },
+  "5": {
+   "meaning": "Expansion (3) equal to (1), (2); Remarks (expand along zeros; sign ±1 by parity of i + j; |kB| = kⁿ|B| for order n); Examples 3-4.",
+   "notation": {
+    "MAT": "A = [2 2; 4 0] = 2B, B = [1 1; 2 0], |A| = −8 = 2²|B|; Example 3 Δ = |1 2 4; −1 3 0; 4 1 0| = −52 expanded along C3; Example 4 Δ = |0 sin α −cos α; −sin α 0 sin β; cos α −sin β 0|",
+    "EXP_OBSERVED": "(−1)^(i+j), 2², 2ⁿ, kⁿ printed as superscripts"
+   }
+  },
+  "6": {
+   "meaning": "Example 4 solution (Δ = 0); Example 5 (x = ±2√2); Exercise 4.1 Q1-5.",
+   "notation": {
+    "MAT": "|3 x; x 1| = |3 2; 4 1|; Q1 |2 4; −5 −1|; Q2 |cos θ −sin θ; sin θ cos θ|, |x² − x + 1  x − 1; x + 1  x + 1|; Q3 A = [1 2; 4 2], |2A| = 4|A|; Q4 A = [1 0 1; 0 1 2; 0 0 4], |3A| = 27|A|; Q5 3×3 determinants",
+    "EXP": "3 − x² = 3 − 8, x² = 8 (squares); Q2(ii) entry x² − x + 1"
+   }
+  },
+  "7": {
+   "meaning": "Exercise 4.1 Q5(iii)-(iv), Q6-8; §4.3 area of a triangle as ½|x1 y1 1; x2 y2 1; x3 y3 1|; Remarks (absolute value; both signs when area given; collinear ⇒ 0); Example 6 setup.",
+   "notation": {
+    "MAT": "Q6 A = [1 1 −2; 2 1 −3; 5 4 −9], |A|; Q7 2×2 determinant equations; Q8 |x 2; 18 x| = |6 2; 18 6|; Δ = ½|3 8 1; −4 2 1; 5 1 1|",
+    "EXP": "FALSE POSITIVE for powers: x1, y2, (y2 − y3) etc. are subscripts in the area formula ½[x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2)]"
+   }
+  },
+  "8": {
+   "meaning": "Example 6 result 61/2; Example 7 (line through A(1,3), B(0,0) via zero-area determinant: y = 3x; k = ∓2 for area 3); Exercise 4.2 Q1-5.",
+   "notation": {},
+   "observations": [
+    "½|0 0 1; 1 3 1; x y 1| = 0 and ½|1 3 1; 0 0 1; k 0 1| = ±3 printed with vertical bars (determinants)"
+   ]
+  },
+  "9": {
+   "meaning": "§4.4 Definition 1 (minor M_ij), Remark (order n − 1), Example 8 (M23 = −6), Definition 2 (cofactor A_ij = (−1)^(i+j) M_ij), Example 9 (2×2 minors/cofactors).",
+   "notation": {
+    "MAT": "Δ = |1 2 3; 4 5 6; 7 8 9|, M23 = |1 2; 7 8| = −6; |1 −2; 4 3|; A11 = (−1)^(1+1)M11 = (−1)²(3) = 3 — superscript i+j is an exponent of −1; A_ij (capital, subscripted) is a COFACTOR, not a matrix"
+   }
+  },
+  "10": {
+   "meaning": "Example 10 (minors/cofactors of a11, a21 in a general 3×3); Remark (Δ = Σ a_1j A_1j); Note (row × cofactors of another row = 0).",
+   "notation": {
+    "MAT": "general |a11 … a33|; M11 = a22a33 − a23a32; A21 = −(a12a33 − a13a32); expansion with (−1)^(1+j); the zero-sum Note shows a determinant with two identical rows"
+   },
+   "findings": [
+    "ERR-15: folio 85 Remark says 'Expanding the determinant Δ, in Example 21, along R1' — the determinant is that of Example 10 on the same page (stale cross-reference; no Example 21 exists in Chapter 4)"
+   ]
+  },
+  "11": {
+   "meaning": "Example 11 (all nine minors and cofactors of |2 −3 5; 6 0 4; 1 5 −7|; verifies a11A31 + a12A32 + a13A33 = 0).",
+   "notation": {
+    "MAT": "M11 = |0 4; 5 −7| = −20 … M33 = |2 −3; 6 0| = 18; cofactors with (−1)^(i+j); A31 = −12, A32 = 22, A33 = 18"
+   }
+  },
+  "12": {
+   "meaning": "Exercise 4.3 Q1-5; §4.5 introduction; §4.5.1 Definition 3 (adj A = transpose of the cofactor matrix).",
+   "notation": {
+    "INV": "A⁻¹ inverse matrix (to be found via adjoint)",
+    "MAT": "Q1 |2 −4; 0 3|, |a c; b d|; Q2 I3 and |1 0 4; 3 5 −1; 0 1 2|; Q3 |5 3 8; 2 0 1; 1 2 3|; Q4 |1 x yz; 1 y zx; 1 z xy|; Q5 MCQ on cofactor expansions; A = [a_ij]3×3 bracket matrix"
+   }
+  },
+  "13": {
+   "meaning": "adj A as transpose of [A_ij]; Example 12 (adj of [2 3; 1 4] = [4 −3; −1 2]); Remark (2×2 rule) with diagram; Theorem 1 A(adj A) = (adj A)A = |A|I stated without proof and verified.",
+   "uncaptionedVisuals": [
+    "L-4.ADJ2 (folio 88): adj A for a 2×2 matrix drawn with crossing loops over a11/a22 labelled 'Interchange' and over a12/a21 labelled 'Change sign', giving [a22 −a12; −a21 a11]"
+   ],
+   "notation": {
+    "MAT": "adj A = [A11 A21 A31; A12 A22 A32; A13 A23 A33] (transpose of cofactor matrix); |A|I where I is identity of order n"
+   }
+  },
+  "14": {
+   "meaning": "A(adj A) = |A|I completed; Definitions 4-5 (singular |A| = 0, non-singular); Theorems 2-3 stated without proof (|AB| = |A||B|); Remark |(adj A)A| as diagonal determinant.",
+   "notation": {
+    "MAT": "diag(|A|, |A|, |A|) = |A|[1 0 0; 0 1 0; 0 0 1]; A = [1 2; 4 8] singular; A = [1 2; 3 4], |A| = −2; |(adj A)A| = det of diag(|A|,|A|,|A|) — bars of the outer determinant enclose a matrix whose entries are themselves determinants |A|"
+   },
+   "observations": [
+    "c121 encoding audit: the page's content stream contains four undefined codes (07 03 08 03) in a non-embedded font; at 300 dpi no mathematical content is visibly missing on folio 89 (the codes sit in spacing runs); no erratum"
+   ]
+  },
+  "15": {
+   "meaning": "|adj A| = |A|^(n−1); Theorem 4 (invertible ⇔ non-singular) with proof, A⁻¹ = (1/|A|) adj A; Example 13 setup (adj A of [1 3 3; 1 4 3; 1 3 4]).",
+   "notation": {
+    "INV": "A⁻¹ = (1/|A|) adj A — inverse matrix",
+    "MAT": "|(adj A)||A| = |A|³|I3|; |adj A| = |A|²; |AB| = |I| ⇒ |A||B| = 1; adj A = [7 −3 −3; −1 1 0; −1 0 1]",
+    "EXP_OBSERVED": "|A|³, |A|², |A|^(n−1) are powers of the scalar determinant"
+   }
+  },
+  "16": {
+   "meaning": "Example 13 completed (A adj A = |A|I; A⁻¹ = adj A since |A| = 1); Example 14 ((AB)⁻¹ = B⁻¹A⁻¹ verified numerically).",
+   "notation": {
+    "INV": "A⁻¹, B⁻¹, (AB)⁻¹ = −(1/11)[−14 −5; −5 −1] = (1/11)[14 5; 5 1]; A⁻¹ = −(1/11)[−4 −3; −1 2], B⁻¹ = [3 2; 1 1]",
+    "MAT": "3×3 product written entry by entry (7 − 3 − 3 etc.)"
+   }
+  },
+  "17": {
+   "meaning": "Example 15 (A² − 4A + I = O, hence A⁻¹ = 4I − A); Exercise 4.4 Q1-7.",
+   "notation": {
+    "EXP": "A² = A·A matrix square; A² − 4A + I = O",
+    "INV": "A⁻¹ obtained by post-multiplying by A⁻¹ (|A| ≠ 0 stated)",
+    "MAT": "A = [2 3; 1 2], A² = [7 12; 4 7], A⁻¹ = [2 −3; −1 2]; Q1 [1 2; 3 4]; Q2 [1 −1 2; 2 3 5; −2 0 1]; Q3 [2 3; −4 −6]; Q4 [1 −1 2; 3 0 −2; 1 0 3]; Q5-7 inverses"
+   }
+  },
+  "18": {
+   "meaning": "Exercise 4.4 Q8-18 (inverses, polynomial identities, MCQ on |adj A| and det(A⁻¹)); §4.6 opens.",
+   "notation": {
+    "EXP": "A² − 5A + 7I = O, A² + aA + bI = O, A³ − 6A² + 5A + 11I = O, A³ − 6A² + 9A − 4I = O, |A|², |A|³ — matrix and scalar powers as printed",
+    "INV": "(AB)⁻¹ = B⁻¹A⁻¹, det(A⁻¹) = 1/det(A) option",
+    "MAT": "Q8 [1 0 0; 3 3 0; 5 2 −1], Q9 [2 1 3; 4 −1 0; −7 2 1], Q10 [1 −1 2; 0 2 −3; 3 −2 4], Q11 [1 0 0; 0 cos α sin α; 0 sin α −cos α], Q12 [3 7; 2 5], [6 8; 7 9]"
+   }
+  },
+  "19": {
+   "meaning": "Consistent/inconsistent definitions; Note (unique solutions only); §4.6.1 AX = B; Case I (X = A⁻¹B, matrix method); Case II (|A| = 0: (adj A)B ≠ O inconsistent).",
+   "notation": {
+    "INV": "A⁻¹(AX) = A⁻¹B ⇒ X = A⁻¹B",
+    "MAT": "A = [a1 b1 c1; a2 b2 c2; a3 b3 c3], X = [x; y; z], B = [d1; d2; d3] — 1, 2, 3 are subscripts"
+   }
+  },
+  "20": {
+   "meaning": "Case II continued ((adj A)B = O: infinitely many or none); Example 16 (2×2 system: x = 3, y = −1); Example 17 setup (3×3, |A| = −17, cofactors).",
+   "notation": {
+    "INV": "A⁻¹ = −(1/11)[2 −5; −3 2]; X = A⁻¹B",
+    "MAT": "A = [2 5; 3 2], B = [1; 7]; Example 17 A = [3 −2 3; 2 1 −1; 4 −3 2], B = [8; 1; 4]; cofactors A11 = −1 … A33 = 7"
+   },
+   "findings": [
+    "ERR-57 (teaching gap, c12.15): §4.6 Case II, folio 95 — for |A| = 0 and (adj A)B = O the text says only that the system 'may be either consistent or inconsistent according as the system have either infinitely many solutions or no solution' and gives no method to decide which. The printed statements are correct ((adj A)B ≠ O does imply inconsistency), but the inconclusive case is left undecided: e.g. A = diag(1, 0, 0), B = (1, 1, 0)ᵀ has |A| = 0, (adj A)B = O and is inconsistent (0 = 1), while x + y + z = 1, 2x + 2y + 2z = 2, 3x + 3y + 3z = 3 has |A| = 0, (adj A)B = O and infinitely many solutions (verified in inspection/CLASS12_DECOMPOSITION_MATH_FIXTURES.json)"
+   ]
+  },
+  "21": {
+   "meaning": "Example 17 solved (x = 1, y = 2, z = 3); Example 18 (three numbers: x + y + z = 6, y + 3z = 11, x − 2y + z = 0) setup, |A| = 9, cofactors, adj A.",
+   "notation": {
+    "MAT": "A⁻¹ = −(1/17)[−1 −5 −1; −8 −6 9; −10 1 7]; Example 18 coefficient matrix RENDERED [1 1 1; 0 1 3; 1 2 1] (250 dpi crop; the row-3 minus is an undefined code 0x13 in a non-embedded font, physical print status undeterminable) while the third equation is x − 2y + z = 0 and the solution's |A| = 1(1 + 6) − (0 − 3) + (0 − 1) = 9 uses −2; adj A = [7 −3 2; 3 0 −3; −1 3 1]"
+   },
+   "findings": [
+    "ERR-16: Example 18, folio 96, the coefficient matrix is rendered with third row [1 2 1]; the equation x − 2y + z = 0 and the computed |A| = 9 and cofactors require [1 −2 1]. The minus position holds an undefined code 0x13 in a non-embedded font (rendered and text layer both lack it; physical print status undeterminable). Source-file encoding defect, reclassified c121"
+   ],
+   "correctionC1213": {
+    "superseded": {
+     "notation.MAT": "A⁻¹ = −(1/17)[−1 −5 −1; −8 −6 9; −10 1 7]; Example 18 coefficient matrix PRINTED [1 1 1; 0 1 3; 1 2 1] (250 dpi crop) while the third equation is x − 2y + z = 0 and the solution's |A| = 1(1 + 6) − (0 − 3) + (0 − 1) = 9 uses −2; adj A = [7 −3 2; 3 0 −3; −1 3 1]",
+     "findings": [
+      "ERR-16: Example 18, folio 96, the coefficient matrix is printed with third row [1 2 1]; the equation x − 2y + z = 0 and the computed |A| = 9 and cofactors require [1 −2 1] (missing minus sign; printed and text layer agree)"
+     ]
+    },
+    "reason": "c121: glyph code present but undefined in a non-embedded font"
+   }
+  },
+  "22": {
+   "meaning": "Example 18 concluded (x = 1, y = 2, z = 3); Exercise 4.5 Q1-14 (consistency; matrix-method systems).",
+   "notation": {
+    "INV": "A⁻¹ = (1/|A|) adj(A) = (1/9)[7 −3 2; 3 0 −3; −1 3 1]; X = A⁻¹B",
+    "MAT": "X = (1/9)[42 − 33 + 0; 18 + 0 + 0; −6 + 33 + 0] = [1; 2; 3]"
+   },
+   "observations": [
+    "Exercise 4.5 Q4 third equation ax + ay + 2az = 4 printed with parameter a; Q11 second equation x − 2y − z = 3/2"
+   ]
+  },
+  "23": {
+   "meaning": "Exercise 4.5 Q15-16 (inverse then system; onion/wheat/rice costs); Miscellaneous Example 19 (use a given product to invert and solve).",
+   "notation": {
+    "INV": "Q15 A⁻¹; Example 19 '[1 −1 2; 0 2 −3; 3 −2 4]⁻¹ = [−2 0 1; 9 2 −3; 6 1 −2]' (superscript −1 on a bracketed matrix)",
+    "MAT": "Q15 A = [2 −3 5; 3 2 −4; 1 1 −2]; Example 19 statement RENDERS the product as [1 1 2; 0 2 3; 3 2 4][2 0 1; 9 2 3; 6 1 2] — every minus sign absent in rendering and text layer: six undefined codes 0x13 in a non-embedded font sit at those positions (physical print status undeterminable) — while the Solution prints [1 −1 2; 0 2 −3; 3 −2 4][−2 0 1; 9 2 −3; 6 1 −2] = I3"
+   },
+   "findings": [
+    "ERR-17: Miscellaneous Example 19, folios 98-99 — the statement's two 3×3 matrices and the right-hand factor in the final step on folio 99 are rendered without their minus signs ([1 1 2; 0 2 3; 3 2 4], [2 0 1; 9 2 3; 6 1 2]); each missing minus is an undefined code 0x13 in a non-embedded font (6 on folio 98, 5 on folio 99; physical print status undeterminable). The solution's own products and the result x = 0, y = 5, z = 3 require [1 −1 2; 0 2 −3; 3 −2 4] and [−2 0 1; 9 2 −3; 6 1 −2]. Source-file encoding defect, reclassified c121"
+   ],
+   "correctionC1213": {
+    "superseded": {
+     "notation.MAT": "Q15 A = [2 −3 5; 3 2 −4; 1 1 −2]; Example 19 statement PRINTS the product as [1 1 2; 0 2 3; 3 2 4][2 0 1; 9 2 3; 6 1 2] — every minus sign absent (page and text layer agree) — while the Solution prints [1 −1 2; 0 2 −3; 3 −2 4][−2 0 1; 9 2 −3; 6 1 −2] = I3",
+     "findings": [
+      "ERR-17: Miscellaneous Example 19, folios 98-99 — the statement's two 3×3 matrices and the right-hand factor in the final step on folio 99 are printed without their minus signs ([1 1 2; 0 2 3; 3 2 4], [2 0 1; 9 2 3; 6 1 2]); the solution's own products and the result x = 0, y = 5, z = 3 require [1 −1 2; 0 2 −3; 3 −2 4] and [−2 0 1; 9 2 −3; 6 1 −2]"
+     ]
+    },
+    "reason": "c121: glyph codes present but undefined in a non-embedded font"
+   }
+  },
+  "24": {
+   "meaning": "Example 19 completed (x = 0, y = 5, z = 3); Miscellaneous Exercises Q1-6.",
+   "notation": {
+    "INV": "x-vector = [1 −1 2; 0 2 −3; 3 −2 4]⁻¹[1; 1; 2]; Q3 A⁻¹ given, find (AB)⁻¹; Q4 [adj A]⁻¹ = adj(A⁻¹), (A⁻¹)⁻¹ = A",
+    "MAT": "right-hand factor rendered [2 0 1; 9 2 3; 6 1 2] (minus positions hold undefined code 0x13 in a non-embedded font, ERR-17) but the next line computes −2 + 0 + 2 = 0, 9 + 2 − 6 = 5, 6 + 1 − 4 = 3; Q1 |x sin θ cos θ; −sin θ −x 1; cos θ 1 x|; Q2 trigonometric 3×3 determinant; Q3 A⁻¹ = [3 −1 1; −15 6 −5; 5 −2 2], B = [1 2 −2; −1 3 0; 0 −2 1]; Q4 A = [1 2 1; 2 3 1; 1 1 5]; Q5 |x y x+y; y x+y x; x+y x y|; Q6 |1 x y; 1 x+y y; 1 x x+y|"
+   },
+   "correctionC1213": {
+    "superseded": {
+     "notation.MAT": "right-hand factor printed [2 0 1; 9 2 3; 6 1 2] (minus signs absent, ERR-17) but the next line computes −2 + 0 + 2 = 0, 9 + 2 − 6 = 5, 6 + 1 − 4 = 3; Q1 |x sin θ cos θ; −sin θ −x 1; cos θ 1 x|; Q2 trigonometric 3×3 determinant; Q3 A⁻¹ = [3 −1 1; −15 6 −5; 5 −2 2], B = [1 2 −2; −1 3 0; 0 −2 1]; Q4 A = [1 2 1; 2 3 1; 1 1 5]; Q5 |x y x+y; y x+y x; x+y x y|; Q6 |1 x y; 1 x+y y; 1 x x+y|"
+    },
+    "reason": "c121 encoding reclassification"
+   }
+  },
+  "25": {
+   "meaning": "Miscellaneous Exercises Q7 (system in 1/x, 1/y, 1/z), Q8-9 (MCQ: inverse of diag(x, y, z); range of det A).",
+   "notation": {
+    "MAT": "Q8 A = [x 0 0; 0 y 0; 0 0 z], options with x⁻¹, y⁻¹, z⁻¹ entries; Q9 A = [1 sin θ 1; −sin θ 1 sin θ; −1 −sin θ 1], 0 ≤ θ ≤ 2π"
+   },
+   "findings": [
+    "ERR-18: folio 100 carries two stale instructions — 'Using properties of determinants in Exercises 11 to 15, prove that:' (no such exercises remain; properties of determinants are no longer in the chapter) and 'Choose the correct answer in Exercise 17 to 19' (the MCQs are numbered 8-9)"
+   ],
+   "observations": [
+    "Q8 option entries x⁻¹, y⁻¹, z⁻¹ are reciprocals of SCALARS (here −1 means reciprocal, unlike sin⁻¹ or A⁻¹)"
+   ]
+  },
+  "26": {
+   "meaning": "Summary (1×1, 2×2, 3×3 determinants; area; minors, cofactors; expansion; zero-sum rule).",
+   "notation": {
+    "MAT": "|A| = a11a22 − a12a21; 3×3 expansion along R1 with 2×2 minors; area ½|x1 y1 1; x2 y2 1; x3 y3 1|; A_ij = (−1)^(i+j) M_ij",
+    "EXP": "FALSE POSITIVE for powers: x1, y2, a11, b2 are subscripts; only exponent is (−1)^(i+j)"
+   },
+   "observations": [
+    "the heading 'For any square matrix A, the |A| satisfy following properties' introduces area/minor/cofactor bullets — a stale header from the removed properties section (recorded under ERR-18)"
+   ]
+  },
+  "27": {
+   "meaning": "Summary continued (adjoint, singular, inverse, AX = B cases).",
+   "notation": {
+    "INV": "A⁻¹ = (1/|A|)(adj A); (A⁻¹)⁻¹ = A; X = A⁻¹B",
+    "MAT": "adj A = [A11 A21 A31; A12 A22 A32; A13 A23 A33]; A, X, B for the 3-variable system"
+   }
+  },
+  "28": {
+   "meaning": "Historical Note (non-instructional).",
+   "nonInstructional": "HISTORICAL_NOTE",
+   "notation": {
+    "MAT": "no matrices printed; text mentions determinants historically (FALSE POSITIVE: the word 'determinant' triggered the detector)"
+   }
+  }
+ },
+ "uncaptionedVisuals": [
+  "L-4.CROSS",
+  "L-4.ADJ2"
+ ],
+ "chapterFindings": []
+}

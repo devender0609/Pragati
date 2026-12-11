@@ -1,0 +1,15 @@
+{
+ "what": "Independent re-verification of pragati-c12_18-stageA-default-build-FIRST-GREEN.zip (sha256 2a2d335c6c90250bf576ba162970697547816cd1142425eaf58a4996475103df), run on a fresh extraction after the working context of the session that produced it was lost.",
+ "why": "The Stage A archive was produced earlier in this checkpoint (13:18 CST, 2026-12-04) by a session whose working directory and conversation context were not available when work resumed (14:36). It was not trusted on its own record: its 24-file difference from c12.17 was reviewed, and its checks were re-run.",
+ "adversarialCases": "ADVERSARIAL_DEFAULT_BUILD.reverified.json (all 9 cases pass)",
+ "tsc": 0,
+ "fullSuite": {
+  "filesDiscovered": 169,
+  "filesExecuted": 169,
+  "tests": 3494,
+  "passed": 3494,
+  "failed": 0,
+  "skipped": 0,
+  "exit": 0
+ }
+}

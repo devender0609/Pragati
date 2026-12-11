@@ -1,0 +1,12 @@
+{
+ "what": "Per-file distribution of draft markers in the c12.16 public build (the same build as ROOT_CAUSE_c12_16_public_build_scan.json, /tmp/c125_base_public), rescanned with the c12.17 scanner and the c12.17 draft registry.",
+ "note": "Total is 1231 rather than the 1234 recorded at the time because the seven pilot artifacts were corrected in c12.17, so a few of their markers no longer match the c12.16 text. The distribution is the point: every hit is in the two eagerly loaded chunks; none is in a lazy chunk, a font, an image or HTML.",
+ "method": "loadAuthoredRegistry + payloadMarkers for every unpublished section; scanDirectoryForMarkers over all output files",
+ "markers": 1322,
+ "hits": 1231,
+ "files": 72,
+ "byFile": {
+  "assets/index-Di0TYy2M.js": 5,
+  "assets/main-B448Y2pu.js": 1226
+ }
+}

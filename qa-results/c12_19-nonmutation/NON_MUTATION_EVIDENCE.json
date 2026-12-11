@@ -1,0 +1,40 @@
+{
+ "checkpoint": 127,
+ "version": "c12.19",
+ "brief": "§20 verification must not mutate archived evidence",
+ "defect": "In c12.18 an ordinary full test run rewrote class12-source/inspection/CLASS12_DECOMPOSITION_BREAKAGE_REPORT.json (test v0840C1215 #21 ran tools/class12/decompositionMutationHarness.py at the repo root; the harness always wrote its report, with a fresh digest of the real tree). Three further tests ran record generators at the root and compared before/after (C1214 #20, C1213 #7, C1211 'is reproduced exactly'): the bytes came back identical, but the archived records were rewritten during the run.",
+ "measuredBeforeFix": {
+  "method": "SHA-256 of every file (node_modules, build output, __pycache__ excluded) before and after `npx vitest run` in the c12.19 working tree, prior to the fix",
+  "filesChangedInContent": [
+   "class12-source/inspection/CLASS12_DECOMPOSITION_BREAKAGE_REPORT.json"
+  ],
+  "filesRewrittenWithIdenticalBytes": "not measured by a content digest; identified by reading the tests (the four listed above)"
+ },
+ "fix": [
+  "decompositionMutationHarness.py prints its report; it writes the archived report only with --write (explicit regeneration)",
+  "C1214 #20, C1213 #7, C1211 policy-register test: regenerate inside an isolated temporary copy (src/curriculum/__tests__/helpers/isolatedClass12Tools.ts) and compare with the archived records, which are only read",
+  "C1215 #21 parses the harness's stdout and asserts the archived report is byte-identical before and after, and records the same cases and outcomes as the fresh run",
+  "vitest globalSetup src/test/trackedTreeGuard.ts: SHA-256 and mtime of every file before and after the whole run; any added, removed, changed or rewritten file fails the run (emit runs exempt)"
+ ],
+ "negativeControls": {
+  "addedFile": "qa-results/c12_19-nonmutation/GUARD_NEGATIVE_CONTROL_added_file.log (exit 1: 'added ZZ_GUARD_PROBE.txt')",
+  "identicalRewrite": "qa-results/c12_19-nonmutation/GUARD_NEGATIVE_CONTROL_identical_rewrite.log (exit 1: 'rewritten …BREAKAGE_REPORT.json')",
+  "oldTestsCaughtByN3": [
+   "v0840C1211Class12PolicyRegister",
+   "v0840C1213Class12InspectionHardening",
+   "v0840C1214Class12Decomposition"
+  ]
+ },
+ "breakageReport": {
+  "archivedC1218Sha256": "cab7d79fb8054544f7c41f9dff60b495d034881abb1bc1142dca8a143b4b5ee4",
+  "restoredFromArchiveSha256": "cab7d79fb8054544f7c41f9dff60b495d034881abb1bc1142dca8a143b4b5ee4",
+  "restoredIdentical": true,
+  "note": "the working copy had been rewritten by test runs earlier in this checkpoint; it was restored byte-for-byte from pragati-c12_18-relations-FIRST-GREEN.zip. It is regenerated only deliberately, with --write."
+ },
+ "measuredAfterFix": {
+  "fullSuite": "172 files, 3564 tests, exit 0",
+  "filesChanged": 0,
+  "filesCompared": 2056,
+  "guard": "passed"
+ }
+}

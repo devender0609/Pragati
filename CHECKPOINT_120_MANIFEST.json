@@ -1,0 +1,103 @@
+{
+ "checkpoint": "120",
+ "canonicalVersion": "0.84.0-c12.12-inspection-closed",
+ "archiveClass": "FIRST-GREEN (source inspection)",
+ "verdict": "CLASS_12_SOURCE_INSPECTION_COMPLETE — READY_FOR_CANONICAL_DECOMPOSITION",
+ "verdictScope": "source inspection only; starting canonical decomposition still needs a separate recorded owner decision (CLASS12_SEQUENCING_EXCEPTION.json covers inspection only) while the Class XI gate stays AWAITING_HUMAN_REVIEW",
+ "base": {
+  "archive": "pragati-c12_11-inspection-WIP-NOT-FIRST-GREEN.zip",
+  "sha256": "8d1952339eca7b529eb071615cef59b0318ec9f2287b7b87e2de1bbf742b556d"
+ },
+ "denominators": {
+  "chapters": 13,
+  "sections": 65,
+  "subsections": 47,
+  "pdfPages": 484,
+  "printedFolios": 458,
+  "miscExercises": 12,
+  "status": "preserved, not reopened"
+ },
+ "visual": {
+  "requiredFigures": 101,
+  "requiredLayouts": 19,
+  "required": 120,
+  "labelsVerified": 101,
+  "layoutContentsVerified": 19,
+  "complete": true,
+  "denominatorChange": {
+   "c12.11": 109,
+   "c12.12": 120,
+   "reason": "11 uncaptioned meaningful layouts found while reading every page"
+  }
+ },
+ "notation": {
+  "required": 289,
+  "visuallyVerified": 289,
+  "hazardPages": 357,
+  "hazardPagesRead": 357,
+  "recordPageOccurrences": 976,
+  "recordPageOccurrencesRead": 976,
+  "detectorFalsePositivePageOccurrences": 18,
+  "undetectedOccurrencePages": 126,
+  "undetectedRadicalPages": 42,
+  "complete": true
+ },
+ "pageAccounting": {
+  "instructionalPagesRequiringMeaningInspection": 413,
+  "instructionalPagesMeaningInspected": 413,
+  "nonInstructionalNarrativePagesReadAndAccounted": 9,
+  "referenceOrNonInstructionalPagesAccounted": 62,
+  "unresolvedPages": 0,
+  "reconciles": true
+ },
+ "intents": {
+  "sections": 65,
+  "subsections": 47,
+  "unresolved": 0
+ },
+ "atomicAudit": {
+  "parents": 83,
+  "children": 185,
+  "parentStatusCounts": {
+   "SUBSTANTIVE_SOURCE_MATCH": 79,
+   "PARTIAL_SOURCE_MATCH": 4
+  },
+  "changed": false
+ },
+ "authoringObligations": [
+  "II.2#05",
+  "III.4#02",
+  "IV.1#03",
+  "IV.1#08"
+ ],
+ "errata": {
+  "total": 55,
+  "byKind": {
+   "REFERENCE_MISMATCH": 13,
+   "EXTRACTION_DEFECT": 4,
+   "NOTATION_AMBIGUITY": 1,
+   "PRINTED_MATHEMATICAL_ERROR": 23,
+   "PRINTED_FIGURE_ERROR": 3,
+   "PRINTED_NOTATION_ERROR": 10,
+   "TEACHING_GAP": 1
+  },
+  "new": "ERR-10…ERR-55"
+ },
+ "architectureGapAudit": {
+  "REUSABLE": 4,
+  "EXTENDABLE": 12,
+  "NEW_MODEL_REQUIRED": 10,
+  "UNRESOLVED": 1
+ },
+ "policy": {
+  "C12-Q1": "RESOLVED",
+  "C12-Q2": "RESOLVED",
+  "C12-Q3": "RESOLVED",
+  "C12-Q4": "OPEN",
+  "C12-Q5": "RESOLVED_FOR_CORE_SOURCE_SET",
+  "C12-Q6": "OWNER_SCOPE_DECISION_RECORDED"
+ },
+ "readingsProvenance": "chapters 1–7 pages 1–40 read in an earlier turn of this checkpoint (workspace clock 10:42–10:58) whose transcript is not visible; accepted after a 5-page claim-by-claim spot check (5/5 match). All other pages read in the continuation.",
+ "class11": "AWAITING_HUMAN_REVIEW; frozen trees digest f3d2f242…b9b4aa unchanged",
+ "tests": "158 files / 3352 tests / 0 failures, exit 0; 158 discovered = 158 run, each once (+1 file, +13 tests vs 157 / 3339)"
+}

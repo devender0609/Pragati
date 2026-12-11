@@ -1,0 +1,45 @@
+[p10:17] 3.4.1 Addition of matrices
+[p10:18] Suppose Fatima has two factories at places A and B. Each factory produces sport
+[p10:19] shoes for boys and girls in three different price categories labelled 1, 2 and 3. The
+[p10:20] quantities produced by each factory are represented as matrices given below:
+[p10:21]     Suppose Fatima wants to know the total production of sport shoes in each price
+[p10:22] category. Then the total production
+[p10:23]     In category 1 : for boys (80 + 90), for girls (60 + 50)
+[p10:24]     In category 2 : for boys (75 + 70), for girls (65 + 55)
+[p10:25]     In category 3 : for boys (90 + 75), for girls (85 + 75)
+[p10:26]                                                   80 + 90            60 + 50
+[p10:27]     This can be represented in the matrix form as 75 + 70            65 + 55 .
+[p10:28]                                                   
+[p10:29]                                                   90 + 75           85 + 75 
+[p11:0]     This new matrix is the sum of the above two matrices. We observe that the sum of
+[p11:1] two matrices is a matrix obtained by adding the corresponding elements of the given
+[p11:2] matrices. Furthermore, the two matrices have to be of the same order.
+[p11:3]                   a11 a12 a13                            b11 b12 b13 
+[p11:4]      Thus, if A =              is a 2 × 3 matrix and B =              is another
+[p11:5]                   a21 a22 a23                            b21 b22 b23 
+[p11:6]                                      a11 + b11 a12 + b12 a13 + b13 
+[p11:7] 2×3 matrix. Then, we define A + B =                                .
+[p11:8]                                      a21 + b21 a22 + b22 a23 + b23 
+[p11:9]      In general, if A = [aij] and B = [bij] are two matrices of the same order, say m × n.
+[p11:10] Then, the sum of the two matrices A and B is defined as a matrix C = [cij]m × n, where
+[p11:11] cij = aij + bij, for all possible values of i and j.
+[p11:12]                      3 1 − 1         2    5 1
+[p11:13] Example 6 Given A =                             
+[p11:14]                               and B =        1  , find A + B
+[p11:15]                      2 3  0             −2 3
+[p11:16]                                              2 
+[p11:17]     Since A, B are of the same order 2 × 3. Therefore, addition of A and B is defined
+[p11:18] and is given by
+[p11:19]            2 + 3 1 + 5 1 − 1  2 + 3 1 + 5 0 
+[p11:20]      A+B =                    
+[p11:21]                             1 =            1
+[p11:22]                                                 
+[p11:23]            2 − 2 3+3 0+           0     6
+[p11:24]                           2            2 
+[p11:25]  A Note
+[p11:26]      1. We emphasise that if A and B are not of the same order, then A + B is not
+[p11:27]                                     2 3     1 2 3
+[p11:28]         defined. For example if A =     , B=       , then A + B is not defined.
+[p11:29]                                     1 0     1 0 1 
+[p11:30]      2. We may observe that addition of matrices is an example of binary operation
+[p11:31]         on the set of matrices of the same order.

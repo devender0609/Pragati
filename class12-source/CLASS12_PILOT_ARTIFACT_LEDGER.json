@@ -1,0 +1,5164 @@
+{
+ "generatedBy": "src/curriculum/__tests__/helpers/class12PilotLedger.ts (checkpoint 124, c12.16; batch added checkpoint 126, c12.18; Chapter 2 batch added checkpoint 128, c12.20; Chapter 3 completion added checkpoint 130, c12.22)",
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+ "authorizations": [
+  "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+  "OWNER_AUTHORIZED_CLASS_12_RELATIONS_AND_FUNCTIONS_COMPLETION",
+  "OWNER_AUTHORIZED_CLASS_12_INVERSE_TRIGONOMETRY",
+  "OWNER_AUTHORIZED_CLASS_12_MATRICES_COMPLETION"
+ ],
+ "authorizedUnits": [
+  "C12-REL-05",
+  "C12-MAT-01",
+  "C12-MAT-02",
+  "C12-MAT-03",
+  "C12-MAT-04",
+  "C12-VEC-01",
+  "C12-REL-01",
+  "C12-REL-02",
+  "C12-REL-03",
+  "C12-REL-04",
+  "C12-REL-06",
+  "C12-ITF-01",
+  "C12-ITF-02",
+  "C12-ITF-03",
+  "C12-MAT-05",
+  "C12-MAT-06",
+  "C12-MAT-07",
+  "C12-MAT-08",
+  "C12-MAT-09",
+  "C12-DET-01",
+  "C12-DET-02",
+  "C12-DET-03",
+  "C12-DET-04",
+  "C12-DET-05",
+  "C12-DET-06",
+  "C12-DET-07"
+ ],
+ "artifacts": [
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_relation_types_lesson",
+   "chapter": "ncert_lemh1_ch01",
+   "canonicalUnitIds": [
+    "C12-REL-01"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "1.2",
+   "sourceLabel": null,
+   "sourceReference": "lemh101 pp1–3 (§1.1 the definition of a relation; §1.2 empty and universal relations, reflexive, symmetric and transitive relations); class12-source/inspection/readings/ch01.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-REL-01",
+     "objective": "Recognise the empty and the universal relation on a set",
+     "requirements": [
+      "I.1#01.d"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "rel01a.we4"
+     ],
+     "checks": [
+      "rel01a.g3"
+     ]
+    },
+    {
+     "unitId": "C12-REL-01",
+     "objective": "State the definitions of reflexive, symmetric and transitive relations on a stated set",
+     "requirements": [
+      "I.1#01.a",
+      "I.1#01.b",
+      "I.1#01.c"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "rel01a.we3"
+     ],
+     "checks": [
+      "rel01a.g1",
+      "rel01a.i3"
+     ]
+    },
+    {
+     "unitId": "C12-REL-01",
+     "objective": "Check each property on a finite relation, element by element, pair by pair and chain by chain, and give a counterexample when it fails",
+     "requirements": [
+      "I.1#01.d"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "rel01a.we1",
+      "rel01a.we2"
+     ],
+     "checks": [
+      "rel01a.g2",
+      "rel01a.i1",
+      "rel01a.i2",
+      "rel01a.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 5
+   },
+   "representationFamilies": [
+    "diagram:relation"
+   ],
+   "contract": [
+    {
+     "family": "diagram:relation",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "rel01_fig_r",
+     "type": "relation_digraph",
+     "modelValid": true
+    },
+    {
+     "id": "rel01_fig_s",
+     "type": "relation_digraph",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-03",
+     "appliedAs": "TEXT",
+     "evidence": "Do not reproduce the chapter preview"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-01",
+     "appliedAs": "TEXT",
+     "evidence": "every property is decided relative to that set"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+     "appliedAs": "MODEL",
+     "evidence": "relationsFunctions: checkReflexive, checkSymmetric, checkTransitive, classifyRelation, isEmptyRelation, isUniversalRelation"
+    }
+   ],
+   "contentDigest": "cdc4433fa7bd6b193b99855997dfc7cf1bc1beaf2b31363fbaf06a2d0015ea21"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_relation_rules_lesson",
+   "chapter": "ncert_lemh1_ch01",
+   "canonicalUnitIds": [
+    "C12-REL-01"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "1.2",
+   "sourceLabel": null,
+   "sourceReference": "lemh101 pp2–7 (§1.2 relations given by a rule, Fig 1.1, Exercise 1.1); class12-source/inspection/readings/ch01.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-REL-01",
+     "objective": "Prove a property of a relation given by a rule, for arbitrary elements",
+     "requirements": [
+      "I.1#01.d"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "rel01b.we1",
+      "rel01b.we3"
+     ],
+     "checks": [
+      "rel01b.g1",
+      "rel01b.i3"
+     ]
+    },
+    {
+     "unitId": "C12-REL-01",
+     "objective": "Refute a property with one specific counterexample checked in the rule",
+     "requirements": [
+      "I.1#01.d"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "rel01b.we2"
+     ],
+     "checks": [
+      "rel01b.g2",
+      "rel01b.i1",
+      "rel01b.i2"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 2,
+    "independent": 3,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [],
+   "contract": [],
+   "visuals": [],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [],
+   "contentDigest": "dd01b8625a6fdec3c4b0426fe5799efebf380044104cc3972f8cd07bfe9be9e7"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_equivalence_lesson",
+   "chapter": "ncert_lemh1_ch01",
+   "canonicalUnitIds": [
+    "C12-REL-02"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "1.2",
+   "sourceLabel": null,
+   "sourceReference": "lemh101 pp3–7 (§1.2: the definition of an equivalence relation, its examples and equivalence classes); class12-source/inspection/readings/ch01.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-REL-02",
+     "objective": "State that an equivalence relation is reflexive, symmetric and transitive at once",
+     "requirements": [
+      "I.1#02.a"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "rel02.we1"
+     ],
+     "checks": [
+      "rel02.g1"
+     ]
+    },
+    {
+     "unitId": "C12-REL-02",
+     "objective": "Verify, or refute, that a relation is an equivalence relation",
+     "requirements": [
+      "I.1#02.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "rel02.we1",
+      "rel02.we3"
+     ],
+     "checks": [
+      "rel02.i1"
+     ]
+    },
+    {
+     "unitId": "C12-REL-02",
+     "objective": "Find and describe equivalence classes and explain why they partition the set",
+     "requirements": [
+      "I.1#02.c"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "rel02.we2"
+     ],
+     "checks": [
+      "rel02.g2",
+      "rel02.i2",
+      "rel02.i3",
+      "rel02.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 2,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "diagram:equivalence-classes",
+    "diagram:relation"
+   ],
+   "contract": [
+    {
+     "family": "diagram:equivalence-classes",
+     "satisfied": true
+    },
+    {
+     "family": "diagram:relation",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "rel02_fig_partition",
+     "type": "equivalence_partition",
+     "modelValid": true
+    },
+    {
+     "id": "rel02_fig_near",
+     "type": "relation_digraph",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+     "appliedAs": "MODEL",
+     "evidence": "relationsFunctions: equivalenceClasses, equivalenceClassOf, isPartitionOf"
+    }
+   ],
+   "contentDigest": "710a574e50450b0557af5f8ac0216a8f8a4874abe885ce7fc08fa7dda3dc1929"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_3_one_one_lesson",
+   "chapter": "ncert_lemh1_ch01",
+   "canonicalUnitIds": [
+    "C12-REL-03"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "1.3",
+   "sourceLabel": null,
+   "sourceReference": "lemh101 pp7–11 (§1.3: the definition of one-one, Fig 1.2, Figs 1.3–1.4; Exercise 1.2, the signum function); class12-source/inspection/readings/ch01.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-REL-03",
+     "objective": "Define one-one (injective), distinguishing domain, codomain and range",
+     "requirements": [
+      "I.1#03.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "rel03.we1"
+     ],
+     "checks": [
+      "rel03.g1",
+      "rel03.g2"
+     ]
+    },
+    {
+     "unitId": "C12-REL-03",
+     "objective": "Decide one-one on a stated domain: prove it from f(x₁) = f(x₂) ⇒ x₁ = x₂, or refute it with two inputs",
+     "requirements": [
+      "I.1#03.b"
+     ],
+     "explanations": 5,
+     "workedExamples": [
+      "rel03.we2",
+      "rel03.we4"
+     ],
+     "checks": [
+      "rel03.i1",
+      "rel03.i2",
+      "rel03.i4",
+      "rel03.i5"
+     ]
+    },
+    {
+     "unitId": "C12-REL-03",
+     "objective": "Show that whether a function is one-one depends on its domain",
+     "requirements": [
+      "I.1#03.b"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "rel03.we3"
+     ],
+     "checks": [
+      "rel03.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 8,
+    "workedExamples": 4,
+    "guided": 2,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 4
+   },
+   "representationFamilies": [
+    "diagram:function-mapping",
+    "graph:function"
+   ],
+   "contract": [
+    {
+     "family": "diagram:function-mapping",
+     "satisfied": true
+    },
+    {
+     "family": "graph:function",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "rel03_fig_f1",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel03_fig_f2",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel03_fig_f3",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel03_fig_f4",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel03_fig_square",
+     "type": "real_function_graph",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-10",
+     "appliedAs": "TEXT",
+     "evidence": "−1 for x < 0"
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-10",
+     "appliedAs": "TEXT",
+     "evidence": "−1 for x < 0"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-03",
+     "appliedAs": "TEXT",
+     "evidence": "Whether a function is one-one depends on its domain"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 1.2",
+     "appliedAs": "VISUAL",
+     "evidence": "rel03_fig_f2"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "one-one / onto / bijective; inverse of a function",
+     "appliedAs": "MODEL",
+     "evidence": "relationsFunctions: checkInjective, classifyFunction, affineIsBijectionOfR"
+    }
+   ],
+   "contentDigest": "10c64bc2fa53f7056f2c96fb2402dd0d82074361d4d92a9dfa1249d4e10748c9"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_3_onto_bijective_lesson",
+   "chapter": "ncert_lemh1_ch01",
+   "canonicalUnitIds": [
+    "C12-REL-04"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "1.3",
+   "sourceLabel": null,
+   "sourceReference": "lemh101 pp7–11 (§1.3: the definitions of onto and bijective, Fig 1.2, Exercise 1.2); class12-source/inspection/readings/ch01.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-REL-04",
+     "objective": "Define onto relative to the declared codomain (range equals codomain)",
+     "requirements": [
+      "I.1#04.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "rel04.we4"
+     ],
+     "checks": [
+      "rel04.g1",
+      "rel04.g2"
+     ]
+    },
+    {
+     "unitId": "C12-REL-04",
+     "objective": "Decide onto for a stated codomain: solve y = f(x) and check the solution lies in the domain",
+     "requirements": [
+      "I.1#04.b"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "rel04.we3"
+     ],
+     "checks": [
+      "rel04.i1"
+     ]
+    },
+    {
+     "unitId": "C12-REL-04",
+     "objective": "Classify a function as bijective (one-one and onto), with all four combinations",
+     "requirements": [
+      "I.1#04.c"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "rel04.we1",
+      "rel04.we2"
+     ],
+     "checks": [
+      "rel04.i2",
+      "rel04.i3",
+      "rel04.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 2,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "diagram:function-mapping"
+   ],
+   "contract": [
+    {
+     "family": "diagram:function-mapping",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "rel04_fig_f1",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel04_fig_f2",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel04_fig_f3",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel04_fig_f4",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel04_fig_codomain",
+     "type": "function_mapping",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-10",
+     "appliedAs": "TEXT",
+     "evidence": "−1 for x < 0"
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-10",
+     "appliedAs": "TEXT",
+     "evidence": "−1 for x < 0"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-04",
+     "appliedAs": "TEXT",
+     "evidence": "Never decide onto from the formula alone: first read the codomain"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 1.2",
+     "appliedAs": "VISUAL",
+     "evidence": "rel04_fig_f3"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "one-one / onto / bijective; inverse of a function",
+     "appliedAs": "MODEL",
+     "evidence": "relationsFunctions: checkSurjective, withCodomain, classifyFunction"
+    }
+   ],
+   "contentDigest": "afcbd1f314ebbaf23491c5e83528b91d2b684269eb38c0f85d814795788d1d8c"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+   "chapter": "ncert_lemh1_ch01",
+   "canonicalUnitIds": [
+    "C12-REL-05"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "scope_fragment",
+   "sourceScope": "1.4/F1",
+   "sourceLabel": null,
+   "sourceReference": "lemh101 p12 (Definition 8, Fig 1.5, Examples 15–16); class12-source/inspection/readings/ch01.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-REL-05",
+     "objective": "Form g ∘ f (order of composition)",
+     "requirements": [],
+     "explanations": 3,
+     "workedExamples": [
+      "rel05.we1"
+     ],
+     "checks": [
+      "rel05.g1",
+      "rel05.g2"
+     ]
+    },
+    {
+     "unitId": "C12-REL-05",
+     "objective": "State where the composite is defined (range inside domain; otherwise the restricted domain)",
+     "requirements": [],
+     "explanations": 2,
+     "workedExamples": [
+      "rel05.we2"
+     ],
+     "checks": [
+      "rel05.g3",
+      "rel05.i3",
+      "rel05.i5"
+     ]
+    },
+    {
+     "unitId": "C12-REL-05",
+     "objective": "Show that g ∘ f and f ∘ g generally differ",
+     "requirements": [],
+     "explanations": 1,
+     "workedExamples": [
+      "rel05.we3"
+     ],
+     "checks": [
+      "rel05.i1",
+      "rel05.i2"
+     ]
+    },
+    {
+     "unitId": "C12-REL-05",
+     "objective": "Distinguish composition from multiplication of function values",
+     "requirements": [],
+     "explanations": 1,
+     "workedExamples": [
+      "rel05.we4"
+     ],
+     "checks": [
+      "rel05.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "diagram:composition"
+   ],
+   "contract": [
+    {
+     "family": "diagram:composition",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "rel05_fig_compose",
+     "type": "composition_diagram",
+     "modelValid": true
+    },
+    {
+     "id": "rel05_fig_fail",
+     "type": "composition_diagram",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-05",
+     "appliedAs": "TEXT",
+     "evidence": "the range of f must lie inside the domain of g"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 1.5",
+     "appliedAs": "VISUAL",
+     "evidence": "rel05_fig_compose"
+    }
+   ],
+   "contentDigest": "a5c3d348f3ad463d350664d60f11c6f58ea07891ff44c208479da90714da7228"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "chapter": "ncert_lemh1_ch01",
+   "canonicalUnitIds": [
+    "C12-REL-06"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "scope_fragment",
+   "sourceScope": "1.4/F2",
+   "sourceLabel": null,
+   "sourceReference": "lemh101 p12 onwards (§1.4 fragment F2: Definition 9, invertible exactly when one-one and onto, with Example 17); class12-source/inspection/readings/ch01.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-REL-06",
+     "objective": "Explain that f is invertible exactly when it is one-one and onto",
+     "requirements": [],
+     "explanations": 2,
+     "workedExamples": [
+      "rel06.we3"
+     ],
+     "checks": [
+      "rel06.g1",
+      "rel06.i3"
+     ]
+    },
+    {
+     "unitId": "C12-REL-06",
+     "objective": "State the domain, codomain and notation of f⁻¹, distinguishing it from 1/f and from the reverse relation",
+     "requirements": [],
+     "explanations": 2,
+     "workedExamples": [
+      "rel06.we1"
+     ],
+     "checks": [
+      "rel06.g2",
+      "rel06.i2"
+     ]
+    },
+    {
+     "unitId": "C12-REL-06",
+     "objective": "Verify f⁻¹ ∘ f = I_X and f ∘ f⁻¹ = I_Y, each on its own set",
+     "requirements": [],
+     "explanations": 2,
+     "workedExamples": [
+      "rel06.we2"
+     ],
+     "checks": [
+      "rel06.i1"
+     ]
+    },
+    {
+     "unitId": "C12-REL-06",
+     "objective": "Find the inverse of a simple bijection, and make a function invertible by restricting its domain",
+     "requirements": [],
+     "explanations": 2,
+     "workedExamples": [
+      "rel06.we4"
+     ],
+     "checks": [
+      "rel06.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 2,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "diagram:function-mapping",
+    "diagram:composition"
+   ],
+   "contract": [
+    {
+     "family": "diagram:function-mapping",
+     "satisfied": true
+    },
+    {
+     "family": "diagram:composition",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "rel06_fig_f4",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel06_fig_f4inv",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel06_fig_f3rev",
+     "type": "function_mapping",
+     "modelValid": true
+    },
+    {
+     "id": "rel06_fig_compose",
+     "type": "composition_diagram",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-06",
+     "appliedAs": "TEXT",
+     "evidence": "f is invertible exactly when it is a bijection"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "one-one / onto / bijective; inverse of a function",
+     "appliedAs": "MODEL",
+     "evidence": "relationsFunctions: inverseOf, inverseIdentitiesHold, reverseRelation, affineInverse, composeFinite"
+    }
+   ],
+   "contentDigest": "9b4e80020d1370e0033cb91eb54ec8afbf566ccee5603658417e7895d5bfe8b5"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+   "chapter": "ncert_lemh1_ch02",
+   "canonicalUnitIds": [
+    "C12-ITF-01"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "2.2",
+   "sourceLabel": null,
+   "sourceReference": "lemh102 pp1–8 (folios 18–25): §2.1 recall that an inverse needs a bijection; §2.2 restrictions of the six functions, their inverses, the principal value branches and the table on folio 25; the Note on folio 26 distinguishing sin⁻¹ x from (sin x)⁻¹; class12-source/inspection/readings/ch02.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-ITF-01",
+     "objective": "Explain why a trigonometric function must be restricted to a branch before it has an inverse",
+     "requirements": [
+      "I.2#01.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "itf01.we1",
+      "itf01.we4"
+     ],
+     "checks": [
+      "itf01.i4"
+     ]
+    },
+    {
+     "unitId": "C12-ITF-01",
+     "objective": "Define each inverse trigonometric function as the inverse of a restricted trigonometric function, in NCERT notation",
+     "requirements": [
+      "I.2#01.a"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "itf01.we3"
+     ],
+     "checks": [
+      "itf01.g1"
+     ]
+    },
+    {
+     "unitId": "C12-ITF-01",
+     "objective": "State the domain and principal value branch of each of the six functions, with correct endpoints and the disconnected domains",
+     "requirements": [
+      "I.2#01.b"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "itf01.we2"
+     ],
+     "checks": [
+      "itf01.g2",
+      "itf01.g3",
+      "itf01.i1",
+      "itf01.i2",
+      "itf01.i5"
+     ]
+    },
+    {
+     "unitId": "C12-ITF-01",
+     "objective": "Distinguish sin⁻¹ x from (sin x)⁻¹ = 1/sin x, and an inverse from a reciprocal",
+     "requirements": [
+      "I.2#01.c"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "itf01.we5"
+     ],
+     "checks": [
+      "itf01.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 8,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 2,
+    "misconceptions": 5,
+    "vocabulary": 5
+   },
+   "representationFamilies": [
+    "table:inverse-branches"
+   ],
+   "contract": [
+    {
+     "family": "table:inverse-branches",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "itf01_branch_table",
+     "type": "inverse_branch_table",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-03",
+     "appliedAs": "TEXT",
+     "evidence": "Do not read or show the §2.1 chapter preview"
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-11",
+     "appliedAs": "TEXT",
+     "evidence": "This removes the open interval (−1, 1), not just the two points −1 and 1"
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-56",
+     "appliedAs": "MODEL",
+     "evidence": "inverseTrig: sineIsOneOneOn, sineIsOntoMinusOneToOneOn"
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-56",
+     "appliedAs": "MODEL",
+     "evidence": "inverseTrig: sineIsOneOneOn"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-ITF-01",
+     "appliedAs": "MODEL",
+     "evidence": "inverseTrig: inDomain"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-2.TABLE",
+     "appliedAs": "VISUAL",
+     "evidence": "itf01_branch_table"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "principal-value branches of inverse trigonometric functions",
+     "appliedAs": "MODEL",
+     "evidence": "inverseTrig: branchOf, inDomain, inPrincipalRange"
+    }
+   ],
+   "contentDigest": "041cc3a654f3eb5c522b8245c253d7f406fbe02a37036e79c8a6bb56d216f526"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_principal_values_lesson",
+   "chapter": "ncert_lemh1_ch02",
+   "canonicalUnitIds": [
+    "C12-ITF-02"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "2.2",
+   "sourceLabel": "§2.2 with §2.3 fragment F1 and Miscellaneous Example 6",
+   "sourceReference": "lemh102 pp2–9 (folios 19–26): principal value branches, the Note on principal values and Examples 1–2; with §2.3 fragment F1 (folio 27: sin(sin⁻¹ x) = x on [−1, 1] and sin⁻¹(sin x) = x on [−π/2, π/2]) and Miscellaneous Example 6 (folio 30: sin⁻¹(sin 3π/5)); class12-source/inspection/readings/ch02.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-ITF-02",
+     "objective": "Define the principal value of an inverse trigonometric function as the value in its principal value branch",
+     "requirements": [
+      "I.2#02.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "itf02.we1"
+     ],
+     "checks": [
+      "itf02.g1",
+      "itf02.i6",
+      "itf02.i9"
+     ]
+    },
+    {
+     "unitId": "C12-ITF-02",
+     "objective": "Find principal values at special arguments, including negative arguments and the reciprocal functions",
+     "requirements": [
+      "I.2#02.b"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "itf02.we2",
+      "itf02.we3"
+     ],
+     "checks": [
+      "itf02.g2",
+      "itf02.i1",
+      "itf02.i2",
+      "itf02.i3",
+      "itf02.i4"
+     ]
+    },
+    {
+     "unitId": "C12-ITF-02",
+     "objective": "Use f(f⁻¹(x)) = x only for x in the domain, and f⁻¹(f(θ)) = θ only for θ in the branch; simplify expressions such as sin⁻¹(sin 3π/5)",
+     "requirements": [
+      "I.2#02.b"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "itf02.we4",
+      "itf02.we5"
+     ],
+     "checks": [
+      "itf02.g3",
+      "itf02.i5",
+      "itf02.i7",
+      "itf02.i8",
+      "itf02.i10"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 9,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 10,
+    "reasoning": 2,
+    "misconceptions": 5,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "table:inverse-branches"
+   ],
+   "contract": [
+    {
+     "family": "table:inverse-branches",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "itf02_branch_table",
+     "type": "inverse_branch_table",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-12",
+     "appliedAs": "TEXT",
+     "evidence": "cite them by their own numbers (10 to 15)"
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-56",
+     "appliedAs": "MODEL",
+     "evidence": "inverseTrig: inverseOfForward, inPrincipalRange"
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-56",
+     "appliedAs": "MODEL",
+     "evidence": "inverseTrig: inPrincipalRange"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-ITF-02",
+     "appliedAs": "TEXT",
+     "evidence": "only when θ lies in"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-2.TABLE",
+     "appliedAs": "VISUAL",
+     "evidence": "itf02_branch_table"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "principal-value branches of inverse trigonometric functions",
+     "appliedAs": "MODEL",
+     "evidence": "inverseTrig: principalValue, inverseOfForward, forwardOfInverse"
+    }
+   ],
+   "contentDigest": "af47b344a2e156bd92dfcb786a044306966e5ef785c973a2bfe9c96fc2514127"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+   "chapter": "ncert_lemh1_ch02",
+   "canonicalUnitIds": [
+    "C12-ITF-03"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "2.2",
+   "sourceLabel": null,
+   "sourceReference": "lemh102 pp2–8 (folios 19–25): Remarks (i)–(ii) on folio 20 (the graph of an inverse is the reflection in y = x, obtained by interchanging the axes) and Fig 2.1–2.6; class12-source/inspection/readings/ch02.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-ITF-03",
+     "objective": "Sketch the graph of an inverse trigonometric function as the reflection in y = x of the restricted trigonometric graph, drawing only the principal branch",
+     "requirements": [
+      "I.2#03.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "itf03.we1",
+      "itf03.we3"
+     ],
+     "checks": [
+      "itf03.g1",
+      "itf03.i4",
+      "itf03.i5"
+     ]
+    },
+    {
+     "unitId": "C12-ITF-03",
+     "objective": "Read the domain, range, endpoints and asymptotes of sin⁻¹, cos⁻¹ and tan⁻¹ from their graphs, and of cosec⁻¹, sec⁻¹ and cot⁻¹ from the required figures",
+     "requirements": [
+      "I.2#03.a"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "itf03.we2",
+      "itf03.we4"
+     ],
+     "checks": [
+      "itf03.g2",
+      "itf03.g3",
+      "itf03.i1",
+      "itf03.i2",
+      "itf03.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "graph:inverse-trig"
+   ],
+   "contract": [
+    {
+     "family": "graph:inverse-trig",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "itf03_fig_sin",
+     "type": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "id": "itf03_fig_cos",
+     "type": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "id": "itf03_fig_cosec",
+     "type": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "id": "itf03_fig_sec",
+     "type": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "id": "itf03_fig_tan",
+     "type": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "id": "itf03_fig_cot",
+     "type": "inverse_trig_graph",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-ITF-03",
+     "appliedAs": "TEXT",
+     "evidence": "Only the principal branch is drawn for each inverse"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.1",
+     "appliedAs": "VISUAL",
+     "evidence": "itf03_fig_sin"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.2",
+     "appliedAs": "VISUAL",
+     "evidence": "itf03_fig_cos"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.3",
+     "appliedAs": "VISUAL",
+     "evidence": "itf03_fig_cosec"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.4",
+     "appliedAs": "VISUAL",
+     "evidence": "itf03_fig_sec"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.5",
+     "appliedAs": "VISUAL",
+     "evidence": "itf03_fig_tan"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.6",
+     "appliedAs": "VISUAL",
+     "evidence": "itf03_fig_cot"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "principal-value branches of inverse trigonometric functions",
+     "appliedAs": "MODEL",
+     "evidence": "inverseTrig: buildInverseTrigGraph, validateInverseTrigGraph, approximateInverse, approximateForward"
+    }
+   ],
+   "contentDigest": "39c8bd87e4d255b12b05c46afced3a04b41e7b2b0431359dcabc9ae3ece0eafd"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-01"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.2",
+   "sourceLabel": "§3.2 with §3.2.1 (order); §3.1 as context",
+   "sourceReference": "lemh103 pp1–5 (folios 34–38): §3.2, Definition 1, §3.2.1, Examples 1–3; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-01",
+     "objective": "Represent information as a matrix of rows and columns",
+     "requirements": [
+      "II.1#01.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat01.we1"
+     ],
+     "checks": [
+      "mat01.g2"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-01",
+     "objective": "State the order m × n and count entries",
+     "requirements": [
+      "II.1#01.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat01.we2",
+      "mat01.we4"
+     ],
+     "checks": [
+      "mat01.g1",
+      "mat01.g3",
+      "mat01.i2"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-01",
+     "objective": "Name entries aᵢⱼ and construct a matrix from a rule",
+     "requirements": [
+      "II.1#01.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat01.we3"
+     ],
+     "checks": [
+      "mat01.i1",
+      "mat01.i3",
+      "mat01.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-01",
+     "objective": "Respect the real-entries restriction",
+     "requirements": [
+      "II.1#12.c"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat01.we3"
+     ],
+     "checks": [
+      "mat01.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 5
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat01_fig_rowcol",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat01_fig_names",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-01",
+     "appliedAs": "TEXT",
+     "evidence": "every entry of a matrix is a real number"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-3.ROWCOL",
+     "appliedAs": "VISUAL",
+     "evidence": "mat01_fig_rowcol"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: matrix, orderOf, entry, matrixFromRule"
+    }
+   ],
+   "contentDigest": "7c85f288e76df353ade1c2d6489b361ba9aa9f724594151f43050ac2a8b5074d"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_types_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-02"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.3",
+   "sourceLabel": null,
+   "sourceReference": "lemh103 pp6–8 (folios 39–41): §3.3 (i)–(vii); class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-02",
+     "objective": "Recognise row, column, square, diagonal and scalar matrices",
+     "requirements": [
+      "II.1#03.a"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "mat02.we1",
+      "mat02.we3"
+     ],
+     "checks": [
+      "mat02.g2",
+      "mat02.g3",
+      "mat02.i2"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-02",
+     "objective": "Recognise the identity matrix",
+     "requirements": [
+      "II.1#03.b"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat02.we4"
+     ],
+     "checks": [
+      "mat02.g1",
+      "mat02.i3",
+      "mat02.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-02",
+     "objective": "Recognise zero matrices of any order",
+     "requirements": [
+      "II.1#03.c"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat02.we2"
+     ],
+     "checks": [
+      "mat02.i1"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-02",
+     "objective": "Treat the types as overlapping properties",
+     "requirements": [],
+     "explanations": 2,
+     "workedExamples": [
+      "mat02.we1",
+      "mat02.we2"
+     ],
+     "checks": [
+      "mat02.g1",
+      "mat02.i1"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 8
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat02_fig_square",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat02_fig_diag",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat02_fig_zero",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat02_fig_one",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: classify, propertiesOf, diagonalEntries"
+    }
+   ],
+   "contentDigest": "6f626a76810ed1fffea1a6e84c830fbaca70c02f71c8e532f6479dd2719db087"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-03"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.3.1",
+   "sourceLabel": "§3.3.1 Equality of matrices (folio 41)",
+   "sourceReference": "lemh103 pp8–9 (folios 41–42): §3.3.1, Definition 2, Examples 4–5; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-03",
+     "objective": "Decide equality: same order and equal corresponding entries",
+     "requirements": [
+      "II.1#02.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat03.we4"
+     ],
+     "checks": [
+      "mat03.g1",
+      "mat03.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-03",
+     "objective": "Find unknown entries from an equality: entry by entry, and together when entries share unknowns",
+     "requirements": [
+      "II.1#02.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat03.we1",
+      "mat03.we2",
+      "mat03.we5"
+     ],
+     "checks": [
+      "mat03.g2",
+      "mat03.g3",
+      "mat03.i1",
+      "mat03.i2",
+      "mat03.i5"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-03",
+     "objective": "Recognise when no values make two matrices equal",
+     "requirements": [
+      "II.1#02.a"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat03.we3"
+     ],
+     "checks": [
+      "mat03.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat03_fig_left",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat03_fig_right",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat03_fig_chain",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-03",
+     "appliedAs": "TEXT",
+     "evidence": "Matrices of different orders are never equal"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: compareMatrices, solveEntrywise, lin, symbolicMatrix"
+    }
+   ],
+   "contentDigest": "aa79ee06757aae57f7a86968f8f470cd4e70380720cd9b7618f29e218e294ed9"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-04"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.4.1",
+   "sourceLabel": "§3.4.1 Addition of matrices, with the negative and difference (§3.4.2) and §3.4.3 properties of addition",
+   "sourceReference": "lemh103 pp10–14 (folios 43–47): §3.4.1, Example 6, Note; negative and difference; §3.4.3; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Add matrices of the same order; recognise when addition is undefined",
+     "requirements": [
+      "II.1#06.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat04a.we1",
+      "mat04a.we2"
+     ],
+     "checks": [
+      "mat04a.g1",
+      "mat04a.g2",
+      "mat04a.i3"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Form the negative and the difference",
+     "requirements": [
+      "II.1#06.a"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat04a.we3"
+     ],
+     "checks": [
+      "mat04a.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Use and justify the properties of addition",
+     "requirements": [
+      "II.1#08.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat04a.we4"
+     ],
+     "checks": [
+      "mat04a.g3",
+      "mat04a.i1",
+      "mat04a.i2"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 4
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat04_fig_sum",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-04",
+     "appliedAs": "TEXT",
+     "evidence": "Addition is defined only for matrices of the same order"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: tryAdd, add, subtract, negate, scale"
+    }
+   ],
+   "contentDigest": "fa36d09f21dc1e887a2a60083c7bed92b5d312007c292fcdde259452b5deb78a"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-04"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.4.2",
+   "sourceLabel": "§3.4.2 Multiplication of a matrix by a scalar, with §3.4.4 properties of scalar multiplication",
+   "sourceReference": "lemh103 pp11–15 (folios 44–48): §3.4.2, §3.4.4, Examples 7–8; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Multiply a matrix by a scalar (including 0, negative and fractional scalars)",
+     "requirements": [
+      "II.1#07.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat04s.we1",
+      "mat04s.we2"
+     ],
+     "checks": [
+      "mat04s.g1",
+      "mat04s.g3",
+      "mat04s.i1",
+      "mat04s.i2",
+      "mat04s.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-04",
+     "objective": "Use the properties of scalar multiplication with addition",
+     "requirements": [
+      "II.1#08.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat04s.we3",
+      "mat04s.we4"
+     ],
+     "checks": [
+      "mat04s.g2",
+      "mat04s.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat04_fig_p",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat04_fig_scaled",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-13",
+     "appliedAs": "TEXT",
+     "evidence": "rather than by the labels printed beside the proofs"
+    }
+   ],
+   "contentDigest": "ca6c94df478f65644606984429e3247de18ff498ce136eb09ce91b5e2885ef99"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-05"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.4.5",
+   "sourceLabel": "§3.4.5 Multiplication of matrices (definition, the row-by-column layout L-3.ROWBYCOL and the Remark on when AB and BA are defined)",
+   "sourceReference": "lemh103 pp17–20 (folios 50–53): §3.4.5, the motivating price example, the definition cᵢₖ = aᵢ₁ b₁ₖ + … + aᵢₙ bₙₖ, L-3.ROWBYCOL (folio 52), Example 12 and the Remark; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-05",
+     "objective": "Decide from the orders whether AB is defined and state its order",
+     "requirements": [
+      "II.1#09.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat05.we4"
+     ],
+     "checks": [
+      "mat05.g1",
+      "mat05.i2",
+      "mat05.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-05",
+     "objective": "Compute the product row by column, with integer, fractional and negative entries",
+     "requirements": [
+      "II.1#09.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "mat05.we1",
+      "mat05.we2",
+      "mat05.we3"
+     ],
+     "checks": [
+      "mat05.g2",
+      "mat05.g3",
+      "mat05.i1",
+      "mat05.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "matrix:row-by-column"
+   ],
+   "contract": [
+    {
+     "family": "matrix:row-by-column",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat05_fig_rowbycol",
+     "type": "matrix_product",
+     "modelValid": true
+    },
+    {
+     "id": "mat05_fig_shop",
+     "type": "matrix_product",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-05",
+     "appliedAs": "TEXT",
+     "evidence": "AB is defined only when the number of columns of A equals the number of rows of B"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-3.ROWBYCOL",
+     "appliedAs": "VISUAL",
+     "evidence": "mat05_fig_rowbycol"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: multiply, tryMultiply, productOrder, productEntryTerms, productEntry"
+    }
+   ],
+   "contentDigest": "1882277829600f7cdc0104ae71b09a121f8af25136e5f240038cca9c920255b9"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_6_product_properties_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-06"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.4.6",
+   "sourceLabel": "§3.4.6 Properties of multiplication of matrices, with the non-commutativity and zero-product discussion that ends §3.4.5",
+   "sourceReference": "lemh103 pp20–24 (folios 53–57): the Remark and Examples 13–15 at the end of §3.4.5 (non-commutativity, diagonal matrices, a zero product); §3.4.6 (associative, distributive, identity), Examples 16–18; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-06",
+     "objective": "Use the associative, distributive, scalar and identity properties of the product",
+     "requirements": [
+      "II.1#09.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat06.we3",
+      "mat06.we4"
+     ],
+     "checks": [
+      "mat06.i4",
+      "mat06.g3"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-06",
+     "objective": "Show by example that matrix multiplication is not commutative, and recognise the cases where AB = BA",
+     "requirements": [
+      "II.1#10.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat06.we1"
+     ],
+     "checks": [
+      "mat06.g1",
+      "mat06.i1",
+      "mat06.td1"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-06",
+     "objective": "Give nonzero 2 × 2 matrices A, B with AB = O, and explain why there is no cancellation law",
+     "requirements": [
+      "II.1#11.a",
+      "II.1#11.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat06.we2"
+     ],
+     "checks": [
+      "mat06.g2",
+      "mat06.i2",
+      "mat06.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 4
+   },
+   "representationFamilies": [
+    "matrix:row-by-column",
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:row-by-column",
+     "satisfied": true
+    },
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat06_fig_zero",
+     "type": "matrix_product",
+     "modelValid": true
+    },
+    {
+     "id": "mat06_fig_pq",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-06",
+     "appliedAs": "TEXT",
+     "evidence": "Every zero-product example in this lesson is a square matrix of order 2, as the CBSE syllabus asks"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: multiply, matricesEqual, identityMatrix, classify, add, scale"
+    }
+   ],
+   "contentDigest": "c020fbe7d87d521ad52f54d0533706e8c997038aecb8d7d0591f52daf3f28c5f"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_5_transpose_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-07"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.5",
+   "sourceLabel": "§3.5 Transpose of a matrix (Definition 3) with §3.5.1 properties of the transpose",
+   "sourceReference": "lemh103 pp28–30 (folios 61–63): §3.5 Definition 3, §3.5.1 (properties stated without proof), Examples 20–21; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-07",
+     "objective": "Form the transpose of a matrix and state its order",
+     "requirements": [
+      "II.1#04.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat07.we1"
+     ],
+     "checks": [
+      "mat07.g1",
+      "mat07.g2"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-07",
+     "objective": "Use (A′)′ = A, (kA)′ = kA′ and (A + B)′ = A′ + B′",
+     "requirements": [
+      "II.1#04.a"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "mat07.we2"
+     ],
+     "checks": [
+      "mat07.g3",
+      "mat07.i3",
+      "mat07.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-07",
+     "objective": "Use and justify (AB)′ = B′A′, and recognise that A′B′ is generally different or undefined",
+     "requirements": [
+      "II.1#04.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat07.we3",
+      "mat07.we4"
+     ],
+     "checks": [
+      "mat07.i1",
+      "mat07.i2",
+      "mat07.td1"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat07_fig_a",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat07_fig_at",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: transpose, multiply, tryMultiply, add, scale"
+    }
+   ],
+   "contentDigest": "3582ea10861faf4258a0b0105fd7dbbd93d2745155f25cda272a438803138e33"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_6_symmetric_skew_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-08"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.6",
+   "sourceLabel": "§3.6 Symmetric and skew symmetric matrices: Definitions 4–5, Theorems 1–2 and Example 22",
+   "sourceReference": "lemh103 pp30–33 (folios 63–66): §3.6 Definitions 4–5, Theorem 1 and Theorem 2 with proofs, Example 22 (ERR-14 at folio 66); class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-08",
+     "objective": "Recognise a symmetric matrix (square, A′ = A)",
+     "requirements": [
+      "II.1#05.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat08.we1",
+      "mat08.we3"
+     ],
+     "checks": [
+      "mat08.g2",
+      "mat08.i4"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-08",
+     "objective": "Recognise a skew-symmetric matrix (square, A′ = −A, zero diagonal)",
+     "requirements": [
+      "II.1#05.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat08.we1",
+      "mat08.we3"
+     ],
+     "checks": [
+      "mat08.g1",
+      "mat08.i3",
+      "mat08.td1"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-08",
+     "objective": "Prove that A + A′ is symmetric and A − A′ skew-symmetric, and write A as the sum of its symmetric and skew-symmetric parts",
+     "requirements": [
+      "II.1#05.c"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat08.we2"
+     ],
+     "checks": [
+      "mat08.g3",
+      "mat08.i1",
+      "mat08.i2"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat08_fig_s",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat08_fig_p",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "mat08_fig_q",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-14",
+     "appliedAs": "TEXT",
+     "evidence": "The correct entry is 5/2: Q = ½(B − B′) has 5/2 in row 3, column 1, and Q′ = −Q (ERR-14)"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-08",
+     "appliedAs": "TEXT",
+     "evidence": "Both ideas are defined for square matrices only"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: isSymmetric, isSkewSymmetric, symmetricPart, skewSymmetricPart, symmetricSkewDecomposition"
+    }
+   ],
+   "contentDigest": "8d82c6dc76f4f4ac3105a46fcf0dca4d7b5def1221c6f4cfa11d041d8c9fd2c2"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_7_invertible_lesson",
+   "chapter": "ncert_lemh1_ch03",
+   "canonicalUnitIds": [
+    "C12-MAT-09"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "3.7",
+   "sourceLabel": "§3.7 Invertible matrices: Definition 6, the Note, Theorem 3 (uniqueness) and Theorem 4 ((AB)⁻¹ = B⁻¹A⁻¹)",
+   "sourceReference": "lemh103 pp35–36 (folios 68–69): §3.7 Definition 6 with its 2 × 2 example, the Note on rectangular matrices, Theorems 3 and 4 with proofs; class12-source/inspection/readings/ch03.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-MAT-09",
+     "objective": "Use the definition AB = BA = I: verify a supplied inverse in both orders, and recognise matrices with no inverse",
+     "requirements": [
+      "II.1#12.a"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "mat09.we1",
+      "mat09.we2"
+     ],
+     "checks": [
+      "mat09.g1",
+      "mat09.g2",
+      "mat09.g3",
+      "mat09.i1",
+      "mat09.i3"
+     ]
+    },
+    {
+     "unitId": "C12-MAT-09",
+     "objective": "Prove that an inverse is unique, and use (AB)⁻¹ = B⁻¹A⁻¹",
+     "requirements": [
+      "II.1#12.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "mat09.we3"
+     ],
+     "checks": [
+      "mat09.i2",
+      "mat09.i4",
+      "mat09.td1"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:row-by-column"
+   ],
+   "contract": [
+    {
+     "family": "matrix:row-by-column",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "mat09_fig_ab",
+     "type": "matrix_product",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-09",
+     "appliedAs": "TEXT",
+     "evidence": "A square matrix A of order n, with real entries, is invertible if there is a square matrix B of the same order"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "appliedAs": "MODEL",
+     "evidence": "matrix: verifySuppliedInverse, multiply, identityMatrix"
+    }
+   ],
+   "contentDigest": "43b9088ab099208bba15f438b1e20ec98b64caf3d0fe58f78326c34738506850"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_2_order_one_two_lesson",
+   "chapter": "ncert_lemh1_ch04",
+   "canonicalUnitIds": [
+    "C12-DET-01"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "4.2.2",
+   "sourceLabel": "§4.1 Introduction, §4.2 Determinant, §4.2.1 order 1 and §4.2.2 order 2 (with the cross-product layout L-4.CROSS)",
+   "sourceReference": "lemh104 pp1–2 (folios 76–77): §4.1 (a system written as a matrix equation), §4.2 (the determinant as a number attached to a square matrix; notation |A|, det A, Δ; the Remarks that |A| is not a modulus and that only square matrices have determinants), §4.2.1, §4.2.2 and Examples 1–2; class12-source/inspection/readings/ch04.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-DET-01",
+     "objective": "Explain that only square matrices have determinants and distinguish determinant bars from absolute value",
+     "requirements": [
+      "II.2#01.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "det01.we4"
+     ],
+     "checks": [
+      "det01.i2",
+      "det01.i4"
+     ]
+    },
+    {
+     "unitId": "C12-DET-01",
+     "objective": "Evaluate determinants of order 1 and 2 exactly, including negative, fractional and zero values",
+     "requirements": [
+      "II.2#01.c"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "det01.we1",
+      "det01.we2",
+      "det01.we3"
+     ],
+     "checks": [
+      "det01.g1",
+      "det01.g2",
+      "det01.g3",
+      "det01.i1",
+      "det01.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "determinant:expansion"
+   ],
+   "contract": [
+    {
+     "family": "determinant:expansion",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "det01_fig_cross",
+     "type": "determinant_expansion",
+     "modelValid": true
+    },
+    {
+     "id": "det01_fig_negative",
+     "type": "determinant_expansion",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-03",
+     "appliedAs": "TEXT",
+     "evidence": "The removed \"properties of determinants\" section is not taught; the chapter introduction still previews it (ERR-03)"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-01",
+     "appliedAs": "TEXT",
+     "evidence": "Only square matrices have determinants"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "determinants, minors, cofactors, adjoint, inverse",
+     "appliedAs": "MODEL",
+     "evidence": "determinant: determinant"
+    }
+   ],
+   "contentDigest": "07ad62bf44a2c28ea3dfaa309d731dd78779093127c10dcf63f3a57c41948383"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "chapter": "ncert_lemh1_ch04",
+   "canonicalUnitIds": [
+    "C12-DET-02"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "4.2.3",
+   "sourceLabel": "§4.2.3 Determinant of a matrix of order 3 × 3: expansion along a row or a column, the sign (−1)ⁱ⁺ʲ, and the Remarks on choosing a row or column with zeros",
+   "sourceReference": "lemh104 pp2–6 (folios 77–81): expansion along R1, R2 and C1 shown equal; the Remarks; Examples 3–5. Exercise headings on folio 100 carry stale references (ERR-18); properties of determinants are not in this edition; class12-source/inspection/readings/ch04.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-DET-02",
+     "objective": "Expand a 3 × 3 determinant along any row or column with the correct signs",
+     "requirements": [
+      "II.2#01.b"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "det02.we1",
+      "det02.we2"
+     ],
+     "checks": [
+      "det02.g1",
+      "det02.g3",
+      "det02.i1",
+      "det02.i4"
+     ]
+    },
+    {
+     "unitId": "C12-DET-02",
+     "objective": "Evaluate 3 × 3 determinants efficiently and exactly, including fractional and zero values",
+     "requirements": [
+      "II.2#01.b"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "det02.we3"
+     ],
+     "checks": [
+      "det02.g2",
+      "det02.i2",
+      "det02.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "determinant:expansion",
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "determinant:expansion",
+     "satisfied": true
+    },
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "det02_fig_row1",
+     "type": "determinant_expansion",
+     "modelValid": true
+    },
+    {
+     "id": "det02_fig_row3",
+     "type": "determinant_expansion",
+     "modelValid": true
+    },
+    {
+     "id": "det02_fig_signs",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-18",
+     "appliedAs": "TEXT",
+     "evidence": "Folio 100 refers to \"Exercises 11 to 15\" on properties of determinants and to MCQs \"17 to 19\"; neither exists in this edition (ERR-18)"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-02",
+     "appliedAs": "TEXT",
+     "evidence": "This course works up to 3 × 3, as CBSE requires. Square matrices of every order have determinants"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "determinants, minors, cofactors, adjoint, inverse",
+     "appliedAs": "MODEL",
+     "evidence": "determinant: expansion, determinant"
+    }
+   ],
+   "contentDigest": "a785f0b902c1406c35884dad4adc8748d961e807dabded3cc93911ed045bbe4b"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_3_triangle_area_lesson",
+   "chapter": "ncert_lemh1_ch04",
+   "canonicalUnitIds": [
+    "C12-DET-03"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "4.3",
+   "sourceLabel": "§4.3 Area of a triangle: Δ = ½|x₁ y₁ 1; x₂ y₂ 1; x₃ y₃ 1|, the Remarks (area is the absolute value; both signs when an area is given; collinear points give 0) and Examples 6–7",
+   "sourceReference": "lemh104 pp7–8 (folios 82–83): §4.3, the Remarks, Example 6, Example 7 (a line through two points via a zero-area determinant; an unknown coordinate from a given area); class12-source/inspection/readings/ch04.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-DET-03",
+     "objective": "Compute the area of a triangle from its vertices as ½|Δ|, with exact rational coordinates",
+     "requirements": [
+      "II.2#03.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "det03.we1",
+      "det03.we2"
+     ],
+     "checks": [
+      "det03.g1",
+      "det03.g3",
+      "det03.i1"
+     ]
+    },
+    {
+     "unitId": "C12-DET-03",
+     "objective": "Test collinearity by a zero determinant",
+     "requirements": [
+      "II.2#03.b"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "det03.we3"
+     ],
+     "checks": [
+      "det03.g2",
+      "det03.i2",
+      "det03.i4"
+     ]
+    },
+    {
+     "unitId": "C12-DET-03",
+     "objective": "Find an unknown vertex coordinate from a given area, taking both signs",
+     "requirements": [
+      "II.2#03.c"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "det03.we4"
+     ],
+     "checks": [
+      "det03.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "coordinate:triangle-area"
+   ],
+   "contract": [
+    {
+     "family": "coordinate:triangle-area",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "det03_fig_area",
+     "type": "triangle_area",
+     "modelValid": true
+    },
+    {
+     "id": "det03_fig_reversed",
+     "type": "triangle_area",
+     "modelValid": true
+    },
+    {
+     "id": "det03_fig_collinear",
+     "type": "triangle_area",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-03",
+     "appliedAs": "TEXT",
+     "evidence": "An area cannot be negative, so the area is ½ |Δ|"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "area of a triangle by determinant",
+     "appliedAs": "MODEL",
+     "evidence": "determinant: triangleArea"
+    }
+   ],
+   "contentDigest": "1289ed40a4f0be0f6792b1ce13f972354c6488f84ce169033ef56891c52ec32d"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_4_minors_cofactors_lesson",
+   "chapter": "ncert_lemh1_ch04",
+   "canonicalUnitIds": [
+    "C12-DET-04"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "4.4",
+   "sourceLabel": "§4.4 Minors and cofactors: Definitions 1–2, the Remarks, and the expansion of a determinant as Σ entry × cofactor along a row, with the Note that a row times the cofactors of a different row gives 0",
+   "sourceReference": "lemh104 pp9–12 (folios 84–87): Definition 1 (Mᵢⱼ), Definition 2 (Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ), Examples 8–11; the Remark on folio 85 that names \"Example 21\" refers to Example 10 on the same page (ERR-15); class12-source/inspection/readings/ch04.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-DET-04",
+     "objective": "Find minors of entries and distinguish the submatrix, its determinant and the minor",
+     "requirements": [
+      "II.2#02.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "det04.we1",
+      "det04.we2"
+     ],
+     "checks": [
+      "det04.g1",
+      "det04.i4"
+     ]
+    },
+    {
+     "unitId": "C12-DET-04",
+     "objective": "Find cofactors with the sign (−1)ⁱ⁺ʲ, and the matrix of cofactors",
+     "requirements": [
+      "II.2#02.b"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "det04.we1",
+      "det04.we2"
+     ],
+     "checks": [
+      "det04.g2",
+      "det04.g3",
+      "det04.i2"
+     ]
+    },
+    {
+     "unitId": "C12-DET-04",
+     "objective": "Evaluate a determinant as the sum of entries times their own cofactors along a row or column",
+     "requirements": [
+      "II.2#02.c"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "det04.we3"
+     ],
+     "checks": [
+      "det04.i1",
+      "det04.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "determinant:expansion",
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "determinant:expansion",
+     "satisfied": true
+    },
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "det04_fig_minor",
+     "type": "determinant_expansion",
+     "modelValid": true
+    },
+    {
+     "id": "det04_fig_row2",
+     "type": "determinant_expansion",
+     "modelValid": true
+    },
+    {
+     "id": "det04_fig_cofactors",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-15",
+     "appliedAs": "TEXT",
+     "evidence": "NCERT’s Remark on folio 85 says \"Example 21\"; the determinant meant is that of Example 10 on the same page (ERR-15"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "determinants, minors, cofactors, adjoint, inverse",
+     "appliedAs": "MODEL",
+     "evidence": "determinant: minor, cofactor, cofactorMatrix, submatrixDeleting, expansion"
+    }
+   ],
+   "contentDigest": "ed14602db4fbce910a040892db620d28cdaea57fef035a99b0cb177844290208"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_5_adjoint_lesson",
+   "chapter": "ncert_lemh1_ch04",
+   "canonicalUnitIds": [
+    "C12-DET-05"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "4.5.1",
+   "sourceLabel": "§4.5 and §4.5.1 Adjoint of a matrix: Definition 3 (the transpose of the matrix of cofactors), the 2 × 2 Remark (layout L-4.ADJ2, optional support) and Theorem 1, A(adj A) = (adj A)A = |A|I (stated without proof)",
+   "sourceReference": "lemh104 pp12–14 (folios 87–89): Definition 3, Example 12, the Remark with L-4.ADJ2, Theorem 1 and its verification; class12-source/inspection/readings/ch04.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-DET-05",
+     "objective": "Form the adjoint as the transpose of the matrix of cofactors, for orders 2 and 3",
+     "requirements": [
+      "II.2#04.a"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "det05a.we1",
+      "det05a.we2"
+     ],
+     "checks": [
+      "det05a.g1",
+      "det05a.g2",
+      "det05a.i1",
+      "det05a.i2"
+     ]
+    },
+    {
+     "unitId": "C12-DET-05",
+     "objective": "Use and verify A(adj A) = (adj A)A = |A| I",
+     "requirements": [
+      "II.2#04.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "det05a.we3"
+     ],
+     "checks": [
+      "det05a.g3",
+      "det05a.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 3,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "det05_fig_cofactors",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "det05_fig_adjoint",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "det05_fig_identity",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "determinants, minors, cofactors, adjoint, inverse",
+     "appliedAs": "MODEL",
+     "evidence": "determinant: adjugate, cofactorMatrix, tryInverse, inverse"
+    }
+   ],
+   "contentDigest": "742b68009cc02935ddb06e7c17c2a5ca643226f68e9237e8bc968c435d7a7992"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_5_inverse_lesson",
+   "chapter": "ncert_lemh1_ch04",
+   "canonicalUnitIds": [
+    "C12-DET-05"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "4.5",
+   "sourceLabel": "§4.5 Definitions 4–5 (singular and non-singular matrices), Theorems 2–3 (stated without proof, including |AB| = |A||B|), Theorem 4 (A is invertible if and only if A is non-singular) and A⁻¹ = (1/|A|) adj A",
+   "sourceReference": "lemh104 pp14–18 (folios 89–93): Definitions 4–5, Theorems 2–4, Examples 13–15; class12-source/inspection/readings/ch04.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-DET-05",
+     "objective": "Classify square matrices as singular or non-singular from the exact determinant",
+     "requirements": [
+      "II.2#04.c"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "det05b.we3"
+     ],
+     "checks": [
+      "det05b.g1",
+      "det05b.i2",
+      "det05b.i3"
+     ]
+    },
+    {
+     "unitId": "C12-DET-05",
+     "objective": "State and use: A⁻¹ exists if and only if |A| ≠ 0, and then A⁻¹ = (1/|A|) adj A; verify both products",
+     "requirements": [
+      "II.2#04.d"
+     ],
+     "explanations": 4,
+     "workedExamples": [
+      "det05b.we1",
+      "det05b.we2"
+     ],
+     "checks": [
+      "det05b.g2",
+      "det05b.g3",
+      "det05b.i1",
+      "det05b.i4"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "det05_fig_inverse",
+     "type": "matrix_array",
+     "modelValid": true
+    },
+    {
+     "id": "det05_fig_q_inverse",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-05",
+     "appliedAs": "TEXT",
+     "evidence": "a square matrix has an inverse if and only if it is non-singular"
+    }
+   ],
+   "contentDigest": "27f1c53166fe5085e5068a4a79a35536a2a11abbf6d865a4e7fc03dd4497cf5d"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_6_consistency_lesson",
+   "chapter": "ncert_lemh1_ch04",
+   "canonicalUnitIds": [
+    "C12-DET-06"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "4.6",
+   "sourceLabel": "§4.6 Applications: consistent and inconsistent systems; §4.6.1 Case I (|A| ≠ 0) and Case II (|A| = 0, with (adj A)B ≠ O or = O). The source leaves the (adj A)B = O case undecided (ERR-57, a teaching gap); this lesson decides it by elimination",
+   "sourceReference": "lemh104 pp18–20 (folios 93–95): definitions, Note, Case I, Case II; no worked example of a singular system appears (obligation II.2#05); class12-source/inspection/readings/ch04.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-DET-06",
+     "objective": "Define consistent and inconsistent systems and write a system as AX = B",
+     "requirements": [
+      "II.2#05.a"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "det06.we1"
+     ],
+     "checks": [
+      "det06.i4"
+     ]
+    },
+    {
+     "unitId": "C12-DET-06",
+     "objective": "Decide the number of solutions by cases on |A| and (adj A)B, treating (adj A)B = O as inconclusive",
+     "requirements": [
+      "II.2#05.b"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "det06.we1",
+      "det06.we2"
+     ],
+     "checks": [
+      "det06.g1",
+      "det06.g2",
+      "det06.i1",
+      "det06.i2"
+     ]
+    },
+    {
+     "unitId": "C12-DET-06",
+     "objective": "Settle singular systems by worked examples: no solution and infinitely many, including (adj A)B = O both ways",
+     "requirements": [
+      "II.2#05.c"
+     ],
+     "explanations": 3,
+     "workedExamples": [
+      "det06.we3",
+      "det06.we4",
+      "det06.we5"
+     ],
+     "checks": [
+      "det06.g3",
+      "det06.i1",
+      "det06.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 3
+   },
+   "representationFamilies": [
+    "matrix:system"
+   ],
+   "contract": [
+    {
+     "family": "matrix:system",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "det06_fig_unique",
+     "type": "matrix_equation",
+     "modelValid": true
+    },
+    {
+     "id": "det06_fig_diag",
+     "type": "matrix_equation",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-57",
+     "appliedAs": "TEXT",
+     "evidence": "Never conclude \"consistent\" or \"infinitely many\" from (adj A)B = O alone"
+    },
+    {
+     "type": "PARTIAL_CBSE_REQUIREMENT",
+     "ref": "II.2#05",
+     "appliedAs": "TEXT",
+     "evidence": "This lesson meets CBSE’s \"number of solutions by examples\" with worked singular systems of both kinds — the source has none (II.2#05)."
+    },
+    {
+     "type": "MATHEMATICAL_FIXTURE",
+     "ref": "inspection/CLASS12_DECOMPOSITION_MATH_FIXTURES.json#DET-06",
+     "appliedAs": "MODEL",
+     "evidence": "determinant: classifySystem, adjugate, determinant"
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-06",
+     "appliedAs": "TEXT",
+     "evidence": "Elimination here only classifies; solving unique systems is the inverse-matrix method of the next lesson. No rank theory is needed."
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "consistency and solution of AX = B",
+     "appliedAs": "MODEL",
+     "evidence": "determinant: classifySystem"
+    }
+   ],
+   "contentDigest": "7268b3c1afe6828c3b35f298d76f498113258dcbf09ecb71d24a46f01610d395"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_6_1_inverse_method_lesson",
+   "chapter": "ncert_lemh1_ch04",
+   "canonicalUnitIds": [
+    "C12-DET-07"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "4.6.1",
+   "sourceLabel": "§4.6.1 Solution of a system of linear equations using the inverse of a matrix: Case I, X = A⁻¹B, and Examples 16–19",
+   "sourceReference": "lemh104 pp19–24 (folios 94–99): Case I; Examples 16–18; Miscellaneous Example 19 (folios 98–99). Example 18 and Example 19 carry rendering defects (ERR-16, ERR-17): this lesson does not reuse their renderings; class12-source/inspection/readings/ch04.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part I (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-DET-07",
+     "objective": "Write a system in two or three variables as AX = B with a fixed order of unknowns",
+     "requirements": [
+      "II.2#06.a"
+     ],
+     "explanations": 1,
+     "workedExamples": [
+      "det07.we3"
+     ],
+     "checks": [
+      "det07.g1"
+     ]
+    },
+    {
+     "unitId": "C12-DET-07",
+     "objective": "Solve unique-solution systems by X = A⁻¹B after checking |A| ≠ 0, and verify the solution",
+     "requirements": [
+      "II.2#06.a",
+      "II.2#06.b"
+     ],
+     "explanations": 5,
+     "workedExamples": [
+      "det07.we1",
+      "det07.we2",
+      "det07.we4"
+     ],
+     "checks": [
+      "det07.g2",
+      "det07.g3",
+      "det07.i1",
+      "det07.i2",
+      "det07.i3"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 3,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "representationFamilies": [
+    "matrix:system",
+    "matrix:array"
+   ],
+   "contract": [
+    {
+     "family": "matrix:system",
+     "satisfied": true
+    },
+    {
+     "family": "matrix:array",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "det07_fig_order",
+     "type": "matrix_equation",
+     "modelValid": true
+    },
+    {
+     "id": "det07_fig_inverse",
+     "type": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-16",
+     "appliedAs": "TEXT",
+     "evidence": "the equation x − 2y + z = 0 needs [1 −2 1], and then |A| = 9 (ERR-16"
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-16",
+     "appliedAs": "TEXT",
+     "evidence": "Author the matrix with [1 −2 1]."
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-17",
+     "appliedAs": "TEXT",
+     "evidence": "the solution requires [1 −1 2; 0 2 −3; 3 −2 4] and [−2 0 1; 9 2 −3; 6 1 −2], whose product is I (ERR-17)"
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-17",
+     "appliedAs": "TEXT",
+     "evidence": "Author both matrices with their minus signs."
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-07",
+     "appliedAs": "TEXT",
+     "evidence": "CBSE: two or three variables, a unique solution"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "consistency and solution of AX = B",
+     "appliedAs": "MODEL",
+     "evidence": "determinant: solveByInverse, inverse"
+    }
+   ],
+   "contentDigest": "b242d5d87539823d9fcea3fed1629993e9167df6b99d7fb279a7041c9c2a0810"
+  },
+  {
+   "contentArtifactId": "ncert_lemh2_s10_2_vectors_lesson",
+   "chapter": "ncert_lemh2_ch10",
+   "canonicalUnitIds": [
+    "C12-VEC-01"
+   ],
+   "reviewStatus": "authored_draft",
+   "sourceKind": "official_section",
+   "sourceScope": "10.2",
+   "sourceLabel": "§10.2 (directed line segment, vector, magnitude, position vector) with §10.1 (scalars and vectors) as its introduction",
+   "sourceReference": "lemh204 pp1–3 (folios 338–340): §10.1, §10.2, Definition 1, Fig 10.1, Fig 10.2; class12-source/inspection/readings/ch10.json",
+   "textbook": "Mathematics, Textbook for Class XII, Part II (NCERT, Reprint 2026-27)",
+   "objectives": [
+    {
+     "unitId": "C12-VEC-01",
+     "objective": "Distinguish scalar quantities from vector quantities",
+     "requirements": [
+      "IV.1#01.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "vec01.we1"
+     ],
+     "checks": [
+      "vec01.g1",
+      "vec01.i1"
+     ]
+    },
+    {
+     "unitId": "C12-VEC-01",
+     "objective": "Describe a vector as a directed line segment whose magnitude is a non-negative scalar",
+     "requirements": [
+      "IV.1#01.b"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "vec01.we2"
+     ],
+     "checks": [
+      "vec01.g2",
+      "vec01.i4"
+     ]
+    },
+    {
+     "unitId": "C12-VEC-01",
+     "objective": "Write the position vector of a point relative to a stated origin",
+     "requirements": [
+      "IV.1#04.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "vec01.we2",
+      "vec01.we4"
+     ],
+     "checks": [
+      "vec01.i3",
+      "vec01.td1"
+     ]
+    },
+    {
+     "unitId": "C12-VEC-01",
+     "objective": "Find the magnitude of a position vector exactly",
+     "requirements": [
+      "IV.1#01.b",
+      "IV.1#04.a"
+     ],
+     "explanations": 2,
+     "workedExamples": [
+      "vec01.we3",
+      "vec01.we4"
+     ],
+     "checks": [
+      "vec01.g3",
+      "vec01.i2",
+      "vec01.i5"
+     ]
+    }
+   ],
+   "counts": {
+    "explanation": 8,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 5
+   },
+   "representationFamilies": [
+    "vector:position"
+   ],
+   "contract": [
+    {
+     "family": "vector:position",
+     "satisfied": true
+    }
+   ],
+   "visuals": [
+    {
+     "id": "vec01_fig_position",
+     "type": "position_vector_3d",
+     "modelValid": true
+    },
+    {
+     "id": "vec01_fig_several",
+     "type": "position_vector_3d",
+     "modelValid": true
+    },
+    {
+     "id": "vec01_fig_origin",
+     "type": "position_vector_3d",
+     "modelValid": true
+    }
+   ],
+   "studentFeedback": "reveal_on_request",
+   "safeguardsApplied": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-40",
+     "appliedAs": "TEXT",
+     "evidence": "|OP⃗| = √(x² + y² + z²)"
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-07",
+     "appliedAs": "TEXT",
+     "evidence": "the arrow alone separates a⃗ from the number a"
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 10.2",
+     "appliedAs": "VISUAL",
+     "evidence": "vec01_fig_position"
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "free vectors, components, section formula",
+     "appliedAs": "MODEL",
+     "evidence": "coordinateSpace: positionVector, displacement, magnitude, magnitudeSquared, directionDefined, isZeroVector"
+    }
+   ],
+   "contentDigest": "5080da176ddb23c88a47409a04e5948ded2e3a5c91fa46bb75b339adebbd2302"
+  }
+ ],
+ "units": [
+  {
+   "unitId": "C12-REL-05",
+   "title": "Composition of functions (prerequisite)",
+   "instructionalStatus": "REQUIRED_PREREQUISITE",
+   "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+   "artifacts": [
+    "ncert_lemh1_s1_4_f1_composition_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "objective": "Form g ∘ f (order of composition)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "objective": "State where the composite is defined (range inside domain; otherwise the restricted domain)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "objective": "Show that g ∘ f and f ∘ g generally differ"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "objective": "Distinguish composition from multiplication of function values"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [],
+    "covered": []
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "Fig 1.5",
+     "artifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+     "visualId": "rel05_fig_compose",
+     "visualKind": "composition_diagram",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-05",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 1.5",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-01",
+   "title": "Matrices: notation and order",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_2_matrix_order_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "objective": "Represent information as a matrix of rows and columns"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "objective": "State the order m × n and count entries"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "objective": "Name entries aᵢⱼ and construct a matrix from a rule"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "objective": "Respect the real-entries restriction"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#01.a",
+     "II.1#01.b",
+     "II.1#12.c"
+    ],
+    "covered": [
+     "II.1#01.a",
+     "II.1#01.b",
+     "II.1#12.c"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "L-3.ROWCOL",
+     "artifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+     "visualId": "mat01_fig_rowcol",
+     "visualKind": "matrix_array",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-01",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-3.ROWCOL",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-02",
+   "title": "Types of matrices",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_3_types_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_3_types_lesson",
+     "objective": "Recognise row, column, square, diagonal and scalar matrices"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_types_lesson",
+     "objective": "Recognise the identity matrix"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_types_lesson",
+     "objective": "Recognise zero matrices of any order"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_types_lesson",
+     "objective": "Treat the types as overlapping properties"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#03.a",
+     "II.1#03.b",
+     "II.1#03.c"
+    ],
+    "covered": [
+     "II.1#03.a",
+     "II.1#03.b",
+     "II.1#03.c"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-03",
+   "title": "Equality of matrices",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_3_1_equality_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+     "objective": "Decide equality: same order and equal corresponding entries"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+     "objective": "Find unknown entries from an equality: entry by entry, and together when entries share unknowns"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+     "objective": "Recognise when no values make two matrices equal"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#02.a"
+    ],
+    "covered": [
+     "II.1#02.a"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-03",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-04",
+   "title": "Addition and scalar multiplication of matrices and their properties",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_4_1_addition_lesson",
+    "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+     "objective": "Add matrices of the same order; recognise when addition is undefined"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+     "objective": "Form the negative and the difference"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+     "objective": "Use and justify the properties of addition"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+     "objective": "Multiply a matrix by a scalar (including 0, negative and fractional scalars)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+     "objective": "Use the properties of scalar multiplication with addition"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#06.a",
+     "II.1#07.a",
+     "II.1#08.a",
+     "II.1#08.b"
+    ],
+    "covered": [
+     "II.1#06.a",
+     "II.1#07.a",
+     "II.1#08.a",
+     "II.1#08.b"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-13",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-04",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-13",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-VEC-01",
+   "title": "Vectors and scalars; magnitude and position vector",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh2_s10_2_vectors_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "objective": "Distinguish scalar quantities from vector quantities"
+    },
+    {
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "objective": "Describe a vector as a directed line segment whose magnitude is a non-negative scalar"
+    },
+    {
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "objective": "Write the position vector of a point relative to a stated origin"
+    },
+    {
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "objective": "Find the magnitude of a position vector exactly"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "IV.1#01.a",
+     "IV.1#01.b",
+     "IV.1#04.a"
+    ],
+    "covered": [
+     "IV.1#01.a",
+     "IV.1#01.b",
+     "IV.1#04.a"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "Fig 10.2",
+     "artifactId": "ncert_lemh2_s10_2_vectors_lesson",
+     "visualId": "vec01_fig_position",
+     "visualKind": "position_vector_3d",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-40",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 10.2",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "free vectors, components, section formula",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-07",
+     "applied": true
+    },
+    {
+     "erratum": "ERR-40",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-REL-01",
+   "title": "Types of relations: empty, universal, reflexive, symmetric, transitive",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s1_2_relation_types_lesson",
+    "ncert_lemh1_s1_2_relation_rules_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s1_2_relation_types_lesson",
+     "objective": "Recognise the empty and the universal relation on a set"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_2_relation_types_lesson",
+     "objective": "State the definitions of reflexive, symmetric and transitive relations on a stated set"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_2_relation_types_lesson",
+     "objective": "Check each property on a finite relation, element by element, pair by pair and chain by chain, and give a counterexample when it fails"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_2_relation_rules_lesson",
+     "objective": "Prove a property of a relation given by a rule, for arbitrary elements"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_2_relation_rules_lesson",
+     "objective": "Refute a property with one specific counterexample checked in the rule"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "I.1#01.a",
+     "I.1#01.b",
+     "I.1#01.c",
+     "I.1#01.d"
+    ],
+    "covered": [
+     "I.1#01.a",
+     "I.1#01.b",
+     "I.1#01.c",
+     "I.1#01.d"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-03",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-01",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-03",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-REL-02",
+   "title": "Equivalence relations and equivalence classes",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s1_2_equivalence_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s1_2_equivalence_lesson",
+     "objective": "State that an equivalence relation is reflexive, symmetric and transitive at once"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_2_equivalence_lesson",
+     "objective": "Verify, or refute, that a relation is an equivalence relation"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_2_equivalence_lesson",
+     "objective": "Find and describe equivalence classes and explain why they partition the set"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "I.1#02.a",
+     "I.1#02.b",
+     "I.1#02.c"
+    ],
+    "covered": [
+     "I.1#02.a",
+     "I.1#02.b",
+     "I.1#02.c"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "relation properties: reflexive, symmetric, transitive, equivalence classes",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-REL-03",
+   "title": "One-one (injective) functions",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s1_3_one_one_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s1_3_one_one_lesson",
+     "objective": "Define one-one (injective), distinguishing domain, codomain and range"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_3_one_one_lesson",
+     "objective": "Decide one-one on a stated domain: prove it from f(x₁) = f(x₂) ⇒ x₁ = x₂, or refute it with two inputs"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_3_one_one_lesson",
+     "objective": "Show that whether a function is one-one depends on its domain"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "I.1#03.a",
+     "I.1#03.b"
+    ],
+    "covered": [
+     "I.1#03.a",
+     "I.1#03.b"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "Fig 1.2",
+     "artifactId": "ncert_lemh1_s1_3_one_one_lesson",
+     "visualId": "rel03_fig_f2",
+     "visualKind": "function_mapping",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-10",
+     "applied": true
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-10",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-03",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 1.2",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "one-one / onto / bijective; inverse of a function",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-10",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-REL-04",
+   "title": "Onto (surjective) and bijective functions",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s1_3_onto_bijective_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s1_3_onto_bijective_lesson",
+     "objective": "Define onto relative to the declared codomain (range equals codomain)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_3_onto_bijective_lesson",
+     "objective": "Decide onto for a stated codomain: solve y = f(x) and check the solution lies in the domain"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_3_onto_bijective_lesson",
+     "objective": "Classify a function as bijective (one-one and onto), with all four combinations"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "I.1#04.a",
+     "I.1#04.b",
+     "I.1#04.c"
+    ],
+    "covered": [
+     "I.1#04.a",
+     "I.1#04.b",
+     "I.1#04.c"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "Fig 1.2",
+     "artifactId": "ncert_lemh1_s1_3_onto_bijective_lesson",
+     "visualId": "rel04_fig_f3",
+     "visualKind": "function_mapping",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-10",
+     "applied": true
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-10",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-04",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 1.2",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "one-one / onto / bijective; inverse of a function",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-10",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-REL-06",
+   "title": "Invertible functions (prerequisite)",
+   "instructionalStatus": "REQUIRED_PREREQUISITE",
+   "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+   "artifacts": [
+    "ncert_lemh1_s1_4_f2_invertible_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s1_4_f2_invertible_lesson",
+     "objective": "Explain that f is invertible exactly when it is one-one and onto"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f2_invertible_lesson",
+     "objective": "State the domain, codomain and notation of f⁻¹, distinguishing it from 1/f and from the reverse relation"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f2_invertible_lesson",
+     "objective": "Verify f⁻¹ ∘ f = I_X and f ∘ f⁻¹ = I_Y, each on its own set"
+    },
+    {
+     "artifactId": "ncert_lemh1_s1_4_f2_invertible_lesson",
+     "objective": "Find the inverse of a simple bijection, and make a function invertible by restricting its domain"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [],
+    "covered": []
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-REL-06",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "one-one / onto / bijective; inverse of a function",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-ITF-01",
+   "title": "Inverse trigonometric functions: domains and ranges",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s2_2_inverse_domains_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+     "objective": "Explain why a trigonometric function must be restricted to a branch before it has an inverse"
+    },
+    {
+     "artifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+     "objective": "Define each inverse trigonometric function as the inverse of a restricted trigonometric function, in NCERT notation"
+    },
+    {
+     "artifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+     "objective": "State the domain and principal value branch of each of the six functions, with correct endpoints and the disconnected domains"
+    },
+    {
+     "artifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+     "objective": "Distinguish sin⁻¹ x from (sin x)⁻¹ = 1/sin x, and an inverse from a reciprocal"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "I.2#01.a",
+     "I.2#01.b",
+     "I.2#01.c"
+    ],
+    "covered": [
+     "I.2#01.a",
+     "I.2#01.b",
+     "I.2#01.c"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "L-2.TABLE",
+     "artifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+     "visualId": "itf01_branch_table",
+     "visualKind": "inverse_branch_table",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-03",
+     "applied": true
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-11",
+     "applied": true
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-56",
+     "applied": true
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-56",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-ITF-01",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-2.TABLE",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "principal-value branches of inverse trigonometric functions",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-03",
+     "applied": true
+    },
+    {
+     "erratum": "ERR-11",
+     "applied": true
+    },
+    {
+     "erratum": "ERR-56",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-ITF-02",
+   "title": "Principal value branches and principal values",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s2_2_principal_values_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s2_2_principal_values_lesson",
+     "objective": "Define the principal value of an inverse trigonometric function as the value in its principal value branch"
+    },
+    {
+     "artifactId": "ncert_lemh1_s2_2_principal_values_lesson",
+     "objective": "Find principal values at special arguments, including negative arguments and the reciprocal functions"
+    },
+    {
+     "artifactId": "ncert_lemh1_s2_2_principal_values_lesson",
+     "objective": "Use f(f⁻¹(x)) = x only for x in the domain, and f⁻¹(f(θ)) = θ only for θ in the branch; simplify expressions such as sin⁻¹(sin 3π/5)"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "I.2#02.a",
+     "I.2#02.b"
+    ],
+    "covered": [
+     "I.2#02.a",
+     "I.2#02.b"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "L-2.TABLE",
+     "artifactId": "ncert_lemh1_s2_2_principal_values_lesson",
+     "visualId": "itf02_branch_table",
+     "visualKind": "inverse_branch_table",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-12",
+     "applied": true
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-56",
+     "applied": true
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-56",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-ITF-02",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-2.TABLE",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "principal-value branches of inverse trigonometric functions",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-12",
+     "applied": true
+    },
+    {
+     "erratum": "ERR-56",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-ITF-03",
+   "title": "Graphs of inverse trigonometric functions",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s2_2_inverse_graphs_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+     "objective": "Sketch the graph of an inverse trigonometric function as the reflection in y = x of the restricted trigonometric graph, drawing only the principal branch"
+    },
+    {
+     "artifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+     "objective": "Read the domain, range, endpoints and asymptotes of sin⁻¹, cos⁻¹ and tan⁻¹ from their graphs, and of cosec⁻¹, sec⁻¹ and cot⁻¹ from the required figures"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "I.2#03.a"
+    ],
+    "covered": [
+     "I.2#03.a"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "Fig 2.1",
+     "artifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+     "visualId": "itf03_fig_sin",
+     "visualKind": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "ref": "Fig 2.2",
+     "artifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+     "visualId": "itf03_fig_cos",
+     "visualKind": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "ref": "Fig 2.3",
+     "artifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+     "visualId": "itf03_fig_cosec",
+     "visualKind": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "ref": "Fig 2.4",
+     "artifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+     "visualId": "itf03_fig_sec",
+     "visualKind": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "ref": "Fig 2.5",
+     "artifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+     "visualId": "itf03_fig_tan",
+     "visualKind": "inverse_trig_graph",
+     "modelValid": true
+    },
+    {
+     "ref": "Fig 2.6",
+     "artifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+     "visualId": "itf03_fig_cot",
+     "visualKind": "inverse_trig_graph",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-ITF-03",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.1",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.2",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.3",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.4",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.5",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "Fig 2.6",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "principal-value branches of inverse trigonometric functions",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-05",
+   "title": "Multiplication of matrices",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_4_5_matrix_product_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+     "objective": "Decide from the orders whether AB is defined and state its order"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+     "objective": "Compute the product row by column, with integer, fractional and negative entries"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#09.a"
+    ],
+    "covered": [
+     "II.1#09.a"
+    ]
+   },
+   "requiredRepresentations": [
+    {
+     "ref": "L-3.ROWBYCOL",
+     "artifactId": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+     "visualId": "mat05_fig_rowbycol",
+     "visualKind": "matrix_product",
+     "modelValid": true
+    }
+   ],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-05",
+     "applied": true
+    },
+    {
+     "type": "REQUIRED_REPRESENTATION",
+     "ref": "L-3.ROWBYCOL",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-06",
+   "title": "Properties of matrix multiplication; non-commutativity and zero products",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_4_6_product_properties_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_4_6_product_properties_lesson",
+     "objective": "Use the associative, distributive, scalar and identity properties of the product"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_6_product_properties_lesson",
+     "objective": "Show by example that matrix multiplication is not commutative, and recognise the cases where AB = BA"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_4_6_product_properties_lesson",
+     "objective": "Give nonzero 2 × 2 matrices A, B with AB = O, and explain why there is no cancellation law"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#09.b",
+     "II.1#10.a",
+     "II.1#11.a",
+     "II.1#11.b"
+    ],
+    "covered": [
+     "II.1#09.b",
+     "II.1#10.a",
+     "II.1#11.a",
+     "II.1#11.b"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-06",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-07",
+   "title": "Transpose of a matrix and its properties",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_5_transpose_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_5_transpose_lesson",
+     "objective": "Form the transpose of a matrix and state its order"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_5_transpose_lesson",
+     "objective": "Use (A′)′ = A, (kA)′ = kA′ and (A + B)′ = A′ + B′"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_5_transpose_lesson",
+     "objective": "Use and justify (AB)′ = B′A′, and recognise that A′B′ is generally different or undefined"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#04.a"
+    ],
+    "covered": [
+     "II.1#04.a"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-08",
+   "title": "Symmetric and skew-symmetric matrices",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_6_symmetric_skew_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_6_symmetric_skew_lesson",
+     "objective": "Recognise a symmetric matrix (square, A′ = A)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_6_symmetric_skew_lesson",
+     "objective": "Recognise a skew-symmetric matrix (square, A′ = −A, zero diagonal)"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_6_symmetric_skew_lesson",
+     "objective": "Prove that A + A′ is symmetric and A − A′ skew-symmetric, and write A as the sum of its symmetric and skew-symmetric parts"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#05.a",
+     "II.1#05.b",
+     "II.1#05.c"
+    ],
+    "covered": [
+     "II.1#05.a",
+     "II.1#05.b",
+     "II.1#05.c"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-14",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-08",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-14",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-MAT-09",
+   "title": "Invertible matrices and uniqueness of the inverse",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s3_7_invertible_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s3_7_invertible_lesson",
+     "objective": "Use the definition AB = BA = I: verify a supplied inverse in both orders, and recognise matrices with no inverse"
+    },
+    {
+     "artifactId": "ncert_lemh1_s3_7_invertible_lesson",
+     "objective": "Prove that an inverse is unique, and use (AB)⁻¹ = B⁻¹A⁻¹"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.1#12.a",
+     "II.1#12.b"
+    ],
+    "covered": [
+     "II.1#12.a",
+     "II.1#12.b"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-MAT-09",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "matrices: order, types, equality, operations, transpose, symmetric/skew",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-DET-01",
+   "title": "Determinants of order 1 and 2",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s4_2_order_one_two_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s4_2_order_one_two_lesson",
+     "objective": "Explain that only square matrices have determinants and distinguish determinant bars from absolute value"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_2_order_one_two_lesson",
+     "objective": "Evaluate determinants of order 1 and 2 exactly, including negative, fractional and zero values"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.2#01.a",
+     "II.2#01.c"
+    ],
+    "covered": [
+     "II.2#01.a",
+     "II.2#01.c"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-03",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-01",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "determinants, minors, cofactors, adjoint, inverse",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-03",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-DET-02",
+   "title": "Determinant of order 3 by expansion",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s4_2_3_order_three_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s4_2_3_order_three_lesson",
+     "objective": "Expand a 3 × 3 determinant along any row or column with the correct signs"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_2_3_order_three_lesson",
+     "objective": "Evaluate 3 × 3 determinants efficiently and exactly, including fractional and zero values"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.2#01.b"
+    ],
+    "covered": [
+     "II.2#01.b"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-18",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-02",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "determinants, minors, cofactors, adjoint, inverse",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-18",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-DET-03",
+   "title": "Area of a triangle by determinants; collinearity",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s4_3_triangle_area_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s4_3_triangle_area_lesson",
+     "objective": "Compute the area of a triangle from its vertices as ½|Δ|, with exact rational coordinates"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_3_triangle_area_lesson",
+     "objective": "Test collinearity by a zero determinant"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_3_triangle_area_lesson",
+     "objective": "Find an unknown vertex coordinate from a given area, taking both signs"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.2#03.a",
+     "II.2#03.b",
+     "II.2#03.c"
+    ],
+    "covered": [
+     "II.2#03.a",
+     "II.2#03.b",
+     "II.2#03.c"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-03",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "area of a triangle by determinant",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-DET-04",
+   "title": "Minors and cofactors",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s4_4_minors_cofactors_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s4_4_minors_cofactors_lesson",
+     "objective": "Find minors of entries and distinguish the submatrix, its determinant and the minor"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_4_minors_cofactors_lesson",
+     "objective": "Find cofactors with the sign (−1)ⁱ⁺ʲ, and the matrix of cofactors"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_4_minors_cofactors_lesson",
+     "objective": "Evaluate a determinant as the sum of entries times their own cofactors along a row or column"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.2#02.a",
+     "II.2#02.b",
+     "II.2#02.c"
+    ],
+    "covered": [
+     "II.2#02.a",
+     "II.2#02.b",
+     "II.2#02.c"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-15",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "determinants, minors, cofactors, adjoint, inverse",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-15",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-DET-05",
+   "title": "Adjoint and inverse of a matrix",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s4_5_adjoint_lesson",
+    "ncert_lemh1_s4_5_inverse_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s4_5_adjoint_lesson",
+     "objective": "Form the adjoint as the transpose of the matrix of cofactors, for orders 2 and 3"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_5_adjoint_lesson",
+     "objective": "Use and verify A(adj A) = (adj A)A = |A| I"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_5_inverse_lesson",
+     "objective": "Classify square matrices as singular or non-singular from the exact determinant"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_5_inverse_lesson",
+     "objective": "State and use: A⁻¹ exists if and only if |A| ≠ 0, and then A⁻¹ = (1/|A|) adj A; verify both products"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.2#04.a",
+     "II.2#04.b",
+     "II.2#04.c",
+     "II.2#04.d"
+    ],
+    "covered": [
+     "II.2#04.a",
+     "II.2#04.b",
+     "II.2#04.c",
+     "II.2#04.d"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-05",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "determinants, minors, cofactors, adjoint, inverse",
+     "applied": true
+    }
+   ],
+   "errata": [],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-DET-06",
+   "title": "Consistency and number of solutions of a linear system",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s4_6_consistency_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s4_6_consistency_lesson",
+     "objective": "Define consistent and inconsistent systems and write a system as AX = B"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_6_consistency_lesson",
+     "objective": "Decide the number of solutions by cases on |A| and (adj A)B, treating (adj A)B = O as inconclusive"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_6_consistency_lesson",
+     "objective": "Settle singular systems by worked examples: no solution and infinitely many, including (adj A)B = O both ways"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.2#05.a",
+     "II.2#05.b",
+     "II.2#05.c"
+    ],
+    "covered": [
+     "II.2#05.a",
+     "II.2#05.b",
+     "II.2#05.c"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-57",
+     "applied": true
+    },
+    {
+     "type": "PARTIAL_CBSE_REQUIREMENT",
+     "ref": "II.2#05",
+     "applied": true
+    },
+    {
+     "type": "MATHEMATICAL_FIXTURE",
+     "ref": "inspection/CLASS12_DECOMPOSITION_MATH_FIXTURES.json#DET-06",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-06",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "consistency and solution of AX = B",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-57",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  },
+  {
+   "unitId": "C12-DET-07",
+   "title": "Solving a linear system by the inverse-matrix method",
+   "instructionalStatus": "REQUIRED_CORE",
+   "assessmentStatus": "SUMMATIVE_CORE",
+   "artifacts": [
+    "ncert_lemh1_s4_6_1_inverse_method_lesson"
+   ],
+   "objectives": [
+    {
+     "artifactId": "ncert_lemh1_s4_6_1_inverse_method_lesson",
+     "objective": "Write a system in two or three variables as AX = B with a fixed order of unknowns"
+    },
+    {
+     "artifactId": "ncert_lemh1_s4_6_1_inverse_method_lesson",
+     "objective": "Solve unique-solution systems by X = A⁻¹B after checking |A| ≠ 0, and verify the solution"
+    }
+   ],
+   "cbseRequirements": {
+    "needed": [
+     "II.2#06.a",
+     "II.2#06.b"
+    ],
+    "covered": [
+     "II.2#06.a",
+     "II.2#06.b"
+    ]
+   },
+   "requiredRepresentations": [],
+   "mandatoryChecks": [
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-16",
+     "applied": true
+    },
+    {
+     "type": "ERRATUM",
+     "ref": "ERR-17",
+     "applied": true
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-16",
+     "applied": true
+    },
+    {
+     "type": "UNRESOLVED_SOURCE_ELEMENT",
+     "ref": "ERR-17",
+     "applied": true
+    },
+    {
+     "type": "DOMAIN_RESTRICTION",
+     "ref": "C12-DET-07",
+     "applied": true
+    },
+    {
+     "type": "ARCHITECTURE_DEPENDENCY",
+     "ref": "consistency and solution of AX = B",
+     "applied": true
+    }
+   ],
+   "errata": [
+    {
+     "erratum": "ERR-16",
+     "applied": true
+    },
+    {
+     "erratum": "ERR-17",
+     "applied": true
+    }
+   ],
+   "materiallyAuthored": true
+  }
+ ],
+ "implementedModels": [
+  {
+   "module": "src/curriculum/relationsFunctions.ts",
+   "kind": "REUSE + minimal extension",
+   "adds": [
+    "imageOf",
+    "composeFinite",
+    "finiteFunctionsAgree",
+    "CompositionDiagramSpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/matrix.ts",
+   "kind": "NEW domain model on the shared Rational",
+   "adds": [
+    "matrix",
+    "classify",
+    "compareMatrices",
+    "tryAdd",
+    "scale",
+    "solveEntrywise",
+    "MatrixArraySpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/coordinateSpace.ts",
+   "kind": "EXTENSION",
+   "adds": [
+    "Vector3D",
+    "displacement",
+    "positionVector",
+    "magnitude",
+    "directionDefined",
+    "PositionVectorSpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/relationsFunctions.ts",
+   "kind": "EXTENSION (c12.18)",
+   "adds": [
+    "checkReflexive",
+    "checkSymmetric",
+    "checkTransitive",
+    "classifyRelation",
+    "equivalenceClasses",
+    "isPartitionOf",
+    "checkInjective",
+    "checkSurjective",
+    "classifyFunction",
+    "inverseOf",
+    "reverseRelation",
+    "identityOn",
+    "AffineMap",
+    "RelationDigraphSpec",
+    "EquivalencePartitionSpec",
+    "FunctionMappingSpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/inverseTrig.ts",
+   "kind": "NEW narrow domain model (c12.20) reusing angleMeasure, specialAngles, circularFunctions and exactRational",
+   "adds": [
+    "BRANCH_TABLE",
+    "inDomain",
+    "inPrincipalRange",
+    "principalValue",
+    "inverseOfForward",
+    "forwardOfInverse",
+    "approximateInverse",
+    "sineIsOneOneOn",
+    "InverseBranchTableSpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/coordinateGeometry.ts",
+   "kind": "MIGRATION (c12.20) to the exact core for exact inputs",
+   "adds": [
+    "CoordinateArithmeticError",
+    "divR"
+   ]
+  },
+  {
+   "module": "src/curriculum/matrix.ts",
+   "kind": "EXTENSION (c12.22) for MAT-05 to MAT-09; no determinant, adjugate, rank, solver or inverse computation",
+   "adds": [
+    "tryMultiply",
+    "multiply",
+    "productOrder",
+    "productEntryTerms",
+    "productEntry",
+    "transpose",
+    "transposeSymbolic",
+    "isSymmetric",
+    "isSkewSymmetric",
+    "symmetricPart",
+    "skewSymmetricPart",
+    "symmetricSkewDecomposition",
+    "verifySuppliedInverse",
+    "assertNumericMatrix",
+    "MatrixProductSpec"
+   ]
+  },
+  {
+   "module": "src/curriculum/exactRational.ts",
+   "kind": "EXTENSION (c12.22)",
+   "adds": [
+    "rSumOfProducts"
+   ]
+  },
+  {
+   "module": "src/curriculum/exactProvenance.ts",
+   "kind": "NEW (c12.22): the approximate-provenance record, moved from coordinateGeometry and shared",
+   "adds": [
+    "markApproximate",
+    "isMarkedApproximate"
+   ]
+  }
+ ],
+ "humanReviewed": 0,
+ "published": 0
+}

@@ -1,0 +1,367 @@
+{
+ "generatedBy": "tools/class12/sourceScopeRecords.py (checkpoint 119, c12.11; errata ledger c121)",
+ "count": 12,
+ "chapters": [
+  {
+   "chapter": 1,
+   "exists": true,
+   "segmentId": "1.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh101.pdf",
+    "startPdfPage": 15
+   },
+   "cbseTopics": [
+    "I.1"
+   ],
+   "disposition": "SYNTHESIS",
+   "constituentsAndDemand": "Relations and functions across §1.2–1.3: injectivity, onto-counting, equivalence-relation counting.",
+   "evidence": {
+    "at": "1.END_MATTER p15:21",
+    "quote": "Show that the function f : R → R given by f (x) = x3 is injective",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 2,
+   "exists": true,
+   "segmentId": "2.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh102.pdf",
+    "startPdfPage": 14
+   },
+   "cbseTopics": [
+    "I.2"
+   ],
+   "disposition": "MIXED_CORE_AND_ENRICHMENT_PRACTICE",
+   "constituentsAndDemand": "Q1–2 are principal-value items (core I.2); most remaining items prove identities that need §2.3 properties (enrichment).",
+   "evidence": {
+    "at": "2.END_MATTER p14:35",
+    "quote": "2tan–1 (cos x) = tan–1 (2 cosec x)",
+    "verified": true
+   },
+   "dependsOnEnrichment": "depends on §2.3/F2 (OPTIONAL_ENRICHMENT)",
+   "createsUnit": false
+  },
+  {
+   "chapter": 3,
+   "exists": true,
+   "segmentId": "3.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh103.pdf",
+    "startPdfPage": 39
+   },
+   "cbseTopics": [
+    "II.1"
+   ],
+   "disposition": "SYNTHESIS",
+   "constituentsAndDemand": "Symmetric/skew-symmetric proofs (Q1–2, Q10), matrix equations, an application (Q7).",
+   "evidence": {
+    "at": "3.END_MATTER p39:4",
+    "quote": "If A and B are symmetric matrices, prove that AB – BA is a skew symmetric",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 4,
+   "exists": true,
+   "segmentId": "4.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh104.pdf",
+    "startPdfPage": 24
+   },
+   "cbseTopics": [
+    "II.2",
+    "II.1"
+   ],
+   "disposition": "PRACTICE",
+   "constituentsAndDemand": "Determinant evaluation, (AB)⁻¹ from given inverses, solving a system, inverse of a diagonal matrix.",
+   "evidence": {
+    "at": "4.END_MATTER p25:1",
+    "quote": "Solve the system of equations",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 5,
+   "exists": true,
+   "segmentId": "5.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh105.pdf",
+    "startPdfPage": 41
+   },
+   "cbseTopics": [
+    "III.1"
+   ],
+   "disposition": "SYNTHESIS_WITH_NEW_REASONING",
+   "constituentsAndDemand": "Differentiation across all techniques; Q18 (f″ of |x|³), Q19 (derive the derivative of cos from sin(A+B)) and Q20 (continuous but non-differentiable existence) ask for reasoning beyond the worked examples.",
+   "evidence": {
+    "at": "5.END_MATTER p42:31",
+    "quote": "Does there exist a function which is continuous everywhere but not differentiable",
+    "verified": true
+   },
+   "dependsOnEnrichment": "Q13 needs an inverse-trig property (§2.3/F2)",
+   "createsUnit": false
+  },
+  {
+   "chapter": 6,
+   "exists": true,
+   "segmentId": "6.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh106.pdf",
+    "startPdfPage": 37
+   },
+   "cbseTopics": [
+    "III.2"
+   ],
+   "disposition": "SYNTHESIS",
+   "constituentsAndDemand": "Optimisation and monotonicity word problems; Q13 is a statement about f′ > 0.",
+   "evidence": {
+    "at": "6.END_MATTER p38:11",
+    "quote": "A window is in the form of a rectangle surmounted by a semicircular opening",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 7,
+   "exists": true,
+   "segmentId": "7.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh201.pdf",
+    "startPdfPage": 61
+   },
+   "cbseTopics": [
+    "III.3"
+   ],
+   "disposition": "PRACTICE",
+   "constituentsAndDemand": "Integrals of all taught types and definite-integral properties; Q31 splits |x−1|+|x−2|+|x−3| by property P2.",
+   "evidence": {
+    "at": "7.END_MATTER p62:32",
+    "quote": "[| x −1| + | x − 2 | + | x − 3 |] dx",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 8,
+   "exists": true,
+   "segmentId": "8.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh202.pdf",
+    "startPdfPage": 7
+   },
+   "cbseTopics": [
+    "III.4"
+   ],
+   "disposition": "PRACTICE",
+   "constituentsAndDemand": "Area under y = x², x⁴, sin x, x³, x|x|; includes one of the two parabola items and signed-area reasoning.",
+   "evidence": {
+    "at": "8.END_MATTER p7:5",
+    "quote": "Find the area bounded by the curve y = sin x between x = 0 and x = 2π",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 9,
+   "exists": true,
+   "segmentId": "9.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh203.pdf",
+    "startPdfPage": 34
+   },
+   "cbseTopics": [
+    "III.5"
+   ],
+   "disposition": "SYNTHESIS",
+   "constituentsAndDemand": "Order/degree, verifying solutions, curves from a DE with a point condition, all three solution methods incl. dx/dy form.",
+   "evidence": {
+    "at": "9.END_MATTER p34:40",
+    "quote": "For each of the differential equations given below, indicate its order and degree",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 10,
+   "exists": true,
+   "segmentId": "10.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh204.pdf",
+    "startPdfPage": 35
+   },
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "disposition": "PRACTICE",
+   "constituentsAndDemand": "Unit vectors, components, section formula, dot and cross products; Q18 evaluates î·(ĵ×k̂)+… from definitions only.",
+   "evidence": {
+    "at": "10.END_MATTER p35:14",
+    "quote": "Show that the points A (1, – 2, – 8), B (5, 0, – 2) and C (11, 3, 7) are collinear, an",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 11,
+   "exists": true,
+   "segmentId": "11.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh205.pdf",
+    "startPdfPage": 14
+   },
+   "cbseTopics": [
+    "IV.2"
+   ],
+   "disposition": "PRACTICE",
+   "constituentsAndDemand": "Angle between lines, line equations, perpendicularity, shortest distance.",
+   "evidence": {
+    "at": "11.END_MATTER p14:42",
+    "quote": "Find the equation of a line parallel to x-axis and passing through the origin",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  },
+  {
+   "chapter": 12,
+   "exists": false,
+   "disposition": null,
+   "note": "Chapter 12 has no Miscellaneous Exercise — none is invented"
+  },
+  {
+   "chapter": 13,
+   "exists": true,
+   "segmentId": "13.MISC_EXERCISE",
+   "sourceExtent": {
+    "file": "lemh207.pdf",
+    "startPdfPage": 30
+   },
+   "cbseTopics": [
+    "VI.1",
+    "II.2"
+   ],
+   "disposition": "SYNTHESIS_CROSS_CHAPTER",
+   "constituentsAndDemand": "Conditional probability, total probability and Bayes; Q8 asks the probability that a random 0/1 second-order determinant is positive (combines Chapter 4 and Chapter 13).",
+   "evidence": {
+    "at": "13.END_MATTER p31:16",
+    "quote": "If each element of a second order determinant is either zero or one, what is the",
+    "verified": true
+   },
+   "dependsOnEnrichment": null,
+   "createsUnit": false
+  }
+ ],
+ "miscExamples": [
+  {
+   "id": "1.MISC_EXAMPLES",
+   "chapter": 1,
+   "insideSectionExtent": "1.4",
+   "startsAt": "p13:7",
+   "endsAt": "p15:16",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "2.MISC_EXAMPLES",
+   "chapter": 2,
+   "insideSectionExtent": "2.3",
+   "startsAt": "p13:23",
+   "endsAt": "p13:38",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "3.MISC_EXAMPLES",
+   "chapter": 3,
+   "insideSectionExtent": "3.7",
+   "startsAt": "p37:0",
+   "endsAt": "p39:2",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "4.MISC_EXAMPLES",
+   "chapter": 4,
+   "insideSectionExtent": "4.6",
+   "startsAt": "p23:10",
+   "endsAt": "p24:10",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "5.MISC_EXAMPLES",
+   "chapter": 5,
+   "insideSectionExtent": "5.7",
+   "startsAt": "p37:17",
+   "endsAt": "p41:25",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "6.MISC_EXAMPLES",
+   "chapter": 6,
+   "insideSectionExtent": "6.4",
+   "startsAt": "p31:15",
+   "endsAt": "p37:22",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "7.MISC_EXAMPLES",
+   "chapter": 7,
+   "insideSectionExtent": "7.10",
+   "startsAt": "p57:0",
+   "endsAt": "p61:34",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "8.MISC_EXAMPLES",
+   "chapter": 8,
+   "insideSectionExtent": "8.2",
+   "startsAt": "p5:34",
+   "endsAt": "p6:41",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "9.MISC_EXAMPLES",
+   "chapter": 9,
+   "insideSectionExtent": "9.4",
+   "startsAt": "p30:45",
+   "endsAt": "p34:38",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "10.MISC_EXAMPLES",
+   "chapter": 10,
+   "insideSectionExtent": "10.6",
+   "startsAt": "p32:13",
+   "endsAt": "p34:28",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  },
+  {
+   "id": "13.MISC_EXAMPLES",
+   "chapter": 13,
+   "insideSectionExtent": "13.5",
+   "startsAt": "p28:9",
+   "endsAt": "p30:14",
+   "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+  }
+ ]
+}

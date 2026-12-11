@@ -1,0 +1,198 @@
+{
+ "generatedBy": "tools/class12/mutationHarness.py (checkpoint 121)",
+ "isolation": "temporary copies; PDFs symlinked; production never written",
+ "baseline": {
+  "notationComplete": true,
+  "notationVerified": "289/289",
+  "contractRejected": 0,
+  "visualComplete": true,
+  "visualVerified": "101+19/120",
+  "pageAccountingComplete": true,
+  "unresolvedPages": 0,
+  "orphanReadings": 0,
+  "closes": true
+ },
+ "mutations": [
+  {
+   "mutation": "deleted_family_reading",
+   "applied": "deleted ch07 p45 notation INT",
+   "result": {
+    "notationComplete": false,
+    "notationVerified": "287/289",
+    "contractRejected": 0,
+    "visualComplete": true,
+    "visualVerified": "101+19/120",
+    "pageAccountingComplete": false,
+    "unresolvedPages": 1,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "generic_reading_text",
+   "applied": "ch07 p45 INT replaced by 'verified on the rendered page'",
+   "result": {
+    "notationComplete": false,
+    "notationVerified": "287/289",
+    "contractRejected": 1,
+    "visualComplete": true,
+    "visualVerified": "101+19/120",
+    "pageAccountingComplete": false,
+    "unresolvedPages": 1,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "generic_reading_checked",
+   "applied": "ch10 p1 VEC replaced by 'checked'",
+   "result": {
+    "notationComplete": false,
+    "notationVerified": "288/289",
+    "contractRejected": 1,
+    "visualComplete": true,
+    "visualVerified": "101+19/120",
+    "pageAccountingComplete": false,
+    "unresolvedPages": 1,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "figure_label_emptied",
+   "applied": "Fig 5.3 labels emptied",
+   "result": {
+    "notationComplete": true,
+    "notationVerified": "289/289",
+    "contractRejected": 0,
+    "visualComplete": false,
+    "visualVerified": "100+19/120",
+    "pageAccountingComplete": true,
+    "unresolvedPages": 0,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "figure_label_generic",
+   "applied": "Fig 5.3 labels replaced by 'verified'",
+   "result": {
+    "notationComplete": true,
+    "notationVerified": "289/289",
+    "contractRejected": 0,
+    "visualComplete": false,
+    "visualVerified": "100+19/120",
+    "pageAccountingComplete": true,
+    "unresolvedPages": 0,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "wrong_source_page_id",
+   "applied": "ch05 reading for p6 re-keyed to p600 (a page lemh105.pdf does not have)",
+   "result": {
+    "notationComplete": false,
+    "notationVerified": "288/289",
+    "contractRejected": 0,
+    "visualComplete": false,
+    "visualVerified": "100+18/120",
+    "pageAccountingComplete": false,
+    "unresolvedPages": 1,
+    "orphanReadings": 1,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "swapped_source_page_ids",
+   "applied": "ch05 readings for p6 and p7 swapped",
+   "result": {
+    "notationComplete": false,
+    "notationVerified": "288/289",
+    "contractRejected": 0,
+    "visualComplete": false,
+    "visualVerified": "98+18/120",
+    "pageAccountingComplete": false,
+    "unresolvedPages": 1,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "layout_contents_removed",
+   "applied": "layouts removed from ch02 p8",
+   "result": {
+    "notationComplete": true,
+    "notationVerified": "289/289",
+    "contractRejected": 0,
+    "visualComplete": false,
+    "visualVerified": "101+18/120",
+    "pageAccountingComplete": true,
+    "unresolvedPages": 0,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "instructional_page_without_meaning",
+   "applied": "meaning removed from ch07 p10 (instructional page)",
+   "result": {
+    "notationComplete": true,
+    "notationVerified": "289/289",
+    "contractRejected": 0,
+    "visualComplete": true,
+    "visualVerified": "101+19/120",
+    "pageAccountingComplete": false,
+    "unresolvedPages": 1,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "instructional_page_generic_meaning",
+   "applied": "meaning of ch07 p10 replaced by 'Read.'",
+   "result": {
+    "notationComplete": true,
+    "notationVerified": "289/289",
+    "contractRejected": 0,
+    "visualComplete": true,
+    "visualVerified": "101+19/120",
+    "pageAccountingComplete": false,
+    "unresolvedPages": 1,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  },
+  {
+   "mutation": "multipage_record_missing_one_page",
+   "applied": "record 7.2/INTEGRAL_WITH_LIMITS (9 pages): INT reading removed from its page 4 only",
+   "result": {
+    "notationComplete": false,
+    "notationVerified": "288/289",
+    "contractRejected": 0,
+    "visualComplete": true,
+    "visualVerified": "101+19/120",
+    "pageAccountingComplete": false,
+    "unresolvedPages": 1,
+    "orphanReadings": 0,
+    "closes": false
+   },
+   "closureFails": true
+  }
+ ],
+ "productionReadingsDigestBefore": "ac8d3e764b1a38675a8a244781cb933b5c8e8b8665bfc1f3ce69f80e2fa1aef9",
+ "productionReadingsDigestAfter": "ac8d3e764b1a38675a8a244781cb933b5c8e8b8665bfc1f3ce69f80e2fa1aef9",
+ "productionUntouched": true,
+ "allMutationsBreakClosure": true,
+ "ok": true
+}

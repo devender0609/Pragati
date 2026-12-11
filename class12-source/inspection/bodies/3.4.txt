@@ -1,0 +1,623 @@
+[p10:14] 3.4 Operations on Matrices
+[p10:15] In this section, we shall introduce certain operations on matrices, namely, addition of
+[p10:16] matrices, multiplication of a matrix by a scalar, difference and multiplication of matrices.
+[p10:17] 3.4.1 Addition of matrices
+[p10:18] Suppose Fatima has two factories at places A and B. Each factory produces sport
+[p10:19] shoes for boys and girls in three different price categories labelled 1, 2 and 3. The
+[p10:20] quantities produced by each factory are represented as matrices given below:
+[p10:21]     Suppose Fatima wants to know the total production of sport shoes in each price
+[p10:22] category. Then the total production
+[p10:23]     In category 1 : for boys (80 + 90), for girls (60 + 50)
+[p10:24]     In category 2 : for boys (75 + 70), for girls (65 + 55)
+[p10:25]     In category 3 : for boys (90 + 75), for girls (85 + 75)
+[p10:26]                                                   80 + 90            60 + 50
+[p10:27]     This can be represented in the matrix form as 75 + 70            65 + 55 .
+[p10:28]                                                   
+[p10:29]                                                   90 + 75           85 + 75 
+[p11:0]     This new matrix is the sum of the above two matrices. We observe that the sum of
+[p11:1] two matrices is a matrix obtained by adding the corresponding elements of the given
+[p11:2] matrices. Furthermore, the two matrices have to be of the same order.
+[p11:3]                   a11 a12 a13                            b11 b12 b13 
+[p11:4]      Thus, if A =              is a 2 × 3 matrix and B =              is another
+[p11:5]                   a21 a22 a23                            b21 b22 b23 
+[p11:6]                                      a11 + b11 a12 + b12 a13 + b13 
+[p11:7] 2×3 matrix. Then, we define A + B =                                .
+[p11:8]                                      a21 + b21 a22 + b22 a23 + b23 
+[p11:9]      In general, if A = [aij] and B = [bij] are two matrices of the same order, say m × n.
+[p11:10] Then, the sum of the two matrices A and B is defined as a matrix C = [cij]m × n, where
+[p11:11] cij = aij + bij, for all possible values of i and j.
+[p11:12]                      3 1 − 1         2    5 1
+[p11:13] Example 6 Given A =                             
+[p11:14]                               and B =        1  , find A + B
+[p11:15]                      2 3  0             −2 3
+[p11:16]                                              2 
+[p11:17]     Since A, B are of the same order 2 × 3. Therefore, addition of A and B is defined
+[p11:18] and is given by
+[p11:19]            2 + 3 1 + 5 1 − 1  2 + 3 1 + 5 0 
+[p11:20]      A+B =                    
+[p11:21]                             1 =            1
+[p11:22]                                                 
+[p11:23]            2 − 2 3+3 0+           0     6
+[p11:24]                           2            2 
+[p11:25]  A Note
+[p11:26]      1. We emphasise that if A and B are not of the same order, then A + B is not
+[p11:27]                                     2 3     1 2 3
+[p11:28]         defined. For example if A =     , B=       , then A + B is not defined.
+[p11:29]                                     1 0     1 0 1 
+[p11:30]      2. We may observe that addition of matrices is an example of binary operation
+[p11:31]         on the set of matrices of the same order.
+[p11:32] 3.4.2 Multiplication of a matrix by a scalar
+[p11:33] Now suppose that Fatima has doubled the production at a factory A in all categories
+[p11:34] (refer to 3.4.1).
+[p12:0]     Previously quantities (in standard units) produced by factory A were
+[p12:1]     Revised quantities produced by factory A are as given below:
+[p12:2]                                           Boys Girls
+[p12:3]                                       1  2 × 80 2 × 60 
+[p12:4]                                       2  2 × 75 2 × 65
+[p12:5]                                       3  2 × 90 2 × 85 
+[p12:6]                                                   160                 120 
+[p12:7]     This can be represented in the matrix form as 150                 130  . We observe that
+[p12:8]                                                   
+[p12:9]                                                   180                170 
+[p12:10] the new matrix is obtained by multiplying each element of the previous matrix by 2.
+[p12:11]     In general, we may define multiplication of a matrix by a scalar as follows: if
+[p12:12] A = [aij] m × n is a matrix and k is a scalar, then kA is another matrix which is obtained
+[p12:13] by multiplying each element of A by the scalar k.
+[p12:14]      In other words, kA = k [aij] m × n = [k (aij)] m × n, that is, (i, j)th element of kA is kaij
+[p12:15] for all possible values of i and j.
+[p12:16]                                 3 1 1.5
+[p12:17]                                        
+[p12:18]     For example, if        A =  5 7 −3  , then
+[p12:19]                                2 0 5
+[p12:20]                                        
+[p12:21]                                  3 1 1.5  9    3 4.5
+[p12:22]                                                      
+[p12:23]                          3A = 3  5 7 −3  = 3 5 21 −9 
+[p12:24]                                 2 0 5  6       0 15 
+[p12:25]                                          
+[p12:26]     Negative of a matrix The negative of a matrix is denoted by – A. We define
+[p12:27] – A = (– 1) A.
+[p13:0]                                          3 1
+[p13:1]      For example, let                A=        , then – A is given by
+[p13:2]                                          −5 x 
+[p13:3]                                                           3 1   −3 −1 
+[p13:4]                                     – A = (– 1) A = (−1)        =           
+[p13:5]                                                           −5 x   5 − x 
+[p13:6]      Difference of matrices If A = [aij], B = [bij] are two matrices of the same order,
+[p13:7] say m × n, then difference A – B is defined as a matrix D = [dij], where dij = aij – bij,
+[p13:8] for all value of i and j. In other words, D = A – B = A + (–1) B, that is sum of the matrix
+[p13:9] A and the matrix – B.
+[p13:10]                  1 2 3           3 −1 3 
+[p13:11] Example 7 If A =        and B =          , then find 2A – B.
+[p13:12]                   2 3 1          −1 0 2 
+[p13:13] Solution We have
+[p13:14]                              1 2 3  3 −1 3 
+[p13:15]                   2A – B = 2       −       
+[p13:16]                               2 3 1  −1 0 2
+[p13:17]                               2 4 6  −3 1 −3
+[p13:18]                            =       +        
+[p13:19]                               4 6 2  1 0 −2 
+[p13:20]                               2 − 3 4 + 1 6 − 3   −1 5 3 
+[p13:21]                            =                    =        
+[p13:22]                              4 + 1 6 + 0 2 − 2  5 6 0
+[p13:23] 3.4.3 Properties of matrix addition
+[p13:24] The addition of matrices satisfy the following properties:
+[p13:25]   (i) Commutative Law If A = [aij], B = [bij] are matrices of the same order, say
+[p13:26]       m × n, then A + B = B + A.
+[p13:27]       Now            A + B = [aij] + [bij] = [aij + bij]
+[p13:28]                              = [bij + aij] (addition of numbers is commutative)
+[p13:29]                              = ([bij] + [aij]) = B + A
+[p13:30]  (ii) Associative Law For any three matrices A = [aij], B = [bij], C = [cij] of the
+[p13:31]       same order, say m × n, (A + B) + C = A + (B + C).
+[p13:32]       Now      (A + B) + C = ([aij] + [bij]) + [cij]
+[p13:33]                              = [aij + bij] + [cij] = [(aij + bij) + cij]
+[p13:34]                              = [aij + (bij + cij)]                (Why?)
+[p13:35]                              = [aij] + [(bij + cij)] = [aij] + ([bij] + [cij]) = A + (B + C)
+[p14:0] (iii) Existence of additive identity Let A = [a ij] be an m × n matrix and
+[p14:1]       O be an m × n zero matrix, then A + O = O + A = A. In other words, O is the
+[p14:2]       additive identity for matrix addition.
+[p14:3] (iv) The existence of additive inverse Let A = [aij]m × n be any matrix, then we
+[p14:4]       have another matrix as – A = [– aij]m × n such that A + (– A) = (– A) + A= O. So
+[p14:5]       – A is the additive inverse of A or negative of A.
+[p14:6] 3.4.4 Properties of scalar multiplication of a matrix
+[p14:7] If A = [aij] and B = [bij] be two matrices of the same order, say m × n, and k and l are
+[p14:8] scalars, then
+[p14:9]  (i) k(A +B) = k A + kB, (ii) (k + l)A = k A + l A
+[p14:10]  (ii) k (A + B) = k ([aij] + [bij])
+[p14:11]                  = k [aij + bij] = [k (aij + bij)] = [(k aij) + (k bij)]
+[p14:12]                  = [k aij] + [k bij] = k [aij] + k [bij] = kA + kB
+[p14:13] (iii) ( k + l) A = (k + l) [aij]
+[p14:14]                  = [(k + l) aij] + [k aij] + [l aij] = k [aij] + l [aij] = k A + l A
+[p14:15]                  8 0           2 −2
+[p14:16]                                      
+[p14:17] Example 8 If A = 4 −2 and B =  4 2  , then find the matrix X, such that
+[p14:18]                  3 6        −5 1 
+[p14:19] 2A + 3X = 5B.
+[p14:20] Solution We have 2A + 3X = 5B
+[p14:21] or            2A + 3X – 2A = 5B – 2A
+[p14:22] or               2A – 2A + 3X = 5B – 2A                 (Matrix addition is commutative)
+[p14:23] or               O + 3X = 5B – 2A                       (– 2A is the additive inverse of 2A)
+[p14:24] or               3X = 5B – 2A                           (O is the additive identity)
+[p14:25]                       1
+[p14:26] or               X=     (5B – 2A)
+[p14:27]                       3
+[p14:28]                        2 −2       8 0           10 −10   −16 0  
+[p14:29]                     1                       1                  
+[p14:30] or               X =  5  4 2  − 2  4 −2   =   20 10  +  −8 4  
+[p14:31]                     3                            3   −25 5   −6 −12  
+[p14:32]                        −5 1      3 6                      
+[p15:0]                                                                   −10 
+[p15:1]                                                               −2 3 
+[p15:2]                        10 − 16 −10 + 0       − 6 −10              
+[p15:3]                     1                      1            4 14 
+[p15:4]                    =     20 − 8 10 + 4   = 3  12  14   = 
+[p15:5]                     3                                               3 
+[p15:6]                        −25 − 6 5 − 12      −31 −7             
+[p15:7]                                                               −31 −7 
+[p15:8]                                                               3   3 
+[p15:9]                                    5 2              3 6 
+[p15:10] Example 9 Find X and Y, if X + Y =      and X − Y =      .
+[p15:11]                                    0 9               0 −1
+[p15:12]                                          5 2 3 6 
+[p15:13] Solution We have ( X + Y ) + ( X − Y ) =      +     .
+[p15:14]                                           0 9   0 −1
+[p15:15]                                      8 8        8 8 
+[p15:16] or               (X + X) + (Y – Y) =     ⇒ 2X =     
+[p15:17]                                      0 8        0 8 
+[p15:18]                                        1 8 8 4 4 
+[p15:19] or                               X=          =   
+[p15:20]                                        2 0 8 0 4 
+[p15:21]                                      5 2   3 6 
+[p15:22] Also             (X + Y) – (X – Y) =      −     
+[p15:23]                                       0 9   0 −1
+[p15:24]                                      5 − 3 2 − 6          2 −4 
+[p15:25] or               (X – X) + (Y + Y) =              ⇒ 2Y =       
+[p15:26]                                       0    9 +1           0 10 
+[p15:27]                                        1  2 − 4   1 −2 
+[p15:28] or                               Y=               =
+[p15:29]                                        2  0 10  0 5 
+[p15:30] Example 10 Find the values of x and y from the following equation:
+[p15:31]                          x     5  3 −4    7 6
+[p15:32]                         2          +    =      
+[p15:33]                          7   y − 3 1 2    15 14
+[p15:34] Solution We have
+[p15:35]         x     5   3 −4      7 6     2x   10   3 − 4   7 6 
+[p15:36]        2           +                   ⇒ 
+[p15:37]         7   y − 3 1 2 
+[p15:38]                               =                    +      =
+[p15:39]                                                           2  15 14
+[p15:40]                                 15 14   14 2 y − 6 1
+[p16:0]         2x + 3    10 − 4       7 6      2x + 3    6  7 6
+[p16:1] or       14 + 1 2 y − 6 + 2  =         ⇒                 =
+[p16:2]                                       
+[p16:3]                                  15 14     15    2 y − 4 15 14 
+[p16:4] or              2x + 3 = 7          and        2y – 4 = 14       (Why?)
+[p16:5] or                  2x = 7 – 3      and            2y = 18
+[p16:6]                          4                               18
+[p16:7] or                   x=             and              y=
+[p16:8]                          2                                2
+[p16:9] i.e.                 x =2           and              y = 9.
+[p16:10] Example 11 Two farmers Ramkishan and Gurcharan Singh cultivates only three
+[p16:11] varieties of rice namely Basmati, Permal and Naura. The sale (in Rupees) of these
+[p16:12] varieties of rice by both the farmers in the month of September and October are given
+[p16:13] by the following matrices A and B.
+[p16:14]    (i) Find the combined sales in September and October for each farmer in each
+[p16:15]        variety.
+[p16:16]   (ii) Find the decrease in sales from September to October.
+[p16:17]  (iii) If both farmers receive 2% profit on gross sales, compute the profit for each
+[p16:18]        farmer and for each variety sold in October.
+[p16:19] Solution
+[p16:20]  (i) Combined sales in September and October for each farmer in each variety is
+[p16:21]       given by
+[p17:0]  (ii) Change in sales from September to October is given by
+[p17:1]                      2
+[p17:2] (iii) 2% of B =         × B = 0.02 × B
+[p17:3]                     100
+[p17:4]                 = 0.02
+[p17:5]                 =
+[p17:6]     Thus, in October Ramkishan receives ` 100, ` 200 and ` 120 as profit in the
+[p17:7] sale of each variety of rice, respectively, and Grucharan Singh receives profit of ` 400,
+[p17:8] ` 200 and ` 200 in the sale of each variety of rice, respectively.
+[p17:9] 3.4.5 Multiplication of matrices
+[p17:10] Suppose Meera and Nadeem are two friends. Meera wants to buy 2 pens and 5 story
+[p17:11] books, while Nadeem needs 8 pens and 10 story books. They both go to a shop to
+[p17:12] enquire about the rates which are quoted as follows:
+[p17:13]                          Pen – ` 5 each, story book – ` 50 each.
+[p17:14]      How much money does each need to spend? Clearly, Meera needs ` (5 × 2 + 50 × 5)
+[p17:15] that is ` 260, while Nadeem needs (8 × 5 + 50 × 10) `, that is ` 540. In terms of matrix
+[p17:16] representation, we can write the above information as follows:
+[p17:17]   Requirements Prices per piece (in Rupees) Money needed (in Rupees)
+[p17:18]      2 5                          5                       5 × 2 + 5 × 50   260 
+[p17:19]       8 10                         50                     8 × 5 + 10 × 50 =  540 
+[p17:20]                                                                                  
+[p17:21]     Suppose that they enquire about the rates from another shop, quoted as follows:
+[p17:22]                         pen – ` 4 each, story book – ` 40 each.
+[p17:23]     Now, the money required by Meera and Nadeem to make purchases will be
+[p17:24] respectively ` (4 × 2 + 40 × 5) = ` 208 and ` (8 × 4 + 10 × 40) = ` 432
+[p18:0]   Again, the above information can be represented as follows:
+[p18:1]  Requirements Prices per piece (in Rupees) Money needed (in Rupees)
+[p18:2]       2 5                             4                         4 × 2 + 40 × 5   208
+[p18:3]        8 10                            40                       8 × 4 + 10 × 4 0 =  432 
+[p18:4]                                                                                         
+[p18:5]    Now, the information in both the cases can be combined and expressed in terms of
+[p18:6] matrices as follows:
+[p18:7]  Requirements Prices per piece (in Rupees) Money needed (in Rupees)
+[p18:8]       2 5                         5 4                     5 × 2 + 5 × 50 4 × 2 + 40 × 5 
+[p18:9]        8 10                       50 40                   8 × 5 + 10 × 5 0 8 × 4 + 10 × 4 0
+[p18:10]                                                                                            
+[p18:11]                                                                 260 208 
+[p18:12]                                                              =          
+[p18:13]                                                                 540 432 
+[p18:14]      The above is an example of multiplication of matrices. We observe that, for
+[p18:15] multiplication of two matrices A and B, the number of columns in A should be equal to
+[p18:16] the number of rows in B. Furthermore for getting the elements of the product matrix,
+[p18:17] we take rows of A and columns of B, multiply them element-wise and take the sum.
+[p18:18] Formally, we define multiplication of matrices as follows:
+[p18:19]      The product of two matrices A and B is defined if the number of columns of A is
+[p18:20] equal to the number of rows of B. Let A = [aij] be an m × n matrix and B = [bjk] be an
+[p18:21] n × p matrix. Then the product of the matrices A and B is the matrix C of order m × p.
+[p18:22] To get the (i, k)th element cik of the matrix C, we take the ith row of A and kth column
+[p18:23] of B, multiply them elementwise and take the sum of all these products. In other words,
+[p18:24] if A = [aij]m × n, B = [bjk]n × p, then the ith row of A is [ai1 ai2 ... ain] and the kth column of
+[p18:25]       b1k 
+[p18:26]      b                                                               n
+[p18:27]       .2 k 
+[p18:28] B is  .  , then cik = ai1 b1k + ai2 b2k + ai3 b3k + ... + ain bnk = ∑    aij b jk .
+[p18:29]                                                                       j =1
+[p18:30]       .
+[p18:31]      b 
+[p18:32]       nk 
+[p18:33]     The matrix C = [cik]m × p is the product of A and B.
+[p18:34]                                            2 7
+[p18:35]                         1 −1 2                  
+[p18:36]     For example, if C = 
+[p18:37]                           0 3 4  and D =  −1 1  , then the product CD is defined
+[p18:38]                                          5 − 4
+[p19:0]                                 2 7
+[p19:1]                      1 −1 2         
+[p19:2] and is given by CD =          −1 1  . This is a 2 × 2 matrix in which each
+[p19:3]                       0 3 4  
+[p19:4]                                 5 − 4
+[p19:5] entry is the sum of the products across some row of C with the corresponding entries
+[p19:6] down some column of D. These four computations are
+[p19:7]                13 −2 
+[p19:8]      Thus CD =       
+[p19:9]                17 −13
+[p19:10]                            6 9         2 6 0 
+[p19:11] Example 12 Find AB, if A =     and B =       .
+[p19:12]                            2 3         7 9 8 
+[p19:13] Solution The matrix A has 2 columns which is equal to the number of rows of B.
+[p19:14] Hence AB is defined. Now
+[p19:15]            6(2) + 9(7) 6(6) + 9(9) 6(0) + 9(8) 
+[p19:16]      AB =                                      
+[p19:17]            2(2) + 3(7) 2(6) + 3(9) 2(0) + 3(8) 
+[p19:18]          12 + 63 36 + 81 0 + 72     75 117 72 
+[p19:19]         =                        =            
+[p19:20]           4 + 21 12 + 27 0 + 24     25 39 24 
+[p20:0] Remark If AB is defined, then BA need not be defined. In the above example, AB is
+[p20:1] defined but BA is not defined because B has 3 column while A has only 2 (and not 3)
+[p20:2] rows. If A, B are, respectively m × n, k × l matrices, then both AB and BA are defined
+[p20:3] if and only if n = k and l = m. In particular, if both A and B are square matrices of the
+[p20:4] same order, then both AB and BA are defined.
+[p20:5] Non-commutativity of multiplication of matrices
+[p20:6] Now, we shall see by an example that even if AB and BA are both defined, it is not
+[p20:7] necessary that AB = BA.
+[p20:8]                                        2 3
+[p20:9]                    1 −2 3
+[p20:10] Example 13 If A =          and B =  4 5 , then find AB, BA. Show that
+[p20:11]                   − 4 2 5            2 1
+[p20:12] AB ≠ BA.
+[p20:13] Solution Since A is a 2 × 3 matrix and B is 3 × 2 matrix. Hence AB and BA are both
+[p20:14] defined and are matrices of order 2 × 2 and 3 × 3, respectively. Note that
+[p20:15]                              2 3
+[p20:16]                1 −2     3            2−8+6        3 − 10 + 3   0 − 4 
+[p20:17]          AB =                4 5    =                          =     3 
+[p20:18]               − 4 2     5            −8 + 8 + 10 −12 + 10 + 5 10
+[p20:19]                              2 1 
+[p20:20]                2 3                 2 − 12 − 4 + 6 6 + 15  −10 2 21
+[p20:21]                       1 −2 3                                          
+[p20:22] and      BA =  4 5            =  4 − 20 −8 + 10 12 + 25 = −16 2 37 
+[p20:23]                         −4 2 5 
+[p20:24]                2 1              2 − 4 − 4 + 2  6 + 5   −2 −2 11 
+[p20:25] Clearly AB ≠ BA
+[p20:26]     In the above example both AB and BA are of different order and so AB ≠ BA. But
+[p20:27] one may think that perhaps AB and BA could be the same if they were of the same
+[p20:28] order. But it is not so, here we give an example to show that even if AB and BA are of
+[p20:29] same order they may not be same.
+[p20:30]                   1 0           0 1               0 1
+[p20:31] Example 14 If A =       and B =      , then AB =       .
+[p20:32]                    0 −1         1 0               −1 0 
+[p20:33]                         0 −1
+[p20:34] and             BA =           . Clearly AB ≠ BA.
+[p20:35]                        1 0 
+[p20:36] Thus matrix multiplication is not commutative.
+[p21:0]  ANote This does not mean that AB ≠ BA for every pair of matrices A, B for
+[p21:1]  which AB and BA, are defined. For instance,
+[p21:2]         1 0         3 0                       3 0
+[p21:3]  If A =       , B=        , then AB = BA =         
+[p21:4]         0 2         0 4                       0 8 
+[p21:5]  Observe that multiplication of diagonal matrices of same order will be commutative.
+[p21:6] Zero matrix as the product of two non zero matrices
+[p21:7]     We know that, for real numbers a, b if ab = 0, then either a = 0 or b = 0. This need
+[p21:8] not be true for matrices, we will observe this through an example.
+[p21:9]                             0 −1         3 5 
+[p21:10] Example 15 Find AB, if A =       and B =     .
+[p21:11]                            0 2           0 0 
+[p21:12]                            0 −1   3 5   0 0 
+[p21:13] Solution We have AB =                  =       .
+[p21:14]                           0 2  0 0  0 0 
+[p21:15]     Thus, if the product of two matrices is a zero matrix, it is not necessary that one of
+[p21:16] the matrices is a zero matrix.
+[p21:17] 3.4.6 Properties of multiplication of matrices
+[p21:18] The multiplication of matrices possesses the following properties, which we state without
+[p21:19] proof.
+[p21:20]   1. The associative law For any three matrices A, B and C. We have
+[p21:21]        (AB) C = A (BC), whenever both sides of the equality are defined.
+[p21:22]   2. The distributive law For three matrices A, B and C.
+[p21:23]         (i) A (B+C) = AB + AC
+[p21:24]        (ii) (A+B) C = AC + BC, whenever both sides of equality are defined.
+[p21:25]   3. The existence of multiplicative identity For every square matrix A, there
+[p21:26]      exist an identity matrix of same order such that IA = AI = A.
+[p21:27]      Now, we shall verify these properties by examples.
+[p21:28]                    1 1 −1           1 3
+[p21:29]                                                     1 2 3 − 4
+[p21:30] Example 16 If A =  2 0   3  , B =  0 2  and C = 
+[p21:31]                                    
+[p21:32]                                                                 , find
+[p21:33]                    3 −1 2       −1 4         2 0 −2 1 
+[p21:34] A(BC), (AB)C and show that (AB)C = A(BC).
+[p22:0]                       1 1 −1  1 3   1 + 0 + 1 3 + 2 − 4   2 1 
+[p22:1] Solution We have AB = 2 0   3   0 2  =  2 + 0 − 3 6 + 0 + 12  = −1 18
+[p22:2]                       
+[p22:3]                       3 −1 2  −1 4  3 + 0 − 2 9 − 2 + 8   1 15
+[p22:4]                2 1                   2+ 2   4 + 0 6 − 2 − 8 +1 
+[p22:5]                          1 2 3 − 4  
+[p22:6]                
+[p22:7]     (AB) (C) = −1 18 
+[p22:8]                
+[p22:9]                       
+[p22:10]                        2 0 −2 1 =  −1 + 36 −2 + 0 −3 − 36  4 + 18
+[p22:11]                 1 15            
+[p22:12]                                        1 + 30 2 + 0 3 − 30 − 4 + 15
+[p22:13]                 4   4 4 −7 
+[p22:14]                 35 −2 −39 22 
+[p22:15]               =              
+[p22:16]                 31 2 −27 11
+[p22:17]               1 3                  1 + 6 2 + 0 3 − 6 −4 + 3 
+[p22:18]                       1 2 3 −4                               
+[p22:19]                        2 0 −2 1 =  0 + 4 0 + 0 0 − 4 0 + 2 
+[p22:20] Now      BC = 0 2 
+[p22:21]              
+[p22:22]               −1 4            
+[p22:23]                                      −1 + 8 −2 + 0 −3 − 8 4 + 4 
+[p22:24]                 7 2 −3 −1 
+[p22:25]                              
+[p22:26]               =  4 0 −4 2 
+[p22:27]                 7 −2 −11 8 
+[p22:28]                          1 1 −1  7 2 −3 −1 
+[p22:29] Therefore       A(BC) =  2 0 3   4 0 −4 2 
+[p22:30]                           3 −1 2  7 −2 −11 8 
+[p22:31]                            7 + 4 − 7 2 + 0 + 2 −3 − 4 + 11 −1 + 2 − 8 
+[p22:32]                                                                            
+[p22:33]                         = 14 + 0 + 21 4 + 0 − 6 −6 + 0 − 33 −2 + 0 + 24 
+[p22:34]                            21 − 4 + 14 6 + 0 − 4 −9 + 4 − 22 −3 − 2 + 16 
+[p22:35]                           4   4 4 −7 
+[p22:36]                           35 −2 −39 22 
+[p22:37]                         =                . Clearly, (AB) C = A (BC)
+[p22:38]                           31  2 −27 11
+[p23:0]                    0 6 7          0 1 1          2
+[p23:1] Example 17 If A = − 6 0 8 , B = 1 0 2 , C = −2 
+[p23:2]                                            
+[p23:3]                                                   
+[p23:4]                    7 − 8 0      1 2 0         3 
+[p23:5]    Calculate AC, BC and (A + B)C. Also, verify that (A + B)C = AC + BC
+[p23:6]                        0 7 8
+[p23:7]                                  
+[p23:8] Solution Now, A + B = −5 0 10 
+[p23:9]                        8 − 6 0 
+[p23:10]                         0 7         8   2   0 − 14 + 24  10 
+[p23:11]                                    10  −2  = −10 + 0 + 30  =  20
+[p23:12] So         (A + B) C = −5 0
+[p23:13]                         8 − 6      0   3   16 + 12 + 0   28
+[p23:14]                         0 6 7   2   0 − 12 + 21   9 
+[p23:15]                                                           
+[p23:16] Further           AC =  −6 0 8  −2  = −12 + 0 + 24  = 12 
+[p23:17]                         7 − 8 0   3   14 + 16 + 0  30
+[p23:18]                         0 1 1   2   0 − 2 + 3  1 
+[p23:19]                                                     
+[p23:20] and               BC = 1 0 2  −2  =  2 + 0 + 6 =  8 
+[p23:21]                        1 2 0   3   2 − 4 + 0 − 2 
+[p23:22]                       9   1  10 
+[p23:23]                            
+[p23:24] So          AC + BC = 12  +  8  = 20
+[p23:25]                       30  −2   28
+[p23:26] Clearly,                   (A + B) C = AC + BC
+[p23:27]                   1 2           3
+[p23:28]                                 1 , then show that A3 – 23A – 40 I = O
+[p23:29] Example 18 If A =  3 −2
+[p23:30]                    4 2         1
+[p23:31]                            1 2              3  1 2        3 19        4 8
+[p23:32] Solution We have A = A.A = 3 −2
+[p23:33]                        2
+[p23:34]                                              1  3 −2     1 = 1    12 8 
+[p23:35]                            
+[p23:36]                            4 2             1  4 2      1 14     6 15 
+[p24:0]                              1 2              3 19 4 8   63 46 69
+[p24:1] So                 A = A A =  3 −2
+[p24:2]                      3        2
+[p24:3]                                                1 1 12 8  = 69 −6 23
+[p24:4]                              
+[p24:5]                               4 2            1 14 6 15  92 46 63
+[p24:6] Now
+[p24:7]                       63 46 69     1 2                   3       1 0 0 
+[p24:8]        3             69 −6 23 – 23  3 −2                 1 – 40 0 1 0 
+[p24:9]                                                               
+[p24:10]      A – 23A – 40I =               
+[p24:11]                      92 46 63     4 2                 1      0 0 1 
+[p24:12]                             63 46 69   −23 −46 −69  −40 0  0 
+[p24:13]                            69 −6 23 + −69 46 −23 +  0 −40  0 
+[p24:14]                          =                          
+[p24:15]                            92 46 63 −92 −46 −23  0 0 −40 
+[p24:16]                            63 − 23 − 40 46 − 46 + 0 69 − 69 + 0 
+[p24:17]                                                                   
+[p24:18]                          = 69 − 69 + 0 −6 + 46 − 40 23 − 23 + 0 
+[p24:19]                             92 − 92 + 0 46 − 46 + 0 63 − 23 − 40
+[p24:20]                             0 0 0
+[p24:21]                                  
+[p24:22]                          =  0 0 0 = O
+[p24:23]                            0 0 0
+[p24:24] Example 19 In a legislative assembly election, a political group hired a public relations
+[p24:25] firm to promote its candidate in three ways: telephone, house calls, and letters. The
+[p24:26] cost per contact (in paise) is given in matrix A as
+[p24:27]                                       Cost per contact
+[p24:28]                                            40        Telephone
+[p24:29]                                           100        Housecall
+[p24:30]                                   A=                
+[p24:31]                                           50        Letter
+[p24:32]      The number of contacts of each type made in two cities X and Y is given by
+[p24:33]      Telephone Housecall Letter
+[p24:34]    1000         500 5000  → X
+[p24:35] B=                               . Find the total amount spent by the group in the two
+[p24:36]    3000        1000 10,000 → Y
+[p24:37] cities X and Y.
+[p25:0] Solution We have
+[p25:1]                           40,000 + 50,000 + 250, 000  → X
+[p25:2]                     BA =                             
+[p25:3]                          120,000 + 100,000 +500,000  → Y
+[p25:4]                           340, 000  → X
+[p25:5]                        =           
+[p25:6]                           720,000  → Y
+[p25:7]     So the total amount spent by the group in the two cities is 340,000 paise and
+[p25:8] 720,000 paise, i.e., ` 3400 and ` 7200, respectively.
+[p25:9]                                        EXERCISE 3.2
+[p25:10]              2 4          1 3        −2           5
+[p25:11]  1. Let A =        ,B=           ,C=
+[p25:12]              3 2         −2 5        3            4 
+[p25:13]     Find each of the following:
+[p25:14]        (i) A + B                (ii) A – B                         (iii) 3A – C
+[p25:15]      (iv) AB                   (v) BA
+[p25:16]  2. Compute the following:
+[p25:17]             a        b  a b                       a2 + b2     b2 + c 2   2ab    2bc 
+[p25:18]         (i)              +                      (ii)  2                     +          
+[p25:19]             −b       a   b a                    a + c
+[p25:20]                                                                2
+[p25:21]                                                                    a 2 + b 2  −2ac −2ab 
+[p25:22]              −1
+[p25:23]                4 −6  12 7 6 
+[p25:24]                                          cos 2 x sin 2 x   sin 2 x cos 2 x 
+[p25:25]                5 16  +  8 0 5  (iv) 
+[p25:26]        (iii)  8                                           + 2               
+[p25:27]                                                 2      2                  2
+[p25:28]               2
+[p25:29]                8 5   3 2 4           sin x cos x  cos x sin x 
+[p25:30]  3. Compute the indicated products.
+[p25:31]                                             1 
+[p25:32]             a        b   a −b            2                          1 −2  1 2 3
+[p25:33]         (i)                           (ii)   [2 3 4]
+[p25:34]                       a   b a 
+[p25:35]                                                                    (iii)             
+[p25:36]             −b                              3                        2 3   2 3 1
+[p25:37]              2 3 4  1 −3             5                               2 1
+[p25:38]                                                                         3 2  1 0 1 
+[p25:39]        (iv)  3 4 5  0 2              4                        (v)         −1 2 1
+[p25:40]                       
+[p25:41]              4 5 6  3 0           5                            −1 1        
+[p25:42]                         2 −3
+[p25:43]              3 −1 3       
+[p25:44]        (vi)          1 0 
+[p25:45]             −1  0 2  3 1
+[p25:46]                             
+[p26:0]            1 2 −3           3 −1 2              4 1 2
+[p26:1]                                                         
+[p26:2]  4. If A = 5 0 2  , B =  4 2 5  and C =  0 3 2 , then compute
+[p26:3]            1 −1 1         2 0 3            1 −2 3
+[p26:4]     (A+B) and (B – C). Also, verify that A + (B – C) = (A + B) – C.
+[p26:5]             2         5           2     3      
+[p26:6]             3     1               5         1
+[p26:7]                        3                   5
+[p26:8]                                                
+[p26:9]                1   2   4              1   2   4
+[p26:10]  5. If A =              
+[p26:11]                             and B = 
+[p26:12]                                                    , then compute 3A – 5B.
+[p26:13]                3   3   3               5   5   5
+[p26:14]                                                
+[p26:15]               7       2           7     6   2
+[p26:16]                    2
+[p26:17]              3       3           5   5   5 
+[p26:18]                    cos θ sin θ           sin θ − cos θ 
+[p26:19]  6. Simplify cosθ                + sinθ 
+[p26:20]                    − sin θ cos θ         cos θ   sin θ
+[p26:21]  7. Find X and Y, if
+[p26:22]                     7 0              3 0
+[p26:23]         (i) X + Y =      and X – Y =     
+[p26:24]                      2 5             0 3 
+[p26:25]                       2 3                 2 −2
+[p26:26]        (ii) 2X + 3Y =      and 3X + 2Y =       
+[p26:27]                       4 0                 −1 5 
+[p26:28]                    3 2                1 0
+[p26:29]  8. Find X, if Y =      and 2X + Y =       
+[p26:30]                    1 4                −3 2 
+[p26:31]                        1 3   y 0  5 6 
+[p26:32]  9. Find x and y, if 2      +     =    
+[p26:33]                         0 x   1 2  1 8 
+[p26:34]                                                x      z    1 −1     3 5
+[p26:35] 10. Solve the equation for x, y, z and t, if 2          +3       =3    
+[p26:36]                                                y      t   0 2       4 6
+[p26:37]          2     −1  10 
+[p26:38] 11. If x   + y   =   , find the values of x and y.
+[p26:39]          3      1  5 
+[p26:40]             x y  x 6   4        x + y
+[p26:41] 12. Given 3      =       +             , find the values of x, y, z and w.
+[p26:42]              z w  −1 2 w  z + w   3 
+[p27:0]                  cos x − sin x 0 
+[p27:1] 13. If F ( x ) =  sin x cos x 0  , show that F(x) F(y) = F(x + y).
+[p27:2]                                   
+[p27:3]                   0      0    1 
+[p27:4] 14. Show that
+[p27:5]              5 −1  2 1   2 1   5 −1
+[p27:6]         (i)            ≠           
+[p27:7]             6 7  3 4  3 4  6 7 
+[p27:8]             1 2 3 −1 1         0   −1 1         0  1 2 3 
+[p27:9]                                1  ≠  0 −1     1  0 1 0 
+[p27:10]        (ii) 0 1 0   0 −1
+[p27:11]             1 1 0   2 3     4   2 3        4 1 1 0 
+[p27:12]                              2 0        1
+[p27:13] 15. Find A – 5A + 6I, if A =  2 1
+[p27:14]             2
+[p27:15]                                          3
+[p27:16]                              
+[p27:17]                              1 −1      0 
+[p27:18]            1 0 2 
+[p27:19] 16. If A = 0 2 1  , prove that A3 – 6A2 + 7A + 2I = 0
+[p27:20]                   
+[p27:21]            2 0 3
+[p27:22]             3 −2         1 0 
+[p27:23] 17. If A =        and I=                         2
+[p27:24]                                  , find k so that A = kA – 2I
+[p27:25]             4 −2         0 1 
+[p27:26]                          α
+[p27:27]             0       − tan 
+[p27:28] 18. If A =               2 and I is the identity matrix of order 2, show that
+[p27:29]                            
+[p27:30]             tan α      0 
+[p27:31]                2         
+[p27:32]                      cos α − sin α 
+[p27:33]     I + A = (I – A) 
+[p27:34]                      sin α    cos α 
+[p27:35] 19. A trust fund has ` 30,000 that must be invested in two different types of bonds.
+[p27:36]     The first bond pays 5% interest per year, and the second bond pays 7% interest
+[p27:37]     per year. Using matrix multiplication, determine how to divide ` 30,000 among
+[p27:38]     the two types of bonds. If the trust fund must obtain an annual total interest of:
+[p27:39]     (a) ` 1800                          (b) ` 2000
+[p28:0]  20. The bookshop of a particular school has 10 dozen chemistry books, 8 dozen
+[p28:1]       physics books, 10 dozen economics books. Their selling prices are ` 80, ` 60 and
+[p28:2]       ` 40 each respectively. Find the total amount the bookshop will receive from
+[p28:3]       selling all the books using matrix algebra.
+[p28:4] Assume X, Y, Z, W and P are matrices of order 2 × n, 3 × k, 2 × p, n × 3 and p × k,
+[p28:5] respectively. Choose the correct answer in Exercises 21 and 22.
+[p28:6]  21. The restriction on n, k and p so that PY + WY will be defined are:
+[p28:7]       (A) k = 3, p = n                        (B) k is arbitrary, p = 2
+[p28:8]       (C) p is arbitrary, k = 3               (D) k = 2, p = 3
+[p28:9]  22. If n = p, then the order of the matrix 7X – 5Z is:
+[p28:10]       (A) p × 2            (B) 2 × n          (C) n × 3           (D) p × n

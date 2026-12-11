@@ -1,0 +1,230 @@
+[p25:25] 10.6.3 Vector (or cross) product of two vectors
+[p25:26] In Section 10.2, we have discussed on the three dimensional right handed rectangular
+[p25:27] coordinate system. In this system, when the positive x-axis is rotated counterclockwise
+[p26:0] into the positive y-axis, a right handed (standard) screw would advance in the direction
+[p26:1] of the positive z-axis (Fig 10.22(i)).
+[p26:2]      In a right handed coordinate system, the thumb of the right hand points in the
+[p26:3] direction of the positive z-axis when the fingers are curled in the direction away from
+[p26:4] the positive x-axis toward the positive y-axis (Fig 10.22(ii)).
+[p26:5]                                          Fig 10.22 (i), (ii)
+[p26:6] Definition 3 The vector product of two nonzero vectors                     , is denoted by
+[p26:7] and defined as
+[p26:8]                                              =                 ,
+[p26:9] where, θ is the angle between                    , 0 ≤ θ ≤ π and n̂ is a
+[p26:10] unit vector perpendicular to both                            , such that
+[p26:11]             form a right handed system (Fig 10.23). i.e., the
+[p26:12] right handed system rotated from      moves in the direction
+[p26:13]                                                                                 Fig 10.23
+[p26:14] of n̂ .
+[p26:15]   If either                      , then θ is not defined and in this case, we define           .
+[p26:16] Observations
+[p26:17]   1.            is a vector.
+[p26:18]   2. Let                be two nonzero vectors. Then                if and only if           are
+[p26:19]           parallel (or collinear) to each other, i.e.,
+[p26:20]                                              =
+[p27:0]       In particular,        and            , since in the first situation, θ = 0 and
+[p27:1]       in the second one, θ = π, making the value of sin θ to be 0.
+[p27:2]              π
+[p27:3]  3. If θ =    then               .
+[p27:4]            2
+[p27:5]  4. In view of the Observations 2 and 3, for mutually perpendicular
+[p27:6]       unit vectors iˆ, ˆj and kˆ (Fig 10.24), we have
+[p27:7]                       iˆ × iˆ =
+[p27:8]                       iˆ × ˆj = kˆ, ˆj × kˆ = iˆ, kˆ × iˆ = ˆj                   Fig 10.24
+[p27:9]  5. In terms of vector product, the angle between two vectors                          may be
+[p27:10]     given as
+[p27:11]                                      sin θ =
+[p27:12]  6. It is always true that the vector product is not commutative, as               =         .
+[p27:13]       Indeed,                           , where                  form a right handed system,
+[p27:14]       i.e., θ is traversed from          , Fig 10.25 (i). While,                       , where
+[p27:15]                    form a right handed system i.e. θ is traversed from                       ,
+[p27:16]       Fig 10.25(ii).
+[p27:17]                                       Fig 10.25 (i), (ii)
+[p27:18]       Thus, if we assume                to lie in the plane of the paper, then nˆ and nˆ1 both
+[p27:19]       will be perpendicular to the plane of the paper. But, n̂ being directed above the
+[p27:20]       paper while n̂1 directed below the paper. i.e. nˆ1 = − nˆ .
+[p28:0]     Hence                                 =
+[p28:1]                                       =
+[p28:2] 7. In view of the Observations 4 and 6, we have
+[p28:3]                        ˆj × iˆ = − kˆ, kˆ × ˆj = − iˆ and iˆ × kˆ = − ˆj.
+[p28:4] 8. If           represent the adjacent sides of a triangle then its area is given as
+[p28:5]                 .
+[p28:6]     By definition of the area of a triangle, we have from
+[p28:7]     Fig 10.26,
+[p28:8]                                   1
+[p28:9]     Area of triangle ABC =          AB ⋅ CD.
+[p28:10]                                   2
+[p28:11]                                                                             Fig 10.26
+[p28:12]     But                (as given), and CD =         sin θ.
+[p28:13]     Thus, Area of triangle ABC =
+[p28:14] 9. If               represent the adjacent sides of a parallelogram, then its area is given
+[p28:15]     by          .
+[p28:16]     From Fig 10.27, we have
+[p28:17]     Area of parallelogram ABCD = AB. DE.
+[p28:18]     But                (as given), and
+[p28:19]                        .
+[p28:20]     Thus,                                                        Fig 10.27
+[p28:21]     Area of parallelogram ABCD =
+[p28:22]     We now state two important properties of vector product.
+[p28:23]     Property 3 (Distributivity of vector product over addition): If
+[p28:24]     are any three vectors and λ be a scalar, then
+[p28:25]     (i)
+[p28:26]     (ii)
+[p29:0]       Let              be two vectors given in component form as a1iˆ + a2 ˆj + a3kˆ and
+[p29:1] b1iˆ + b2 ˆj + b3 kˆ , respectively. Then their cross product may be given by
+[p29:2]                                                          iˆ   ˆj    kˆ
+[p29:3]                                                    = a1       a2    a3
+[p29:4]                                                      b1       b2    b3
+[p29:5] Explanation We have
+[p29:6]                         = (a1iˆ + a2 ˆj + a3kˆ ) × (b1iˆ + b2 ˆj + b3kˆ )
+[p29:7]                         = a1b1 (iˆ × iˆ) + a1b2 (iˆ × ˆj ) + a1b3 (iˆ × kˆ ) + a2b1 ( ˆj × iˆ)
+[p29:8]                           + a b ( ˆj × ˆj ) + a b ( ˆj × kˆ)
+[p29:9]                                    2 2             2 3
+[p29:10]                             + a3b1 ( kˆ × iˆ) + a3b2 (kˆ × ˆj ) + a3b3 ( kˆ × kˆ)                (by Property 1)
+[p29:11]                         = a1b2 (iˆ × ˆj ) − a1b3 (kˆ × iˆ) − a2b1 (iˆ × ˆj )
+[p29:12]                             + a2 b3 ( ˆj × kˆ ) + a3b1 (kˆ × iˆ) − a3b2 ( ˆj × kˆ)
+[p29:13]       (as iˆ × iˆ = ˆj × ˆj = kˆ × kˆ = 0 and iˆ × kˆ = −kˆ × iˆ, ˆj × iˆ = −iˆ × ˆj and kˆ × ˆj = − ˆj × kˆ)
+[p29:14]                         = a1b2 kˆ − a1b3 ˆj − a2b1kˆ + a2b3iˆ + a3b1 ˆj − a3b2iˆ
+[p29:15]                           (as iˆ × ˆj = kˆ, ˆj × kˆ = iˆ and kˆ × iˆ = ˆj )
+[p29:16]                         = (a2b3 − a3b2 )iˆ − (a1b3 − a3b1 ) ˆj + ( a1b2 − a2b1 ) kˆ
+[p29:17]                           iˆ  ˆj          kˆ
+[p29:18]                         = a1 a2           a3
+[p29:19]                           b1 b2           b3
+[p29:20] Example 22 Find
+[p29:21] Solution We have
+[p29:22]                              iˆ     ˆj   kˆ
+[p29:23]                         = 2 1 3
+[p29:24]                           3 5 −2
+[p29:25]                         = iˆ( −2 − 15) − (− 4 − 9) ˆj + (10 – 3)kˆ = −17iˆ + 13 ˆj + 7kˆ
+[p29:26] Hence                   =         ( −17) 2 + (13) 2 + (7)2 = 507
+[p30:0] Example 23 Find a unit vector perpendicular to each of the vectors                   and
+[p30:1]         where                                     .
+[p30:2] Solution We have
+[p30:3]                                              r          r
+[p30:4] A vector which is perpendicular to both ar + b and ar − b is given by
+[p30:5]                                        =
+[p30:6] Now                                    = 4 + 16 + 4 = 24 = 2 6
+[p30:7] Therefore, the required unit vector is
+[p30:8]                                    r
+[p30:9]                                    c     −1 ˆ 2 ˆ 1 ˆ
+[p30:10]                                    r =      i+     j−   k
+[p30:11]                                   |c |    6     6     6
+[p30:12]  ANote There are two perpendicular directions to any plane. Thus, another unit
+[p30:13]                                                          1 ˆ 2 ˆ 1 ˆ
+[p30:14]  vector perpendicular to                       will be      i−   j+   k . But that will
+[p30:15]                                                           6    6    6
+[p30:16]  be a consequence of                       .
+[p30:17] Example 24 Find the area of a triangle having the points A(1, 1, 1), B(1, 2, 3)
+[p30:18] and C(2, 3, 1) as its vertices.
+[p30:19] Solution We have                                         . The area of the given triangle
+[p30:20] is               .
+[p30:21]                                          iˆ ˆj kˆ
+[p30:22] Now,                                   = 0 1 2 = − 4iˆ + 2 ˆj − kˆ
+[p30:23]                                          1 2 0
+[p30:24] Therefore                              =       16 + 4 + 1 = 21
+[p30:25]                              1
+[p30:26] Thus, the required area is       21
+[p30:27]                              2
+[p31:0] Example 25 Find the area of a parallelogram whose adjacent sides are given
+[p31:1] by the vectors
+[p31:2] Solution The area of a parallelogram with                        as its adjacent sides is given
+[p31:3] by          .
+[p31:4]                                                 iˆ     ˆj   kˆ
+[p31:5] Now                                         = 3 1 4 = 5iˆ + ˆj − 4kˆ
+[p31:6]                                               1 −1 1
+[p31:7] Therefore                                   =        25 + 1 + 16 = 42
+[p31:8] and hence, the required area is      42 .
+[p31:9]                                      EXERCISE 10.4
+[p31:10]   1. Find                                                            .
+[p31:11]   2. Find a unit vector perpendicular to each of the vector                            , where
+[p31:12]                                         .
+[p31:13]                                       π        π
+[p31:14]   3. If a unit vector     makes angles with iˆ, with ˆj and an acute angle θ with
+[p31:15]                                       3        4
+[p31:16]      k̂ , then find θ and hence, the components of .
+[p31:17]   4. Show that
+[p31:18]   5. Find λ and µ if                                             .
+[p31:19]   6. Given that               and                . What can you conclude about the vectors
+[p31:20]                 ?
+[p31:21]   7. Let the vectors                     be given as a1iˆ + a2 ˆj + a3kˆ, b1iˆ + b2 ˆj + b3kˆ,
+[p31:22]       c1iˆ + c2 ˆj + c3 kˆ . Then show that                              .
+[p31:23]   8. If either                   then            . Is the converse true? Justify your
+[p31:24]      answer with an example.
+[p31:25]   9. Find the area of the triangle with vertices A(1, 1, 2), B(2, 3, 5) and C(1, 5, 5).
+[p32:0] 10. Find the area of the parallelogram whose adjacent sides are determined by the
+[p32:1]     vectors                and               .
+[p32:2] 11. Let the vectors            be such that                           , then        is a unit
+[p32:3]     vector, if the angle between               is
+[p32:4]     (A) π/6               (B) π/4             (C) π/3          (D) π/2
+[p32:5] 12. Area of a rectangle having vertices A, B, C and D with position vectors
+[p32:6]            1              1               1                   1
+[p32:7]      – iˆ + ˆj + 4kˆ, iˆ + ˆj + 4kˆ , iˆ − ˆj + 4kˆ and – iˆ − ˆj + 4kˆ , respectively is
+[p32:8]            2              2               2                   2
+[p32:9]            1
+[p32:10]     (A)                                       (B) 1
+[p32:11]            2
+[p32:12]     (C) 2                                    (D) 4
+[p32:13]                               Miscellaneous Examples
+[p32:14] Example 26 Write all the unit vectors in XY-plane.
+[p32:15] Solution Let                be a unit vector in XY-plane (Fig 10.28). Then, from the
+[p32:16] figure, we have x = cos θ and y = sin θ (since | | = 1). So, we may write the vector as
+[p32:17]                                        = cos θ iˆ + sin θ ˆj                       ... (1)
+[p32:18] Clearly,                            | |=    cos2 θ + sin 2 θ = 1
+[p32:19]                                         Fig 10.28
+[p32:20]      Also, as θ varies from 0 to 2π, the point P (Fig 10.28) traces the circle x2 + y2 = 1
+[p32:21] counterclockwise, and this covers all possible directions. So, (1) gives every unit vector
+[p32:22] in the XY-plane.
+[p33:0] Example 27 If iˆ + ˆj + kˆ, 2iˆ + 5 ˆj, 3iˆ + 2 ˆj − 3kˆ and iˆ − 6 ˆj − kˆ are the position
+[p33:1] vectors of points A, B, C and D respectively, then find the angle between                  and        .
+[p33:2] Deduce that      and      are collinear.
+[p33:3] Solution Note that if θ is the angle between AB and CD, then θ is also the angle
+[p33:4] between    and      .
+[p33:5] Now                                     = Position vector of B – Position vector of A
+[p33:6]                                         = (2iˆ + 5 ˆj ) − (iˆ + ˆj + kˆ) = iˆ + 4 ˆj − kˆ
+[p33:7] Therefore                          |   |=        (1) 2 + (4) 2 + ( −1) 2 = 3 2
+[p33:8]                                                                   uuur
+[p33:9] Similarly                               = − 2iˆ − 8 ˆj + 2kˆ and |CD |= 6 2
+[p33:10] Thus                              cos θ =
+[p33:11]                                              1(−2) + 4(−8) + ( −1)(2) −36
+[p33:12]                                          =                           =    = −1
+[p33:13]                                                   (3 2)(6 2)           36
+[p33:14] Since 0 ≤ θ ≤ π, it follows that θ = π. This shows that             and          are collinear.
+[p33:15] Alternatively,                  which implies that            and       are collinear vectors.
+[p33:16] Example 28 Let                   be three vectors such that                                       and
+[p33:17] each one of them being perpendicular to the sum of the other two, find                            .
+[p33:18] Solution Given
+[p33:19] Now
+[p33:20]                                          =
+[p33:21]                                              +
+[p33:22]                                          =
+[p33:23]                                          = 9 + 16 + 25 = 50
+[p33:24] Therefore                               =        50 = 5 2
+[p34:0] Example 29 Three vectors                       satisfy the condition                          . Evaluate
+[p34:1] the quantity                                                                    .
+[p34:2] Solution Since                , we have
+[p34:3]                                            =0
+[p34:4] or                                         =0
+[p34:5] Therefore                                                                                        ... (1)
+[p34:6] Again,                                     =0
+[p34:7] or                                                                                                ... (2)
+[p34:8] Similarly                                  = – 4.                                                 ... (3)
+[p34:9] Adding (1), (2) and (3), we have
+[p34:10]                                            = – 29
+[p34:11]                                                −29
+[p34:12] or                  2µ = – 29, i.e., µ =
+[p34:13]                                                 2
+[p34:14] Example 30 If with reference to the right handed system of mutually perpendicular
+[p34:15] unit vectors                                                  , then express            in the form
+[p34:16]                       is parallel to                 is perpendicular to
+[p34:17] Solution Let               is a scalar, i.e.,                   .
+[p34:18] Now                                        = (2 − 3λ)iˆ + (1 + λ ) ˆj − 3kˆ .
+[p34:19]                r                               r
+[p34:20] Now, since β 2 is to be perpendicular to α , we should have                         . i.e.,
+[p34:21]                    3(2 − 3λ ) − (1 + λ ) = 0
+[p34:22]                                                1
+[p34:23] or                                     λ=
+[p34:24]                                                2
+[p34:25]                                                3ˆ 1 ˆ
+[p34:26] Therefore                              1
+[p34:27]                                            =     i − j and
+[p34:28]                                                2    2

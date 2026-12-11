@@ -1,0 +1,519 @@
+[p1:19] 5.2 Continuity                                                      (1642-1727)
+[p1:20] We start the section with two informal examples to get a feel of continuity. Consider
+[p1:21] the function
+[p1:22]                                  1, if x ≤ 0
+[p1:23]                         f ( x) = 
+[p1:24]                                  2, if x > 0
+[p1:25]      This function is of course defined at every
+[p1:26] point of the real line. Graph of this function is
+[p1:27] given in the Fig 5.1. One can deduce from the
+[p1:28] graph that the value of the function at nearby
+[p1:29] points on x-axis remain close to each other
+[p1:30] except at x = 0. At the points near and to the
+[p1:31] left of 0, i.e., at points like – 0.1, – 0.01, – 0.001,
+[p1:32] the value of the function is 1. At the points near
+[p1:33] and to the right of 0, i.e., at points like 0.1, 0.01,          Fig 5.1
+[p2:0] 0.001, the value of the function is 2. Using the language of left and right hand limits, we
+[p2:1] may say that the left (respectively right) hand limit of f at 0 is 1 (respectively 2). In
+[p2:2] particular the left and right hand limits do not coincide. We also observe that the value
+[p2:3] of the function at x = 0 concides with the left hand limit. Note that when we try to draw
+[p2:4] the graph, we cannot draw it in one stroke, i.e., without lifting pen from the plane of the
+[p2:5] paper, we can not draw the graph of this function. In fact, we need to lift the pen when
+[p2:6] we come to 0 from left. This is one instance of function being not continuous at x = 0.
+[p2:7]      Now, consider the function defined as
+[p2:8]                                              1, if x ≠ 0
+[p2:9]                                     f ( x) = 
+[p2:10]                                              2, if x = 0
+[p2:11]      This function is also defined at every point. Left and the right hand limits at x = 0
+[p2:12] are both equal to 1. But the value of the
+[p2:13] function at x = 0 equals 2 which does not
+[p2:14] coincide with the common value of the left
+[p2:15] and right hand limits. Again, we note that we
+[p2:16] cannot draw the graph of the function without
+[p2:17] lifting the pen. This is yet another instance of
+[p2:18] a function being not continuous at x = 0.
+[p2:19]      Naively, we may say that a function is
+[p2:20] continuous at a fixed point if we can draw the
+[p2:21] graph of the function around that point without
+[p2:22]                                                                     Fig 5.2
+[p2:23] lifting the pen from the plane of the paper.
+[p2:24]     Mathematically, it may be phrased precisely as follows:
+[p2:25] Definition 1 Suppose f is a real function on a subset of the real numbers and let c be
+[p2:26] a point in the domain of f. Then f is continuous at c if
+[p2:27]                                      lim f ( x ) = f (c )
+[p2:28]                                      x→ c
+[p2:29]      More elaborately, if the left hand limit, right hand limit and the value of the function
+[p2:30] at x = c exist and equal to each other, then f is said to be continuous at x = c. Recall that
+[p2:31] if the right hand and left hand limits at x = c coincide, then we say that the common
+[p2:32] value is the limit of the function at x = c. Hence we may also rephrase the definition of
+[p2:33] continuity as follows: a function is continuous at x = c if the function is defined at
+[p2:34] x = c and if the value of the function at x = c equals the limit of the function at
+[p2:35] x = c. If f is not continuous at c, we say f is discontinuous at c and c is called a point
+[p2:36] of discontinuity of f.
+[p3:0] Example 1 Check the continuity of the function f given by f (x) = 2x + 3 at x = 1.
+[p3:1] Solution First note that the function is defined at the given point x = 1 and its value is 5.
+[p3:2] Then find the limit of the function at x = 1. Clearly
+[p3:3]                            lim f ( x ) = lim (2 x + 3) = 2(1) + 3 = 5
+[p3:4]                            x →1         x →1
+[p3:5] Thus                        lim f ( x ) = 5 = f (1)
+[p3:6]                             x →1
+[p3:7] Hence, f is continuous at x = 1.
+[p3:8] Example 2 Examine whether the function f given by f (x) = x2 is continuous at x = 0.
+[p3:9] Solution First note that the function is defined at the given point x = 0 and its value is 0.
+[p3:10] Then find the limit of the function at x = 0. Clearly
+[p3:11]                             lim f ( x) = lim x 2 = 02 = 0
+[p3:12]                             x→ 0         x→ 0
+[p3:13] Thus                        lim f ( x ) = 0 = f (0)
+[p3:14]                             x→ 0
+[p3:15] Hence, f is continuous at x = 0.
+[p3:16] Example 3 Discuss the continuity of the function f given by f(x) = | x | at x = 0.
+[p3:17] Solution By definition
+[p3:18]                                    − x, if x < 0
+[p3:19]                           f (x) = 
+[p3:20]                                    x, if x ≥ 0
+[p3:21] Clearly the function is defined at 0 and f (0) = 0. Left hand limit of f at 0 is
+[p3:22]                             lim f ( x) = lim− (– x) = 0
+[p3:23]                             x→ 0 −        x→ 0
+[p3:24] Similarly, the right hand limit of f at 0 is
+[p3:25]                             lim f ( x) = lim+ x = 0
+[p3:26]                             x → 0+        x→ 0
+[p3:27]     Thus, the left hand limit, right hand limit and the value of the function coincide at
+[p3:28] x = 0. Hence, f is continuous at x = 0.
+[p3:29] Example 4 Show that the function f given by
+[p3:30]                                      x + 3, if x ≠ 0
+[p3:31]                                          3
+[p3:32]                             f (x) = 
+[p3:33]                                      1,     if x = 0
+[p3:34] is not continuous at x = 0.
+[p4:0] Solution The function is defined at x = 0 and its value at x = 0 is 1. When x ≠ 0, the
+[p4:1] function is given by a polynomial. Hence,
+[p4:2]                                lim f ( x ) = lim ( x3 + 3) = 03 + 3 = 3
+[p4:3]                                x→ 0          x→0
+[p4:4]      Since the limit of f at x = 0 does not coincide with f (0), the function is not continuous
+[p4:5] at x = 0. It may be noted that x = 0 is the only point of discontinuity for this function.
+[p4:6] Example 5 Check the points where the constant function f (x) = k is continuous.
+[p4:7] Solution The function is defined at all real numbers and by definition, its value at any
+[p4:8] real number equals k. Let c be any real number. Then
+[p4:9]                                lim f ( x ) = lim k = k
+[p4:10]                                x→ c          x→ c
+[p4:11]     Since f (c) = k = lim
+[p4:12]                       x → c f (x) for any real number c, the function f is continuous at
+[p4:13] every real number.
+[p4:14] Example 6 Prove that the identity function on real numbers given by f (x) = x is
+[p4:15] continuous at every real number.
+[p4:16] Solution The function is clearly defined at every point and f (c) = c for every real
+[p4:17] number c. Also,
+[p4:18]                                lim f ( x) = lim x = c
+[p4:19]                                x→ c          x→c
+[p4:20] Thus, lim f (x) = c = f (c) and hence the function is continuous at every real number.
+[p4:21]        x→ c
+[p4:22]      Having defined continuity of a function at a given point, now we make a natural
+[p4:23] extension of this definition to discuss continuity of a function.
+[p4:24] Definition 2 A real function f is said to be continuous if it is continuous at every point
+[p4:25] in the domain of f.
+[p4:26]      This definition requires a bit of elaboration. Suppose f is a function defined on a
+[p4:27] closed interval [a, b], then for f to be continuous, it needs to be continuous at every
+[p4:28] point in [a, b] including the end points a and b. Continuity of f at a means
+[p4:29]                                lim f ( x) = f (a)
+[p4:30]                                x→ a+
+[p4:31] and continuity of f at b means
+[p4:32]                                lim f ( x) = f(b)
+[p4:33]                                x→b –
+[p4:34]     Observe that lim− f ( x) and lim+ f ( x) do not make sense. As a consequence
+[p4:35]                      x→ a              x→b
+[p4:36] of this definition, if f is defined only at one point, it is continuous there, i.e., if the
+[p4:37] domain of f is a singleton, f is a continuous function.
+[p5:0] Example 7 Is the function defined by f (x) = | x |, a continuous function?
+[p5:1] Solution We may rewrite f as
+[p5:2]                                         − x, if x < 0
+[p5:3]                                f (x) = 
+[p5:4]                                         x, if x ≥ 0
+[p5:5] By Example 3, we know that f is continuous at x = 0.
+[p5:6] Let c be a real number such that c < 0. Then f (c) = – c. Also
+[p5:7]                                 lim f ( x ) = lim ( − x ) = – c        (Why?)
+[p5:8]                                 x→ c             x→c
+[p5:9] Since lim f ( x) = f (c) , f is continuous at all negative real numbers.
+[p5:10]         x→ c
+[p5:11] Now, let c be a real number such that c > 0. Then f (c) = c. Also
+[p5:12]                                 lim f ( x ) = lim x = c                (Why?)
+[p5:13]                                 x→ c             x→ c
+[p5:14]       Since lim f ( x) = f (c) , f is continuous at all positive real numbers. Hence, f
+[p5:15]                 x→ c
+[p5:16] is continuous at all points.
+[p5:17] Example 8 Discuss the continuity of the function f given by f (x) = x3 + x2 – 1.
+[p5:18] Solution Clearly f is defined at every real number c and its value at c is c3 + c2 – 1. We
+[p5:19] also know that
+[p5:20]                                 lim f ( x ) = lim ( x3 + x 2 − 1) = c3 + c 2 − 1
+[p5:21]                                 x→ c             x→c
+[p5:22]       Thus lim f ( x ) = f (c ) , and hence f is continuous at every real number. This means
+[p5:23]                x→ c
+[p5:24] f is a continuous function.
+[p5:25]                                                                                    1
+[p5:26] Example 9 Discuss the continuity of the function f defined by f (x) =                , x ≠ 0.
+[p5:27]                                                                                    x
+[p5:28] Solution Fix any non zero real number c, we have
+[p5:29]                                                          1 1
+[p5:30]                                        lim f ( x) = lim    =
+[p5:31]                                        x→c           x→c x   c
+[p5:32]                                  1
+[p5:33]       Also, since for c ≠ 0, f (c) =
+[p5:34]                                    , we have lim f ( x ) = f (c ) and hence, f is continuous
+[p5:35]                                  c            x→ c
+[p5:36] at every point in the domain of f. Thus f is a continuous function.
+[p6:0]      We take this opportunity to explain the concept of infinity. This we do by analysing
+[p6:1]                      1
+[p6:2] the function f (x) = near x = 0. To carry out this analysis we follow the usual trick of
+[p6:3]                      x
+[p6:4] finding the value of the function at real numbers close to 0. Essentially we are trying to
+[p6:5] find the right hand limit of f at 0. We tabulate this in the following (Table 5.1).
+[p6:6]                                                      Table 5.1
+[p6:7]         x      1            0.3      0.2    0.1 = 10–1            0.01 = 10–2   0.001 = 10–3    10–n
+[p6:8]        f (x)   1 3.333...            5             10             100 = 102     1000 = 103      10n
+[p6:9]     We observe that as x gets closer to 0 from the right, the value of f (x) shoots up
+[p6:10] higher. This may be rephrased as: the value of f (x) may be made larger than any given
+[p6:11] number by choosing a positive real number very close to 0. In symbols, we write
+[p6:12]                                                 lim f ( x) = + ∞
+[p6:13]                                                 x → 0+
+[p6:14] (to be read as: the right hand limit of f (x) at 0 is plus infinity). We wish to emphasise
+[p6:15] that + ∞ is NOT a real number and hence the right hand limit of f at 0 does not exist (as
+[p6:16] a real number).
+[p6:17]      Similarly, the left hand limit of f at 0 may be found. The following table is self
+[p6:18] explanatory.
+[p6:19]                                                      Table 5.2
+[p6:20]         x      –1            – 0.3       – 0.2           – 10–1       – 10–2      – 10–3       – 10–n
+[p6:21]       f (x)    – 1 – 3.333...              –5            – 10          – 102       – 103       – 10n
+[p6:22]     From the Table 5.2, we deduce that the
+[p6:23] value of f (x) may be made smaller than any
+[p6:24] given number by choosing a negative real
+[p6:25] number very close to 0. In symbols,
+[p6:26] we write
+[p6:27]                    lim f ( x) = − ∞
+[p6:28]                    x → 0−
+[p6:29] (to be read as: the left hand limit of f (x) at 0 is
+[p6:30] minus infinity). Again, we wish to emphasise
+[p6:31] that – ∞ is NOT a real number and hence the
+[p6:32] left hand limit of f at 0 does not exist (as a real
+[p6:33] number). The graph of the reciprocal function
+[p6:34] given in Fig 5.3 is a geometric representation
+[p6:35] of the above mentioned facts.                                                    Fig 5.3
+[p7:0] Example 10 Discuss the continuity of the function f defined by
+[p7:1]                                               x + 2, if x ≤ 1
+[p7:2]                                      f (x) = 
+[p7:3]                                               x − 2, if x > 1
+[p7:4] Solution The function f is defined at all points of the real line.
+[p7:5] Case 1 If c < 1, then f (c) = c + 2. Therefore, lim f ( x ) = lim( x + 2) = c + 2
+[p7:6]                                                      x→ c        x→c
+[p7:7] Thus, f is continuous at all real numbers less than 1.
+[p7:8] Case 2 If c > 1, then f (c) = c – 2. Therefore,
+[p7:9]          lim f ( x) = lim (x – 2) = c – 2 = f (c)
+[p7:10]          x →c         x →c
+[p7:11] Thus, f is continuous at all points x > 1.
+[p7:12] Case 3 If c = 1, then the left hand limit of f at
+[p7:13] x = 1 is
+[p7:14]          lim f ( x) = lim– ( x + 2) = 1 + 2 = 3
+[p7:15]          x →1–        x →1
+[p7:16] The right hand limit of f at x = 1 is
+[p7:17]           lim f ( x) = lim+ ( x − 2) = 1 − 2 = −1
+[p7:18]          x→1+         x →1
+[p7:19]      Since the left and right hand limits of f at x = 1                Fig 5.4
+[p7:20] do not coincide, f is not continuous at x = 1. Hence
+[p7:21] x = 1 is the only point of discontinuity of f. The graph of the function is given in Fig 5.4.
+[p7:22] Example 11 Find all the points of discontinuity of the function f defined by
+[p7:23]                              x + 2, if x < 1
+[p7:24]                             
+[p7:25]                    f (x) =  0, if x = 1
+[p7:26]                              x − 2, if x > 1
+[p7:27]                             
+[p7:28] Solution As in the previous example we find that f
+[p7:29] is continuous at all real numbers x ≠ 1. The left
+[p7:30] hand limit of f at x = 1 is
+[p7:31]          lim− f ( x) = lim– ( x + 2) = 1 + 2 = 3
+[p7:32]          x →1         x →1
+[p7:33] The right hand limit of f at x = 1 is
+[p7:34]          lim+ f ( x) = lim+ ( x − 2) = 1 − 2 = −1
+[p7:35]          x→1          x →1
+[p7:36]     Since, the left and right hand limits of f at x = 1
+[p7:37] do not coincide, f is not continuous at x = 1. Hence
+[p7:38] x = 1 is the only point of discontinuity of f. The
+[p7:39] graph of the function is given in the Fig 5.5.                         Fig 5.5
+[p8:0] Example 12 Discuss the continuity of the function defined by
+[p8:1]                                              x + 2, if x < 0
+[p8:2]                                     f (x) = 
+[p8:3]                                              − x + 2, if x > 0
+[p8:4] Solution Observe that the function is defined at all real numbers except at 0. Domain
+[p8:5] of definition of this function is
+[p8:6]       D1 ∪ D2 where D1 = {x ∈ R : x < 0} and
+[p8:7]                     D2 = {x ∈ R : x > 0}
+[p8:8] Case 1 If c ∈ D 1, then lim f ( x) = lim (x + 2)
+[p8:9]                             x →c         x →c
+[p8:10] = c + 2 = f (c) and hence f is continuous in D1.
+[p8:11] Case 2 If c ∈ D2, then lim f ( x) = lim (– x + 2)
+[p8:12]                            x →c        x →c
+[p8:13] = – c + 2 = f (c) and hence f is continuous in D2.
+[p8:14] Since f is continuous at all points in the domain of f,
+[p8:15] we deduce that f is continuous. Graph of this
+[p8:16] function is given in the Fig 5.6. Note that to graph            Fig 5.6
+[p8:17] this function we need to lift the pen from the plane
+[p8:18] of the paper, but we need to do that only for those points where the function is not
+[p8:19] defined.
+[p8:20] Example 13 Discuss the continuity of the function f given by
+[p8:21]                             x, if x ≥ 0
+[p8:22]                    f (x) =  2
+[p8:23]                              x , if x < 0
+[p8:24] Solution Clearly the function is defined at
+[p8:25] every real number. Graph of the function is
+[p8:26] given in Fig 5.7. By inspection, it seems prudent
+[p8:27] to partition the domain of definition of f into
+[p8:28] three disjoint subsets of the real line.
+[p8:29] Let       D1 = {x ∈ R : x < 0}, D2 = {0} and
+[p8:30]                                                                   Fig 5.7
+[p8:31]           D3 = {x ∈ R : x > 0}
+[p8:32] Case 1 At any point in D1, we have f (x) = x2 and it is easy to see that it is continuous
+[p8:33] there (see Example 2).
+[p8:34] Case 2 At any point in D3, we have f (x) = x and it is easy to see that it is continuous
+[p8:35] there (see Example 6).
+[p9:0] Case 3 Now we analyse the function at x = 0. The value of the function at 0 is f (0) = 0.
+[p9:1] The left hand limit of f at 0 is
+[p9:2]                                     lim f ( x) = lim− x 2 = 02 = 0
+[p9:3]                                     x →0 –         x →0
+[p9:4] The right hand limit of f at 0 is
+[p9:5]                                     lim f ( x) = lim+ x = 0
+[p9:6]                                     x → 0+         x →0
+[p9:7]       Thus lim f ( x) = 0 = f (0) and hence f is continuous at 0. This means that f is
+[p9:8]             x →0
+[p9:9] continuous at every point in its domain and hence, f is a continuous function.
+[p9:10] Example 14 Show that every polynomial function is continuous.
+[p9:11] Solution Recall that a function p is a polynomial function if it is defined by
+[p9:12] p(x) = a0 + a1 x + ... + an xn for some natural number n, an ≠ 0 and ai ∈ R. Clearly this
+[p9:13] function is defined for every real number. For a fixed real number c, we have
+[p9:14]                                     lim p ( x) = p (c)
+[p9:15]                                     x →c
+[p9:16]     By definition, p is continuous at c. Since c is any real number, p is continuous at
+[p9:17] every real number and hence p is a continuous function.
+[p9:18] Example 15 Find all the points of discontinuity of the greatest integer function defined
+[p9:19] by f (x) = [x], where [x] denotes the greatest integer less than or equal to x.
+[p9:20] Solution First observe that f is defined for all real numbers. Graph of the function is
+[p9:21] given in Fig 5.8. From the graph it looks like that f is discontinuous at every integral
+[p9:22] point. Below we explore, if this is true.
+[p9:23]                                              Fig 5.8
+[p10:0] Case 1 Let c be a real number which is not equal to any integer. It is evident from the
+[p10:1] graph that for all real numbers close to c the value of the function is equal to [c]; i.e.,
+[p10:2] lim f ( x) = lim [ x] = [c] . Also f (c) = [c] and hence the function is continuous at all real
+[p10:3] x →c        x →c
+[p10:4] numbers not equal to integers.
+[p10:5] Case 2 Let c be an integer. Then we can find a sufficiently small real number
+[p10:6] r > 0 such that [c – r] = c – 1 whereas [c + r] = c.
+[p10:7] This, in terms of limits mean that
+[p10:8]                                        lim f (x) = c – 1, lim+ f (x) = c
+[p10:9]                                        x →c −                x →c
+[p10:10]     Since these limits cannot be equal to each other for any c, the function is
+[p10:11] discontinuous at every integral point.
+[p10:12] 5.2.1 Algebra of continuous functions
+[p10:13] In the previous class, after having understood the concept of limits, we learnt some
+[p10:14] algebra of limits. Analogously, now we will study some algebra of continuous functions.
+[p10:15] Since continuity of a function at a point is entirely dictated by the limit of the function at
+[p10:16] that point, it is reasonable to expect results analogous to the case of limits.
+[p10:17] Theorem 1 Suppose f and g be two real functions continuous at a real number c.
+[p10:18] Then
+[p10:19]  (1) f + g is continuous at x = c.
+[p10:20]  (2) f – g is continuous at x = c.
+[p10:21]  (3) f . g is continuous at x = c.
+[p10:22]       f 
+[p10:23]  (4)   is continuous at x = c, (provided g (c) ≠ 0).
+[p10:24]      g
+[p10:25] Proof We are investigating continuity of (f + g) at x = c. Clearly it is defined at
+[p10:26] x = c. We have
+[p10:27]                    lim( f + g ) ( x ) = lim [ f ( x) + g ( x)]      (by definition of f + g)
+[p10:28]                    x →c                  x →c
+[p10:29]                                      = lim f ( x) + lim g ( x)      (by the theorem on limits)
+[p10:30]                                          x →c         x →c
+[p10:31]                                      = f (c) + g(c)                 (as f and g are continuous)
+[p10:32]                                      = (f + g) (c)                  (by definition of f + g)
+[p10:33] Hence, f + g is continuous at x = c.
+[p10:34] Proofs for the remaining parts are similar and left as an exercise to the reader.
+[p11:0] Remarks
+[p11:1]   (i) As a special case of (3) above, if f is a constant function, i.e., f (x) = λ for some
+[p11:2]       real number λ, then the function (λ . g) defined by (λ . g) (x) = λ . g(x) is also
+[p11:3]       continuous. In particular if λ = – 1, the continuity of f implies continuity of – f.
+[p11:4]  (ii) As a special case of (4) above, if f is the constant function f (x) = λ, then the
+[p11:5]                   λ                λ         λ
+[p11:6]         function      defined by ( x) =           is also continuous wherever g (x) ≠ 0. In
+[p11:7]                    g               g       g ( x)
+[p11:8]                                                                1
+[p11:9]         particular, the continuity of g implies continuity of .
+[p11:10]                                                                g
+[p11:11]      The above theorem can be exploited to generate many continuous functions. They
+[p11:12] also aid in deciding if certain functions are continuous or not. The following examples
+[p11:13] illustrate this:
+[p11:14] Example 16 Prove that every rational function is continuous.
+[p11:15] Solution Recall that every rational function f is given by
+[p11:16]                                         p ( x)
+[p11:17]                                       f ( x) = , q ( x) ≠ 0
+[p11:18]                                         q( x)
+[p11:19] where p and q are polynomial functions. The domain of f is all real numbers except
+[p11:20] points at which q is zero. Since polynomial functions are continuous (Example 14), f is
+[p11:21] continuous by (4) of Theorem 1.
+[p11:22] Example 17 Discuss the continuity of sine function.
+[p11:23] Solution To see this we use the following facts
+[p11:24]                                             lim sin x = 0
+[p11:25]                                             x →0
+[p11:26]    We have not proved it, but is intuitively clear from the graph of sin x near 0.
+[p11:27]    Now, observe that f (x) = sin x is defined for every real number. Let c be a real
+[p11:28] number. Put x = c + h. If x → c we know that h → 0. Therefore
+[p11:29]                               lim f ( x) = lim sin x
+[p11:30]                                x →c                x→c
+[p11:31]                                              = lim  sin(c + h)
+[p11:32]                                                h →0
+[p11:33]                                              = lim  [sin c cos h + cos c sin h]
+[p11:34]                                                h →0
+[p11:35]                                              = lim  [sin c cos h] + lim [cos c sin h]
+[p11:36]                                                h →0                 h →0
+[p11:37]                                          = sin c + 0 = sin c = f (c)
+[p11:38]       Thus lim f (x) = f (c) and hence f is a continuous function.
+[p11:39]             x →c
+[p12:0] Remark A similar proof may be given for the continuity of cosine function.
+[p12:1] Example 18 Prove that the function defined by f (x) = tan x is a continuous function.
+[p12:2]                                           sin x
+[p12:3] Solution The function f (x) = tan x =           . This is defined for all real numbers such
+[p12:4]                                           cos x
+[p12:5]                                      π
+[p12:6] that cos x ≠ 0, i.e., x ≠ (2n +1)      . We have just proved that both sine and cosine
+[p12:7]                                      2
+[p12:8] functions are continuous. Thus tan x being a quotient of two continuous functions is
+[p12:9] continuous wherever it is defined.
+[p12:10]      An interesting fact is the behaviour of continuous functions with respect to
+[p12:11] composition of functions. Recall that if f and g are two real functions, then
+[p12:12]                                       (f o g) (x) = f (g (x))
+[p12:13] is defined whenever the range of g is a subset of domain of f. The following theorem
+[p12:14] (stated without proof) captures the continuity of composite functions.
+[p12:15] Theorem 2 Suppose f and g are real valued functions such that (f o g) is defined at c.
+[p12:16] If g is continuous at c and if f is continuous at g (c), then (f o g) is continuous at c.
+[p12:17]      The following examples illustrate this theorem.
+[p12:18] Example 19 Show that the function defined by f (x) = sin (x2) is a continuous function.
+[p12:19] Solution Observe that the function is defined for every real number. The function
+[p12:20] f may be thought of as a composition g o h of the two functions g and h, where
+[p12:21] g (x) = sin x and h (x) = x2. Since both g and h are continuous functions, by Theorem 2,
+[p12:22] it can be deduced that f is a continuous function.
+[p12:23] Example 20 Show that the function f defined by
+[p12:24]                                     f (x) = |1 – x + | x | |,
+[p12:25] where x is any real number, is a continuous function.
+[p12:26] Solution Define g by g (x) = 1 – x + | x | and h by h (x) = | x | for all real x. Then
+[p12:27]                            (h o g) (x) = h (g (x))
+[p12:28]                                           = h (1– x + | x |)
+[p12:29]                                           = | 1– x + | x | | = f (x)
+[p12:30]     In Example 7, we have seen that h is a continuous function. Hence g being a sum
+[p12:31] of a polynomial function and the modulus function is continuous. But then f being a
+[p12:32] composite of two continuous functions is continuous.
+[p13:0]                                          EXERCISE 5.1
+[p13:1]   1. Prove that the function f (x) = 5x – 3 is continuous at x = 0, at x = – 3 and at x = 5.
+[p13:2]   2. Examine the continuity of the function f (x) = 2x2 – 1 at x = 3.
+[p13:3]   3. Examine the following functions for continuity.
+[p13:4]                                                                 1
+[p13:5]        (a) f (x) = x – 5                        (b) f (x) =        ,x≠5
+[p13:6]                                                               x −5
+[p13:7]                   x 2 − 25
+[p13:8]        (c) f (x) =         , x ≠ –5     (d) f (x) = | x – 5 |
+[p13:9]                     x+5
+[p13:10]   4. Prove that the function f (x) = xn is continuous at x = n, where n is a positive
+[p13:11]      integer.
+[p13:12]   5. Is the function f defined by
+[p13:13]                                               x, if x ≤ 1
+[p13:14]                                     f ( x) = 
+[p13:15]                                              5, if x > 1
+[p13:16]       continuous at x = 0? At x = 1? At x = 2?
+[p13:17] Find all points of discontinuity of f, where f is defined by
+[p13:18]                                                                    | x | +3, if x ≤ − 3
+[p13:19]                  2 x + 3, if x ≤ 2                                
+[p13:20]   6.    f ( x) =                                   7.    f ( x) =  −2 x, if − 3 < x < 3
+[p13:21]                  2 x − 3, if x > 2                                6 x + 2, if x ≥ 3
+[p13:22]                                                                    
+[p13:23]                  | x |                                             x
+[p13:24]                   , if x ≠ 0                                       , if x < 0
+[p13:25]   8.    f ( x) =  x                                9.    f ( x) =  | x |
+[p13:26]                   0, if x = 0                                     −1, if x ≥ 0
+[p13:27]                                                                    
+[p13:28]                   x + 1, if x ≥ 1                                 x − 3, if x ≤ 2
+[p13:29]                                                                         3
+[p13:30] 10.     f ( x) =  2                              11.     f ( x) =  2
+[p13:31]                    x + 1, if x < 1                                 x + 1, if x > 2
+[p13:32]                   x − 1, if x ≤ 1
+[p13:33]                       10
+[p13:34] 12.     f ( x) =  2
+[p13:35]                    x ,   if x > 1
+[p13:36] 13. Is the function defined by
+[p13:37]                                                  x + 5, if x ≤ 1
+[p13:38]                                        f ( x) = 
+[p13:39]                                                  x − 5, if x > 1
+[p13:40]        a continuous function?
+[p14:0] Discuss the continuity of the function f, where f is defined by
+[p14:1]                 3, if 0 ≤ x ≤ 1                               2 x, if x < 0
+[p14:2]                                                               
+[p14:3] 14.    f ( x) = 4, if 1 < x < 3               15.    f ( x) = 0, if 0 ≤ x ≤ 1
+[p14:4]                 5, if 3 ≤ x ≤ 10                              4 x, if x > 1
+[p14:5]                                                               
+[p14:6]              −2, if x ≤ − 1
+[p14:7]              
+[p14:8] 16. f ( x) = 2 x, if − 1 < x ≤ 1
+[p14:9]              2, if x > 1
+[p14:10]              
+[p14:11] 17. Find the relationship between a and b so that the function f defined by
+[p14:12]                                              ax + 1, if x ≤ 3
+[p14:13]                                     f ( x) = 
+[p14:14]                                              bx + 3, if x > 3
+[p14:15]     is continuous at x = 3.
+[p14:16] 18. For what value of λ is the function defined by
+[p14:17]                                        λ ( x 2 − 2 x), if x ≤ 0
+[p14:18]                               f ( x) = 
+[p14:19]                                         4 x + 1,       if x > 0
+[p14:20]       continuous at x = 0? What about continuity at x = 1?
+[p14:21] 19.   Show that the function defined by g (x) = x – [x] is discontinuous at all integral
+[p14:22]       points. Here [x] denotes the greatest integer less than or equal to x.
+[p14:23] 20.   Is the function defined by f (x) = x2 – sin x + 5 continuous at x = π?
+[p14:24] 21.   Discuss the continuity of the following functions:
+[p14:25]       (a) f (x) = sin x + cos x               (b) f (x) = sin x – cos x
+[p14:26]       (c) f (x) = sin x . cos x
+[p14:27] 22.   Discuss the continuity of the cosine, cosecant, secant and cotangent functions.
+[p14:28] 23.   Find all points of discontinuity of f, where
+[p14:29]                                        sin x
+[p14:30]                                               , if x < 0
+[p14:31]                              f ( x) =  x
+[p14:32]                                        x + 1, if x ≥ 0
+[p14:33] 24. Determine if f defined by
+[p14:34]                                           2    1
+[p14:35]                                           x sin , if x ≠ 0
+[p14:36]                                 f ( x) =       x
+[p14:37]                                          0,      if x = 0
+[p14:38]       is a continuous function?
+[p15:0] 25. Examine the continuity of f, where f is defined by
+[p15:1]                                         sin x − cos x, if x ≠ 0
+[p15:2]                                f ( x) = 
+[p15:3]                                          −1,           if x = 0
+[p15:4] Find the values of k so that the function f is continuous at the indicated point in Exercises
+[p15:5] 26 to 29.
+[p15:6]                  k cos x           π
+[p15:7]                  π − 2 x , if x ≠ 2                     π
+[p15:8] 26.    f ( x) =                               at x =
+[p15:9]                  3,                π                     2
+[p15:10]                              if x =
+[p15:11]                                   2
+[p15:12]                 kx , if x ≤ 2
+[p15:13]                       2
+[p15:14] 27.    f ( x) =                               at x = 2
+[p15:15]                  3,   if x > 2
+[p15:16]                  kx + 1, if x ≤ π
+[p15:17] 28.    f ( x) =                               at x = π
+[p15:18]                 cos x, if x > π
+[p15:19]                kx + 1, if x ≤ 5
+[p15:20] 29.  f ( x) =                     at x = 5
+[p15:21]               3x − 5, if x > 5
+[p15:22] 30. Find the values of a and b such that the function defined by
+[p15:23]                                         5,      if x ≤ 2
+[p15:24]                                         
+[p15:25]                                f ( x) = ax + b, if 2 < x < 10
+[p15:26]                                         21,     if x ≥ 10
+[p15:27]                                         
+[p15:28]       is a continuous function.
+[p15:29] 31.   Show that the function defined by f (x) = cos (x2) is a continuous function.
+[p15:30] 32.   Show that the function defined by f (x) = | cos x | is a continuous function.
+[p15:31] 33.   Examine that sin | x | is a continuous function.
+[p15:32] 34.   Find all the points of discontinuity of f defined by f (x) = | x | – | x + 1 |.

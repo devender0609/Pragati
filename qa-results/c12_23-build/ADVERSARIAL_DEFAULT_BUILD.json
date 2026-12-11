@@ -1,0 +1,203 @@
+{
+ "tool": "tools/build/adversarialDefaultBuild.mjs",
+ "ranAt": "2026-12-10T16:31:05.325Z",
+ "node": "v22.23.5",
+ "envLocalLeftBehind": false,
+ "cases": [
+  {
+   "id": "1",
+   "what": "npm run build, no preview flag anywhere",
+   "command": "npm run build",
+   "envLocal": null,
+   "inheritedEnv": {},
+   "expect": "absent",
+   "exit": 0,
+   "pluginLines": [],
+   "scan": {
+    "exit": 0,
+    "ok": true,
+    "files": 72,
+    "bytes": 4365658,
+    "drafts": 280,
+    "draftsFound": 0,
+    "violations": 0,
+    "permittedIdentityReferences": 2,
+    "sourceMaps": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "2",
+   "what": "npm run build, .env.local sets the preview flag",
+   "command": "npm run build",
+   "envLocal": "VITE_ENABLE_AUTHORED_LEARN_PREVIEW=true",
+   "inheritedEnv": {},
+   "expect": "absent",
+   "exit": 0,
+   "pluginLines": [],
+   "scan": {
+    "exit": 0,
+    "ok": true,
+    "files": 72,
+    "bytes": 4365658,
+    "drafts": 280,
+    "draftsFound": 0,
+    "violations": 0,
+    "permittedIdentityReferences": 2,
+    "sourceMaps": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "3",
+   "what": "npm run build, inherited shell variable sets the preview flag",
+   "command": "npm run build",
+   "envLocal": null,
+   "inheritedEnv": {
+    "VITE_ENABLE_AUTHORED_LEARN_PREVIEW": "true"
+   },
+   "expect": "absent",
+   "exit": 0,
+   "pluginLines": [],
+   "scan": {
+    "exit": 0,
+    "ok": true,
+    "files": 72,
+    "bytes": 4365658,
+    "drafts": 280,
+    "draftsFound": 0,
+    "violations": 0,
+    "permittedIdentityReferences": 2,
+    "sourceMaps": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "3b",
+   "what": "npm run build, inherited flag AND inherited preview-build confirmation",
+   "command": "npm run build",
+   "envLocal": null,
+   "inheritedEnv": {
+    "VITE_ENABLE_AUTHORED_LEARN_PREVIEW": "true",
+    "PRAGATI_AUTHORIZED_PREVIEW_BUILD": "1"
+   },
+   "expect": "absent",
+   "exit": 0,
+   "pluginLines": [],
+   "scan": {
+    "exit": 0,
+    "ok": true,
+    "files": 72,
+    "bytes": 4365658,
+    "drafts": 280,
+    "draftsFound": 0,
+    "violations": 0,
+    "permittedIdentityReferences": 2,
+    "sourceMaps": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "4",
+   "what": "npm run build:public",
+   "command": "npm run build:public",
+   "envLocal": null,
+   "inheritedEnv": {},
+   "expect": "absent",
+   "exit": 0,
+   "pluginLines": [],
+   "scan": {
+    "exit": 0,
+    "ok": true,
+    "files": 72,
+    "bytes": 4365658,
+    "drafts": 280,
+    "draftsFound": 0,
+    "violations": 0,
+    "permittedIdentityReferences": 2,
+    "sourceMaps": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "5",
+   "what": "npm run build:preview (explicit preview)",
+   "command": "npm run build:preview",
+   "envLocal": null,
+   "inheritedEnv": {},
+   "expect": "present",
+   "exit": 0,
+   "pluginLines": [],
+   "scan": {
+    "exit": 0,
+    "ok": true,
+    "files": 72,
+    "bytes": 7047117,
+    "drafts": 280,
+    "draftsFound": 280,
+    "violations": 1293,
+    "permittedIdentityReferences": 0,
+    "sourceMaps": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "6",
+   "what": "raw vite build, .env.local sets the preview flag",
+   "command": "npx vite build --outDir dist-raw --emptyOutDir",
+   "envLocal": "VITE_ENABLE_AUTHORED_LEARN_PREVIEW=true",
+   "inheritedEnv": {},
+   "expect": "refused",
+   "exit": 1,
+   "pluginLines": [
+    "Error: [authored-draft-exclusion] REFUSED: VITE_ENABLE_AUTHORED_LEARN_PREVIEW=true reached a production build without PRAGATI_AUTHORIZED_PREVIEW_BUILD=1. Draft lessons would be bundled. Use \"npm run build\" (public, the default) or \"npm run build:preview\" (internal preview)."
+   ],
+   "outputJsFiles": 0,
+   "refusedMessage": true,
+   "pass": true
+  },
+  {
+   "id": "7",
+   "what": "raw vite build, inherited shell variable sets the preview flag",
+   "command": "npx vite build --outDir dist-raw --emptyOutDir",
+   "envLocal": null,
+   "inheritedEnv": {
+    "VITE_ENABLE_AUTHORED_LEARN_PREVIEW": "true"
+   },
+   "expect": "refused",
+   "exit": 1,
+   "pluginLines": [
+    "Error: [authored-draft-exclusion] REFUSED: VITE_ENABLE_AUTHORED_LEARN_PREVIEW=true reached a production build without PRAGATI_AUTHORIZED_PREVIEW_BUILD=1. Draft lessons would be bundled. Use \"npm run build\" (public, the default) or \"npm run build:preview\" (internal preview)."
+   ],
+   "outputJsFiles": 0,
+   "refusedMessage": true,
+   "pass": true
+  },
+  {
+   "id": "8",
+   "what": "raw vite build, nothing set (low-level developer command)",
+   "command": "npx vite build --outDir dist-raw --emptyOutDir",
+   "envLocal": null,
+   "inheritedEnv": {},
+   "expect": "absent",
+   "exit": 0,
+   "pluginLines": [
+    "[authored-draft-exclusion] public build: unpublished authored lessons excluded (VITE_ENABLE_AUTHORED_LEARN_PREVIEW is not 'true')",
+    "[authored-draft-exclusion] scanned 72 files (4365615 bytes) for 1391 markers of 280 draft sections: 0 violations (2 permitted identity references: ncert_gp_c6_s7_4_lesson)"
+   ],
+   "scan": {
+    "exit": 0,
+    "ok": true,
+    "files": 72,
+    "bytes": 4365615,
+    "drafts": 280,
+    "draftsFound": 0,
+    "violations": 0,
+    "permittedIdentityReferences": 2,
+    "sourceMaps": 0
+   },
+   "pass": true
+  }
+ ],
+ "allPass": true
+}

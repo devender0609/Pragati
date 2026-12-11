@@ -1,0 +1,230 @@
+{
+ "checkpoint": "125",
+ "version": "0.84.0-c12.17-pilot-hardening",
+ "verdict": "CLASS_12_AUTHORIZED_AUTHORING_PILOT_HARDENED — AWAITING_NEXT_AUTHORING_AUTHORIZATION",
+ "qualification": [
+  "six-unit pilot only: C12-REL-05, C12-MAT-01..04, C12-VEC-01 (7 artifacts)",
+  "AI instructional review, not human review",
+  "remaining 80 units not authorized",
+  "nothing published",
+  "nothing deployed"
+ ],
+ "base": {
+  "archive": "pragati-c12_16-authoring-pilot-FIRST-GREEN.zip",
+  "sha256": "71a21317b69cb94ed441387261afa1f3f352b8c64fea32b203b90c4114ae8656",
+  "bytes": 131444649,
+  "preservedUnchanged": true
+ },
+ "stageArchivesPreserved": {
+  "A": {
+   "name": "pragati-c12_16-pilot-stageA-FIRST-GREEN.zip",
+   "bytes": 131377410,
+   "sha256": "266f2b32ce8609895529e09f1c5a794d2acd24efde30d591f5ad896039ffcf29"
+  },
+  "B": {
+   "name": "pragati-c12_16-pilot-stageB-FIRST-GREEN.zip",
+   "bytes": 131408614,
+   "sha256": "f09da3adf1f84864aacdffcd6a9ec10aa1937b8f69e6e4862f32313b0c849488"
+  },
+  "stageBHistory": "Stage C was temporarily removed before accumulated Stage B verification and packaging (disclosed in c12.16). CHECKPOINT_124_STAGE_A/B.json, CHECKPOINT_124_MANIFEST.json, the c12.16 report and the stage A/B/C inspection files are byte-identical to the first-green archive (12 files compared, 0 differ)."
+ },
+ "wipArchives": {
+  "1": {
+   "name": "pragati-c12_17-WIP-NOT-FIRST-GREEN-1.zip",
+   "bytes": 131465731,
+   "sha256": "98a52a80c68e6d0b6910541c296a86414285ba03f17431a9d424922d3627bf1d"
+  },
+  "2": {
+   "name": "pragati-c12_17-WIP-NOT-FIRST-GREEN-2.zip",
+   "bytes": 131508207,
+   "sha256": "2dce4ea361745bbb4086e285fb147afbfd66552313729e1b8ce4812bc66ffcb2"
+  },
+  "3": {
+   "name": "pragati-c12_17-WIP-NOT-FIRST-GREEN-3.zip",
+   "bytes": 131559588,
+   "sha256": "cf5d3fb84119f00c96e2e90da56f74729bf70c84c1416739688a7381075f4739"
+  }
+ },
+ "publicBundle": {
+  "rootCause": "The preview flag gated runtime catalogue visibility only. Every lesson payload was statically imported (authoredSections.ts and five modules that bypassed it), so vite build put all 266 draft sections of every grade into main/index chunks of the public build. No lazy chunks, no source maps and no static assets were involved.",
+  "rootCauseEvidence": "qa-results/c12_17-public-bundle/ROOT_CAUSE_c12_16_public_build_scan.json (c12.16 public build: 266/266 drafts, 1234 marker hits, 72 files, 6,800,778 bytes)",
+  "fix": "tools/build/authoredDraftExclusion.mjs (Vite plugin, all grades): in vite build with the flag not exactly 'true', the two payload modules are replaced by generated published-only modules, source maps are forced off, and closeBundle scans every output file and fails the build on any draft marker",
+  "finalPublic": {
+   "files": 72,
+   "bytes": 4325880,
+   "draftsFound": 0,
+   "violations": 0,
+   "permittedIdentityReferences": 2,
+   "sourceMaps": 0,
+   "evidence": "qa-results/c12_17-public-bundle/PUBLIC_build_exclusion.json"
+  },
+  "finalPreviewPositiveControl": {
+   "files": 72,
+   "bytes": 6813124,
+   "draftsFound": 266,
+   "evidence": "qa-results/c12_17-public-bundle/PREVIEW_build_positive_control.json"
+  },
+  "browserPublic": {
+   "grades": [
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "viewports": [
+    "390x844",
+    "1440x900"
+   ],
+   "problems": 0,
+   "checks": "catalogue, direct navigation via seeded progress, lookup in DOM and every downloaded script, admin previews",
+   "engine": "headless Chrome (Puppeteer)"
+  },
+  "browserPreviewNegativeControl": {
+   "problems": 0,
+   "meaning": "the same checks find the drafts in a preview build"
+  },
+  "adversarial": ".env.local with the flag 'true': a plain vite build is a preview build and fails the absent scan (as designed); npm run build:public / buildVerified public sets the flag explicitly and passes",
+  "deployed": false
+ },
+ "aiReview": {
+  "artifacts": 7,
+  "objectives": 24,
+  "statusBefore": {
+   "MAJOR": 3,
+   "MINOR": 3,
+   "ACCEPTABLE": 1
+  },
+  "statusAfter": {
+   "ACCEPTABLE": 7
+  },
+  "findings": {
+   "total": 14,
+   "major": 3,
+   "minor": 10,
+   "observation": 1,
+   "corrected": 13,
+   "open": 1
+  },
+  "openFinding": "AIR-VEC01-4 (observation: shared fraction typography in tuples)",
+  "notHumanReview": true
+ },
+ "granularity": {
+  "decisions": 4,
+  "confirmed": 4,
+  "productValidated": "one unit to several artifacts only (MAT-04)",
+  "notProductValidated": "several units to one artifact",
+  "C12-Q4": "OPEN"
+ },
+ "coverage": {
+  "canonicalUnits": 86,
+  "core": 84,
+  "prerequisite": 2,
+  "authoredDraftUnits": 6,
+  "artifacts": 7,
+  "uncovered": 80,
+  "queue": {
+   "AUTHORED_DRAFT": 6,
+   "NOT_STARTED": 80
+  },
+  "openObligations": 4,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0
+ },
+ "class11": {
+  "units": 93,
+  "artifacts": 90,
+  "coverage": "93/93",
+  "queue": 0,
+  "sent": 0,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0,
+  "packets": 25,
+  "status": "AWAITING_HUMAN_REVIEW",
+  "frozenDigest": "f3d2f242b5752487cee74e1c19d7acfde44b5df15f990484485c18f531b9b4aa"
+ },
+ "srcPinMinusFootprints": {
+  "files": 371,
+  "sha256": "bd8922c798b00e2b36b4763f6e698008f7588c1a4280344f4f1882dd19b5e138",
+  "computedFrom": "pragati-c12_15-decomposition-HARDENED.zip",
+  "excludes": "PILOT_SOURCE_FOOTPRINT and C12_17_HARDENING_FOOTPRINT"
+ },
+ "qa": {
+  "fullSuite": {
+   "filesDiscovered": 168,
+   "filesExecuted": 168,
+   "tests": 3488,
+   "passed": 3488,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0,
+   "batching": "single run"
+  },
+  "tsc": {
+   "exit": 0
+  },
+  "newTestFiles": {
+   "v0840C1217PublicBundle.test.ts": 9,
+   "v0840C1217PilotMath.test.tsx": 14,
+   "v0840C1217RenderGuard.test.tsx": 6,
+   "v0840C1217Hardening.test.ts": 7
+  },
+  "mutationHarness": {
+   "cases": 21,
+   "passed": 21,
+   "realEvidenceUnchanged": true
+  },
+  "regenerateFixedPoint": true,
+  "browserWalks": {
+   "chrome": {
+    "file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.c12_17.json",
+    "engine": "headless Google Chrome (Linux) via Puppeteer",
+    "runs": 35,
+    "problems": 0
+   },
+   "firefox": {
+    "file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.c12_17.firefox.json",
+    "engine": "Playwright 1.63.0 Firefox 155.0 (Linux build)",
+    "runs": 35,
+    "problems": 0
+   },
+   "webkit": {
+    "file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.c12_17.webkit.json",
+    "engine": "Playwright 1.63.0 WebKit 26.6 (Linux build; not Safari)",
+    "runs": 35,
+    "problems": 0
+   },
+   "viewports": [
+    "320x700",
+    "390x844",
+    "768x1024",
+    "1024x768",
+    "1440x900"
+   ],
+   "checks": "stages, required figure kinds visible, page overflow, clipping, matrix frames with no hidden columns, SVG label collisions, label-line crossings, vector-arrow placement, missing glyphs, raw-value leaks, console errors",
+   "notTested": "real devices, Safari on macOS/iOS, Android browsers, screen readers",
+   "screenshots": "qa-results/c12_17-browser/screenshots (210 PNG: 7 artifacts x 5 widths x 2 stages x 3 engines)"
+  },
+  "matrixOverflowNegativeControl": "qa-results/c12_17-browser/MATRIX_OVERFLOW_NEGATIVE_CONTROL_before_fix.json (5 failures at 320 px on the build before the fix)",
+  "glyphDetectorControl": "qa-results/c12_17-browser/GLYPH_DETECTOR_CONTROL.json (U+20D7 and private-use code points detected as missing)",
+  "allFamilyPresence": {
+   "file": "class12-source/inspection/CLASS12_PILOT_ALL_FAMILY_PRESENCE.c12_17.txt",
+   "familiesWithNoFigure": 0
+  }
+ },
+ "dependencies": {
+  "lockfileVersion": 3,
+  "lockEntriesWithIntegrity": "403 of 403",
+  "npmCiEmptyCache": {
+   "exit": 0,
+   "added": 357,
+   "tarballsFetched": 353
+  },
+  "log": "qa-results/c12_17-deps/NPM_CI_CLEAN_INSTALL.log",
+  "puppeteerBrowserDownload": "skipped (PUPPETEER_SKIP_DOWNLOAD=1); browser QA used the system Chrome",
+  "node_modulesPackaged": false
+ },
+ "reproduce": "npm ci; bash tools/class12/regenerate.sh; python3 -I tools/class12/checkpoint125Manifest.py --verify; npm run build:public; npm run build:preview"
+}

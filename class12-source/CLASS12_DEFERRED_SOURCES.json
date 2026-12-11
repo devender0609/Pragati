@@ -1,0 +1,54 @@
+{
+ "generatedBy": "tools/class12/buildPolicyRegister.py (checkpoint 119, c12.11)",
+ "purpose": "Durable register of source families outside the core Learn set, and of the gates they will block.",
+ "sources": [
+  {
+   "source": "NCERT Exemplar Problems, Mathematics, Class XII",
+   "classification": "PRACTICE_AND_PROBLEM_SOLVING_SOURCE",
+   "status": "DEFERRED",
+   "acquired": false,
+   "prescribedBy": "CBSE 041 2026-27 prescribed-book list",
+   "blocks": [
+    "Exemplar-aligned practice",
+    "advanced problem sets",
+    "assessment content"
+   ],
+   "doesNotBlock": [
+    "core Learn decomposition"
+   ],
+   "prohibitions": [
+    "do not claim Exemplar coverage"
+   ]
+  },
+  {
+   "source": "NCERT Laboratory Manual, Mathematics, Class XII",
+   "classification": "REQUIRED_INTERNAL_ASSESSMENT_ACTIVITY_SOURCE",
+   "status": "DEFERRED_NOT_WAIVED",
+   "acquired": false,
+   "prescribedBy": "CBSE 041 2026-27 internal assessment: activities from the NCERT Laboratory Manual",
+   "requiredComponent": {
+    "periodicTests": 10,
+    "mathematicsActivities": 10,
+    "activitiesRequired": 10,
+    "weightage": {
+     "record\n               keeping": 5,
+     "year end test": 3,
+     "viva-voce": 2
+    },
+    "readFrom": "CLASS12_CBSE_REREAD.json (archived syllabus bytes)"
+   },
+   "blocks": [
+    "any activity authoring or activity unit",
+    "internal-assessment component completeness",
+    "any claim that the full CBSE instructional and assessment programme is complete"
+   ],
+   "doesNotBlock": [
+    "core Learn decomposition"
+   ],
+   "prohibitions": [
+    "do not classify the activity component as optional enrichment",
+    "do not invent activity titles, activity denominators or assessment tasks without the actual Lab Manual"
+   ]
+  }
+ ]
+}

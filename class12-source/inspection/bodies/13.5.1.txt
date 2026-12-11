@@ -1,0 +1,14 @@
+[p18:35] 13.5.1 Partition of a sample space
+[p18:36] A set of events E1, E2, ..., En is said to represent a partition of the sample space S if
+[p18:37]       (a) Ei ∩ Ej = φ, i ≠ j, i, j = 1, 2, 3, ..., n
+[p19:0]        (b) E1 ∪ Ε2 ∪ ... ∪ En= S and
+[p19:1]        (c) P(Ei) > 0 for all i = 1, 2, ..., n.
+[p19:2]      In other words, the events E1, E2, ..., En represent a partition of the sample space
+[p19:3] S if they are pairwise disjoint, exhaustive and have nonzero probabilities.
+[p19:4]     As an example, we see that any nonempty event E and its complement E′ form a
+[p19:5] partition of the sample space S since they satisfy E ∩ E′ = φ and E ∪ E′ = S.
+[p19:6]      From the Venn diagram in Fig 13.3, one can easily observe that if E and F are any
+[p19:7] two events associated with a sample space S, then the set {E ∩ F′, E ∩ F, E′ ∩ F, E′ ∩ F′}
+[p19:8] is a partition of the sample space S. It may be mentioned that the partition of a sample
+[p19:9] space is not unique. There can be several partitions of the same sample space.
+[p19:10]       We shall now prove a theorem known as Theorem of total probability.

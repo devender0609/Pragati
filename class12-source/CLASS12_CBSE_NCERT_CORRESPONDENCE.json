@@ -1,0 +1,2956 @@
+{
+ "generatedBy": "tools/class12/buildCorrespondence.py (checkpoint 118, c12.10)",
+ "invariant": "13 CBSE topics are not assumed to be 13 NCERT chapters; every status below is computed from where the topic's items are found in the NCERT text.",
+ "cbseSource": {
+  "file": "class12-source/pdfs/Maths_SecP2_2026-27.pdf",
+  "sha256": "5bf4105d4076189fe00b879fd6d41ffadec87a894a078a7fb912b2f219769572",
+  "pdfPages": 12
+ },
+ "topics": [
+  {
+   "cbseUnit": "I",
+   "cbseTopicNo": 1,
+   "cbseTopic": "Relations and Functions",
+   "status": "MULTI_SECTION",
+   "ncertChapters": [
+    1
+   ],
+   "ownerSections": [
+    "1.2",
+    "1.3"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "1.2",
+    "1.3"
+   ],
+   "items": [
+    {
+     "cbseItem": "reflexive, symmetric, transitive relations",
+     "patterns": [
+      "reflexive",
+      "transitive"
+     ],
+     "status": "FOUND",
+     "ownerSection": "1.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "1.4",
+      "1.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "equivalence relations",
+     "patterns": [
+      "equivalence relation"
+     ],
+     "status": "FOUND",
+     "ownerSection": "1.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "1.4",
+      "1.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "one to one functions",
+     "patterns": [
+      "one-one|one to one|injective"
+     ],
+     "status": "FOUND",
+     "ownerSection": "1.3",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "1.4",
+      "1.END_MATTER",
+      "2.1",
+      "2.2"
+     ]
+    },
+    {
+     "cbseItem": "onto functions",
+     "patterns": [
+      "\\bonto\\b|surjective"
+     ],
+     "status": "FOUND",
+     "ownerSection": "1.3",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "1.4",
+      "1.END_MATTER",
+      "11.5",
+      "2.1",
+      "2.2"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "I",
+   "cbseTopicNo": 2,
+   "cbseTopic": "Inverse Trigonometric Functions",
+   "status": "MULTI_SECTION",
+   "ncertChapters": [
+    2
+   ],
+   "ownerSections": [
+    "2.2"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "2.2"
+   ],
+   "items": [
+    {
+     "cbseItem": "definition, range, domain of inverse trigonometric functions",
+     "patterns": [
+      "domain .{0,60}range|range .{0,60}domain"
+     ],
+     "status": "FOUND",
+     "ownerSection": "2.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "1.1",
+      "2.END_MATTER",
+      "5.2"
+     ]
+    },
+    {
+     "cbseItem": "principal value branch",
+     "patterns": [
+      "principal value branch"
+     ],
+     "status": "FOUND",
+     "ownerSection": "2.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "2.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "graphs of inverse trigonometric functions",
+     "patterns": [
+      "graph of (the )?(function )?y\\s*=\\s*sin\\s*[–−-]\\s*1|graphs? of (the )?inverse"
+     ],
+     "status": "FOUND",
+     "ownerSection": "2.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": []
+    }
+   ]
+  },
+  {
+   "cbseUnit": "II",
+   "cbseTopicNo": 1,
+   "cbseTopic": "Matrices",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    3
+   ],
+   "ownerSections": [
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7"
+   ],
+   "items": [
+    {
+     "cbseItem": "concept, notation, order of a matrix",
+     "patterns": [
+      "order of (a|the) matrix|matrix of order"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "3.3",
+      "3.4",
+      "3.7",
+      "3.END_MATTER",
+      "4.2",
+      "4.5",
+      "4.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "equality of matrices",
+     "patterns": [
+      "equality of matrices|equal matrices|two matrices .{0,30}are said to be equal"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.3",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "3.7"
+     ]
+    },
+    {
+     "cbseItem": "types of matrices; zero and identity matrix",
+     "patterns": [
+      "identity matrix"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.3",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "3.4",
+      "3.6",
+      "3.END_MATTER",
+      "4.5"
+     ]
+    },
+    {
+     "cbseItem": "transpose of a matrix",
+     "patterns": [
+      "transpose of (a|the) matrix"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "symmetric and skew symmetric matrices",
+     "patterns": [
+      "skew symmetric"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.6",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "3.5",
+      "3.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "addition of matrices",
+     "patterns": [
+      "addition of matrices"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "multiplication of a matrix by a scalar",
+     "patterns": [
+      "multiplication of a matrix by a scalar|scalar multiple"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "simple properties of addition and scalar multiplication",
+     "patterns": [
+      "properties of matrix addition",
+      "properties of scalar multiplication"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "multiplication of matrices",
+     "patterns": [
+      "multiplication of matrices"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "non-commutativity of multiplication",
+     "patterns": [
+      "(not|non)[ -]?commutative"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.4",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "10.6"
+     ]
+    },
+    {
+     "cbseItem": "non-zero matrices whose product is the zero matrix",
+     "patterns": [
+      "product of two non-?zero matrices|zero matrix as the product|AB\\s*=\\s*O"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.4",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "3.7"
+     ]
+    },
+    {
+     "cbseItem": "invertible matrices and uniqueness of inverse",
+     "patterns": [
+      "uniqueness of inverse|inverse of a square matrix, if it exists, is unique"
+     ],
+     "status": "FOUND",
+     "ownerSection": "3.7",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "3.END_MATTER"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "II",
+   "cbseTopicNo": 2,
+   "cbseTopic": "Determinants",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    4
+   ],
+   "ownerSections": [
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6"
+   ],
+   "items": [
+    {
+     "cbseItem": "determinant of a square matrix (up to 3 x 3)",
+     "patterns": [
+      "determinant of a matrix of order (three|3)"
+     ],
+     "status": "FOUND",
+     "ownerSection": "4.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "minors and co-factors",
+     "patterns": [
+      "\\bminor\\b",
+      "cofactor|co-factor"
+     ],
+     "status": "FOUND",
+     "ownerSection": "4.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "4.1",
+      "4.5",
+      "4.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "area of a triangle",
+     "patterns": [
+      "area of (a|the) triangle"
+     ],
+     "status": "FOUND",
+     "ownerSection": "4.3",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "10.6",
+      "4.1",
+      "4.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "adjoint and inverse of a square matrix",
+     "patterns": [
+      "adjoint"
+     ],
+     "status": "FOUND",
+     "ownerSection": "4.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "4.1"
+     ]
+    },
+    {
+     "cbseItem": "consistency/inconsistency of a system of linear equations",
+     "patterns": [
+      "\\binconsistent\\b"
+     ],
+     "status": "FOUND",
+     "ownerSection": "4.6",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "4.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "solving linear equations using inverse of a matrix",
+     "patterns": [
+      "solution of (a )?system of linear equations using inverse"
+     ],
+     "status": "FOUND",
+     "ownerSection": "4.6",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    }
+   ]
+  },
+  {
+   "cbseUnit": "III",
+   "cbseTopicNo": 1,
+   "cbseTopic": "Continuity and Differentiability",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    5
+   ],
+   "ownerSections": [
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7"
+   ],
+   "items": [
+    {
+     "cbseItem": "continuity",
+     "patterns": [
+      "\\bcontinuous at\\b"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "5.3",
+      "5.END_MATTER",
+      "6.3",
+      "6.4",
+      "6.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "differentiability",
+     "patterns": [
+      "differentiable at"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.3",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "6.4",
+      "6.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "chain rule / derivative of composite functions",
+     "patterns": [
+      "chain rule"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.3",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.END_MATTER",
+      "6.2",
+      "6.4",
+      "6.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "derivatives of inverse trigonometric functions",
+     "patterns": [
+      "derivatives? of inverse trigonometric"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.3",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "derivative of implicit functions",
+     "patterns": [
+      "implicit function"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.3",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "6.1"
+     ]
+    },
+    {
+     "cbseItem": "concept of exponential and logarithmic functions",
+     "patterns": [
+      "exponential function"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.4",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "6.1"
+     ]
+    },
+    {
+     "cbseItem": "derivatives of logarithmic and exponential functions",
+     "patterns": [
+      "derivative of (e\\s*x|log)"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.4",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "logarithmic differentiation",
+     "patterns": [
+      "logarithmic differentiation"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "5.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "derivative of functions in parametric form",
+     "patterns": [
+      "parametric form"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.6",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "second order derivatives",
+     "patterns": [
+      "second order derivative"
+     ],
+     "status": "FOUND",
+     "ownerSection": "5.7",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "6.4"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "III",
+   "cbseTopicNo": 2,
+   "cbseTopic": "Applications of Derivatives",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    6
+   ],
+   "ownerSections": [
+    "6.2",
+    "6.3",
+    "6.4"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "6.2",
+    "6.3",
+    "6.4"
+   ],
+   "items": [
+    {
+     "cbseItem": "rate of change of quantities",
+     "patterns": [
+      "rate of change"
+     ],
+     "status": "FOUND",
+     "ownerSection": "6.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "6.1",
+      "6.4",
+      "6.END_MATTER",
+      "7.2"
+     ]
+    },
+    {
+     "cbseItem": "increasing/decreasing functions",
+     "patterns": [
+      "increasing (function|on)",
+      "decreasing"
+     ],
+     "status": "FOUND",
+     "ownerSection": "6.3",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "6.1",
+      "6.2",
+      "6.4",
+      "6.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "maxima and minima",
+     "patterns": [
+      "local maxim"
+     ],
+     "status": "FOUND",
+     "ownerSection": "6.4",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "6.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "first derivative test (for local extrema)",
+     "patterns": [
+      "\\(first derivative test\\)"
+     ],
+     "status": "FOUND",
+     "ownerSection": "6.4",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "second derivative test",
+     "patterns": [
+      "second derivative test"
+     ],
+     "status": "FOUND",
+     "ownerSection": "6.4",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "6.END_MATTER"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "III",
+   "cbseTopicNo": 3,
+   "cbseTopic": "Integrals",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    7
+   ],
+   "ownerSections": [
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10"
+   ],
+   "items": [
+    {
+     "cbseItem": "integration as inverse process of differentiation",
+     "patterns": [
+      "inverse process of differentiation"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "7.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "integration by substitution",
+     "patterns": [
+      "integration by substitution"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.3",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "7.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "integration by partial fractions",
+     "patterns": [
+      "partial fractions"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "7.3",
+      "7.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "integration by parts",
+     "patterns": [
+      "integration by parts"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.6",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "7.3",
+      "7.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "∫ eˣ[f(x)+f′(x)]dx (a case of integration by parts)",
+     "patterns": [
+      "integral of the type"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.6",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "7.4"
+     ]
+    },
+    {
+     "cbseItem": "integrals of the listed standard types (x²±a², a²−x², ax²+bx+c, px+q)",
+     "patterns": [
+      "ax\\s*2\\s*\\+\\s*bx\\s*\\+\\s*c"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.4",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "7.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "integrals of √(a²±x²), √(x²−a²), √(ax²+bx+c)",
+     "patterns": [
+      "integrals? of some more types"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.6",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "definite integral: notation, limits, value F(b) − F(a) [presupposed by 'evaluation of definite integrals']",
+     "patterns": [
+      "lower limit of the integral"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.7",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "Fundamental Theorem of Calculus (without proof)",
+     "patterns": [
+      "fundamental theorem of (integral )?calculus"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.8",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "7.1",
+      "7.END_MATTER",
+      "8.2"
+     ]
+    },
+    {
+     "cbseItem": "basic properties of definite integrals",
+     "patterns": [
+      "properties of definite integrals"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.10",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "evaluation of definite integrals",
+     "patterns": [
+      "evaluation of definite integral|evaluate the (following )?definite integral"
+     ],
+     "status": "FOUND",
+     "ownerSection": "7.9",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "7.8",
+      "7.END_MATTER"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "III",
+   "cbseTopicNo": 4,
+   "cbseTopic": "Application of the Integrals",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    8
+   ],
+   "ownerSections": [
+    "8.2"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "8.2"
+   ],
+   "items": [
+    {
+     "cbseItem": "area under simple curves",
+     "patterns": [
+      "area under"
+     ],
+     "status": "FOUND",
+     "ownerSection": "8.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "8.1",
+      "8.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "area for lines, circles, parabolas, ellipses (standard form)",
+     "patterns": [
+      "ellipse",
+      "parabola"
+     ],
+     "status": "FOUND",
+     "ownerSection": "8.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "1.END_MATTER",
+      "6.3",
+      "6.4",
+      "6.END_MATTER",
+      "8.1",
+      "9.END_MATTER"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "III",
+   "cbseTopicNo": 5,
+   "cbseTopic": "Differential Equations",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    9
+   ],
+   "ownerSections": [
+    "9.2",
+    "9.3",
+    "9.4"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "9.2",
+    "9.3",
+    "9.4"
+   ],
+   "items": [
+    {
+     "cbseItem": "definition of a differential equation",
+     "patterns": [
+      "differential equation"
+     ],
+     "status": "FOUND",
+     "ownerSection": "9.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "9.1",
+      "9.3",
+      "9.4",
+      "9.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "order and degree",
+     "patterns": [
+      "order of a differential equation",
+      "degree of a differential equation"
+     ],
+     "status": "FOUND",
+     "ownerSection": "9.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "9.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "general and particular solutions",
+     "patterns": [
+      "general solution",
+      "particular solution"
+     ],
+     "status": "FOUND",
+     "ownerSection": "9.3",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "9.1",
+      "9.4",
+      "9.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "separation of variables",
+     "patterns": [
+      "variables?\\s+separable|separation of variables"
+     ],
+     "status": "FOUND",
+     "ownerSection": "9.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "9.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "homogeneous differential equations of first order and first degree",
+     "patterns": [
+      "homogeneous differential equation"
+     ],
+     "status": "FOUND",
+     "ownerSection": "9.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "9.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "linear differential equations dy/dx + py = q and dx/dy + px = q",
+     "patterns": [
+      "linear differential equation"
+     ],
+     "status": "FOUND",
+     "ownerSection": "9.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "9.END_MATTER"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "IV",
+   "cbseTopicNo": 1,
+   "cbseTopic": "Vectors",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    10
+   ],
+   "ownerSections": [
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5",
+    "10.6"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5",
+    "10.6"
+   ],
+   "items": [
+    {
+     "cbseItem": "vectors and scalars; magnitude and direction",
+     "patterns": [
+      "\\bmagnitude\\b"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "10.1",
+      "10.3",
+      "10.4",
+      "10.5",
+      "10.6",
+      "10.END_MATTER",
+      "11.5",
+      "9.4"
+     ]
+    },
+    {
+     "cbseItem": "direction cosines and direction ratios of a vector",
+     "patterns": [
+      "direction cosines of (a|the) vector"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "10.5",
+      "10.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "types of vectors (equal, unit, zero, parallel, collinear)",
+     "patterns": [
+      "unit vector",
+      "collinear"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.3",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "10.5",
+      "10.6",
+      "10.END_MATTER",
+      "11.2",
+      "11.5",
+      "4.3"
+     ]
+    },
+    {
+     "cbseItem": "position vector of a point; negative of a vector",
+     "patterns": [
+      "position vector"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "10.5",
+      "10.6",
+      "10.END_MATTER",
+      "11.3",
+      "11.5"
+     ]
+    },
+    {
+     "cbseItem": "components of a vector",
+     "patterns": [
+      "components? of (a|the) vector|scalar components"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "10.6",
+      "10.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "addition of vectors",
+     "patterns": [
+      "addition of vectors|triangle law"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "10.5"
+     ]
+    },
+    {
+     "cbseItem": "multiplication of a vector by a scalar",
+     "patterns": [
+      "multiplication of a vector by a scalar"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "section formula (position vector dividing a segment in a ratio)",
+     "patterns": [
+      "section formula|divid\\w* .{0,40}in the ratio"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "scalar (dot) product: definition, geometry, properties, application",
+     "patterns": [
+      "scalar \\(or dot\\) product|dot product"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.6",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "vector (cross) product",
+     "patterns": [
+      "vector \\(or cross\\) product|cross product"
+     ],
+     "status": "FOUND",
+     "ownerSection": "10.6",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "10.END_MATTER"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "IV",
+   "cbseTopicNo": 2,
+   "cbseTopic": "Three-dimensional Geometry",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    11
+   ],
+   "ownerSections": [
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5"
+   ],
+   "items": [
+    {
+     "cbseItem": "direction cosines and direction ratios of a line joining two points",
+     "patterns": [
+      "direction ratios of the line (segment )?joining"
+     ],
+     "status": "FOUND",
+     "ownerSection": "11.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "Cartesian and vector equation of a line",
+     "patterns": [
+      "vector (and cartesian )?equation of (a|the) line|cartesian equation"
+     ],
+     "status": "FOUND",
+     "ownerSection": "11.3",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "11.5",
+      "11.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "skew lines",
+     "patterns": [
+      "skew lines"
+     ],
+     "status": "FOUND",
+     "ownerSection": "11.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "11.1",
+      "11.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "shortest distance between two lines",
+     "patterns": [
+      "shortest distance"
+     ],
+     "status": "FOUND",
+     "ownerSection": "11.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "11.1",
+      "11.END_MATTER",
+      "6.4"
+     ]
+    },
+    {
+     "cbseItem": "angle between two lines",
+     "patterns": [
+      "angle between (the )?two lines"
+     ],
+     "status": "FOUND",
+     "ownerSection": "11.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "11.1",
+      "11.END_MATTER"
+     ]
+    }
+   ]
+  },
+  {
+   "cbseUnit": "V",
+   "cbseTopicNo": 1,
+   "cbseTopic": "Linear Programming",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    12
+   ],
+   "ownerSections": [
+    "12.2"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "12.2"
+   ],
+   "items": [
+    {
+     "cbseItem": "constraints, objective function, optimisation terminology",
+     "patterns": [
+      "objective function"
+     ],
+     "status": "FOUND",
+     "ownerSection": "12.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": [
+      "12.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "graphical method of solution in two variables",
+     "patterns": [
+      "graphical method"
+     ],
+     "status": "FOUND",
+     "ownerSection": "12.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "12.1"
+     ]
+    },
+    {
+     "cbseItem": "feasible and infeasible regions (bounded or unbounded)",
+     "patterns": [
+      "feasible region"
+     ],
+     "status": "FOUND",
+     "ownerSection": "12.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "feasible and infeasible solutions; optimal feasible solution",
+     "patterns": [
+      "optimal (feasible )?solution"
+     ],
+     "status": "FOUND",
+     "ownerSection": "12.2",
+     "ownershipBasis": "FIRST_IN_MAIN_CHAPTER",
+     "alsoMentionedIn": []
+    }
+   ]
+  },
+  {
+   "cbseUnit": "VI",
+   "cbseTopicNo": 1,
+   "cbseTopic": "Probability",
+   "status": "DIRECT_MATCH",
+   "ncertChapters": [
+    13
+   ],
+   "ownerSections": [
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5"
+   ],
+   "sourceKind": "NCERT",
+   "ncertOwner": [
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5"
+   ],
+   "items": [
+    {
+     "cbseItem": "conditional probability",
+     "patterns": [
+      "conditional probability"
+     ],
+     "status": "FOUND",
+     "ownerSection": "13.2",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "13.1",
+      "13.3",
+      "13.5",
+      "13.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "multiplication theorem on probability",
+     "patterns": [
+      "multiplication theorem"
+     ],
+     "status": "FOUND",
+     "ownerSection": "13.3",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "4.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "independent events",
+     "patterns": [
+      "independent events"
+     ],
+     "status": "FOUND",
+     "ownerSection": "13.4",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": []
+    },
+    {
+     "cbseItem": "total probability",
+     "patterns": [
+      "total probability"
+     ],
+     "status": "FOUND",
+     "ownerSection": "13.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "13.END_MATTER"
+     ]
+    },
+    {
+     "cbseItem": "Bayes' theorem",
+     "patterns": [
+      "bayes"
+     ],
+     "status": "FOUND",
+     "ownerSection": "13.5",
+     "ownershipBasis": "HEADING",
+     "alsoMentionedIn": [
+      "13.1",
+      "13.END_MATTER"
+     ]
+    }
+   ]
+  }
+ ],
+ "statusCounts": {
+  "DIRECT_MATCH": 11,
+  "PARTIAL_MATCH": 0,
+  "MULTI_SECTION": 2,
+  "MULTI_CHAPTER": 0,
+  "SCOPE_FRAGMENT": 0,
+  "CBSE_ONLY": 0,
+  "NCERT_ENRICHMENT": 0,
+  "UNRESOLVED": 0
+ },
+ "ncertSectionsOwningNoCbseItem": [
+  {
+   "section": "1.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "1.4",
+   "title": "Composition of Functions and Invertible Function",
+   "kind": "NCERT_ENRICHMENT_CANDIDATE"
+  },
+  {
+   "section": "2.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "2.3",
+   "title": "Properties of Inverse Trigonometric Functions",
+   "kind": "NCERT_ENRICHMENT_CANDIDATE"
+  },
+  {
+   "section": "3.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "4.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "5.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "6.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "7.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "8.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "9.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "10.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "11.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "12.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  },
+  {
+   "section": "13.1",
+   "title": "Introduction",
+   "kind": "INTRODUCTION"
+  }
+ ],
+ "subsections": [
+  {
+   "subsection": "3.2.1",
+   "title": "Order of a matrix",
+   "parent": "3.2",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "3.3.1",
+   "title": "Equality of matrices",
+   "parent": "3.3",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "3.4.1",
+   "title": "Addition of matrices",
+   "parent": "3.4",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "3.4.2",
+   "title": "Multiplication of a matrix by a scalar",
+   "parent": "3.4",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "3.4.3",
+   "title": "Properties of matrix addition",
+   "parent": "3.4",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "3.4.4",
+   "title": "Properties of scalar multiplication of a matrix",
+   "parent": "3.4",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "3.4.5",
+   "title": "Multiplication of matrices",
+   "parent": "3.4",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "3.4.6",
+   "title": "Properties of multiplication of matrices",
+   "parent": "3.4",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "3.5.1",
+   "title": "Properties of transpose of the matrices",
+   "parent": "3.5",
+   "cbseTopicsMentioned": []
+  },
+  {
+   "subsection": "4.2.1",
+   "title": "Determinant of a matrix of order one",
+   "parent": "4.2",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "4.2.2",
+   "title": "Determinant of a matrix of order two",
+   "parent": "4.2",
+   "cbseTopicsMentioned": [
+    "II.1"
+   ]
+  },
+  {
+   "subsection": "4.2.3",
+   "title": "Determinant of a matrix of order 3 × 3",
+   "parent": "4.2",
+   "cbseTopicsMentioned": [
+    "II.1",
+    "II.2"
+   ]
+  },
+  {
+   "subsection": "4.5.1",
+   "title": "Adjoint of a matrix",
+   "parent": "4.5",
+   "cbseTopicsMentioned": [
+    "II.1",
+    "II.2"
+   ]
+  },
+  {
+   "subsection": "4.6.1",
+   "title": "Solution of system of linear equations using inverse of a matrix",
+   "parent": "4.6",
+   "cbseTopicsMentioned": [
+    "II.2"
+   ]
+  },
+  {
+   "subsection": "5.2.1",
+   "title": "Algebra of continuous functions",
+   "parent": "5.2",
+   "cbseTopicsMentioned": [
+    "I.2",
+    "III.1"
+   ]
+  },
+  {
+   "subsection": "5.3.1",
+   "title": "Derivatives of composite functions",
+   "parent": "5.3",
+   "cbseTopicsMentioned": [
+    "III.1"
+   ]
+  },
+  {
+   "subsection": "5.3.2",
+   "title": "Derivatives of implicit functions",
+   "parent": "5.3",
+   "cbseTopicsMentioned": [
+    "III.1"
+   ]
+  },
+  {
+   "subsection": "5.3.3",
+   "title": "Derivatives of inverse trigonometric functions",
+   "parent": "5.3",
+   "cbseTopicsMentioned": [
+    "III.1"
+   ]
+  },
+  {
+   "subsection": "6.4.1",
+   "title": "Maximum and Minimum Values of a Function in a Closed Interval",
+   "parent": "6.4",
+   "cbseTopicsMentioned": [
+    "III.1",
+    "III.2"
+   ]
+  },
+  {
+   "subsection": "7.2.1",
+   "title": "Some properties of indefinite integral",
+   "parent": "7.2",
+   "cbseTopicsMentioned": []
+  },
+  {
+   "subsection": "7.3.1",
+   "title": "Integration by substitution",
+   "parent": "7.3",
+   "cbseTopicsMentioned": [
+    "III.3"
+   ]
+  },
+  {
+   "subsection": "7.3.2",
+   "title": "Integration using trigonometric identities",
+   "parent": "7.3",
+   "cbseTopicsMentioned": []
+  },
+  {
+   "subsection": "7.6.1",
+   "title": "Integral of the type ∫ eˣ [f(x) + f′(x)] dx",
+   "parent": "7.6",
+   "cbseTopicsMentioned": [
+    "III.3"
+   ]
+  },
+  {
+   "subsection": "7.6.2",
+   "title": "Integrals of some more types",
+   "parent": "7.6",
+   "cbseTopicsMentioned": [
+    "III.3"
+   ]
+  },
+  {
+   "subsection": "7.8.1",
+   "title": "Area function",
+   "parent": "7.8",
+   "cbseTopicsMentioned": []
+  },
+  {
+   "subsection": "7.8.2",
+   "title": "First fundamental theorem of integral calculus",
+   "parent": "7.8",
+   "cbseTopicsMentioned": [
+    "III.3"
+   ]
+  },
+  {
+   "subsection": "7.8.3",
+   "title": "Second fundamental theorem of integral calculus",
+   "parent": "7.8",
+   "cbseTopicsMentioned": [
+    "III.3"
+   ]
+  },
+  {
+   "subsection": "9.2.1",
+   "title": "Order of a differential equation",
+   "parent": "9.2",
+   "cbseTopicsMentioned": [
+    "III.5"
+   ]
+  },
+  {
+   "subsection": "9.2.2",
+   "title": "Degree of a differential equation",
+   "parent": "9.2",
+   "cbseTopicsMentioned": [
+    "III.5"
+   ]
+  },
+  {
+   "subsection": "9.4.1",
+   "title": "Differential equations with variables separable",
+   "parent": "9.4",
+   "cbseTopicsMentioned": [
+    "III.5"
+   ]
+  },
+  {
+   "subsection": "9.4.2",
+   "title": "Homogeneous differential equations",
+   "parent": "9.4",
+   "cbseTopicsMentioned": [
+    "III.5"
+   ]
+  },
+  {
+   "subsection": "9.4.3",
+   "title": "Linear differential equations",
+   "parent": "9.4",
+   "cbseTopicsMentioned": [
+    "III.5",
+    "IV.1"
+   ]
+  },
+  {
+   "subsection": "10.5.1",
+   "title": "Components of a vector",
+   "parent": "10.5",
+   "cbseTopicsMentioned": [
+    "IV.1"
+   ]
+  },
+  {
+   "subsection": "10.5.2",
+   "title": "Vector joining two points",
+   "parent": "10.5",
+   "cbseTopicsMentioned": [
+    "IV.1"
+   ]
+  },
+  {
+   "subsection": "10.5.3",
+   "title": "Section formula",
+   "parent": "10.5",
+   "cbseTopicsMentioned": [
+    "IV.1"
+   ]
+  },
+  {
+   "subsection": "10.6.1",
+   "title": "Scalar (or dot) product of two vectors",
+   "parent": "10.6",
+   "cbseTopicsMentioned": [
+    "IV.1"
+   ]
+  },
+  {
+   "subsection": "10.6.2",
+   "title": "Projection of a vector on a line",
+   "parent": "10.6",
+   "cbseTopicsMentioned": [
+    "IV.1"
+   ]
+  },
+  {
+   "subsection": "10.6.3",
+   "title": "Vector (or cross) product of two vectors",
+   "parent": "10.6",
+   "cbseTopicsMentioned": [
+    "II.1",
+    "II.2",
+    "IV.1"
+   ]
+  },
+  {
+   "subsection": "11.2.1",
+   "title": "Direction cosines of a line passing through two points",
+   "parent": "11.2",
+   "cbseTopicsMentioned": [
+    "IV.1",
+    "IV.2"
+   ]
+  },
+  {
+   "subsection": "11.3.1",
+   "title": "Equation of a line through a given point and parallel to given vector",
+   "parent": "11.3",
+   "cbseTopicsMentioned": [
+    "IV.1",
+    "IV.2"
+   ]
+  },
+  {
+   "subsection": "11.5.1",
+   "title": "Distance between two skew lines",
+   "parent": "11.5",
+   "cbseTopicsMentioned": [
+    "IV.1",
+    "IV.2"
+   ]
+  },
+  {
+   "subsection": "11.5.2",
+   "title": "Distance between parallel lines",
+   "parent": "11.5",
+   "cbseTopicsMentioned": [
+    "IV.1",
+    "IV.2"
+   ]
+  },
+  {
+   "subsection": "12.2.1",
+   "title": "Mathematical formulation of the problem",
+   "parent": "12.2",
+   "cbseTopicsMentioned": [
+    "V.1"
+   ]
+  },
+  {
+   "subsection": "12.2.2",
+   "title": "Graphical method of solving linear programming problems",
+   "parent": "12.2",
+   "cbseTopicsMentioned": [
+    "V.1"
+   ]
+  },
+  {
+   "subsection": "13.2.1",
+   "title": "Properties of conditional probability",
+   "parent": "13.2",
+   "cbseTopicsMentioned": [
+    "VI.1"
+   ]
+  },
+  {
+   "subsection": "13.5.1",
+   "title": "Partition of a sample space",
+   "parent": "13.5",
+   "cbseTopicsMentioned": [
+    "VI.1"
+   ]
+  },
+  {
+   "subsection": "13.5.2",
+   "title": "Theorem of total probability",
+   "parent": "13.5",
+   "cbseTopicsMentioned": [
+    "VI.1"
+   ]
+  }
+ ],
+ "itemsFound": 83,
+ "itemsTotal": 83,
+ "ncertDispositions": [
+  {
+   "id": "1.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "1.2",
+   "level": "section",
+   "title": "Types of Relations",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "I.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "1.3",
+   "level": "section",
+   "title": "Types of Functions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "I.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "1.4",
+   "level": "section",
+   "title": "Composition of Functions and Invertible Function",
+   "disposition": "NCERT_ONLY_REQUIRED_PREREQUISITE",
+   "cbseTopics": [],
+   "basis": "Composition (Definition 8) and invertible functions (Definition 9). CBSE I.1 stops at 'One to one and onto functions', but §5.2 Theorem 2 and the chain rule use f∘g, and §2.2 builds inverse trig functions on Definition 9. Fragment dispositions: CLASS12_NCERT_ONLY_DISPOSITIONS.json."
+  },
+  {
+   "id": "2.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "2.2",
+   "level": "section",
+   "title": "Basic Concepts",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "I.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "2.3",
+   "level": "section",
+   "title": "Properties of Inverse Trigonometric Functions",
+   "disposition": "NCERT_ENRICHMENT",
+   "cbseTopics": [],
+   "basis": "Properties of inverse trigonometric functions (Examples 3-5, Exercise 2.2: simplest-form problems). CBSE I.2 lists only definition, range, domain, principal value branch and graphs; the one core identity it recalls is introduced in §2.2. Practice dependency (Exercise 5.3 Q9-15) recorded in CLASS12_NCERT_ONLY_DISPOSITIONS.json."
+  },
+  {
+   "id": "3.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "3.2",
+   "level": "section",
+   "title": "Matrix",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "3.3",
+   "level": "section",
+   "title": "Types of Matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "3.4",
+   "level": "section",
+   "title": "Operations on Matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "3.5",
+   "level": "section",
+   "title": "Transpose of a Matrix",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "3.6",
+   "level": "section",
+   "title": "Symmetric and Skew Symmetric Matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "3.7",
+   "level": "section",
+   "title": "Invertible Matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "4.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "4.2",
+   "level": "section",
+   "title": "Determinant",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "4.3",
+   "level": "section",
+   "title": "Area of a Triangle",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "4.4",
+   "level": "section",
+   "title": "Minors and Cofactors",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "4.5",
+   "level": "section",
+   "title": "Adjoint and Inverse of a Matrix",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "4.6",
+   "level": "section",
+   "title": "Applications of Determinants and Matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "5.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "5.2",
+   "level": "section",
+   "title": "Continuity",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "5.3",
+   "level": "section",
+   "title": "Differentiability",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "5.4",
+   "level": "section",
+   "title": "Exponential and Logarithmic Functions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "5.5",
+   "level": "section",
+   "title": "Logarithmic Differentiation",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "5.6",
+   "level": "section",
+   "title": "Derivatives of Functions in Parametric Forms",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "5.7",
+   "level": "section",
+   "title": "Second Order Derivative",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "6.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "6.2",
+   "level": "section",
+   "title": "Rate of Change of Quantities",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "6.3",
+   "level": "section",
+   "title": "Increasing and Decreasing Functions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "6.4",
+   "level": "section",
+   "title": "Maxima and Minima",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "7.2",
+   "level": "section",
+   "title": "Integration as an Inverse Process of Differentiation",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.3",
+   "level": "section",
+   "title": "Methods of Integration",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.4",
+   "level": "section",
+   "title": "Integrals of Some Particular Functions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.5",
+   "level": "section",
+   "title": "Integration by Partial Fractions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.6",
+   "level": "section",
+   "title": "Integration by Parts",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.7",
+   "level": "section",
+   "title": "Definite Integral",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.8",
+   "level": "section",
+   "title": "Fundamental Theorem of Calculus",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.9",
+   "level": "section",
+   "title": "Evaluation of Definite Integrals by Substitution",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "7.10",
+   "level": "section",
+   "title": "Some Properties of Definite Integrals",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "8.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "8.2",
+   "level": "section",
+   "title": "Area under Simple Curves",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.4"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "9.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "9.2",
+   "level": "section",
+   "title": "Basic Concepts",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.5"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "9.3",
+   "level": "section",
+   "title": "General and Particular Solutions of a Differential Equation",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.5"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "9.4",
+   "level": "section",
+   "title": "Methods of Solving First Order, First Degree Differential Equations",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.5"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "10.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "10.2",
+   "level": "section",
+   "title": "Some Basic Concepts",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "10.3",
+   "level": "section",
+   "title": "Types of Vectors",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "10.4",
+   "level": "section",
+   "title": "Addition of Vectors",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "10.5",
+   "level": "section",
+   "title": "Multiplication of a Vector by a Scalar",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "10.6",
+   "level": "section",
+   "title": "Product of Two Vectors",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "11.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "11.2",
+   "level": "section",
+   "title": "Direction Cosines and Direction Ratios of a Line",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "11.3",
+   "level": "section",
+   "title": "Equation of a Line in Space",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "11.4",
+   "level": "section",
+   "title": "Angle between Two Lines",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "11.5",
+   "level": "section",
+   "title": "Shortest Distance between Two Lines",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.2"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "12.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "MOTIVATING_PROBLEM",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "12.2",
+   "level": "section",
+   "title": "Linear Programming Problem and its Mathematical Formulation",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "V.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "13.1",
+   "level": "section",
+   "title": "Introduction",
+   "disposition": "INTRODUCTION",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "cbseTopics": [],
+   "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+  },
+  {
+   "id": "13.2",
+   "level": "section",
+   "title": "Conditional Probability",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "VI.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "13.3",
+   "level": "section",
+   "title": "Multiplication Theorem on Probability",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "VI.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "13.4",
+   "level": "section",
+   "title": "Independent Events",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "VI.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "13.5",
+   "level": "section",
+   "title": "Bayes' Theorem",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "VI.1"
+   ],
+   "basis": "computed"
+  },
+  {
+   "id": "3.2.1",
+   "level": "subsection",
+   "title": "Order of a matrix",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "3.3.1",
+   "level": "subsection",
+   "title": "Equality of matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "3.4.1",
+   "level": "subsection",
+   "title": "Addition of matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "3.4.2",
+   "level": "subsection",
+   "title": "Multiplication of a matrix by a scalar",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "3.4.3",
+   "level": "subsection",
+   "title": "Properties of matrix addition",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "3.4.4",
+   "level": "subsection",
+   "title": "Properties of scalar multiplication of a matrix",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "3.4.5",
+   "level": "subsection",
+   "title": "Multiplication of matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "3.4.6",
+   "level": "subsection",
+   "title": "Properties of multiplication of matrices",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "3.5.1",
+   "level": "subsection",
+   "title": "Properties of transpose of the matrices",
+   "disposition": "IN_SCOPE_SUPPORTING",
+   "cbseTopics": [],
+   "basis": "Verified c12.11: properties (A′)′ = A and (A + B)′ = A′ + B′ are cited line-by-line in the 3.6 proof that every square matrix is a sum of symmetric and skew-symmetric parts (3.6 p31:10-11)."
+  },
+  {
+   "id": "4.2.1",
+   "level": "subsection",
+   "title": "Determinant of a matrix of order one",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "4.2.2",
+   "level": "subsection",
+   "title": "Determinant of a matrix of order two",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "4.2.3",
+   "level": "subsection",
+   "title": "Determinant of a matrix of order 3 × 3",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1",
+    "II.2"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "4.5.1",
+   "level": "subsection",
+   "title": "Adjoint of a matrix",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1",
+    "II.2"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "4.6.1",
+   "level": "subsection",
+   "title": "Solution of system of linear equations using inverse of a matrix",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.2"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "5.2.1",
+   "level": "subsection",
+   "title": "Algebra of continuous functions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "I.2",
+    "III.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "5.3.1",
+   "level": "subsection",
+   "title": "Derivatives of composite functions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "5.3.2",
+   "level": "subsection",
+   "title": "Derivatives of implicit functions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "5.3.3",
+   "level": "subsection",
+   "title": "Derivatives of inverse trigonometric functions",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "6.4.1",
+   "level": "subsection",
+   "title": "Maximum and Minimum Values of a Function in a Closed Interval",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.1",
+    "III.2"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "7.2.1",
+   "level": "subsection",
+   "title": "Some properties of indefinite integral",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [],
+   "basis": "Reclassified c12.11 from IN_SCOPE_SUPPORTING after reading: Property (I) states that differentiation and integration are inverse processes (7.2.1 p5:14) — CBSE III.3 'Integration as inverse process of differentiation'."
+  },
+  {
+   "id": "7.3.1",
+   "level": "subsection",
+   "title": "Integration by substitution",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "7.3.2",
+   "level": "subsection",
+   "title": "Integration using trigonometric identities",
+   "disposition": "IN_SCOPE_SUPPORTING",
+   "cbseTopics": [],
+   "basis": "Verified c12.11: integrals of cos²x, sin2x cos3x, sin³x via identities (Example 7). CBSE III.3 names 'a variety of functions' without listing identities — supporting under that interpretation, recorded as such."
+  },
+  {
+   "id": "7.6.1",
+   "level": "subsection",
+   "title": "Integral of the type ∫ eˣ [f(x) + f′(x)] dx",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "7.6.2",
+   "level": "subsection",
+   "title": "Integrals of some more types",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "7.8.1",
+   "level": "subsection",
+   "title": "Area function",
+   "disposition": "IN_SCOPE_SUPPORTING",
+   "cbseTopics": [],
+   "basis": "Verified c12.11: Theorem 1 of 7.8.2 is stated about the area function A(x) defined here (Fig 7.1); CBSE asks for the Fundamental Theorem without proof, which cannot be stated without A(x)."
+  },
+  {
+   "id": "7.8.2",
+   "level": "subsection",
+   "title": "First fundamental theorem of integral calculus",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "7.8.3",
+   "level": "subsection",
+   "title": "Second fundamental theorem of integral calculus",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.3"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "9.2.1",
+   "level": "subsection",
+   "title": "Order of a differential equation",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.5"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "9.2.2",
+   "level": "subsection",
+   "title": "Degree of a differential equation",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.5"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "9.4.1",
+   "level": "subsection",
+   "title": "Differential equations with variables separable",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.5"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "9.4.2",
+   "level": "subsection",
+   "title": "Homogeneous differential equations",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.5"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "9.4.3",
+   "level": "subsection",
+   "title": "Linear differential equations",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "III.5",
+    "IV.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "10.5.1",
+   "level": "subsection",
+   "title": "Components of a vector",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "10.5.2",
+   "level": "subsection",
+   "title": "Vector joining two points",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "10.5.3",
+   "level": "subsection",
+   "title": "Section formula",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "10.6.1",
+   "level": "subsection",
+   "title": "Scalar (or dot) product of two vectors",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "10.6.2",
+   "level": "subsection",
+   "title": "Projection of a vector on a line",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "10.6.3",
+   "level": "subsection",
+   "title": "Vector (or cross) product of two vectors",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "II.1",
+    "II.2",
+    "IV.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "11.2.1",
+   "level": "subsection",
+   "title": "Direction cosines of a line passing through two points",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1",
+    "IV.2"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "11.3.1",
+   "level": "subsection",
+   "title": "Equation of a line through a given point and parallel to given vector",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1",
+    "IV.2"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "11.5.1",
+   "level": "subsection",
+   "title": "Distance between two skew lines",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1",
+    "IV.2"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "11.5.2",
+   "level": "subsection",
+   "title": "Distance between parallel lines",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "IV.1",
+    "IV.2"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "12.2.1",
+   "level": "subsection",
+   "title": "Mathematical formulation of the problem",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "V.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "12.2.2",
+   "level": "subsection",
+   "title": "Graphical method of solving linear programming problems",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "V.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "13.2.1",
+   "level": "subsection",
+   "title": "Properties of conditional probability",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "VI.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "13.5.1",
+   "level": "subsection",
+   "title": "Partition of a sample space",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "VI.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  },
+  {
+   "id": "13.5.2",
+   "level": "subsection",
+   "title": "Theorem of total probability",
+   "disposition": "CBSE_OWNED",
+   "cbseTopics": [
+    "VI.1"
+   ],
+   "basis": "computed: a CBSE item occurs inside it"
+  }
+ ],
+ "dispositionCounts": {
+  "section": {
+   "CBSE_OWNED": 50,
+   "INTRODUCTION": 13,
+   "NCERT_ENRICHMENT": 1,
+   "NCERT_ONLY_REQUIRED_PREREQUISITE": 1
+  },
+  "subsection": {
+   "CBSE_OWNED": 44,
+   "IN_SCOPE_SUPPORTING": 3
+  }
+ },
+ "unresolved": [],
+ "cbseOnlyTopics": []
+}

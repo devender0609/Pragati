@@ -1,0 +1,165 @@
+[p27:21] 5.5. Logarithmic Differentiation
+[p27:22] In this section, we will learn to differentiate certain special class of functions given in
+[p27:23] the form
+[p27:24]                                        y = f (x) = [u(x)]v (x)
+[p27:25] By taking logarithm (to base e) the above may be rewritten as
+[p27:26]                                log y = v(x) log [u(x)]
+[p27:27] Using chain rule we may differentiate this to get
+[p27:28]                        1 dy             1 .
+[p27:29]                         ⋅   = v( x) ⋅        u′(x) + v′(x) . log [u(x)]
+[p27:30]                        y dx           u ( x)
+[p27:31] which implies that
+[p27:32]                           dy     v( x)                                    
+[p27:33]                              = y         ⋅ u′( x) + v′( x) ⋅ log [ u ( x)]
+[p27:34]                           dx     u ( x )                                  
+[p27:35]     The main point to be noted in this method is that f (x) and u(x) must always be
+[p27:36] positive as otherwise their logarithms are not defined. This process of differentiation is
+[p27:37] known as logarithms differentiation and is illustrated by the following examples:
+[p28:0]                                  ( x − 3) ( x 2 + 4)
+[p28:1] Example 27 Differentiate                             w.r.t. x.
+[p28:2]                                    3x 2 + 4 x + 5
+[p28:3]                      ( x − 3) ( x 2 + 4)
+[p28:4] Solution Let y =
+[p28:5]                       (3 x 2 + 4 x + 5)
+[p28:6] Taking logarithm on both sides, we have
+[p28:7]                        1
+[p28:8]                 log y =  [log (x – 3) + log (x2 + 4) – log (3x2 + 4x + 5)]
+[p28:9]                        2
+[p28:10] Now, differentiating both sides w.r.t. x, we get
+[p28:11]               1 dy  1 1          2x     6x + 4 
+[p28:12]                ⋅   =           + 2   − 2
+[p28:13]               y dx  2  ( x − 3) x + 4 3x + 4 x + 5 
+[p28:14]                  dy  y 1          2x      6x + 4 
+[p28:15]                     =           + 2   − 2
+[p28:16]                      2  ( x − 3) x + 4 3 x + 4 x + 5 
+[p28:17] or
+[p28:18]                  dx
+[p28:19]                        1      ( x − 3) ( x 2 + 4)  1     2x     6x + 4 
+[p28:20]                      =                                 + 2   − 2
+[p28:21]                        2        3x + 4 x + 5  ( x − 3) x + 4 3 x + 4 x + 5 
+[p28:22]                                    2              
+[p28:23] Example 28 Differentiate ax w.r.t. x, where a is a positive constant.
+[p28:24] Solution Let y = ax. Then
+[p28:25]                                   log y = x log a
+[p28:26] Differentiating both sides w.r.t. x, we have
+[p28:27]                                    1 dy
+[p28:28]                                    y dx = log a
+[p28:29]                                       dy
+[p28:30] or                                       = y log a
+[p28:31]                                       dx
+[p28:32]                                  d x
+[p28:33] Thus                                (a ) = ax log a
+[p28:34]                                  dx
+[p28:35]                                  d x       d x log a              d
+[p28:36] Alternatively                       (a ) =    (e     ) = e x log a ( x log a)
+[p28:37]                                  dx        dx                     dx
+[p28:38]                                              = ex log a . log a = ax log a.
+[p29:0] Example 29 Differentiate xsin x, x > 0 w.r.t. x.
+[p29:1] Solution Let y = xsin x. Taking logarithm on both sides, we have
+[p29:2]                                   log y = sin x log x
+[p29:3]                                 1 dy        d               d
+[p29:4] Therefore                        .     sin x (log x) + log x (sin x)
+[p29:5]                                 y dx =      dx              dx
+[p29:6]                                  1 dy          1
+[p29:7] or                                      (sin x) + log x cos x
+[p29:8]                                  y dx =        x
+[p29:9]                                     dy     sin x               
+[p29:10] or                                     = y       + cos x log x 
+[p29:11]                                     dx     x                   
+[p29:12]                                               sin x  sin x           
+[p29:13]                                         = x        x + cos x log x 
+[p29:14]                                         = xsin x −1 ⋅ sin x + xsin x ⋅ cos x log x
+[p29:15]                     dy
+[p29:16] Example 30 Find        , if yx + xy + xx = ab.
+[p29:17]                     dx
+[p29:18] Solution Given that yx + xy + xx = ab.
+[p29:19] Putting u = yx, v = xy and w = xx, we get u + v + w = ab
+[p29:20]                           du dv dw
+[p29:21] Therefore                   +  +   =0                                                ... (1)
+[p29:22]                           dx dx dx
+[p29:23] Now, u = yx. Taking logarithm on both sides, we have
+[p29:24]                                   log u = x log y
+[p29:25] Differentiating both sides w.r.t. x, we have
+[p29:26]                                 1 du    d                d
+[p29:27]                                  ⋅   = x (log y ) + log y ( x )
+[p29:28]                                 u dx    dx               dx
+[p29:29]                                            1 dy
+[p29:30]                                         = x ⋅ + log y ⋅ 1
+[p29:31]                                            y dx
+[p29:32]                                     du     x dy                 x dy         
+[p29:33] So                                     = u      + log y  = y x       + log y     ... (2)
+[p29:34]                                     dx     y dx                 y dx         
+[p29:35] Also v = xy
+[p30:0] Taking logarithm on both sides, we have
+[p30:1]                                   log v = y log x
+[p30:2] Differentiating both sides w.r.t. x, we have
+[p30:3]                                    1 dv    d                dy
+[p30:4]                                     ⋅   = y (log x) + log x
+[p30:5]                                    v dx    dx               dx
+[p30:6]                                                   1          dy
+[p30:7]                                              = y ⋅ + log x ⋅
+[p30:8]                                                   x          dx
+[p30:9]                                          dv     y       dy 
+[p30:10] So                                          = v  + log x 
+[p30:11]                                          dx      x      dx 
+[p30:12]                                              y y    dy 
+[p30:13]                                         = x  + log x                                        ... (3)
+[p30:14]                                                x    dx 
+[p30:15] Again                                 w = xx
+[p30:16] Taking logarithm on both sides, we have
+[p30:17]                                   log w = x log x.
+[p30:18] Differentiating both sides w.r.t. x, we have
+[p30:19]                                   1 dw    d                 d
+[p30:20]                                    ⋅   = x (log x) + log x ⋅ ( x)
+[p30:21]                                   w dx    dx                dx
+[p30:22]                                                   1
+[p30:23]                                              = x ⋅ + log x ⋅ 1
+[p30:24]                                                   x
+[p30:25]                                          dw
+[p30:26] i.e.                                        = w (1 + log x)
+[p30:27]                                          dx
+[p30:28]                                              = xx (1 + log x)                                 ... (4)
+[p30:29] From (1), (2), (3), (4), we have
+[p30:30]                      x dy                y       dy 
+[p30:31]                  yx       + log y  + x y  + log x  + xx (1 + log x) = 0
+[p30:32]                      y dx                x       dx 
+[p30:33]                                          dy
+[p30:34] or           (x . yx – 1 + xy . log x)      = – xx (1 + log x) – y . xy–1 – yx log y
+[p30:35]                                          dx
+[p30:36]                                          dy   − [ y x log y + y . x y −1 + x x (1 + log x)]
+[p30:37] Therefore                                   =
+[p30:38]                                          dx               x . y x −1 + x y log x
+[p31:0]                                     EXERCISE 5.5
+[p31:1] Differentiate the functions given in Exercises 1 to 11 w.r.t. x.
+[p31:2]                                                              ( x − 1) ( x − 2)
+[p31:3]   1. cos x . cos 2x . cos 3x                  2.
+[p31:4]                                                         ( x − 3) ( x − 4) ( x − 5)
+[p31:5]   3. (log x)cos x                             4. xx – 2sin x
+[p31:6]                                                                  x       1
+[p31:7]                                                      1    1+ 
+[p31:8]   5. (x + 3)2 . (x + 4)3 . (x + 5)4           6.  x +  + x x 
+[p31:9]                                                      x
+[p31:10]   7. (log x)x + xlog x                        8. (sin x)x + sin–1          x
+[p31:11]                                                                  x2 + 1
+[p31:12]   9. xsin x + (sin x)cos x                  10.    x x cos x +
+[p31:13]                                                                  x2 − 1
+[p31:14]                              1
+[p31:15] 11. (x cos x)x + ( x sin x) x
+[p31:16]     dy
+[p31:17] Find    of the functions given in Exercises 12 to 15.
+[p31:18]     dx
+[p31:19] 12. xy + yx = 1                             13. yx = xy
+[p31:20] 14. (cos x)y = (cos y)x                     15. xy = e(x – y)
+[p31:21] 16. Find the derivative of the function given by f (x) = (1 + x) (1 + x2) (1 + x4) (1 + x8)
+[p31:22]     and hence find f ′(1).
+[p31:23] 17. Differentiate (x2 – 5x + 8) (x3 + 7x + 9) in three ways mentioned below:
+[p31:24]         (i) by using product rule
+[p31:25]        (ii) by expanding the product to obtain a single polynomial.
+[p31:26]       (iii) by logarithmic differentiation.
+[p31:27]     Do they all give the same answer?
+[p31:28] 18. If u, v and w are functions of x, then show that
+[p31:29]                             d               du             dv              dw
+[p31:30]                                 (u. v. w) =     v. w + u .     .w+u.v
+[p31:31]                            dx               dx             dx              dx
+[p31:32]        in two ways - first by repeated application of product rule, second by logarithmic
+[p31:33]        differentiation.

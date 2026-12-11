@@ -1,0 +1,100 @@
+{
+ "checkpoint": "128",
+ "stage": "A",
+ "version": "0.84.0-c12.20-inverse-trig",
+ "state": "FIRST_GREEN",
+ "what": "The coordinateGeometry rational operations were migrated to the shared exact core, with a prior-grade compatibility gate. exactFromDecimalString was added. A narrow exact inverse-trigonometry module was added: the branch table, exact principal values for special arguments, exact f⁻¹(f(θ)) reduction for every rational multiple of π, and a separate numeric sampler. The owner's authorization was recorded. No lesson content was authored; class12InverseTrigSections.ts exists, empty.",
+ "base": {
+  "archive": "pragati-c12_19-relations-HARDENED-exact-core.zip",
+  "sha256": "dcd65bf6c22395e52225d1f725b79c1e23d7e88c15c0318a663e882856788814",
+  "bytes": 198000835
+ },
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_INVERSE_TRIGONOMETRY (C12-Q12), for C12-ITF-01, C12-ITF-02 and C12-ITF-03. It is recorded with its history in CLASS12_SEQUENCING_EXCEPTION.json and CLASS12_POLICY_REGISTER.json.",
+ "coordinateGeometry": {
+  "contract": "docs/COORDINATE_GEOMETRY_ARITHMETIC_CONTRACT.md",
+  "legacyFixture": "src/curriculum/__tests__/fixtures/legacyCoordinateGeometryC1219.ts (sha256 0c4494ce636e7bb78733ccafe723d02c6bb03ca40b2acdc6022f21ed5535354b)",
+  "callAudit": "qa-results/c12_20-arith/COORDINATE_GEOMETRY_CALL_AUDIT.json",
+  "sectionDigests": "qa-results/c12_20-arith/AUTHORED_SECTION_DIGESTS_pre_migration.json (272 sections, all unchanged; test K6)",
+  "changeClassification": {
+   "negativeZero": "equivalent normalization",
+   "largeIntermediatesAndRatEq": "defect correction",
+   "unsafeOrNonIntegerInput": "legacy approximate path kept (compatibility)",
+   "outOfRangeResults": "validation change: refused with OUT_OF_SAFE_RANGE, never rounded",
+   "unintendedRegressions": "one found (the Class 10 inconsistent-ratio case threw) and fixed before acceptance; none remain"
+  },
+  "consumers": {
+   "direct": [
+    "coordinateGeometry.ts"
+   ],
+   "indirect": [
+    "straightLine.ts",
+    "coordinateSpace.ts",
+    "conicSections.ts",
+    "coordinateClass10Sections.ts",
+    "straightLinesClass11Sections.ts",
+    "spaceClass11Sections.ts",
+    "conicClass11Sections.ts",
+    "class12PilotSections.ts",
+    "features/learn/CoordinateLineGraph.tsx"
+   ],
+   "independentNotMigrated": 10,
+   "approximatePaths": [
+    "coordinateSpace.p3 projection",
+    "collinearByDistance",
+    "conic Math.round(v·1e6)"
+   ]
+  },
+  "negativeControlsPreserved": [
+   "c12.18 matrix defect (X1–X4)",
+   "legacy coordinateGeometry ratEq defect (K3)"
+  ]
+ },
+ "inverseTrig": {
+  "module": "src/curriculum/inverseTrig.ts",
+  "reuses": [
+   "angleMeasure.RadianAngle",
+   "specialAngles.Exact",
+   "circularFunctions.valueAt",
+   "exactRational"
+  ],
+  "results": [
+   "value",
+   "outside_domain",
+   "unsupported",
+   "malformed",
+   "forward_undefined"
+  ],
+  "neverNaN": true,
+  "tests": "src/curriculum/__tests__/v0840C1220InverseTrig.test.ts (T1–T2, V1–V7)"
+ },
+ "sourcePin": "370 non-footprint src files hash to b83d101a… (C1214 #18). The pin was recomputed from the c12.19 archive, and the same archive minus the c12.19 footprints reproduces the old pin 371/bd8922c7…. c12.20 footprint: created inverseTrig.ts and class12InverseTrigSections.ts; changed coordinateGeometry.ts and exactRational.ts.",
+ "qa": {
+  "tsc": {
+   "app": 0,
+   "build": 0
+  },
+  "fullSuite": {
+   "filesDiscovered": 177,
+   "filesExecuted": 177,
+   "tests": 3609,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "nonMutation": "the CHECKPOINT_128_MANIFEST verified unchanged after the full suite (2266 files, aggregate 0c4021f4…); the tracked-tree guard passed",
+  "regenerateFixedPoint": true,
+  "validateDecomposition": "valid"
+ },
+ "lifecycleAwareTestUpdates": [
+  "C1219 Hardening A1 (later batches may follow the c12.18 batch)",
+  "C1216 Pilot #2 (modules of every owner batch)",
+  "C1214 #18 (source pin recomputed from the c12.19 archive)",
+  "c12.18 S1 and c12.19 X1–X4, C3, C4 (live coordinateGeometry is now exact; the legacy fixture carries the old behaviour)"
+ ],
+ "notInStageA": [
+  "ITF-01 and ITF-02 lessons (Stage B)",
+  "ITF-03 graphs, renderer families and browser walks (Stage C)"
+ ],
+ "humanReview": "none; nothing published or deployed",
+ "security": "SECURITY_SCAN_NOT_EXECUTED (no HAWK_API_KEY)"
+}

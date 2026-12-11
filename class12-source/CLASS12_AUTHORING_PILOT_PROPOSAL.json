@@ -1,0 +1,110 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16) from tools/class12/decompositionAudit.py",
+ "status": "AUTHORIZED BY THE OWNER (checkpoint 124); the proposal text above is the c12.15 proposal, kept verbatim",
+ "sequence": [
+  {
+   "step": 1,
+   "units": [
+    "C12-REL-05"
+   ],
+   "tests": [
+    "reuse of an existing semantic model (compose)",
+    "a REQUIRED_PREREQUISITE, NOT_SUMMATIVE unit placed in the Learn flow",
+    "required visual product presence (Fig 1.5 arrow diagram)",
+    "domain restriction range(f) ⊆ dom(g)"
+   ]
+  },
+  {
+   "step": 2,
+   "units": [
+    "C12-MAT-01",
+    "C12-MAT-02",
+    "C12-MAT-03",
+    "C12-MAT-04"
+   ],
+   "tests": [
+    "a NEW domain model (exact rectangular matrices: dimensions, equality, entrywise operations, incompatible operations)",
+    "multiple-units-to-one-artifact risk (MAT-02 + MAT-03)",
+    "one-unit-to-multiple-artifacts risk (MAT-04, flagged LIKELY_MULTIPLE_LEARN_ARTIFACTS)",
+    "required layout L-3.ROWCOL"
+   ]
+  },
+  {
+   "step": 3,
+   "units": [
+    "C12-VEC-01"
+   ],
+   "tests": [
+    "EXTENSION of existing coordinateSpace.ts (Point3D, distance3D) to a vector object",
+    "required 3-D visual (Fig 10.2)",
+    "vector vs scalar typing (ERR-07, ERR-40 safeguards)"
+   ]
+  }
+ ],
+ "units": [
+  "C12-REL-05",
+  "C12-MAT-01",
+  "C12-MAT-02",
+  "C12-MAT-03",
+  "C12-MAT-04",
+  "C12-VEC-01"
+ ],
+ "whyFirst": "It is the smallest set whose prerequisites are already satisfied by authored Class 11 units or by units inside the pilot, and it exercises reuse (REL-05), extension (VEC-01), a new domain model (matrices), both granularity directions (MAT-02/03 sharing, MAT-04 splitting) and required visuals — without needing the shared symbolic expression core, so the riskiest architecture (calculus transformations) is not committed before evidence exists.",
+ "notChosen": [
+  {
+   "group": "Pilot C (integration)",
+   "why": "needs the symbolic expression core (variable binding, antiderivative families) — commit only after pilot evidence on simpler semantics"
+  },
+  {
+   "group": "Pilot D (VEC-06 / AOI-02)",
+   "why": "depends on VEC-05/VEC-04/VEC-03 or on the whole integration chain; its obligations are better tested after the vector model exists"
+  },
+  {
+   "group": "Pilot A in full (REL-06 + ITF)",
+   "why": "REL-06 requires REL-03/REL-04 first; ITF needs a branch model — a second wave"
+  }
+ ],
+ "testsVerifiedFromRecords": {
+  "reuse": true,
+  "extension": true,
+  "newModel": true,
+  "oneUnitToManyArtifactsRisk": true,
+  "manyUnitsToOneArtifactRisk": true,
+  "requiredVisualPresence": true,
+  "requiredNonSummativePrerequisite": true
+ },
+ "minimumSharedExpressionCapabilities": [
+  "numeric constants and variables",
+  "exact rational values",
+  "arithmetic operations",
+  "function application",
+  "mathematical conditions and restrictions"
+ ],
+ "notNeededYet": [
+  "derivatives with variable and order",
+  "indefinite integrals",
+  "definite integrals with bounds",
+  "powers and radicals (beyond the magnitude √ already in coordinateSpace)"
+ ],
+ "openGranularityQuestions": [
+  "Can MAT-02 and MAT-03 be taught in one artifact without hiding the solving action of equality?",
+  "Does MAT-04 (four children, two operations) need one artifact or two?",
+  "Does a REQUIRED_PREREQUISITE, NOT_SUMMATIVE unit (REL-05) work as a standalone artifact or as a section of another?",
+  "Is CTY-07 one artifact or two (concept of exp/log vs their derivatives)?",
+  "How do units that share a source key (e.g. the four §6.4 units) map to artifacts without duplicating objectives?"
+ ],
+ "granularityDecision": "OPEN — the pilot gathers evidence; it does not decide",
+ "ownerAuthorizationRequired": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT — the project owner must explicitly authorize Learn authoring for the named pilot units only (C12-REL-05; C12-MAT-01, C12-MAT-02, C12-MAT-03, C12-MAT-04; C12-VEC-01), including implementation of ONLY the minimum semantic support they need (a matrix domain model; an extension of coordinateSpace.ts for vectors; reuse of compose), with Class 11 human review still deferred and with no publication or deployment. The current sequencing exception covers decomposition and verification only.",
+ "authorized": true,
+ "authorizationRecord": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+ "authorizationHistory": [
+  {
+   "checkpoint": "123",
+   "authorized": false
+  },
+  {
+   "checkpoint": "124",
+   "authorized": true
+  }
+ ]
+}

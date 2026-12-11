@@ -1,0 +1,217 @@
+{
+ "chapter": 11,
+ "file": "lemh205.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120 (continuation)",
+ "pages": {
+  "1": {
+   "meaning": "§11.1 introduction (vector approach to 3-D geometry; direction cosines/ratios, equations of lines, angle between lines, shortest distance between skew lines — the chapter preview also names planes and distance from a point to a plane); §11.2 direction angles α, β, γ of a directed line L through the origin and direction cosines cos α, cos β, cos γ; reversing L gives π − α, π − β, π − γ.",
+   "decorative": [
+    "portrait: Leonhard Euler (1707-1783)"
+   ],
+   "notation": {
+    "VEC": "no vector symbol on the page — 'vector' occurs only as a word (detector matched the word)"
+   },
+   "findings": [
+    "Chapter preview, folio 377, promises 'equations of lines and planes in space … angle between … two planes, a line and a plane … distance of a point from a plane' — planes are not in the 2026-27 chapter (sections 11.1–11.5 cover lines only). Stale preview of the same kind as ERR-03; recorded under ERR-03"
+   ]
+  },
+  "2": {
+   "meaning": "Fig 11.1; a line has two sets of direction cosines; unique set l, m, n for a directed line; Remark: for a line not through the origin use the parallel line through O; direction ratios a = λl, b = λm, c = λn (λ ≠ 0); Note: also called direction numbers; l/a = m/b = n/c = k; l = ak, m = bk, n = ck (1); l² + m² + n² = 1 ⇒ k² (a² + b² + c²) = 1 ⇒ k = ±1/√(a² + b² + c²).",
+   "figures": {
+    "Fig 11.1": {
+     "labels": "axes X, Y, Z from O; box (dotted); directed line L through O and point P; r along OP; x, y, z edges; direction angles α (with OX), β (with OY), γ (with OZ) marked at O",
+     "relationship": "direction angles of a directed line through the origin; P = (lr, mr, nr)"
+    }
+   },
+   "notation": {
+    "EXP": "l² + m² + n² = 1; k²(a² + b² + c²) = 1; a² + b² + c² under the radical"
+   },
+   "otherNotation": "k = ±1/√(a² + b² + c²) — radical over the whole sum in the denominator; d.c's abbreviation"
+  },
+  "3": {
+   "meaning": "l = ±a/√(a² + b² + c²), m = ±b/√(…), n = ±c/√(…) with a consistent sign; ka, kb, kc (k ≠ 0) also direction ratios — infinitely many sets; §11.2.1 direction cosines of the line through P(x₁, y₁, z₁) and Q(x₂, y₂, z₂) (Fig 11.2): perpendiculars PR, QS to the XY-plane, PN ⊥ QS, ∠PQN = γ; cos γ = NQ/PQ = (z₂ − z₁)/PQ, cos α = (x₂ − x₁)/PQ, cos β = (y₂ − y₁)/PQ.",
+   "figures": {
+    "Fig 11.2": {
+     "labels": "(a) axes X, Y, Z; points P and Q above the XY-plane with feet R and S; N on QS level with P (rectangle PNSR drawn); (b) enlarged: P, N, Q with a vertical through P parallel to Z and angle γ marked at P and at Q (∠PQN = γ)",
+     "relationship": "right triangle PNQ gives cos γ = NQ/PQ = (z₂ − z₁)/PQ"
+    }
+   },
+   "notation": {
+    "EXP": "a² + b² + c² under radicals in each denominator"
+   },
+   "otherNotation": "stacked fractions (z₂ − z₁)/PQ etc.; subscripted coordinates; radicals over the whole sum"
+  },
+  "4": {
+   "meaning": "Direction cosines (x₂ − x₁)/PQ, (y₂ − y₁)/PQ, (z₂ − z₁)/PQ with PQ = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²); Note: direction ratios x₂ − x₁, … or x₁ − x₂, …; Example 1 angles 90°, 60°, 30°: 0, 1/2, √3/2; Example 2 ratios 2, −1, −2: 2/3, −1/3, −2/3 (checked); Example 3 through (−2, 4, −5) and (1, 2, 3): PQ = √77, cosines 3/√77, −2/√77, 8/√77 (checked).",
+   "notation": {
+    "EXP": "(x₂ − x₁)², (y₂ − y₁)², (z₂ − z₁)² — squares of whole differences under the radical; 2² + (−1)² + (−2)²; (1 − (−2))² + (2 − 4)² + (3 − (−5))²"
+   },
+   "otherNotation": "degree signs printed as superscript 0 (cos 90⁰, cos 60⁰, cos 30⁰) — degree, not exponent 0; √3/2, √77 radicals"
+  },
+  "5": {
+   "meaning": "Example 4 direction cosines of the axes (1, 0, 0), (0, 1, 0), (0, 0, 1); Example 5 A(2, 3, −4), B(1, −2, 3), C(3, 8, −11) collinear: AB ratios −1, −5, 7, BC ratios 2, 10, −14 proportional (checked); Exercise 11.1 Q1–5; §11.3 equation of a line in space (point + direction, or two points); §11.3.1 line through A with position vector a⃗ parallel to b⃗; r⃗ position vector of a point P (Fig 11.3).",
+   "notation": {
+    "VEC": "heading 'parallel to a given vector b⃗' — arrows over the heading letters a⃗ and b⃗ ('a' in the heading is the article, printed with an arrow — typographic); a⃗, b⃗, r⃗ arrowed in the text",
+    "FRAC": "DETECTOR FALSE POSITIVE: no stacked fraction on this page (direction ratios written inline as 1 − 2, −2 − 3, 3 + 4)"
+   },
+   "otherNotation": "angles 0°, 90°, 135°, 45° with degree signs",
+   "findings": [
+    "Typographic: the §11.3.1 heading 'Equation of a line through a given point and parallel to a given vector b⃗' prints the article 'a' with a vector arrow (a⃗). Observation only"
+   ]
+  },
+  "6": {
+   "meaning": "AP⃗ ∥ b⃗: AP⃗ = λb⃗; AP⃗ = OP⃗ − OA⃗ so λb⃗ = r⃗ − a⃗; vector equation r⃗ = a⃗ + λb⃗ (1); Remark: b⃗ = aî + bĵ + ck̂ gives direction ratios a, b, c (b not to be confused with |b⃗|); Cartesian form: r⃗ = xî + yĵ + zk̂, a⃗ = x₁î + y₁ĵ + z₁k̂, b⃗ = aî + bĵ + ck̂; parametric x = x₁ + λa, y = y₁ + λb, z = z₁ + λc (2); (x − x₁)/a = (y − y₁)/b = (z − z₁)/c (3); Note with l, m, n; Example 6 through (5, 2, −4) parallel to 3î + 2ĵ − 8k̂: a⃗ = 5î + 2ĵ − 4k̂, b⃗ = 3î + 2ĵ − 8k̂.",
+   "figures": {
+    "Fig 11.3": {
+     "labels": "axes X, Y, Z from O; line l through A and P (arrow both ways); a⃗ = OA⃗, r⃗ = OP⃗ from O; b⃗ a separate parallel arrow above the line",
+     "relationship": "AP⃗ = r⃗ − a⃗ is a multiple λb⃗: r⃗ = a⃗ + λb⃗"
+    }
+   },
+   "notation": {
+    "VEC": "hats î, ĵ, k̂ and arrows; OVERLOADED: the scalar b (direction ratio, plain italic) vs the vector b⃗ — the Remark itself warns 'b should not be confused with |b⃗|'; in the line 'r⃗ = xî + yĵ + zk̂; a⃗ = x₁î + …' the r is printed upright with the arrow (read on a 300 dpi crop) — font slip, same meaning"
+   },
+   "otherNotation": "Cartesian form (3) — three stacked fractions equated, the denominators are the direction ratios (division by zero excluded tacitly)",
+   "findings": [
+    "ERR-45: equation (1), folio 382 (300 dpi crop) — the vector equation of the line is printed 'r⃗ = a⃗ + » b⃗': the glyph '»' is character code 0xBB drawn by the EMBEDDED font CJFCZI+TimesNewRomanPS-BoldMT (a real glyph in the file, renderer-independent; λ elsewhere on the page is code 'l' in an embedded Symbol subset). Intended r⃗ = a⃗ + λb⃗ (the line above has λb⃗ = r⃗ − a⃗). Printed notation error at the chapter's central formula"
+   ],
+   "correctionC1213": {
+    "supersededFindings": [
+     "ERR-45: equation (1), folio 382 (read on a 300 dpi crop) — the vector equation of the line is printed 'r⃗ = a⃗ + » b⃗': the parameter λ is replaced by the glyph '»' (a font-substitution defect present in the PRINTED page, not only the text layer, which also has '»'). Intended r⃗ = a⃗ + λb⃗ (the line above has λb⃗ = r⃗ − a⃗). Printed notation error at the chapter's central formula"
+    ],
+    "reasons": [
+     "c121 font analysis: glyph vs derivation separated"
+    ]
+   }
+  },
+  "7": {
+   "meaning": "Example 6 completed: r⃗ = 5î + 2ĵ − 4k̂ + λ(3î + 2ĵ − 8k̂); xî + yĵ + zk̂ = (5 + 3λ)î + (2 + 2λ)ĵ + (−4 − 8λ)k̂; (x − 5)/3 = (y − 2)/2 = (z + 4)/(−8); §11.4 angle between lines L₁, L₂ through O with direction ratios a₁, b₁, c₁ and a₂, b₂, c₂ (Fig 11.4): cos θ = |(a₁a₂ + b₁b₂ + c₁c₂)/(√(a₁² + b₁² + c₁²)√(a₂² + b₂² + c₂²))| (1); sin θ = √(1 − cos²θ) = √((a₁b₂ − a₂b₁)² + (b₁c₂ − b₂c₁)² + (c₁a₂ − c₂a₁)²)/(√(a₁² + b₁² + c₁²)√(a₂² + b₂² + c₂²)) (2).",
+   "figures": {
+    "Fig 11.4": {
+     "labels": "axes X, Y, Z from O; lines L₁ (through P) and L₂ (through Q) from O, with backward extensions; acute angle θ between OP and OQ",
+     "relationship": "θ is the acute angle between directed lines OP and OQ with the given direction ratios"
+    }
+   },
+   "notation": {
+    "VEC": "hats î, ĵ, k̂; λ multiplying a bracketed vector",
+    "EXP": "a₁² + b₁² + c₁² — subscript AND superscript on the same letter (read on the page: a₁², not a₁₂ or a₂); cos²θ; (a₁a₂ + b₁b₂ + c₁c₂)² squared bracket; (a₁b₂ − a₂b₁)² etc."
+   },
+   "otherNotation": "cos θ (1) has ABSOLUTE-VALUE BARS around the whole stacked fraction (acute angle); radicals over each sum of squares; the sin θ radical spans the whole numerator",
+   "findings": [
+    "ERR-46: §11.4, folio 383 (read on a 300 dpi crop) — 'Consider the directed lines OP and OQ as given in Fig 11.6'; the figure on the page is Fig 11.4 (Fig 11.6 is the skew-lines figure on folio 386). Printed reference error"
+   ]
+  },
+  "8": {
+   "meaning": "Note: for lines not through the origin use parallel L₁′, L₂′; with direction cosines cos θ = |l₁l₂ + m₁m₂ + n₁n₂| (3) (l₁² + m₁² + n₁² = 1 = l₂² + m₂² + n₂²) and sin θ (4); perpendicular iff a₁a₂ + b₁b₂ + c₁c₂ = 0; parallel iff a₁/a₂ = b₁/b₂ = c₁/c₂; for r⃗ = a⃗₁ + λb⃗₁ and r⃗ = a⃗₂ + μb⃗₂: cos θ = |b⃗₁·b⃗₂/(|b⃗₁||b⃗₂|)|; Cartesian lines (1), (2) with cos θ formula; Example 7 r⃗ = 3î + 2ĵ − 4k̂ + λ(î + 2ĵ + 2k̂).",
+   "notation": {
+    "VEC": "vector form with subscripted vectors a⃗₁, b⃗₁, a⃗₂, b⃗₂ (arrow over letter, subscript below); |b⃗₁·b⃗₂/(|b⃗₁||b⃗₂|)| outer absolute bars around the quotient",
+    "EXP": "l₁² + m₁² + n₁², (l₁m₂ − l₂m₁)², a₁² + b₁² + c₁²",
+    "PRIME": "DETECTOR FALSE POSITIVE: L₁′ and L₂′ are names of auxiliary lines (prime on a label), not derivatives"
+   },
+   "otherNotation": "parallel condition a₁/a₂ = b₁/b₂ = c₁/c₂ — three stacked fractions (zero denominators excluded tacitly)",
+   "findings": [
+    "ERR-47: equation (4), folio 384 (read on a 300 dpi crop) — sin θ is printed √((l₁m₂ − l₂m₁)² − (m₁n₂ − m₂n₁)² + (n₁l₂ − n₂l₁)²) with a MINUS before the second square; the identity (2) on folio 383 (and |b⃗₁ × b⃗₂|) requires a plus: sum of three squares. Printed mathematical error",
+    "ERR-48: folio 384 — the first line's vector equation is printed r⃗ = a̅₁ + λb₁: the vector a₁ carries an overbar instead of an arrow and b₁ has no arrow at all (read on a 300 dpi crop); the second line r⃗ = a⃗₂ + μb⃗₂ is correct. Printed notation error (vectors typed as non-vectors)"
+   ]
+  },
+  "9": {
+   "meaning": "Example 7 second line r⃗ = 5î − 2ĵ + μ(3î + 2ĵ + 6k̂); b⃗₁ = î + 2ĵ + 2k̂, b⃗₂ = 3î + 2ĵ + 6k̂: cos θ = |19/(3 × 7)| = 19/21, θ = cos⁻¹(19/21) (checked); Example 8 Cartesian lines with direction ratios 3, 5, 4 and 1, 1, 2: cos θ = 16/(√50√6) = 8√3/15 (checked); §11.5 shortest distance: zero for intersecting lines, perpendicular distance for parallel lines; skew lines (non-coplanar); room 1 × 3 × 2 (Fig 11.5).",
+   "figures": {
+    "Fig 11.5": {
+     "labels": "axes X, Y, Z from O; box (room) with floor corners O, A (on x-axis), B, C (on y-axis) and ceiling corners G (above O), D (above A), E (above B), F (above C); arrowed lines through G–E (ceiling diagonal) and D–B (wall diagonal) extended beyond the box",
+     "relationship": "GE and DB are skew: neither parallel nor intersecting"
+    }
+   },
+   "notation": {
+    "VEC": "subscripted vectors b⃗₁, b⃗₂; |b⃗₁·b⃗₂/(|b⃗₁||b⃗₂|)|; hats",
+    "EXP": "3² + 5² + 4², 1² + 1² + 2² under radicals",
+    "INV": "θ = cos⁻¹(19/21); angle cos⁻¹(8√3/15) — inverse cosine of stacked fractions"
+   },
+   "otherNotation": "products printed '3.1 + 5.1 + 4.2' with baseline periods meaning multiplication 3·1 + 5·1 + 4·2 (NOT decimals 3.1, 5.1, 4.2) — a reading hazard for any parser; radicals √(1 + 4 + 4), √(9 + 4 + 36), √50, 5√2, √6, 8√3"
+  },
+  "10": {
+   "meaning": "GE and DB skew; shortest distance = join minimising length, perpendicular to both lines; §11.5.1 skew lines l₁: r⃗ = a⃗₁ + λb⃗₁ (1), l₂: r⃗ = a⃗₂ + μb⃗₂ (2) (Fig 11.6); S on l₁ (a⃗₁), T on l₂ (a⃗₂); PQ⃗ the shortest-distance vector ⊥ b⃗₁, b⃗₂; n̂ = (b⃗₁ × b⃗₂)/|b⃗₁ × b⃗₂| (3); PQ⃗ = d n̂; PQ = ST|cos θ|; cos θ = |PQ⃗·ST⃗/(|PQ⃗||ST⃗|)| = |d n̂·(a⃗₂ − a⃗₁)/(d ST)| = |(b⃗₁ × b⃗₂)·(a⃗₂ − a⃗₁)/(ST|b⃗₁ × b⃗₂|)|.",
+   "figures": {
+    "Fig 11.6": {
+     "labels": "two lines: l₂ (top, through T and Q, arrow at both ends) and l₁ (bottom, through S and P); segment ST joining the two given points; segment PQ perpendicular to l₁ at P (right-angle mark) with an arrow from P towards Q",
+     "relationship": "PQ is the common perpendicular; d = |PQ⃗| = projection of ST⃗ on n̂"
+    }
+   },
+   "notation": {
+    "VEC": "n̂ hatted unit normal; b⃗₁ × b⃗₂ cross product; PQ⃗, ST⃗ arrowed; ST and PQ without arrows denote lengths; position vectors of S and T printed 'a⃗₁' and 'a⃗₂' with upright a (font slip)",
+    "EXP": "no exponent on this page — the flagged items are subscripts a⃗₁, b⃗₂ (verified on the page)"
+   },
+   "otherNotation": "outer absolute-value bars around each stacked quotient for cos θ; reference '(See 10.6.2)' to projection"
+  },
+  "11": {
+   "meaning": "Shortest distance between skew lines d = PQ = ST|cos θ| and the boxed vector formula; Cartesian form for l₁: (x − x₁)/a₁ = (y − y₁)/b₁ = (z − z₁)/c₁ and l₂: d = |det[x₂ − x₁, y₂ − y₁, z₂ − z₁; a₁, b₁, c₁; a₂, b₂, c₂]| / √((b₁c₂ − b₂c₁)² + (c₁a₂ − c₂a₁)² + (a₁b₂ − a₂b₁)²); §11.5.2 parallel lines r⃗ = a⃗₁ + λb⃗ (1), r⃗ = a⃗₂ + μb⃗ (2), S (a⃗₁) on l₁, T (a⃗₂) on l₂ (Fig 11.7), distance |TP|; b⃗ × ST⃗ = (|b⃗||ST⃗| sin θ)n̂ (3); ST⃗ = a⃗₂ − a⃗₁.",
+   "figures": {
+    "Fig 11.7": {
+     "labels": "two parallel horizontal lines l₂ (top) through T (a⃗₂) and l₁ (bottom) through S (a⃗₁) and P; segment ST at angle θ to l₁ at S; TP perpendicular to l₁ (right-angle marks at T and P)",
+     "relationship": "distance between parallel lines = TP = ST sin θ = |b⃗ × (a⃗₂ − a⃗₁)|/|b⃗|"
+    }
+   },
+   "notation": {
+    "MAT": "DETERMINANT 3 × 3 in the numerator of the Cartesian distance formula: rows (x₂ − x₁, y₂ − y₁, z₂ − z₁), (a₁, b₁, c₁), (a₂, b₂, c₂) inside determinant bars, the whole fraction inside absolute-value bars (two nested kinds of vertical bars, read on the page) — not flagged by the detector",
+    "VEC": "subscripted vectors; b⃗ × ST⃗; n̂ unit normal; position vectors printed with upright 'a' in the S/T sentence (font slip)",
+    "EXP": "(b₁c₂ − b₂c₁)², (c₁a₂ − c₂a₁)², (a₁b₂ − a₂b₁)² under the radical"
+   },
+   "findings": [
+    "ERR-49: the vector formula for the shortest distance between skew lines, folio 387 (read on a 300 dpi crop) — printed d = |(b⃗₁ × b⃗₂)·(a⃗₂ × a⃗₁)| / |b⃗₁ × b⃗₂| with a CROSS in (a⃗₂ × a⃗₁); the derivation on folio 386 and Example 9 (folio 388: (a⃗₂ − a⃗₁)) give (a⃗₂ − a⃗₁). Printed mathematical error in the boxed result of §11.5.1"
+   ]
+  },
+  "12": {
+   "meaning": "From (3): b⃗ × (a⃗₂ − a⃗₁) = |b⃗| PT n̂ (PT = ST sin θ); |b⃗ × (a⃗₂ − a⃗₁)| = |b⃗| PT·1; d = |PT⃗| = |b⃗ × (a⃗₂ − a⃗₁)/|b⃗||; Example 9 r⃗ = î + ĵ + λ(2î − ĵ + k̂), r⃗ = 2î + ĵ − k̂ + μ(3î − 5ĵ + 2k̂): a⃗₂ − a⃗₁ = î − k̂, b⃗₁ × b⃗₂ = 3î − ĵ − 7k̂, |b⃗₁ × b⃗₂| = √59, d = |3 − 0 + 7|/√59 = 10/√59 (checked); Example 10 parallel lines r⃗ = î + 2ĵ − 4k̂ + λ(2î + 3ĵ + 6k̂), r⃗ = 3î + 3ĵ − 5k̂ + μ(2î + 3ĵ + 6k̂).",
+   "notation": {
+    "VEC": "determinant with first row î, ĵ, k̂ for b⃗₁ × b⃗₂; hats; Example 9 matches 'r⃗ = a⃗₁ + λb⃗₁ and r = a₂ + μb₂' — the second form printed without arrows on r and with upright a₂, b₂ (font slip); several 'a⃗₁', 'a⃗₂', 'b₁' printed upright with arrows",
+    "EXP": "√(9 + 1 + 49) = √59 — no exponent printed; detector matched subscripts (verified)"
+   },
+   "otherNotation": "(b⃗₁ × b⃗₂) . (a⃗₂ − a⃗₁) with a BASELINE period as the dot product; |3 − 0 + 7| absolute value",
+   "findings": [
+    "ERR-50: folio 388 (read on a 300 dpi crop) — the first line from (3) is printed b⃗ × (a⃗₂ − a⃗₁) = b⃗| PT n̂: a single stray bar after b⃗, where |b⃗| PT n̂ is intended (the next line prints |b⃗| PT·1 correctly). Printed notation error (vector b⃗ in place of the scalar |b⃗|)"
+   ]
+  },
+  "13": {
+   "meaning": "Example 10 solved (lines parallel, Why?): a⃗₁ = î + 2ĵ − 4k̂, a⃗₂ = 3î + 3ĵ − 5k̂, b⃗ = 2î + 3ĵ + 6k̂; d = |b⃗ × (a⃗₂ − a⃗₁)/|b⃗|| with the determinant |î ĵ k̂; 2 3 6; 2 1 −1| over √(4 + 9 + 36): = |−9î + 14ĵ − 4k̂|/√49 = √293/7 (checked); Exercise 11.2 Q1–8(i) (mutually perpendicular lines with d.c.'s 12/13, −3/13, −4/13 etc.; perpendicular and parallel lines through given points; equations through (1, 2, 3) parallel to 3î + 2ĵ − 2k̂; vector and Cartesian forms; Cartesian line parallel to (x + 3)/3 = (y − 4)/5 = (z + 8)/6; vector form of (x − 5)/3 = (y + 4)/7 = (z − 6)/2; angle between r⃗ pairs).",
+   "notation": {
+    "VEC": "determinant with first row î, ĵ, k̂; outer absolute-value bars around the whole quotient containing a determinant and a radical; |−9î + 14ĵ − 4k̂| magnitude; Q5 prints '2î − j + 4k̂' with j unhatted (observation)",
+    "EXP": "no exponent printed on the page (detector matched subscripts a⃗₁, a⃗₂ — verified)"
+   },
+   "otherNotation": "radicals √(4 + 9 + 36), √293, √49 = 7; stacked direction cosines 12/13 etc."
+  },
+  "14": {
+   "meaning": "Exercise 11.2 Q8(ii) (note μ(3î − 5ĵ − 4k̂) with 2î − ĵ − 56k̂), Q9 Cartesian angles, Q10 p for perpendicular lines (1 − x)/3 = (7y − 14)/(2p) = (z − 3)/2 and (7 − 7x)/(3p) = (y − 5)/1 = (6 − z)/5, Q11 perpendicular, Q12–15 shortest distances (Q15 lines written with parameters t and s componentwise); Miscellaneous Exercise 11 Q1 angle between direction ratios a, b, c and b − c, c − a, a − b; Q2 line parallel to the x-axis through the origin.",
+   "notation": {
+    "VEC": "hats; λ, μ parameters; Q15 r⃗ = (1 − t)î + (t − 2)ĵ + (3 − 2t)k̂ and r⃗ = (s + 1)î + (2s − 1)ĵ − (2s + 1)k̂ — lines in parametric component form",
+    "EXP": "no exponents (subscripts and coefficients only; verified)"
+   },
+   "otherNotation": "Q10 non-standard Cartesian forms (1 − x)/3, (7y − 14)/(2p), (7 − 7x)/(3p), (6 − z)/5 that must be rewritten before reading direction ratios — a reading hazard (coefficient of x and sign); Q8(ii) −56k̂ as printed"
+  },
+  "15": {
+   "meaning": "Miscellaneous Exercise 11 Q3 k for perpendicular lines (x − 1)/(−3) = (y − 2)/(2k) = (z − 3)/2 and (x − 1)/(3k) = (y − 1)/1 = (z − 6)/(−5); Q4 shortest distance r⃗ = 6î + 2ĵ + 2k̂ + λ(î − 2ĵ + 2k̂) and r⃗ = −4î − k̂ + μ(3î − 2ĵ − 2k̂); Q5 line through (1, 2, −4) ⊥ to two Cartesian lines; Summary: direction cosines, l² + m² + n² = 1, d.c.'s through two points with PQ, direction ratios, l = a/√(a² + b² + c²) etc., skew lines, angle between skew lines, cos θ = |l₁l₂ + m₁m₂ + n₁n₂|.",
+   "notation": {
+    "VEC": "hats, λ, μ",
+    "EXP": "l² + m² + n² = 1; (x₂ − x₁)² etc. and a² + b² + c² under radicals"
+   },
+   "otherNotation": "Summary absolute bars around l₁l₂ + m₁m₂ + n₁n₂; Q3 denominators 2k and 3k (parameter k inside the direction ratios)"
+  },
+  "16": {
+   "meaning": "Summary continued: cos θ with direction ratios; vector line r⃗ = a⃗ + λb⃗; Cartesian line through (x₁, y₁, z₁) with d.c.'s l, m, n; line through two points r⃗ = a⃗ + λ(b⃗ − a⃗); angle between r⃗ = a⃗₁ + λb⃗₁ and r⃗ = a⃗₂ + λb⃗₂: |b⃗₁·b⃗₂/(|b⃗₁||b⃗₂|)|; Cartesian acute angle |l₁l₂ + m₁m₂ + n₁n₂|; shortest distance |(b⃗₁ × b⃗₂)·(a⃗₂ − a⃗₁)/|b⃗₁ × b⃗₂||; Cartesian skew-distance statement begins.",
+   "notation": {
+    "VEC": "arrows on r⃗, a⃗, b⃗, a⃗₁, b⃗₁, a⃗₂, b⃗₂; the Summary's skew-line distance prints (a⃗₂ − a⃗₁) with a MINUS (correct; contrast ERR-49 on folio 387)",
+    "EXP": "a₁² + b₁² + c₁² — subscript-and-superscript under radicals"
+   },
+   "otherNotation": "the angle statement reuses λ for both lines (r⃗ = a⃗₂ + λb⃗₂) — harmless notational reuse"
+  },
+  "17": {
+   "meaning": "Summary ends: Cartesian skew-line distance |det[x₂ − x₁, y₂ − y₁, z₂ − z₁; a₁, b₁, c₁; a₂, b₂, c₂]| / √((b₁c₂ − b₂c₁)² + (c₁a₂ − c₂a₁)² + (a₁b₂ − a₂b₁)²); distance between parallel lines |b⃗ × (a⃗₂ − a⃗₁)/|b⃗||.",
+   "notation": {
+    "EXP": "(b₁c₂ − b₂c₁)², (c₁a₂ − c₂a₁)², (a₁b₂ − a₂b₁)² under the radical",
+    "MAT": "3 × 3 determinant in the numerator (determinant bars) — read on the page"
+   },
+   "otherNotation": "here the determinant is printed without the outer absolute-value bars (folio 387 has them) — the Summary's form can give a negative 'distance'; observation"
+  }
+ },
+ "uncaptionedVisuals": [],
+ "chapterFindings": []
+}

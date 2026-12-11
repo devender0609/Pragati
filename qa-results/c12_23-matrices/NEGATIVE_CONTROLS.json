@@ -1,0 +1,200 @@
+{
+ "generatedBy": "tools/class12/c1223NegativeControlLayers.py (checkpoint 131, c12.23)",
+ "rule": "A layer is credited only when it was exercised. Fixtures are isolated (spec copies, jsdom DOM, or defects injected into the served page). No production evidence is mutated.",
+ "retainedControls": [
+  {
+   "control": "c125 hidden matrix column (retained control)",
+   "runsWithExpectedProblem": 5,
+   "runs": 5,
+   "fires": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_1.json"
+  },
+  {
+   "control": "c12.22 product figure: hidden column of the left matrix (retained control)",
+   "runsWithExpectedProblem": 5,
+   "runs": 5,
+   "fires": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_2.json"
+  }
+ ],
+ "defects": [
+  {
+   "defect": "missing matrix entry",
+   "modelValidator": {
+    "test": "v0840C1223Representation K2 (validateVisual on an isolated copy with a holed operand)"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: missing matrix entry"
+   },
+   "browserWalkthrough": {
+    "control": "missing matrix entry",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_5.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "missing bracket",
+   "modelValidator": {
+    "notApplicable": "brackets are rendering, not model data"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: missing bracket"
+   },
+   "browserWalkthrough": {
+    "control": "missing bracket",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_4.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "incorrect highlighted row",
+   "modelValidator": {
+    "notApplicable": "highlights are derived from the panel coordinate; the spec has no highlight field to corrupt"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: incorrect highlighted row"
+   },
+   "browserWalkthrough": {
+    "control": "incorrect highlighted row",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_6.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "incorrect highlighted column",
+   "modelValidator": {
+    "notApplicable": "as above"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: incorrect highlighted column"
+   },
+   "browserWalkthrough": {
+    "control": "incorrect highlighted column",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_7.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "wrong result-entry highlight",
+   "modelValidator": {
+    "notApplicable": "as above"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: wrong result-entry highlight"
+   },
+   "browserWalkthrough": {
+    "control": "wrong result-entry highlight",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_8.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "written arithmetic inconsistent with the model",
+   "modelValidator": {
+    "notApplicable": "the written sum is computed from the model at render time"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: written arithmetic inconsistent with the model"
+   },
+   "browserWalkthrough": {
+    "control": "written arithmetic inconsistent with the model",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_9.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "omitted required panel",
+   "modelValidator": {
+    "test": "v0840C1223Representation K1 (validateVisual on an isolated copy of MAT05_FIG)"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: omitted required panel (in the rendered output)"
+   },
+   "browserWalkthrough": {
+    "control": "omitted required panel",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_10.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "duplicated panel",
+   "modelValidator": {
+    "test": "v0840C1223Representation K1 (validateVisual on an isolated copy of MAT05_FIG)"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: duplicated panel (in the rendered output)"
+   },
+   "browserWalkthrough": {
+    "control": "duplicated panel",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_11.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "invalid panel coordinate",
+   "modelValidator": {
+    "test": "v0840C1223Representation K1 (validateVisual on an isolated copy of MAT05_FIG)"
+   },
+   "componentTest": {
+    "test": "v0840C1223Representation D2 · planted DOM defect is reported: invalid panel coordinate (in the rendered output)"
+   },
+   "browserWalkthrough": {
+    "control": "invalid panel coordinate",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_12.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  },
+  {
+   "defect": "clipped matrix column at 320 px",
+   "modelValidator": {
+    "notApplicable": "layout, not model data"
+   },
+   "componentTest": {
+    "notExercised": "jsdom computes no layout; clipping cannot be observed in a component test"
+   },
+   "browserWalkthrough": {
+    "control": "clipped matrix column (left-matrix wrapper narrowed to 70 px with overflow hidden, at every width including 320 px)",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_23-matrices/negative-controls/nc1223_3.json"
+   },
+   "screenshotInspection": "not exercised for the planted defect; acceptance screenshots at 320–1440 px were inspected and show no such defect"
+  }
+ ],
+ "walkerGapsClosedThisCheckpoint": [
+  "empty entry text (a missing entry rendered as an empty cell was not reported before c12.23)",
+  "panel set: duplicated panels, coordinates outside the product, and (for figures marked data-require-all-panels) omitted or reordered panels",
+  "a cell clipped by an ancestor inside the figure (a narrowed overflow:hidden wrapper) — found when the first clipped-column control, which merely narrowed the whole figure, turned out to reflow without clipping",
+  "structural panel problems are listed first so the three-problem summary cannot truncate them"
+ ],
+ "allBrowserControlsFire": true,
+ "allDefectsDetectedByAtLeastOneExercisedLayer": true
+}

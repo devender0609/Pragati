@@ -1,0 +1,17 @@
+[p2:30] 9.2.1. Order of a differential equation
+[p2:31] Order of a differential equation is defined as the order of the highest order derivative of
+[p2:32] the dependent variable with respect to the independent variable involved in the given
+[p2:33] differential equation.
+[p2:34]     Consider the following differential equations:
+[p2:35]                                     dy
+[p2:36]                                        = ex                                           ... (6)
+[p2:37]                                     dx
+[p3:0]                                  d2y
+[p3:1]                                       +y =0                                            ... (7)
+[p3:2]                                  dx 2
+[p3:3]                                        3
+[p3:4]                    d3y  2  d 2y 
+[p3:5]                    3 + x  2  = 0                                                   ... (8)
+[p3:6]                    dx      dx 
+[p3:7]      The equations (6), (7) and (8) involve the highest derivative of first, second and
+[p3:8] third order respectively. Therefore, the order of these equations are 1, 2 and 3 respectively.

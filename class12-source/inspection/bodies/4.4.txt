@@ -1,0 +1,121 @@
+[p9:0] 4.4 Minors and Cofactors
+[p9:1] In this section, we will learn to write the expansion of a determinant in compact form
+[p9:2] using minors and cofactors.
+[p9:3] Definition 1 Minor of an element aij of a determinant is the determinant obtained by
+[p9:4] deleting its ith row and jth column in which element aij lies. Minor of an element aij is
+[p9:5] denoted by Mij.
+[p9:6] Remark Minor of an element of a determinant of order n(n ≥ 2) is a determinant of
+[p9:7] order n – 1.
+[p9:8]                                                              1 2 3
+[p9:9] Example 8 Find the minor of element 6 in the determinant ∆ = 4 5 6
+[p9:10]                                                                     7 8 9
+[p9:11] Solution Since 6 lies in the second row and third column, its minor M23 is given by
+[p9:12]                     1 2
+[p9:13]             M23 =       = 8 – 14 = – 6 (obtained by deleting R2 and C3 in ∆).
+[p9:14]                     7 8
+[p9:15] Definition 2 Cofactor of an element aij , denoted by Aij is defined by
+[p9:16]             Aij = (–1)i + j Mij , where Mij is minor of aij .
+[p9:17]                                                                                  1   –2
+[p9:18] Example 9 Find minors and cofactors of all the elements of the determinant
+[p9:19]                                                                                  4    3
+[p9:20] Solution Minor of the element aij is Mij
+[p9:21]     Here a11 = 1. So M11 = Minor of a11= 3
+[p9:22]     M12 = Minor of the element a12 = 4
+[p9:23]     M21 = Minor of the element a21 = –2
+[p9:24]      M22 = Minor of the element a22 = 1
+[p9:25]      Now, cofactor of aij is Aij. So
+[p9:26]      A11 = (–1)1 + 1 M11 = (–1)2 (3) = 3
+[p9:27]      A12 = (–1)1 + 2 M12 = (–1)3 (4) = – 4
+[p9:28]      A21 = (–1)2 + 1 M21 = (–1)3 (–2) = 2
+[p9:29]      A22 = (–1)2 + 2 M22 = (–1)4 (1) = 1
+[p10:0] Example 10 Find minors and cofactors of the elements a11, a21 in the determinant
+[p10:1]                                                 a11      a12    a13
+[p10:2]                                             ∆ = a21      a22    a23
+[p10:3]                                                   a31    a32    a33
+[p10:4] Solution By definition of minors and cofactors, we have
+[p10:5]                                     a22   a23
+[p10:6]     Minor of a11 = M11 =                      = a22 a33– a23 a32
+[p10:7]                                     a32   a33
+[p10:8]     Cofactor of a11 = A11 = (–1)1+1 M11 = a22 a33 – a23 a32
+[p10:9]                                     a12   a13
+[p10:10]     Minor of a21 = M21 =                      = a12 a33 – a13 a32
+[p10:11]                                     a32   a33
+[p10:12]     Cofactor of a21 = A21 = (–1)2+1 M21 = (–1) (a12 a33 – a13 a32) = – a12 a33 + a13 a32
+[p10:13] Remark Expanding the determinant ∆, in Example 21, along R1, we have
+[p10:14]                  a22 a23                a21 a23                a21 a22
+[p10:15]    ∆ = (–1) a11 a
+[p10:16]            1+1                  1+2
+[p10:17]                       a + (–1) a12 a
+[p10:18]                                                        1+3
+[p10:19]                                             a + (–1) a13 a31 a32
+[p10:20]                          32     33                      31     33
+[p10:21]       = a11 A11 + a12 A12 + a13 A13, where Aij is cofactor of aij
+[p10:22]       = sum of product of elements of R1 with their corresponding cofactors
+[p10:23]     Similarly, ∆ can be calculated by other five ways of expansion that is along R2, R3,
+[p10:24] C1, C2 and C3.
+[p10:25]     Hence ∆ = sum of the product of elements of any row (or column) with their
+[p10:26] corresponding cofactors.
+[p10:27]  A   Note If elements of a row (or column) are multiplied with cofactors of any
+[p10:28]  other row (or column), then their sum is zero. For example,
+[p10:29]         ∆ = a11 A21 + a12 A22 + a13 A23
+[p10:30]                               a12     a13               a11         a13               a   a
+[p10:31]           = a11 (–1)1+1                   + a12 (–1)1+2                 + a13 (–1)1+3 11 12
+[p10:32]                               a32     a33               a31         a33               a31 a32
+[p10:33]             a11    a12        a13
+[p10:34]           = a11    a12        a13 = 0 (since R and R are identical)
+[p10:35]                                               1     2
+[p10:36]              a31   a32        a33
+[p10:37]     Similarly, we can try for other rows and columns.
+[p11:0] Example 11 Find minors and cofactors of the elements of the determinant
+[p11:1]       2 –3 5
+[p11:2]       6 0 4 and verify that a11 A31 + a12 A32 + a13 A33= 0
+[p11:3]       1 5 –7
+[p11:4]                             0   4
+[p11:5] Solution We have M11 =              = 0 –20 = –20; A11 = (–1)1+1 (–20) = –20
+[p11:6]                             5 –7
+[p11:7]                   6   4
+[p11:8]           M12 =            = – 42 – 4 = – 46;          A12 = (–1)1+2 (– 46) = 46
+[p11:9]                   1 –7
+[p11:10]                   6    0
+[p11:11]           M13 =            = 30 – 0 = 30;              A13 = (–1)1+3 (30) = 30
+[p11:12]                   1    5
+[p11:13]                   –3 5
+[p11:14]           M21 =            = 21 – 25 = – 4;            A21 = (–1)2+1 (– 4) = 4
+[p11:15]                   5   –7
+[p11:16]                   2   5
+[p11:17]           M22 =            = –14 – 5 = –19;            A22 = (–1)2+2 (–19) = –19
+[p11:18]                   1   –7
+[p11:19]                   2   –3
+[p11:20]           M23 =          = 10 + 3 = 13;                A23 = (–1)2+3 (13) = –13
+[p11:21]                   1   5
+[p11:22]                   –3 5
+[p11:23]           M31 =            = –12 – 0 = –12;            A31 = (–1)3+1 (–12) = –12
+[p11:24]                   0    4
+[p11:25]                   2    5
+[p11:26]           M32 =            = 8 – 30 = –22;             A32 = (–1)3+2 (–22) = 22
+[p11:27]                   6    4
+[p11:28]                   2   –3
+[p11:29] and       M33 =            = 0 + 18 = 18;              A33 = (–1)3+3 (18) = 18
+[p11:30]                   6   0
+[p11:31] Now       a11 = 2, a12 = –3, a13 = 5; A31 = –12, A32 = 22, A33 = 18
+[p11:32] So        a11 A31 + a12 A32 + a13 A33
+[p11:33]           = 2 (–12) + (–3) (22) + 5 (18) = –24 – 66 + 90 = 0
+[p12:0]                                        EXERCISE 4.3
+[p12:1] Write Minors and Cofactors of the elements of following determinants:
+[p12:2]             2 –4                       a c
+[p12:3]   1. (i)                        (ii)
+[p12:4]             0  3                       b d
+[p12:5]          1 0 0                         1 0 4
+[p12:6]   2. (i) 0 1 0                  (ii)   3 5 –1
+[p12:7]          0 0 1                         0 1        2
+[p12:8]                                                                5 3 8
+[p12:9]   3. Using Cofactors of elements of second row, evaluate ∆ = 2 0 1 .
+[p12:10]                                                                1 2 3
+[p12:11]                                                                1 x yz
+[p12:12]   4. Using Cofactors of elements of third column, evaluate ∆ = 1 y zx .
+[p12:13]                                                                1 z xy
+[p12:14]             a11     a12     a13
+[p12:15]   5. If ∆ = a21     a22     a23 and Aij is Cofactors of aij , then value of ∆ is given by
+[p12:16]             a31     a32     a33
+[p12:17]       (A) a11 A31+ a12 A32 + a13 A33            (B) a11 A11+ a12 A21 + a13 A31
+[p12:18]       (C) a21 A11+ a22 A12 + a23 A13            (D) a11 A11+ a21 A21 + a31 A31

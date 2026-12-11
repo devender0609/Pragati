@@ -1,0 +1,24 @@
+  venn                   roots 2 | present 2 | primitives [12,12] | described true | colour false | icons excluded 12
+  real_function_graph    roots 4 | present 4 | primitives [3,5,9,5] | described true | colour false | icons excluded 14
+  circular_graph         roots 3 | present 3 | primitives [3,3,7] | described true | colour false | icons excluded 13
+  argand_plane           roots 2 | present 2 | primitives [6,4] | described true | colour false | icons excluded 12
+  coordinate_line_graph  roots 2 | present 2 | primitives [5,4] | described true | colour false | icons excluded 12
+  cone_section           roots 4 | present 4 | primitives [6,6,6,6] | described true | colour false | icons excluded 14
+  conic_graph            roots 1 | present 1 | primitives [6] | described true | colour false | icons excluded 11
+  secant_graph           roots 1 | present 1 | primitives [11] | described true | colour false | icons excluded 11
+  limit_table            roots 2 | present 2 | cells [6,6] | described true | colour false | icons excluded 12
+  limit_table (hole)     roots 1 | present 1 | cells [6] | described true | colour false | icons excluded 11
+  proof_layout           roots 1 | present 1 | entries [6] | headings [5] | described true | colour false | icons excluded 11
+  stage_tree             roots 2 | present 2 | primitives [31,41] | described true | colour false | icons excluded 12
+  arrangement            roots 1 | present 1 | entries [12] | described true | colour false | icons excluded 11
+  indexed_sequence       roots 2 | present 2 | cells [6,6] | described true | colour false | icons excluded 12
+  deviation_table        roots 4 | present 4 | cells [7,7,7,7] | described true | colour false | icons excluded 12
+  grouped_table          roots 2 | present 2 | cells [16,16] | described true | colour false | icons excluded 12
+  method_comparison      roots 2 | present 2 | cells [2,2] | described true | colour false | icons excluded 12
+  number_line_region     roots 8 | present 8 | primitives [14,14,14,14,16,16,14,14] | described true | colour false | icons excluded 14
+  coordinate_3d          roots 4 | present 4 | primitives [5,5,6,6] | entries [6,6,5,5] | described true | colour false | icons excluded 12
+  half_plane_region      roots 6 | present 6 | primitives [1811,1811,771,771,396,396] | entries [2,2,2,2,4,4] | described true | colour false | icons excluded 13
+  composition_diagram    roots 4 | present 4 | primitives [12,12,11,11] | described true | colour false | icons excluded 12
+  matrix_array           roots 4 | present 4 | cells [6,6,6,6] | described true | colour false | icons excluded 12
+  position_vector_3d     roots 6 | present 6 | primitives [11,11,16,16,8,8] | entries [1,1,3,3,1,1] | described true | colour false | icons excluded 13
+FAMILIES WITH NO FIGURE: 0

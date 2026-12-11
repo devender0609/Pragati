@@ -1,0 +1,143 @@
+{
+ "chapter": 8,
+ "file": "lemh202.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120 (continuation)",
+ "pages": {
+  "1": {
+   "meaning": "§8.1 introduction (areas between lines, arcs of circles, parabolas, ellipses — standard forms only); §8.2 area under simple curves: vertical strips, dA = y dx with Fig 8.1.",
+   "decorative": [
+    "portrait: A.L. Cauchy (1789-1857)"
+   ],
+   "figures": {
+    "Fig 8.1": {
+     "labels": "axes X′OX, Y′OY, origin O; curve y = f(x) above the x-axis from S to R; vertical lines x = a (through P, S) and x = b (through Q, R); shaded region PQRS; one thin vertical strip of height y and width dx",
+     "relationship": "area under y = f(x) between x = a and x = b as a sum of vertical strips dA = y dx"
+    }
+   }
+  },
+  "2": {
+   "meaning": "A = ∫ₐᵇ dA = ∫ₐᵇ y dx = ∫ₐᵇ f(x) dx; horizontal strips A = ∫꜀ᵈ x dy = ∫꜀ᵈ g(y) dy (Fig 8.2); Remark: curve below the x-axis gives a negative integral, take |∫ₐᵇ f(x) dx| (Fig 8.3); mixed sign A = |A₁| + A₂ (Fig 8.4 referenced).",
+   "figures": {
+    "Fig 8.2": {
+     "labels": "axes X′OX, Y′OY, origin O; horizontal lines y = c and y = d; curve x = g(y) on the right; shaded region between the y-axis, y = c, y = d and the curve; a horizontal strip of thickness dy and length x",
+     "relationship": "area against the y-axis by horizontal strips dA = x dy"
+    },
+    "Fig 8.3": {
+     "labels": "axes X′OX, Y′OY, origin O; curve y = f(x) dipping below the x-axis; vertical lines x = a and x = b (arrow marks x = b); shaded region between the curve and the axis with one strip",
+     "relationship": "f(x) < 0 on [a, b]: the integral is negative, area = its absolute value"
+    }
+   },
+   "notation": {
+    "INT": "∫ₐᵇ dA, ∫ₐᵇ y dx, ∫ₐᵇ f(x) dx; ∫꜀ᵈ x dy, ∫꜀ᵈ g(y) dy — differential dy for horizontal strips; |∫ₐᵇ f(x) dx| with absolute bars around the whole definite integral",
+    "FRAC": "DETECTOR FALSE POSITIVE: 'dy' and 'dx' are differentials in integrals and the strip label 'dy' in Fig 8.2; no stacked fraction or Leibniz quotient on the page"
+   },
+   "otherNotation": "A₁, A₂ subscripts are labels"
+  },
+  "3": {
+   "meaning": "Fig 8.4 (curve partly below, partly above); Example 1 area of circle x² + y² = a² = 4 × area AOBA = 4∫₀ᵃ √(a² − x²) dx = πa² (Fig 8.5).",
+   "figures": {
+    "Fig 8.4": {
+     "labels": "axes X′OX, Y′OY, origin O; curve through O dipping below the x-axis (region labelled A₁, from x = a) then rising above (region labelled A₂, up to x = b); one strip in each shaded part",
+     "relationship": "A₁ < 0 below the axis, A₂ > 0 above: area = |A₁| + A₂ (text p2)"
+    },
+    "Fig 8.5": {
+     "labels": "circle centred at O with axes X′OX, Y′OY; B(0, a) on the y-axis, A(a, 0) on the x-axis; first-quadrant region AOBA shaded; vertical strip of height y and width dx",
+     "relationship": "quarter-circle area by vertical strips, multiplied by 4 by symmetry"
+    }
+   },
+   "notation": {
+    "EXP": "x² + y² = a²; a² − x²; a²/2; πa²",
+    "INT": "4∫₀ᵃ y dx, 4∫₀ᵃ √(a² − x²) dx; evaluation bracket [ ]₀ᵃ",
+    "INV": "sin⁻¹(x/a), sin⁻¹1 = π/2"
+   },
+   "otherNotation": "radicals √(a² − x²) over the whole difference; y = ±√(a² − x²), positive branch taken in the first quadrant"
+  },
+  "4": {
+   "meaning": "Alternative for the circle by horizontal strips 4∫₀ᵃ √(a² − y²) dy = πa² (Fig 8.6); Example 2 area of the ellipse x²/a² + y²/b² = 1: 4∫₀ᵃ (b/a)√(a² − x²) dx = πab (Fig 8.7).",
+   "figures": {
+    "Fig 8.6": {
+     "labels": "circle centred O; B(0, a), A(a, 0); first-quadrant region shaded; horizontal strip of thickness dy and length x",
+     "relationship": "quarter-circle by horizontal strips"
+    },
+    "Fig 8.7": {
+     "labels": "ellipse centred O; A(a, 0) and A′(−a, 0) on the x-axis, B(0, b) and B′(0, −b) on the y-axis; first-quadrant region AOBA shaded; vertical strip of height y and width dx",
+     "relationship": "quarter-ellipse by vertical strips ×4 = πab",
+     "correction": "c12.11 recorded Fig 8.7's labels as read on folio 296; Fig 8.7 is printed on folio 295 (this page). The labels are now read here; folio 296 carries Fig 8.8"
+    }
+   },
+   "notation": {
+    "EXP": "a² − y², a²/2, πa², x²/a² + y²/b² = 1, a² − x²",
+    "INT": "4∫₀ᵃ x dy, 4∫₀ᵃ √(a² − y²) dy, 4∫₀ᵃ y dx, 4∫₀ᵃ (b/a)√(a² − x²) dx; brackets [ ]₀ᵃ; differentials dy (horizontal) and dx (vertical)",
+    "PRIME": "DETECTOR FALSE POSITIVE: the primes are point labels A′(−a, 0), B′(0, −b) and the region name ABA′B′A, not derivatives"
+   },
+   "otherNotation": "sin⁻¹(y/a), sin⁻¹(x/a), sin⁻¹1 inverse sine; y = ±(b/a)√(a² − x²)"
+  },
+  "5": {
+   "meaning": "Ellipse area by horizontal strips (Fig 8.8): 4(a/b)∫₀ᵇ √(b² − y²) dy = πab; Exercise 8.1 Q1 ellipse x²/16 + y²/9 = 1, Q2 x²/4 + y²/9 = 1, MCQ Q3 circle x² + y² = 4 with x = 0, x = 2 (options π, π/2, π/3, π/4), Q4 curve y² = 4x, y-axis and y = 3 (options 2, 9/4, 9/3, 9/2); Miscellaneous Example 3 statement (line y = 3x + 2, x = −1, x = 1).",
+   "figures": {
+    "Fig 8.8": {
+     "labels": "ellipse centred O; A(a, 0), A′(−a, 0), B(0, b), B′(0, −b); first-quadrant region shaded; horizontal strip of thickness dy and length x",
+     "relationship": "quarter-ellipse by horizontal strips ×4 = πab (same labels as c12.11 recorded, confirmed)"
+    }
+   },
+   "notation": {
+    "EXP": "b² − y², b²/2; Exercise x²/16 + y²/9 = 1, x²/4 + y²/9 = 1, x² + y² = 4; Q4 y² = 4x — the square is printed on y (ERR-06: the text layer reads 'y = 4x')",
+    "INT": "4∫₀ᵇ x dy = 4(a/b)∫₀ᵇ √(b² − y²) dy; bracket [ ]₀ᵇ",
+    "INV": "sin⁻¹(y/b), sin⁻¹1"
+   }
+  },
+  "6": {
+   "meaning": "Example 3 solved with Fig 8.9: line meets the x-axis at x = −2/3; area = |∫₋₁^(−2/3)(3x + 2) dx| + ∫_(−2/3)^1 (3x + 2) dx = 1/6 + 25/6 = 13/3 (checked); Example 4 area under y = cos x on [0, 2π] = 1 + 2 + 1 = 4 with Fig 8.10.",
+   "figures": {
+    "Fig 8.9": {
+     "labels": "axes X′OX, Y′OY, origin O; line y = 3x + 2 (arrowheads) rising through A(−2/3, 0) printed '(−2/3, 0)'; vertical x = −1 through C (on the axis) and B (on the line, below); vertical x = 1 through E (on the axis) and D (on the line); triangle ACB below the axis darker, region ADEA above lighter",
+     "relationship": "split at the root x = −2/3: area ACBA (negative integral, absolute value) + area ADEA"
+    },
+    "Fig 8.10": {
+     "labels": "axes X′OX, Y′OY, origin O; y = cos x from A (0, 1) down through B (π/2) to the minimum C (at π), up through D (3π/2) to E (2π, 1); F marks 2π on the x-axis; ticks π/2, π, 3π/2, 2π",
+     "relationship": "three regions OABO (above), BCDB (below, absolute value), DEFD (above): 1 + 2 + 1 = 4"
+    }
+   },
+   "notation": {
+    "INT": "∫₋₁^(−2/3) (3x + 2) dx and ∫_(−2/3)^1 (3x + 2) dx (stacked −2/3 limits; Example 3, Fig 8.9); brackets [3x²/2 + 2x]₋₁^(−2/3), [ ]_(−2/3)^1; Example 4 ∫₀^(π/2) cos x dx, ∫_(π/2)^(3π/2) cos x dx, ∫_(3π/2)^(2π) cos x dx with [sin x] brackets; absolute-value bars around the negative-region integrals — differential dx throughout"
+   },
+   "otherNotation": "interval notation x ∈ (−1, −2/3) and (−2/3, 1); 3x²/2 exponent",
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "∫₋₁^(−2/3) and ∫_(−2/3)^1 (stacked −2/3 limits); brackets [3x²/2 + 2x]₋₁^(−2/3), [ ]_(−2/3)^1; ∫₀^(π/2), ∫_(π/2)^(3π/2), ∫_(3π/2)^(2π) with [sin x] brackets; absolute bars around the negative-part integrals"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "7": {
+   "meaning": "Miscellaneous Exercise on Chapter 8: Q1 (i) y = x², x = 1, x = 2 (ii) y = x⁴, x = 1, x = 5; Q2 sketch y = |x + 3| and evaluate ∫₋₆⁰ |x + 3| dx; Q3 y = sin x on [0, 2π]; MCQ Q4 y = x³ on [−2, 1] (options −9, −15/4, 15/4, 17/4), Q5 y = x|x| on [−1, 1] (options 0, 1/3, 2/3, 4/3) with hint; Summary (vertical and horizontal strip formulas); Historical Note begins.",
+   "notation": {
+    "INT": "Q2 ∫₋₆⁰ |x + 3| dx (lower −6, upper 0); Summary ∫ₐᵇ y dx = ∫ₐᵇ f(x) dx (b > a), ∫꜀ᵈ x dy = ∫꜀ᵈ φ(y) dy",
+    "PIECE": "no brace printed: the Q5 hint states the cases inline — 'y = x² if x > 0 and y = −x² if x < 0' (x = 0 not stated; y(0) = 0 either way)"
+   },
+   "otherNotation": "absolute values |x + 3|, x|x|; exponents x², x⁴, x³"
+  },
+  "8": {
+   "meaning": "Historical Note (method of exhaustion; Eudoxus, Archimedes; Newton's fluxions; Leibniz's ∫ symbol; Bernoulli; Cauchy; quotation attributed to 'Lie Sophie'). Non-instructional narrative; no exercises.",
+   "notation": {
+    "INT": "FALSE POSITIVE as an integral expression: folio 299 (Historical Note) mentions the symbol '∫' only in quotation marks in the narrative ('he indicated by the symbol ‘∫’'); no integrand, bounds or differential are printed"
+   },
+   "findings": [
+    "Non-mathematical typographical notes in the Historical Note, folio 299: 'Calculas summatorius' (Calculus summatorius) and 'Lie Sophie's' (Sophus Lie). Not recorded as mathematical errata"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "the integral sign ∫ appears only as a quoted symbol in the narrative; no integral expression"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  }
+ },
+ "uncaptionedVisuals": [],
+ "chapterFindings": []
+}

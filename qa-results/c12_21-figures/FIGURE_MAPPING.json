@@ -1,0 +1,228 @@
+{
+ "generatedBy": "checkpoint 129 (c12.21, hardened validator): NCERT Fig 2.1–2.6 → verified representations in ncert_lemh1_s2_2_inverse_graphs_lesson",
+ "rule": "a verified equivalent keeps the figure’s mathematical relationship (restricted function, its inverse, reflection in y = x, principal branch) and the inventoried labels inside its window; differences are listed, not hidden",
+ "figures": [
+  {
+   "figure": "Fig 2.1",
+   "inventoryPurpose": "graphs of y = sin x and y = sin⁻¹x; principal branch highlighted; reflection in y = x",
+   "inventoryLabels": "(i) y = sin x on X′OX with ticks ±π/2, ±π, ±3π/2, ±2π, ±5π/2 and values ±1; (ii) y = sin⁻¹x drawn along the Y-axis with ticks ±π/2 … ±5π/2 and x-ticks ±1, dark (principal) part between −π/2 and π/2; (iii) y = sin x and y = sin⁻¹x on common axes with the line y = x",
+   "visualId": "itf03_fig_sin",
+   "family": "inverse_trig_graph",
+   "window": {
+    "min": -2,
+    "max": 2
+   },
+   "equalScaling": true,
+   "restrictedPieces": 1,
+   "inversePieces": 1,
+   "contextPieces": 2,
+   "closedEndpoints": 4,
+   "asymptotes": [],
+   "ticks": [
+    "−π/2",
+    "−1",
+    "1",
+    "π/2"
+   ],
+   "validation": [],
+   "differencesFromPrint": [
+    "one panel on common axes instead of the printed (i)/(ii) panels: the restricted function, its inverse and y = x together (the printed panel (iii) shows this view)",
+    "the inverse is drawn on its principal branch only; the printed panel (ii) also shows the other branches faintly, which this lesson does not reflect",
+    "the window is [-2, 2] on both axes, so ticks beyond it (e.g. ±3π/2 … ±5π/2) are not drawn"
+   ]
+  },
+  {
+   "figure": "Fig 2.2",
+   "inventoryPurpose": "graphs of y = cos x and y = cos⁻¹x with principal branch",
+   "inventoryLabels": "(i) y = cos x with ticks ±π/2 … ±5π/2, values 1 and −1; (ii) y = cos⁻¹x along Y-axis, ticks ±π/2 … ±5π/2, x-ticks ±1",
+   "visualId": "itf03_fig_cos",
+   "family": "inverse_trig_graph",
+   "window": {
+    "min": -1.6,
+    "max": 3.6
+   },
+   "equalScaling": true,
+   "restrictedPieces": 1,
+   "inversePieces": 1,
+   "contextPieces": 2,
+   "closedEndpoints": 4,
+   "asymptotes": [],
+   "ticks": [
+    "−π/2",
+    "−1",
+    "1",
+    "π/2",
+    "2",
+    "π"
+   ],
+   "validation": [],
+   "differencesFromPrint": [
+    "one panel on common axes instead of the printed (i)/(ii) panels: the restricted function, its inverse and y = x together",
+    "the inverse is drawn on its principal branch only; the printed panel (ii) also shows the other branches faintly, which this lesson does not reflect",
+    "the window is [-1.6, 3.6] on both axes, so ticks beyond it (e.g. ±3π/2 … ±5π/2) are not drawn"
+   ]
+  },
+  {
+   "figure": "Fig 2.3",
+   "inventoryPurpose": "graphs of y = cosec x and y = cosec⁻¹x with principal branch",
+   "inventoryLabels": "(i) y = cosec x with vertical dotted asymptotes at −π, 0(axis), π, 2π; x-ticks −π, −π/2, π/2, π, 3π/2, 2π; y-ticks ±1, ±2; (ii) y = cosec⁻¹x with horizontal dotted asymptotes at −π, 0, π, 2π; y-ticks −π, −π/2, π/2, π, 3π/2, 2π; x-ticks ±1, ±2",
+   "visualId": "itf03_fig_cosec",
+   "family": "inverse_trig_graph",
+   "window": {
+    "min": -3.6,
+    "max": 3.6
+   },
+   "equalScaling": true,
+   "restrictedPieces": 2,
+   "inversePieces": 2,
+   "contextPieces": 4,
+   "closedEndpoints": 4,
+   "asymptotes": [
+    "x = 0",
+    "y = 0"
+   ],
+   "ticks": [
+    "−π",
+    "−2",
+    "−π/2",
+    "−1",
+    "1",
+    "π/2",
+    "2",
+    "π"
+   ],
+   "validation": [],
+   "differencesFromPrint": [
+    "one panel on common axes instead of the printed (i)/(ii) panels: the restricted function, its inverse and y = x together",
+    "the inverse is drawn on its principal branch only; the printed panel (ii) also shows the other branches faintly, which this lesson does not reflect",
+    "the window is [-3.6, 3.6] on both axes, so ticks beyond it (e.g. ±3π/2 … ±5π/2) are not drawn"
+   ]
+  },
+  {
+   "figure": "Fig 2.4",
+   "inventoryPurpose": "graphs of y = sec x and y = sec⁻¹x with principal branch",
+   "inventoryLabels": "(i) y = sec x, vertical dotted asymptotes at ±π/2, 3π/2; x-ticks −π, −π/2, π/2, π, 3π/2, 2π; y-ticks ±1, ±2; (ii) y = sec⁻¹x, horizontal dotted lines at −π/2, π/2, 3π/2; y-ticks −π, −π/2, π/2, π, 3π/2, 2π; principal pieces emphasised",
+   "visualId": "itf03_fig_sec",
+   "family": "inverse_trig_graph",
+   "window": {
+    "min": -3.6,
+    "max": 3.6
+   },
+   "equalScaling": true,
+   "restrictedPieces": 2,
+   "inversePieces": 2,
+   "contextPieces": 3,
+   "closedEndpoints": 4,
+   "asymptotes": [
+    "x = π/2",
+    "y = π/2"
+   ],
+   "ticks": [
+    "−π",
+    "−2",
+    "−π/2",
+    "−1",
+    "1",
+    "π/2",
+    "2",
+    "π"
+   ],
+   "validation": [],
+   "differencesFromPrint": [
+    "one panel on common axes instead of the printed (i)/(ii) panels: the restricted function, its inverse and y = x together",
+    "the inverse is drawn on its principal branch only; the printed panel (ii) also shows the other branches faintly, which this lesson does not reflect",
+    "the window is [-3.6, 3.6] on both axes, so ticks beyond it (e.g. ±3π/2 … ±5π/2) are not drawn"
+   ]
+  },
+  {
+   "figure": "Fig 2.5",
+   "inventoryPurpose": "graphs of y = tan x and y = tan⁻¹x with asymptotes and principal branch",
+   "inventoryLabels": "(i) y = tan x, dotted asymptotes at ±π/2, 3π/2; x-ticks −π, −π/2, π/2, π, 3π/2, 2π; y-ticks ±1, ±2; (ii) y = tan⁻¹x, dotted horizontal asymptotes at ±π/2, 3π/2; y-ticks −π, −π/2, π/2, π, 3π/2, 2π; x-ticks ±1, ±2; principal branch bold",
+   "visualId": "itf03_fig_tan",
+   "family": "inverse_trig_graph",
+   "window": {
+    "min": -3.6,
+    "max": 3.6
+   },
+   "equalScaling": true,
+   "restrictedPieces": 1,
+   "inversePieces": 1,
+   "contextPieces": 2,
+   "closedEndpoints": 0,
+   "asymptotes": [
+    "x = −π/2",
+    "y = −π/2",
+    "x = π/2",
+    "y = π/2"
+   ],
+   "ticks": [
+    "−π",
+    "−2",
+    "−π/2",
+    "−1",
+    "1",
+    "π/2",
+    "2",
+    "π"
+   ],
+   "validation": [],
+   "differencesFromPrint": [
+    "one panel on common axes instead of the printed (i)/(ii) panels: the restricted function, its inverse and y = x together",
+    "the inverse is drawn on its principal branch only; the printed panel (ii) also shows the other branches faintly, which this lesson does not reflect",
+    "the window is [-3.6, 3.6] on both axes, so ticks beyond it (e.g. ±3π/2 … ±5π/2) are not drawn"
+   ]
+  },
+  {
+   "figure": "Fig 2.6",
+   "inventoryPurpose": "graphs of y = cot x and y = cot⁻¹x with principal branch",
+   "inventoryLabels": "(i) y = cot x, dotted asymptotes at −π, π, 2π (and the y-axis); ticks −π, −π/2, π/2, π, 3π/2, 2π and ±1, ±2; (ii) y = cot⁻¹x (read on a 220 dpi crop): dotted horizontal asymptotes at y = −π, π, 2π; y-ticks −π, −π/2, π/2, π, 3π/2, 2π; x-ticks ±1, ±2; principal branch bold, decreasing from π (as x → −∞) through π/2 at x = 0 to 0 (as x → ∞)",
+   "visualId": "itf03_fig_cot",
+   "family": "inverse_trig_graph",
+   "window": {
+    "min": -1.6,
+    "max": 3.6
+   },
+   "equalScaling": true,
+   "restrictedPieces": 1,
+   "inversePieces": 1,
+   "contextPieces": 2,
+   "closedEndpoints": 0,
+   "asymptotes": [
+    "x = 0",
+    "y = 0",
+    "x = π",
+    "y = π"
+   ],
+   "ticks": [
+    "−π/2",
+    "−1",
+    "1",
+    "π/2",
+    "2",
+    "π"
+   ],
+   "validation": [],
+   "differencesFromPrint": [
+    "one panel on common axes instead of the printed (i)/(ii) panels: the restricted function, its inverse and y = x together",
+    "the inverse is drawn on its principal branch only; the printed panel (ii) also shows the other branches faintly, which this lesson does not reflect",
+    "the window is [-1.6, 3.6] on both axes, so ticks beyond it (e.g. ±3π/2 … ±5π/2) are not drawn"
+   ]
+  }
+ ],
+ "graphFamilies": {
+  "count": 1,
+  "family": "inverse_trig_graph",
+  "note": "six figures are six instances of ONE family; the source establishes one kind of figure (a restricted function and its inverse), not six kinds"
+ },
+ "objectiveScope": "the unit objective concerns sin⁻¹, cos⁻¹ and tan⁻¹ (Fig 2.1, 2.2, 2.5); Fig 2.3, 2.4 and 2.6 are required representations, shown, not extra objectives",
+ "layout": {
+  "id": "L-2.TABLE",
+  "visualIds": [
+   "itf01_branch_table",
+   "itf02_branch_table"
+  ],
+  "family": "inverse_branch_table",
+  "rows": 6,
+  "cellsFromBranchTable": true
+ }
+}

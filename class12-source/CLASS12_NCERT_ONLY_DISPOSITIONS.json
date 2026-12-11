@@ -1,0 +1,124 @@
+{
+ "generatedBy": "tools/class12/sourceScopeRecords.py (checkpoint 119, c12.11; errata ledger c121)",
+ "governance": {
+  "REQUIRED_CORE": "official required instructional scope",
+  "REQUIRED_PREREQUISITE": "required because downstream required content depends on it",
+  "OPTIONAL_ENRICHMENT": "outside required scope and not required downstream",
+  "assessmentIndependence": "assessment status is recorded separately and never derived from instructional status"
+ },
+ "sections": {
+  "1.4": {
+   "title": "Composition of Functions and Invertible Function",
+   "previousDisposition": "NCERT_ENRICHMENT (c12.10 correspondence, by CBSE-title absence)",
+   "fragments": [
+    {
+     "id": "1.4/F1",
+     "scope": "Definition 8 (composition gof) with Examples 15–16 (gof ≠ fog)",
+     "evidence": {
+      "at": "1.4 p12:1",
+      "quote": "Definition 8 Let f : A → B and g : B → C be two functions. Then the composition of",
+      "verified": true
+     },
+     "instructionalStatus": "REQUIRED_PREREQUISITE",
+     "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+     "requiredBy": [
+      {
+       "at": "5.2 p12:15",
+       "quote": "Theorem 2 Suppose f and g are real valued functions such that (f o g) is defined at c",
+       "verified": true
+      },
+      {
+       "at": "5.END_MATTER p43:12",
+       "quote": "Chain rule is rule to differentiate composites of functions. If f = v o u, t = u (x)",
+       "verified": true
+      }
+     ],
+     "why": "The CBSE-required continuity of composites (§5.2 Theorem 2) and chain rule (§5.3, CBSE III.1 'derivative of composite functions') are stated in f∘g notation."
+    },
+    {
+     "id": "1.4/F2",
+     "scope": "Definition 9 (invertible function; invertible ⇔ one-one and onto) with Example 17",
+     "evidence": {
+      "at": "1.4 p12:15",
+      "quote": "Definition 9 A function f : X → Y is defined to be invertible, if there exists a function",
+      "verified": true
+     },
+     "instructionalStatus": "REQUIRED_PREREQUISITE",
+     "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+     "requiredBy": [
+      {
+       "at": "2.2 p2:0",
+       "quote": "We have also learnt in Chapter 1 that if f : X→Y such that f (x) = y is one-one and",
+       "verified": true
+      },
+      {
+       "at": "2.2 p2:38",
+       "quote": "We know from Chapter 1, that if y = f (x) is an invertible function, then x = f –1 (y)",
+       "verified": true
+      }
+     ],
+     "why": "CBSE I.2 defines inverse trigonometric functions; §2.2 builds them on the inverse-function concept of Definition 9."
+    }
+   ],
+   "segmentsInsideExtent": [
+    {
+     "id": "1.MISC_EXAMPLES",
+     "note": "Examples 18–26 sit inside §1.4's verified extent but are chapter-level; see Miscellaneous Examples"
+    }
+   ],
+   "exercises": "none — the 2026-27 §1.4 has no exercise set",
+   "finding": "NOT optional enrichment. Both definitions are prerequisites of CBSE-required content. The section is outside CBSE summative scope but inside required instructional scope as REQUIRED_PREREQUISITE (Class 11 governance definitions)."
+  },
+  "2.3": {
+   "title": "Properties of Inverse Trigonometric Functions",
+   "previousDisposition": "NCERT_ENRICHMENT (c12.10 correspondence)",
+   "fragments": [
+    {
+     "id": "2.3/F1",
+     "scope": "recall of sin(sin⁻¹x) = x and sin⁻¹(sin x) = x on the principal ranges",
+     "evidence": {
+      "at": "2.3 p10:27",
+      "quote": "Let us recall that if y = sin–1x, then x = sin y and if x = sin y, then y = sin–1x",
+      "verified": true
+     },
+     "instructionalStatus": "REQUIRED_CORE_RECALL",
+     "assessmentStatus": "SUMMATIVE_VIA_I.2",
+     "requiredBy": [
+      {
+       "at": "2.2 p2:34",
+       "quote": "if – 1 ≤ x ≤ 1 and sin–1 (sin x) = x if",
+       "verified": true
+      }
+     ],
+     "why": "The identity itself is introduced in §2.2 (CBSE I.2); §2.3 only recalls it, so nothing core first appears here."
+    },
+    {
+     "id": "2.3/F2",
+     "scope": "properties and 'simplest form' technique, Examples 3–5, Exercise 2.2",
+     "evidence": {
+      "at": "2.3 p10:20",
+      "quote": "In this section, we shall prove some important properties of inverse trigonometric",
+      "verified": true
+     },
+     "instructionalStatus": "OPTIONAL_ENRICHMENT",
+     "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+     "practiceDependency": [
+      {
+       "at": "5.3 p22:7",
+       "quote": "9. y = sin–1",
+       "verified": true
+      }
+     ],
+     "why": "CBSE I.2 lists definition, range, domain, principal branch and graphs only. Exercise 5.3 Q9–15 (and Miscellaneous Exercise 5 Q13, Miscellaneous Exercise 2) are designed for this simplification but are solvable by the chain rule alone, so the dependency is one of convenience, not of logical necessity."
+    }
+   ],
+   "segmentsInsideExtent": [
+    {
+     "id": "2.MISC_EXAMPLES",
+     "note": "Example 6 (principal value of sin⁻¹(sin 3π/5)) is core I.2 reasoning, inside §2.3's extent"
+    }
+   ],
+   "finding": "MIXED. The numbered body beyond the recall is OPTIONAL_ENRICHMENT with a recorded practice dependency; the chapter's Miscellaneous Examples inside the same extent are core."
+  }
+ }
+}

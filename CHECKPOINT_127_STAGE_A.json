@@ -1,0 +1,50 @@
+{
+ "checkpoint": "127",
+ "stage": "A",
+ "version": "0.84.0-c12.19-exact-core",
+ "state": "FIRST_GREEN",
+ "what": "Shared exact Rational core (src/curriculum/exactRational.ts); matrix.ts arithmetic and equality migrated through thin MatrixError wrappers; relationsFunctions.ts affine arithmetic migrated to the core directly (no import from matrix.ts); c12.18 defect reproduced and kept as a negative control; non-mutating test verification (§20) fixed early because the Stage A archive must not carry test-rewritten evidence.",
+ "base": {
+  "archive": "pragati-c12_18-relations-FIRST-GREEN.zip",
+  "sha256": "93cd43233acd983c3ba6fb1ff80babf9c61ed3aeccf31547e645931abd6928f5",
+  "bytes": 176762635
+ },
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_RELATIONS_HARDENING_AND_EXACT_RATIONAL_CORE (recorded in CLASS12_SEQUENCING_EXCEPTION.json hardeningAuthorizations; authorizes no unit)",
+ "defectReproduction": {
+  "file": "qa-results/c12_19-arith/DEFECT_REPRODUCTION_pre_migration.json",
+  "ranAgainst": "unmodified c12.18 source",
+  "multiplication": {
+   "k3": "1073741828/1073741825 (exact 1073741827/1073741824)",
+   "k5": "214748366/214748365 (exact 1073741829/1073741824)",
+   "k11": "720575948432343/720575941050368 (exact 1073741835/1073741824)"
+  },
+  "equality": "ratEq and compareMatrices call (2^30+3)/2^30 and (2^30+4)/(2^30+1) equal",
+  "negativeControlFixture": "src/curriculum/__tests__/fixtures/legacyMatrixC1218.ts (c12.18 matrix.ts, digest 12de14e1… after restoring its import path)"
+ },
+ "lessonFingerprints": "all 13 Class 12 content digests equal their c12.18 values (qa-results/c12_19-arith/LESSON_FINGERPRINTS_c12_18.json, test L1)",
+ "sourcePin": "371 non-footprint src files still hash to bd8922c7… (C1214 #18); c12.19 footprint: curriculum/exactRational.ts, test/trackedTreeGuard.ts",
+ "debtRegister": "docs/EXACT_ARITHMETIC_DEBT_REGISTER.md",
+ "qa": {
+  "tsc": {
+   "app": 0,
+   "build": 0
+  },
+  "fullSuite": {
+   "filesDiscovered": 174,
+   "filesExecuted": 174,
+   "tests": 3570,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "trackedTreeGuard": "passed (0 files changed of 2059, external digest)",
+  "regenerateFixedPoint": true,
+  "validateDecomposition": "valid"
+ },
+ "notInStageA": [
+  "Chapter 1 instructional hardening (Stage B)",
+  "REL-05 and VEC-01 narrow-screen figures (Stage C)",
+  "served-build identity and browser walks (final)"
+ ],
+ "humanReview": "none; nothing published or deployed"
+}

@@ -1,0 +1,92 @@
+[p41:26]                         Miscellaneous Exercise on Chapter 5
+[p41:27] Differentiate w.r.t. x the function in Exercises 1 to 11.
+[p41:28]  1. (3x2 – 9x + 5)9                           2. sin3 x + cos6 x
+[p41:29]  3. (5x) 3 cos 2x                             4. sin–1(x x ), 0 ≤ x ≤ 1
+[p41:30]                x
+[p41:31]          cos −1
+[p41:32]   5.           2 ,–2<x<2
+[p41:33]            2x + 7
+[p41:34]                   1 + sin x + 1 − sin x         π
+[p41:35]   6.      cot −1                          ,0<x<
+[p41:36]                   1 + sin x − 1 − sin x         2
+[p41:37]   7.    (log x)log x, x > 1
+[p41:38]   8.    cos (a cos x + b sin x), for some constant a and b.
+[p41:39]                                         π      3π
+[p41:40]   9.    (sin x – cos x) (sin x – cos x), < x <
+[p41:41]                                         4       4
+[p41:42] 10.     xx + xa + ax + aa, for some fixed a > 0 and x > 0
+[p42:0]                         x2
+[p42:1]       x x −3 + ( x − 3) , for x > 3
+[p42:2]         2
+[p42:3] 11.
+[p42:4]          dy                                               π      π
+[p42:5] 12. Find    , if y = 12 (1 – cos t), x = 10 (t – sin t), − < t <
+[p42:6]          dx                                               2      2
+[p42:7]          dy
+[p42:8] 13. Find    , if y = sin–1 x + sin–1 1 − x 2 , 0 < x < 1
+[p42:9]          dx
+[p42:10] 14. If x 1 + y + y 1 + x = 0 , for , – 1 < x < 1, prove that
+[p42:11]                                     dy        1
+[p42:12]                                        =−
+[p42:13]                                     dx    (1 + x )2
+[p42:14] 15. If (x – a)2 + (y – b)2 = c2, for some c > 0, prove that
+[p42:15]                                                       3
+[p42:16]                                       dy 2  2
+[p42:17]                                     1 +   
+[p42:18]                                       dx  
+[p42:19]                                           d2y
+[p42:20]                                           dx 2
+[p42:21]       is a constant independent of a and b.
+[p42:22]                                                                     dy cos 2 ( a + y )
+[p42:23] 16. If cos y = x cos (a + y), with cos a ≠ ± 1, prove that             =               .
+[p42:24]                                                                     dx    sin a
+[p42:25]                                                                       d2y
+[p42:26] 17. If x = a (cos t + t sin t) and y = a (sin t – t cos t), find           .
+[p42:27]                                                                       dx 2
+[p42:28] 18. If f (x) = | x |3, show that f ″(x) exists for all real x and find it.
+[p42:29] 19. Using the fact that sin (A + B) = sin A cos B + cos A sin B and the differentiation,
+[p42:30]     obtain the sum formula for cosines.
+[p42:31] 20. Does there exist a function which is continuous everywhere but not differentiable
+[p42:32]     at exactly two points? Justify your answer.
+[p42:33]               f ( x) g ( x ) h( x )                        f ′( x) g ′( x) h′( x)
+[p42:34]                                                    dy
+[p42:35] 21. If y =     l             m   n    , prove that    =     l        m         n
+[p42:36]                                                    dx
+[p42:37]                a             b   c                          a        b         c
+[p42:38]                                                                 2
+[p42:39] 22. If y = ea cos x , – 1 ≤ x ≤ 1, show that (1 − x 2 ) d y − x dy − a 2 y = 0 .
+[p42:40]                    −1
+[p42:41]                                                         dx 2    dx
+[p43:0]                                        Summary
+[p43:1]   ® A real valued function is continuous at a point in its domain if the limit of the
+[p43:2]       function at that point equals the value of the function at that point. A function
+[p43:3]       is continuous if it is continuous on the whole of its domain.
+[p43:4]   ® Sum, difference, product and quotient of continuous functions are continuous.
+[p43:5]       i.e., if f and g are continuous functions, then
+[p43:6]       (f ± g) (x) = f (x) ± g (x) is continuous.
+[p43:7]       (f . g) (x) = f (x) . g (x) is continuous.
+[p43:8]        f         f ( x)
+[p43:9]        g  ( x) = g ( x) (wherever g (x) ≠ 0) is continuous.
+[p43:10]        
+[p43:11]   ® Every differentiable function is continuous, but the converse is not true.
+[p43:12]   ® Chain rule is rule to differentiate composites of functions. If f = v o u, t = u (x)
+[p43:13]                     dt     dv
+[p43:14]       and if both      and    exist then
+[p43:15]                     dx     dt
+[p43:16]                                  df dv dt
+[p43:17]                                     = ⋅
+[p43:18]                                  dx dt dx
+[p43:19]   ® Following are some of the standard derivatives (in appropriate domains):
+[p43:20]               d ( −1 )     1                       d ( −1 )       1
+[p43:21]                  sin x =                              cos x = −
+[p43:22]               dx         1 − x2                    dx           1 − x2
+[p43:23]               d ( −1 )      1
+[p43:24]                  tan x =
+[p43:25]               dx         1 + x2
+[p43:26]              d ( x) x                          d              1
+[p43:27]                 e =e                              ( log x ) =
+[p43:28]             dx                                dx              x
+[p43:29]   ® Logarithmic differentiation is a powerful technique to differentiate functions
+[p43:30]     of the form f (x) = [u (x)]v (x). Here both f (x) and u (x) need to be positive for
+[p43:31]     this technique to make sense.
+[p43:32]                                         —v —

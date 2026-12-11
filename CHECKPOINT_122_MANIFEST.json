@@ -1,0 +1,228 @@
+{
+ "checkpoint": "122",
+ "canonicalVersion": "0.84.0-c12.14-decomposition",
+ "archiveClass": "FIRST-GREEN (canonical decomposition)",
+ "verdict": "CLASS_12_INSTRUCTIONAL_DECOMPOSITION_COMPLETE",
+ "verdictQualifications": [
+  "core textbook-based Learn scope only",
+  "no Class 12 Learn artifacts authored",
+  "no human review performed",
+  "Lab Manual and Exemplar source acquisition deferred",
+  "no publication or deployment authorized"
+ ],
+ "base": {
+  "archive": "pragati-c12_13-inspection-HARDENED.zip",
+  "sha256": "cb3a56cb88646809849f7da190a0f75758e069469569537d1545f778432af1aa",
+  "bytes": 131090236,
+  "preserved": true
+ },
+ "ownerDecisions": {
+  "C12-Q4": "OPEN",
+  "C12-Q7": "OWNER_DECISION_RECORDED",
+  "C12-Q8": "OWNER_DECISION_RECORDED",
+  "C12-Q9": "OWNER_DECISION_RECORDED"
+ },
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_CANONICAL_DECOMPOSITION_WITH_CLASS_11_REVIEW_DEFERRED",
+ "class11Gate": "AWAITING_HUMAN_REVIEW",
+ "denominatorsPreserved": {
+  "chapters": 13,
+  "sections": 65,
+  "subsections": 47,
+  "pdfPages": 484,
+  "printedFolios": "1-458",
+  "miscExercises": 12,
+  "visualItems": 120,
+  "notationRecords": 289,
+  "notationChecks": 976,
+  "instructionalPages": 413,
+  "cbseParents": 83,
+  "cbseChildren": 185
+ },
+ "units": 86,
+ "distributions": {
+  "byChapter": {
+   "1": 6,
+   "2": 3,
+   "3": 9,
+   "4": 7,
+   "5": 10,
+   "6": 6,
+   "7": 15,
+   "8": 2,
+   "9": 5,
+   "10": 9,
+   "11": 5,
+   "12": 3,
+   "13": 6
+  },
+  "instructionalStatus": {
+   "REQUIRED_CORE": 84,
+   "REQUIRED_PREREQUISITE": 2
+  },
+  "assessmentStatus": {
+   "NOT_SUMMATIVE_SCOPE": 2,
+   "SUMMATIVE_CORE": 83,
+   "SUMMATIVE_SUPPORTING": 1
+  },
+  "mathematicalRisk": {
+   "HIGH": 21,
+   "LOW": 19,
+   "MEDIUM": 46
+  },
+  "implementationClass": {
+   "A": 1,
+   "B": 37,
+   "C": 48
+  },
+  "overallRisk": {
+   "HIGH": 21,
+   "LOW": 8,
+   "MEDIUM": 57
+  },
+  "authoringReadiness": {
+   "READY_FOR_AUTHORING": 41,
+   "READY_FOR_AUTHORING_WITH_SAFEGUARDS": 45
+  }
+ },
+ "sourceAccounting": {
+  "sections": {
+   "CANONICAL_UNITS": 59,
+   "CANONICAL_UNITS_VIA_FRAGMENTS": 2,
+   "INTRODUCTORY_CONTEXT": 4
+  },
+  "subsections": {
+   "CANONICAL_UNITS": 47
+  },
+  "unnumbered": {
+   "SYNTHESIS": 11,
+   "PRACTICE": 12,
+   "REVIEW": 13,
+   "NON_INSTRUCTIONAL": 13,
+   "OPTIONAL_ENRICHMENT": 3,
+   "REFERENCE_ONLY": 2
+  },
+  "silentOmissions": 0
+ },
+ "requirementCoverage": {
+  "childrenWithPlannedUnit": 185,
+  "withOpenObligation": 4,
+  "unresolved": 0,
+  "rule": "planned assignment of a requirement to a canonical unit only; it is NOT authored Learn coverage and NOT material lesson coverage (Class 12 Learn artifacts: 0)"
+ },
+ "obligations": {
+  "II.2#05": [
+   "C12-DET-06"
+  ],
+  "III.4#02": [
+   "C12-AOI-02"
+  ],
+  "IV.1#03": [
+   "C12-VEC-03"
+  ],
+  "IV.1#08": [
+   "C12-VEC-06"
+  ]
+ },
+ "obligationsAllOpen": true,
+ "errataSafeguards": {
+  "errata": 56,
+  "linked": 55,
+  "withoutUnit": {
+   "ERR-55": "Appendix 2 (OPTIONAL_ENRICHMENT); no canonical unit draws on it"
+  },
+  "unresolvedElements": [
+   "ERR-10",
+   "ERR-16",
+   "ERR-17",
+   "ERR-19",
+   "ERR-36",
+   "ERR-37",
+   "ERR-43",
+   "ERR-56"
+  ],
+  "blockers": []
+ },
+ "prerequisiteGraph": {
+  "nodes": {
+   "class12": 86,
+   "class11Referenced": 31
+  },
+  "edges": {
+   "PRIOR_GRADE": 40,
+   "WITHIN_SECTION": 32,
+   "WITHIN_CHAPTER": 49,
+   "CROSS_CHAPTER": 29
+  },
+  "strength": {
+   "REQUIRED": 132,
+   "HELPFUL": 18
+  },
+  "validation": {
+   "allIdsResolve": true,
+   "acyclic": true,
+   "noSelfDependencies": true,
+   "noBlanketDependencies": true,
+   "everyEdgeHasRationale": true
+  }
+ },
+ "transition": {
+  "reuse": 1,
+  "extension": 37,
+  "newModel": 48,
+  "withClass11Prerequisites": 29
+ },
+ "architectureMap": {
+  "direction": "HYBRID_TYPED_EXPRESSION_CORE_AND_DOMAIN_SPECIFIC_SEMANTIC_MODELS",
+  "implemented": false
+ },
+ "architectureAudit": {
+  "REUSABLE": 4,
+  "EXTENDABLE": 12,
+  "NEW_MODEL_REQUIRED": 10,
+  "UNRESOLVED": 1
+ },
+ "granularity": {
+  "SHARED_SOURCE_KEY": 16,
+  "LIKELY_MULTIPLE_LEARN_ARTIFACTS": 17,
+  "UNIT_SPANS_MULTIPLE_SCOPES": 26,
+  "OVERLY_BROAD_LESSON_RISK": 3,
+  "LIKELY_SHARED_LEARN_ARTIFACT": 1,
+  "DUPLICATED_OBJECTIVE_RISK": 4,
+  "PREREQUISITE_ORDERING_CONCERN": 4
+ },
+ "learnArtifactDenominator": null,
+ "queue": {
+  "entries": 86,
+  "readiness": {
+   "READY_FOR_AUTHORING_WITH_SAFEGUARDS": 45,
+   "READY_FOR_AUTHORING": 41
+  },
+  "consumed": false
+ },
+ "class12LearnArtifacts": 0,
+ "humanReviewed": 0,
+ "class11": {
+  "units": 93,
+  "artifacts": 90,
+  "coverage": "93 / 93",
+  "queue": 0,
+  "sent": 0,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0,
+  "packets": 25,
+  "frozenTreeDigest": "f3d2f242b5752487cee74e1c19d7acfde44b5df15f990484485c18f531b9b4aa (test-pinned, unchanged)"
+ },
+ "nonTestSourceDigest": "625039de1727075a1a6b4eb6d738cc6e0075e6bc3f19d73ab11ac202960d50c7 (392 files; identical to c12.13; test-pinned)",
+ "tests": "160 files / 3390 tests / 0 failures / 0 skipped, exit 0; 160 discovered = 160 run, each once (+1 file, +20 tests vs 159 / 3370); tsc exit 0",
+ "testAdjustments": "6 historical assertions that pinned 'decomposition not started' (c12.08–c12.13 tests) now assert existence iff owner authorization is recorded; the c12.13 Q7/Q8/architecture assertions now check the preserved history",
+ "notDone": [
+  "no source acquisition or re-inspection",
+  "no Learn authoring, lessons, practice, activities, CAT or Growth content",
+  "no semantic model implemented",
+  "no human review",
+  "no deployment",
+  "Class 1–11 untouched"
+ ],
+ "nextRecommended": "decomposition-hardening checkpoint: independent re-derivation of a sample of unit boundaries and requirement ownership, adversarial mutation of the decomposition ledgers, and a review of the 17 LIKELY_MULTIPLE_LEARN_ARTIFACTS cases before any authoring pilot"
+}

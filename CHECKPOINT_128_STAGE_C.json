@@ -1,0 +1,75 @@
+{
+ "checkpoint": "128",
+ "stage": "C",
+ "version": "0.84.0-c12.20-inverse-trig",
+ "state": "FIRST_GREEN",
+ "verdict": "CLASS_12_INVERSE_TRIGONOMETRY_AUTHORING_FIRST_GREEN",
+ "qualification": [
+  "AI review only; no human review",
+  "no publication",
+  "no deployment",
+  "SECURITY_SCAN_NOT_EXECUTED",
+  "ten independent arithmetic modules not migrated",
+  "C12-Q4 OPEN",
+  "Chapter 2 hardening recommended next"
+ ],
+ "report": "docs/CHECKPOINT_128_REPORT.md",
+ "stageArchives": {
+  "A": {
+   "name": "pragati-c12_20-inverse-trig-infrastructure-FIRST-GREEN.zip",
+   "sha256": "dee7f35ae81f39dd5ff339f1a358eb642bd733b1dcb9a237f525bdbd433dc5ac"
+  },
+  "B": {
+   "name": "pragati-c12_20-inverse-trig-values-FIRST-GREEN.zip",
+   "sha256": "e33c9829291789735e703ae433ed380a7e30cbf5cbd457e727dc616aa9ef345f"
+  }
+ },
+ "counts": {
+  "units": 86,
+  "drafts": 14,
+  "notStarted": 72,
+  "artifacts": 16,
+  "chapter2": "3/3",
+  "obligationsOpen": 4
+ },
+ "browser": {
+  "servedIndexSha256Prefix": "43b622739ab3",
+  "chrome": [
+   80,
+   0
+  ],
+  "firefox": [
+   80,
+   0
+  ],
+  "webkit": [
+   80,
+   0
+  ],
+  "allFamilyPresenceMissing": 0
+ },
+ "build": {
+  "adversarialCases": "9/9 pass",
+  "draftDenominator": 275,
+  "publicSafe": "pass",
+  "previewPositiveControl": "pass"
+ },
+ "qa": {
+  "tsc": {
+   "app": 0,
+   "build": 0
+  },
+  "fullSuite": {
+   "filesDiscovered": 179,
+   "filesExecuted": 179,
+   "tests": 3632,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "manifestUnchangedAfterSuite": true,
+  "mutationHarness": "21/21"
+ },
+ "humanReview": "none",
+ "security": "SECURITY_SCAN_NOT_EXECUTED (no HAWK_API_KEY)"
+}

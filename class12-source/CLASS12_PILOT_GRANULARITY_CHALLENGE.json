@@ -1,0 +1,142 @@
+{
+ "generatedBy": "src/curriculum/__tests__/helpers/class12PilotHardening.ts (checkpoint 125, c12.17)",
+ "purpose": "Independent challenge (c12.17) of the first-green granularity decisions, from the corrected artifacts.",
+ "decisions": [
+  {
+   "id": "GD-C12-MAT0203",
+   "firstGreen": "SEPARATE_ARTIFACTS",
+   "outcome": "CONFIRMED",
+   "evidence": [
+    "Distinct objectives: MAT-02 recognises properties of numeric matrices; MAT-03 forms and solves equations from symbolic entries.",
+    "Different reasoning actions: checking conditions in a fixed order versus generating mn entry equations and solving them (now including simultaneous pairs).",
+    "Prerequisites: each depends only on MAT-01; neither depends on the other, so a shared artifact would invent a dependency.",
+    "Check design: \"list every property\" items versus \"find the unknowns / no solution\" items; a shared Try-it stage would interleave the two.",
+    "After correction MAT-03 is larger (a shared-unknowns explanation, example and check), which strengthens the case."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_3_types_lesson",
+     "ncert_lemh1_s3_3_1_equality_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s3_3_types_lesson",
+      "explanation": 7,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 4
+     },
+     {
+      "id": "ncert_lemh1_s3_3_1_equality_lesson",
+      "explanation": 7,
+      "workedExamples": 5,
+      "checks": 9,
+      "visuals": 3
+     }
+    ],
+    "sharedCandidate": {
+     "explanation": 14,
+     "workedExamples": 9,
+     "checks": 17,
+     "visuals": 7,
+     "objectives": 7
+    },
+    "eachObjectiveIdentifiable": true,
+    "unknownEntryRepresentationUsedBy": [
+     "ncert_lemh1_s3_3_1_equality_lesson"
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-MAT04",
+   "firstGreen": "SPLIT_INTO_COMPLEMENTARY_ARTIFACTS",
+   "outcome": "CONFIRMED",
+   "evidence": [
+    "Complete and non-duplicated: II.1#06.a and #08.a in the addition artifact, #07.a and #08.b in the scalar artifact, no requirement in both (v0840C1217PilotMath M11).",
+    "The scalar artifact's prerequisite on the addition artifact is justified by its own content: both distributive laws and 2P + 3X = 5Q use addition. It is artifact progression INSIDE MAT-04, not a canonical unit edge.",
+    "The only shared notion, the negative matrix, is met as −A (addition) and as (−1)A (scalar); each lesson links the other rather than re-teaching it."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_4_1_addition_lesson",
+     "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+    ],
+    "requirementsByArtifact": [
+     {
+      "id": "ncert_lemh1_s3_4_1_addition_lesson",
+      "requirements": [
+       "II.1#06.a",
+       "II.1#08.a"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+      "requirements": [
+       "II.1#07.a",
+       "II.1#08.b"
+      ]
+     }
+    ],
+    "prerequisiteLink": [
+     {
+      "id": "ncert_lemh1_s3_4_1_addition_lesson",
+      "prerequisites": [
+       "ncert_lemh1_s3_2_matrix_order_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+      "prerequisites": [
+       "ncert_lemh1_s3_4_1_addition_lesson"
+      ]
+     }
+    ],
+    "singleCandidate": {
+     "explanation": 11,
+     "workedExamples": 8,
+     "checks": 16
+    }
+   }
+  },
+  {
+   "id": "GD-C12-REL05",
+   "firstGreen": "ONE_UNIT_ONE_ARTIFACT",
+   "outcome": "CONFIRMED",
+   "evidence": [
+    "Placed in Chapter 1 (Relations and Functions), the chapter the textbook places it in, with canonicalRole REQUIRED_PREREQUISITE and assessment scope NOT_SUMMATIVE_SCOPE unchanged.",
+    "Discoverable: the lesson row carries \"Required groundwork for later chapters\" (browser walk lessonRowRoleTag at all five widths).",
+    "It is not optional: it is a REQUIRED prerequisite of invertible functions and the chain rule."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s1_4_f1_composition_lesson"
+    ],
+    "objectives": 4,
+    "workedExamples": 4,
+    "studentChecks": 9
+   }
+  },
+  {
+   "id": "GD-C12-VEC01",
+   "firstGreen": "ONE_UNIT_ONE_ARTIFACT",
+   "outcome": "CONFIRMED",
+   "evidence": [
+    "The three requirements build on one another; the added axis-aligned check did not change the shape."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh2_s10_2_vectors_lesson"
+    ],
+    "objectives": 4,
+    "workedExamples": 4,
+    "studentChecks": 9,
+    "visuals": 3
+   }
+  }
+ ],
+ "pilotLimitation": {
+  "oneUnitToSeveralArtifacts": "PRODUCT_VALIDATED (MAT-04 → two artifacts, both in the product and walked in the browser)",
+  "severalUnitsToOneArtifact": "NOT_PRODUCT_VALIDATED — evaluated only as a measured candidate (MAT-02 + MAT-03) and rejected on evidence. No artifact in the product teaches two canonical units. Neither mapping direction should be described as validated in both directions.",
+  "openQuestion": "The granularity question stays OPEN in the policy register; this pilot supplies evidence for four decisions and no general rule."
+ }
+}

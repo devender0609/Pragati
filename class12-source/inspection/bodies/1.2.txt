@@ -1,0 +1,179 @@
+[p2:0] 1.2 Types of Relations
+[p2:1] In this section, we would like to study different types of relations. We know that a
+[p2:2] relation in a set A is a subset of A × A. Thus, the empty set φ and A × A are two
+[p2:3] extreme relations. For illustration, consider a relation R in the set A = {1, 2, 3, 4} given by
+[p2:4] R = {(a, b): a – b = 10}. This is the empty set, as no pair (a, b) satisfies the condition
+[p2:5] a – b = 10. Similarly, R′ = {(a, b) : | a – b | ≥ 0} is the whole set A × A, as all pairs
+[p2:6] (a, b) in A × A satisfy | a – b | ≥ 0. These two extreme examples lead us to the
+[p2:7] following definitions.
+[p2:8] Definition 1 A relation R in a set A is called empty relation, if no element of A is
+[p2:9] related to any element of A, i.e., R = φ ⊂ A × A.
+[p2:10] Definition 2 A relation R in a set A is called universal relation, if each element of A
+[p2:11] is related to every element of A, i.e., R = A × A.
+[p2:12]     Both the empty relation and the universal relation are some times called trivial
+[p2:13] relations.
+[p2:14] Example 1 Let A be the set of all students of a boys school. Show that the relation R
+[p2:15] in A given by R = {(a, b) : a is sister of b} is the empty relation and R′ = {(a, b) : the
+[p2:16] difference between heights of a and b is less than 3 meters} is the universal relation.
+[p2:17] Solution Since the school is boys school, no student of the school can be sister of any
+[p2:18] student of the school. Hence, R = φ, showing that R is the empty relation. It is also
+[p2:19] obvious that the difference between heights of any two students of the school has to be
+[p2:20] less than 3 meters. This shows that R′ = A × A is the universal relation.
+[p2:21] Remark In Class XI, we have seen two ways of representing a relation, namely raster
+[p2:22] method and set builder method. However, a relation R in the set {1, 2, 3, 4} defined by R
+[p2:23] = {(a, b) : b = a + 1} is also expressed as a R b if and only if
+[p2:24] b = a + 1 by many authors. We may also use this notation, as and when convenient.
+[p2:25]      If (a, b) ∈ R, we say that a is related to b and we denote it as a R b.
+[p2:26]     One of the most important relation, which plays a significant role in Mathematics,
+[p2:27] is an equivalence relation. To study equivalence relation, we first consider three
+[p2:28] types of relations, namely reflexive, symmetric and transitive.
+[p2:29] Definition 3 A relation R in a set A is called
+[p2:30]   (i) reflexive, if (a, a) ∈ R, for every a ∈ A,
+[p2:31]  (ii) symmetric, if (a1, a2) ∈ R implies that (a2, a1) ∈ R, for all a1, a2 ∈ A.
+[p2:32] (iii) transitive, if (a1, a2) ∈ R and (a2, a3) ∈ R implies that (a1, a3) ∈ R, for all a1, a2,
+[p2:33]       a3 ∈ A.
+[p3:0] Definition 4 A relation R in a set A is said to be an equivalence relation if R is
+[p3:1] reflexive, symmetric and transitive.
+[p3:2] Example 2 Let T be the set of all triangles in a plane with R a relation in T given by
+[p3:3] R = {(T1, T2) : T1 is congruent to T2}. Show that R is an equivalence relation.
+[p3:4] Solution R is reflexive, since every triangle is congruent to itself. Further,
+[p3:5] (T1, T2) ∈ R ⇒ T1 is congruent to T2 ⇒ T2 is congruent to T1 ⇒ (T2, T1) ∈ R. Hence,
+[p3:6] R is symmetric. Moreover, (T1, T2), (T2, T3) ∈ R ⇒ T1 is congruent to T2 and T2 is
+[p3:7] congruent to T3 ⇒ T1 is congruent to T3 ⇒ (T1, T3) ∈ R. Therefore, R is an equivalence
+[p3:8] relation.
+[p3:9] Example 3 Let L be the set of all lines in a plane and R be the relation in L defined as
+[p3:10] R = {(L1, L2) : L1 is perpendicular to L2}. Show that R is symmetric but neither
+[p3:11] reflexive nor transitive.
+[p3:12] Solution R is not reflexive, as a line L1 can not be perpendicular to itself, i.e., (L1, L1)
+[p3:13] ∉ R. R is symmetric as (L1, L2) ∈ R
+[p3:14] ⇒               L1 is perpendicular to L2
+[p3:15] ⇒                L2 is perpendicular to L1
+[p3:16] ⇒                (L2, L1) ∈ R.
+[p3:17]      R is not transitive. Indeed, if L1 is perpendicular to L2 and         Fig 1.1
+[p3:18] L2 is perpendicular to L3, then L1 can never be perpendicular to
+[p3:19] L3. In fact, L1 is parallel to L3, i.e., (L1, L2) ∈ R, (L2, L3) ∈ R but (L1, L3) ∉ R.
+[p3:20] Example 4 Show that the relation R in the set {1, 2, 3} given by R = {(1, 1), (2, 2),
+[p3:21] (3, 3), (1, 2), (2, 3)} is reflexive but neither symmetric nor transitive.
+[p3:22] Solution R is reflexive, since (1, 1), (2, 2) and (3, 3) lie in R. Also, R is not symmetric,
+[p3:23] as (1, 2) ∈ R but (2, 1) ∉ R. Similarly, R is not transitive, as (1, 2) ∈ R and (2, 3) ∈ R
+[p3:24] but (1, 3) ∉ R.
+[p3:25] Example 5 Show that the relation R in the set Z of integers given by
+[p3:26]                               R = {(a, b) : 2 divides a – b}
+[p3:27] is an equivalence relation.
+[p3:28] Solution R is reflexive, as 2 divides (a – a) for all a ∈ Z. Further, if (a, b) ∈ R, then
+[p3:29] 2 divides a – b. Therefore, 2 divides b – a. Hence, (b, a) ∈ R, which shows that R is
+[p3:30] symmetric. Similarly, if (a, b) ∈ R and (b, c) ∈ R, then a – b and b – c are divisible by
+[p3:31] 2. Now, a – c = (a – b) + (b – c) is even (Why?). So, (a – c) is divisible by 2. This
+[p3:32] shows that R is transitive. Thus, R is an equivalence relation in Z.
+[p4:0]      In Example 5, note that all even integers are related to zero, as (0, ± 2), (0, ± 4)
+[p4:1] etc., lie in R and no odd integer is related to 0, as (0, ± 1), (0, ± 3) etc., do not lie in R.
+[p4:2] Similarly, all odd integers are related to one and no even integer is related to one.
+[p4:3] Therefore, the set E of all even integers and the set O of all odd integers are subsets of
+[p4:4] Z satisfying following conditions:
+[p4:5]    (i) All elements of E are related to each other and all elements of O are related to
+[p4:6]        each other.
+[p4:7]   (ii) No element of E is related to any element of O and vice-versa.
+[p4:8]  (iii) E and O are disjoint and Z = E ∪ O.
+[p4:9]       The subset E is called the equivalence class containing zero and is denoted by
+[p4:10] [0]. Similarly, O is the equivalence class containing 1 and is denoted by [1]. Note that
+[p4:11] [0] ≠ [1], [0] = [2r] and [1] = [2r + 1], r ∈ Z. Infact, what we have seen above is true
+[p4:12] for an arbitrary equivalence relation R in a set X. Given an arbitrary equivalence
+[p4:13] relation R in an arbitrary set X, R divides X into mutually disjoint subsets Ai called
+[p4:14] partitions or subdivisions of X satisfying:
+[p4:15]   (i) all elements of Ai are related to each other, for all i.
+[p4:16]  (ii) no element of Ai is related to any element of Aj , i ≠ j.
+[p4:17] (iii) ∪ Aj = X and Ai ∩ Aj = φ, i ≠ j.
+[p4:18]      The subsets Ai are called equivalence classes. The interesting part of the situation
+[p4:19] is that we can go reverse also. For example, consider a subdivision of the set Z given
+[p4:20] by three mutually disjoint subsets A1, A2 and A3 whose union is Z with
+[p4:21]             A1 = {x ∈ Z : x is a multiple of 3} = {..., – 6, – 3, 0, 3, 6, ...}
+[p4:22]             A2 = {x ∈ Z : x – 1 is a multiple of 3} = {..., – 5, – 2, 1, 4, 7, ...}
+[p4:23]             A3 = {x ∈ Z : x – 2 is a multiple of 3} = {..., – 4, – 1, 2, 5, 8, ...}
+[p4:24]      Define a relation R in Z given by R = {(a, b) : 3 divides a – b}. Following the
+[p4:25] arguments similar to those used in Example 5, we can show that R is an equivalence
+[p4:26] relation. Also, A1 coincides with the set of all integers in Z which are related to zero, A2
+[p4:27] coincides with the set of all integers which are related to 1 and A3 coincides with the
+[p4:28] set of all integers in Z which are related to 2. Thus, A1 = [0], A2 = [1] and A3 = [2].
+[p4:29] In fact, A1 = [3r], A2 = [3r + 1] and A3 = [3r + 2], for all r ∈ Z.
+[p4:30] Example 6 Let R be the relation defined in the set A = {1, 2, 3, 4, 5, 6, 7} by
+[p4:31] R = {(a, b) : both a and b are either odd or even}. Show that R is an equivalence
+[p4:32] relation. Further, show that all the elements of the subset {1, 3, 5, 7} are related to each
+[p4:33] other and all the elements of the subset {2, 4, 6} are related to each other, but no
+[p4:34] element of the subset {1, 3, 5, 7} is related to any element of the subset {2, 4, 6}.
+[p5:0] Solution Given any element a in A, both a and a must be either odd or even, so
+[p5:1] that (a, a) ∈ R. Further, (a, b) ∈ R ⇒ both a and b must be either odd or even
+[p5:2] ⇒ (b, a) ∈ R. Similarly, (a, b) ∈ R and (b, c) ∈ R ⇒ all elements a, b, c, must be
+[p5:3] either even or odd simultaneously ⇒ (a, c) ∈ R. Hence, R is an equivalence relation.
+[p5:4] Further, all the elements of {1, 3, 5, 7} are related to each other, as all the elements
+[p5:5] of this subset are odd. Similarly, all the elements of the subset {2, 4, 6} are related to
+[p5:6] each other, as all of them are even. Also, no element of the subset {1, 3, 5, 7} can be
+[p5:7] related to any element of {2, 4, 6}, as elements of {1, 3, 5, 7} are odd, while elements
+[p5:8] of {2, 4, 6} are even.
+[p5:9]                                    EXERCISE 1.1
+[p5:10]   1. Determine whether each of the following relations are reflexive, symmetric and
+[p5:11]      transitive:
+[p5:12]          (i) Relation R in the set A = {1, 2, 3, ..., 13, 14} defined as
+[p5:13]                                 R = {(x, y) : 3x – y = 0}
+[p5:14]         (ii) Relation R in the set N of natural numbers defined as
+[p5:15]                            R = {(x, y) : y = x + 5 and x < 4}
+[p5:16]        (iii) Relation R in the set A = {1, 2, 3, 4, 5, 6} as
+[p5:17]                             R = {(x, y) : y is divisible by x}
+[p5:18]        (iv) Relation R in the set Z of all integers defined as
+[p5:19]                            R = {(x, y) : x – y is an integer}
+[p5:20]         (v) Relation R in the set A of human beings in a town at a particular time given by
+[p5:21]              (a) R = {(x, y) : x and y work at the same place}
+[p5:22]              (b) R = {(x, y) : x and y live in the same locality}
+[p5:23]              (c) R = {(x, y) : x is exactly 7 cm taller than y}
+[p5:24]              (d) R = {(x, y) : x is wife of y}
+[p5:25]              (e) R = {(x, y) : x is father of y}
+[p5:26]   2. Show that the relation R in the set R of real numbers, defined as
+[p5:27]      R = {(a, b) : a ≤ b2} is neither reflexive nor symmetric nor transitive.
+[p5:28]   3. Check whether the relation R defined in the set {1, 2, 3, 4, 5, 6} as
+[p5:29]      R = {(a, b) : b = a + 1} is reflexive, symmetric or transitive.
+[p5:30]   4. Show that the relation R in R defined as R = {(a, b) : a ≤ b}, is reflexive and
+[p5:31]      transitive but not symmetric.
+[p5:32]   5. Check whether the relation R in R defined by R = {(a, b) : a ≤ b3} is reflexive,
+[p5:33]      symmetric or transitive.
+[p6:0]  6. Show that the relation R in the set {1, 2, 3} given by R = {(1, 2), (2, 1)} is
+[p6:1]     symmetric but neither reflexive nor transitive.
+[p6:2]  7. Show that the relation R in the set A of all the books in a library of a college,
+[p6:3]     given by R = {(x, y) : x and y have same number of pages} is an equivalence
+[p6:4]     relation.
+[p6:5]  8. Show that the relation R in the set A = {1, 2, 3, 4, 5} given by
+[p6:6]      R = {(a, b) : |a – b| is even}, is an equivalence relation. Show that all the
+[p6:7]      elements of {1, 3, 5} are related to each other and all the elements of {2, 4} are
+[p6:8]      related to each other. But no element of {1, 3, 5} is related to any element of {2, 4}.
+[p6:9]  9. Show that each of the relation R in the set A = {x ∈ Z : 0 ≤ x ≤ 12}, given by
+[p6:10]         (i) R = {(a, b) : |a – b| is a multiple of 4}
+[p6:11]        (ii) R = {(a, b) : a = b}
+[p6:12]      is an equivalence relation. Find the set of all elements related to 1 in each case.
+[p6:13] 10. Give an example of a relation. Which is
+[p6:14]         (i) Symmetric but neither reflexive nor transitive.
+[p6:15]        (ii) Transitive but neither reflexive nor symmetric.
+[p6:16]        (iii) Reflexive and symmetric but not transitive.
+[p6:17]        (iv) Reflexive and transitive but not symmetric.
+[p6:18]        (v) Symmetric and transitive but not reflexive.
+[p6:19] 11. Show that the relation R in the set A of points in a plane given by
+[p6:20]     R = {(P, Q) : distance of the point P from the origin is same as the distance of the
+[p6:21]     point Q from the origin}, is an equivalence relation. Further, show that the set of
+[p6:22]     all points related to a point P ≠ (0, 0) is the circle passing through P with origin as
+[p6:23]     centre.
+[p6:24] 12. Show that the relation R defined in the set A of all triangles as R = {(T1, T2) : T1
+[p6:25]     is similar to T2}, is equivalence relation. Consider three right angle triangles T1
+[p6:26]     with sides 3, 4, 5, T2 with sides 5, 12, 13 and T3 with sides 6, 8, 10. Which
+[p6:27]     triangles among T1, T2 and T3 are related?
+[p6:28] 13. Show that the relation R defined in the set A of all polygons as R = {(P1, P2) :
+[p6:29]     P1 and P2 have same number of sides}, is an equivalence relation. What is the
+[p6:30]     set of all elements in A related to the right angle triangle T with sides 3, 4 and 5?
+[p6:31] 14. Let L be the set of all lines in XY plane and R be the relation in L defined as
+[p6:32]     R = {(L1, L2) : L1 is parallel to L2}. Show that R is an equivalence relation. Find
+[p6:33]     the set of all lines related to the line y = 2x + 4.
+[p7:0] 15. Let R be the relation in the set {1, 2, 3, 4} given by R = {(1, 2), (2, 2), (1, 1), (4,4),
+[p7:1]     (1, 3), (3, 3), (3, 2)}. Choose the correct answer.
+[p7:2]       (A) R is reflexive and symmetric but not transitive.
+[p7:3]       (B) R is reflexive and transitive but not symmetric.
+[p7:4]       (C) R is symmetric and transitive but not reflexive.
+[p7:5]       (D) R is an equivalence relation.
+[p7:6] 16. Let R be the relation in the set N given by R = {(a, b) : a = b – 2, b > 6}. Choose
+[p7:7]     the correct answer.
+[p7:8]       (A) (2, 4) ∈ R        (B) (3, 8) ∈ R        (C) (6, 8) ∈ R       (D) (8, 7) ∈ R

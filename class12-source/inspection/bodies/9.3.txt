@@ -1,0 +1,99 @@
+[p5:13] 9.3. General and Particular Solutions of a Differential Equation
+[p5:14] In earlier Classes, we have solved the equations of the type:
+[p5:15]                                x2 + 1 = 0                                          ... (1)
+[p5:16]                            2
+[p5:17]                         sin x – cos x = 0                                          ... (2)
+[p5:18]     Solution of equations (1) and (2) are numbers, real or complex, that will satisfy the
+[p5:19] given equation i.e., when that number is substituted for the unknown x in the given
+[p5:20] equation, L.H.S. becomes equal to the R.H.S..
+[p5:21]                                                 d2y
+[p5:22]       Now consider the differential equation          + y=0                          ... (3)
+[p5:23]                                                  dx 2
+[p5:24]     In contrast to the first two equations, the solution of this differential equation is a
+[p5:25] function φ that will satisfy it i.e., when the function φ is substituted for the unknown y
+[p5:26] (dependent variable) in the given differential equation, L.H.S. becomes equal to R.H.S..
+[p5:27]     The curve y = φ (x) is called the solution curve (integral curve) of the given
+[p5:28] differential equation. Consider the function given by
+[p5:29]                               y = φ (x) = a sin (x + b),                             ... (4)
+[p5:30] where a, b ∈ R. When this function and its derivative are substituted in equation (3),
+[p5:31] L.H.S. = R.H.S.. So it is a solution of the differential equation (3).
+[p5:32]                                                                          π
+[p5:33]       Let a and b be given some particular values say a = 2 and b =        , then we get a
+[p5:34]                                                                          4
+[p5:35]                                       π
+[p5:36] function       y = φ1(x) = 2sin  x +                                   ... (5)
+[p5:37]                                       4
+[p5:38]    When this function and its derivative are substituted in equation (3) again
+[p5:39] L.H.S. = R.H.S.. Therefore φ1 is also a solution of equation (3).
+[p6:0]      Function φ consists of two arbitrary constants (parameters) a, b and it is called
+[p6:1] general solution of the given differential equation. Whereas function φ1 contains no
+[p6:2] arbitrary constants but only the particular values of the parameters a and b and hence
+[p6:3] is called a particular solution of the given differential equation.
+[p6:4]      The solution which contains arbitrary constants is called the general solution
+[p6:5] (primitive) of the differential equation.
+[p6:6]      The solution free from arbitrary constants i.e., the solution obtained from the general
+[p6:7] solution by giving particular values to the arbitrary constants is called a particular
+[p6:8] solution of the differential equation.
+[p6:9] Example 2 Verify that the function y = e– 3x is a solution of the differential equation
+[p6:10] d 2 y dy
+[p6:11]      +   − 6y = 0
+[p6:12] dx 2 dx
+[p6:13] Solution Given function is y = e– 3x. Differentiating both sides of equation with respect
+[p6:14] to x , we get
+[p6:15]                                   dy
+[p6:16]                                      = −3 e −3 x                                     ... (1)
+[p6:17]                                   dx
+[p6:18] Now, differentiating (1) with respect to x, we have
+[p6:19]                                    d2y
+[p6:20]                                         = 9 e – 3x
+[p6:21]                                    dx 2
+[p6:22]                              d 2 y dy
+[p6:23] Substituting the values of        , and y in the given differential equation, we get
+[p6:24]                               dx 2 dx
+[p6:25] L.H.S. = 9 e– 3x + (–3e– 3x) – 6.e– 3x = 9 e– 3x – 9 e– 3x = 0 = R.H.S..
+[p6:26] Therefore, the given function is a solution of the given differential equation.
+[p6:27] Example 3 Verify that the function y = a cos x + b sin x, where, a, b ∈ R is a solution
+[p6:28]                                2
+[p6:29] of the differential equation d y + y = 0
+[p6:30]                              dx 2
+[p6:31] Solution The given function is
+[p6:32]                                     y = a cos x + b sin x                         ... (1)
+[p6:33] Differentiating both sides of equation (1) with respect to x, successively, we get
+[p6:34]                                     dy
+[p6:35]                                        = – a sin x + b cos x
+[p6:36]                                     dx
+[p6:37]                                    d2y
+[p6:38]                                         = – a cos x – b sin x
+[p6:39]                                    dx 2
+[p7:0]                                  d2y
+[p7:1]       Substituting the values of       and y in the given differential equation, we get
+[p7:2]                                  dx 2
+[p7:3]       L.H.S. = (– a cos x – b sin x) + (a cos x + b sin x) = 0 = R.H.S.
+[p7:4]       Therefore, the given function is a solution of the given differential equation.
+[p7:5]                                         EXERCISE 9.2
+[p7:6] In each of the Exercises 1 to 10 verify that the given functions (explicit or implicit) is a
+[p7:7] solution of the corresponding differential equation:
+[p7:8]   1. y = ex + 1                   : y″ – y′ = 0
+[p7:9]             2
+[p7:10]   2. y = x + 2x + C               : y′ – 2x – 2 = 0
+[p7:11]   3. y = cos x + C                : y′ + sin x = 0
+[p7:12]                                                 xy
+[p7:13]   4. y =      1 + x2                :    y′ =
+[p7:14]                                               1 + x2
+[p7:15]   5. y = Ax                         :    xy′ = y (x ≠ 0)
+[p7:16]   6. y = x sin x                    :    xy′ = y + x       x 2 − y 2 (x ≠ 0 and x > y or x < – y)
+[p7:17]                                                y2
+[p7:18]   7.   xy = log y + C             : y′ =             (xy ≠ 1)
+[p7:19]                                              1 − xy
+[p7:20]   8.   y – cos y = x              : (y sin y + cos y + x) y′ = y
+[p7:21]                     –1
+[p7:22]   9.   x + y = tan y              : y2 y′ + y2 + 1 = 0
+[p7:23]                                               dy
+[p7:24] 10.    y = a 2 − x 2 x ∈ (–a, a) : x + y           = 0 (y ≠ 0)
+[p7:25]                                                dx
+[p7:26] 11.    The number of arbitrary constants in the general solution of a differential equation
+[p7:27]        of fourth order are:
+[p7:28]        (A) 0               (B) 2                 (C) 3                (D) 4
+[p7:29] 12.    The number of arbitrary constants in the particular solution of a differential equation
+[p7:30]        of third order are:
+[p7:31]        (A) 3               (B) 2                 (C) 1                (D) 0

@@ -1,0 +1,505 @@
+{
+ "disclosure": "This file was written in an earlier turn of checkpoint 121 whose transcript is not visible in the conversation that continued the work (same workspace). It is preserved verbatim as history and is NOT counted as evidence by CLASS12_PROVENANCE_AUDIT_C1213.json. It missed the font-encoding defects on lemh104 p21/p23. Two of its reading edits (ch02 p11 auditAddendumC1213; ch05 p6 Fig 5.3 auditC1213 / ERR-19) were independently re-checked in the visible continuation and are retained on that basis.",
+ "relocatedFrom": "class12-source/inspection/readings/PROVENANCE_AUDIT_C1213.json",
+ "originalSha256": "421b0052159ee91df23af53b4b344da5dc5178b86e6a85e9874142b25ae72375",
+ "pagesInDraft": 25,
+ "original": {
+  "pages": [
+   {
+    "file": "lemh101.pdf",
+    "pdfPage": 3,
+    "contentType": [
+     "definitions",
+     "proof",
+     "figure"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "Definition 4 equivalence relation",
+     "Examples 2–5 present",
+     "Fig 1.1: L2 vertical, L3 upper horizontal, L1 lower horizontal",
+     "relationship L1 ⊥ L2, L2 ⊥ L3, L1 ∥ L3 as counter-example to transitivity"
+    ],
+    "matches": 4,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh101.pdf",
+    "pdfPage": 11,
+    "contentType": [
+     "exercises",
+     "piecewise",
+     "proposed erratum ERR-10"
+    ],
+    "render": "100 dpi (ERR-10 also on a crop in the errata ledger)",
+    "claimsChecked": [
+     "Exercise 1.2 Q4–12 span",
+     "Q5 signum brace with three cases; third value printed without a minus",
+     "Q9 brace (n+1)/2 odd, n/2 even",
+     "Q10 (x − 2)/(x − 3) on R − {3} → R − {1}",
+     "Q11 x⁴, Q12 3x MCQs"
+    ],
+    "matches": 5,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh101.pdf",
+    "pdfPage": 12,
+    "contentType": [
+     "definitions",
+     "figure",
+     "composition notation"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "§1.4 Definition 8 gof(x) = g(f(x)) ∀x ∈ A",
+     "Fig 1.5 sets A, B, C with x, f(x), g(f(x)) and arrows f, g, gof",
+     "Examples 15–16 and Definition 9 (inverse f⁻¹ with I_X, I_Y)",
+     "composition printed as letter 'o' (gof, fog)",
+     "Example 17 statement f(x) = 4x + 3"
+    ],
+    "matches": 5,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh102.pdf",
+    "pdfPage": 6,
+    "contentType": [
+     "graphs",
+     "restrictions",
+     "proposed erratum ERR-11"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "restricted secant range printed 'R – {–1, 1}' while the same passage and sec⁻¹ domain give R – (–1, 1)",
+     "principal branch sec⁻¹ : R – (–1,1) → [0, π] – {π/2}",
+     "Fig 2.4(i) ticks −π, −π/2, π/2, π, 3π/2, 2π; y ±1, ±2; dotted asymptotes",
+     "Fig 2.4(ii) y ticks −π … 2π; dotted horizontals ±π/2, 3π/2; principal piece emphasised",
+     "tan domain {x : x ≠ (2n + 1)π/2}"
+    ],
+    "matches": 5,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh102.pdf",
+    "pdfPage": 8,
+    "contentType": [
+     "graphs",
+     "table layout",
+     "inverse notation"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "cot⁻¹ : R → (0, π) principal branch",
+     "Fig 2.6(i) ticks −π … 2π, ±1, ±2 and dotted asymptotes",
+     "Fig 2.6(ii) dotted horizontals at −π, π, 2π; y-ticks −π … 2π; x-ticks ±1, ±2; principal branch bold",
+     "L-2.TABLE six rows: domains and principal ranges incl. [−π/2, π/2] − {0} and [0, π] − {π/2}"
+    ],
+    "matches": 4,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh102.pdf",
+    "pdfPage": 11,
+    "contentType": [
+     "proof",
+     "radicals",
+     "inverse notation"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "Example 3 (i) sin⁻¹(2x√(1 − x²)) = 2 sin⁻¹x",
+     "Example 3 (ii) = 2 cos⁻¹x",
+     "radical extends over 1 − x² only",
+     "Example 4 result π/4 + x/2 via cos²(x/2), sin²(x/2)",
+     "interval conditions"
+    ],
+    "matches": 4,
+    "discrepancies": [
+     {
+      "claim": "interval conditions",
+      "finding": "the reading omits the printed conditions: Example 3 (i) −1/√2 ≤ x ≤ 1/√2, (ii) 1/√2 ≤ x ≤ 1; Example 4 −3π/2 < x < π/2. Omission, nothing stated wrongly"
+     }
+    ],
+    "severity": "LOW_OMISSION",
+    "action": "conditions added to the reading as an audited addendum"
+   },
+   {
+    "file": "lemh102.pdf",
+    "pdfPage": 13,
+    "contentType": [
+     "exercises",
+     "inverse notation",
+     "worked example",
+     "proposed erratum ERR-12"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "'Exercises 16 to 18' instruction above items numbered 10–15",
+     "inverse expressions sin⁻¹(sin 2π/3), tan⁻¹(tan 3π/4), cos⁻¹(cos 7π/6), cot⁻¹(−√3)",
+     "Miscellaneous Example 6 result 2π/5 with principal-branch argument"
+    ],
+    "matches": 3,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh103.pdf",
+    "pdfPage": 14,
+    "contentType": [
+     "proof",
+     "matrices",
+     "proposed erratum ERR-13"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "additive identity and inverse (iii)–(iv)",
+     "§3.4.4 statement labels (i), (ii) vs proof labels (ii), (iii)",
+     "Example 8 A = [8 0; 4 −2; 3 6], B = [2 −2; 4 2; −5 1]",
+     "X = ⅓(5B − 2A) with [10 −10; 20 10; −25 5] + [−16 0; −8 4; −6 −12]"
+    ],
+    "matches": 4,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh103.pdf",
+    "pdfPage": 19,
+    "contentType": [
+     "matrices",
+     "layout L-3.ROWBYCOL",
+     "worked example"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "four highlighted row/column panels for CD",
+     "CD = [13 −2; 17 −13] (recomputed: 2+1+10, 7−1−8, 0−3+20, 0+3−16)",
+     "Example 12 AB = [75 117 72; 25 39 24] (recomputed)"
+    ],
+    "matches": 3,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh103.pdf",
+    "pdfPage": 31,
+    "contentType": [
+     "proof",
+     "transpose notation",
+     "matrices"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "skew-symmetric B = [0 e f; −e 0 g; −f −g 0] with B′ = −B",
+     "Theorem 1 proof citing (A + B)′ = A′ + B′ and (A′)′ = A",
+     "Theorem 2 statement and A = ½(A + A′) + ½(A − A′) begun"
+    ],
+    "matches": 3,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh104.pdf",
+    "pdfPage": 3,
+    "contentType": [
+     "determinants",
+     "definitions",
+     "exponent notation"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "expansion along R1 in four steps",
+     "signs (−1)^(1+1), (−1)^(1+2), (−1)^(1+3) with 'sum of suffixes' as exponent",
+     "2×2 minors for each step and the final expanded form"
+    ],
+    "matches": 3,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh104.pdf",
+    "pdfPage": 21,
+    "contentType": [
+     "matrices",
+     "determinants",
+     "worked example",
+     "proposed erratum ERR-16"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "A⁻¹ = −(1/17)[−1 −5 −1; −8 −6 9; −10 1 7] and X = (1, 2, 3) (recomputed A⁻¹B)",
+     "Example 18 equations incl. x − 2y + z = 0",
+     "printed coefficient matrix third row [1 2 1]",
+     "|A| = 1(1 + 6) − (0 − 3) + (0 − 1) = 9 (recomputed: with [1 −2 1] |A| = 9; with the printed [1 2 1] |A| = −3)",
+     "adj A = [7 −3 2; 3 0 −3; −1 3 1]"
+    ],
+    "matches": 5,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh104.pdf",
+    "pdfPage": 23,
+    "contentType": [
+     "matrices",
+     "inverse notation",
+     "worked example",
+     "proposed erratum ERR-17"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "Q15 A = [2 −3 5; 3 2 −4; 1 1 −2] and its system",
+     "Example 19 statement matrices printed with no minus signs",
+     "Solution product [1 −1 2; 0 2 −3; 3 −2 4][−2 0 1; 9 2 −3; 6 1 −2] = I₃ (entry sums as printed)",
+     "superscript −1 on a bracketed matrix"
+    ],
+    "matches": 4,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh104.pdf",
+    "pdfPage": 25,
+    "contentType": [
+     "exercises",
+     "reciprocal vs inverse notation",
+     "proposed erratum ERR-18"
+    ],
+    "render": "100 dpi",
+    "claimsChecked": [
+     "stale instruction 'Using properties of determinants in Exercises 11 to 15'",
+     "stale 'Choose the correct answer in Exercise 17 to 19' above items 8–9",
+     "Q7 system 2/x + 3/y + 10/z = 4 etc.",
+     "Q8 options with x⁻¹, y⁻¹, z⁻¹ (scalar reciprocals) and 1/xyz",
+     "Q9 A with sin θ entries, 0 ≤ θ ≤ 2π"
+    ],
+    "matches": 5,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 6,
+    "contentType": [
+     "graph labels",
+     "table layout",
+     "limits",
+     "proposed erratum ERR-19"
+    ],
+    "render": "100 dpi + 300 dpi crop of Fig 5.3",
+    "claimsChecked": [
+     "Tables 5.1/5.2 values incl. powers of 10",
+     "lim x→0⁺ = +∞, x→0⁻ = −∞",
+     "Fig 5.3 first-quadrant labels (1/3,3), (1/2,2), (1,1), (2,1/2)",
+     "third-quadrant labels (−2,−½), (−1,−1), (−½,−2), '(−1/3,3)'",
+     "negative y-axis tick labels printed without minus signs"
+    ],
+    "matches": 4,
+    "discrepancies": [
+     {
+      "claim": "negative y-axis tick labels printed without minus signs",
+      "finding": "OVERCLAIM: the short stroke before 1 and 2 cannot be distinguished from the tick mark; the absence of a minus sign is not established"
+     }
+    ],
+    "severity": "MEDIUM",
+    "action": "reading and ERR-19 corrected: the point label (−1/3,3) stays a confirmed figure error; the tick labels become an explicit ambiguity; audit expanded to all chapter-5 figures"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 7,
+    "contentType": [
+     "graph labels",
+     "piecewise",
+     "limits",
+     "proposed erratum ERR-20"
+    ],
+    "render": "100 dpi + 300 dpi crop",
+    "claimsChecked": [
+     "Example 10 two-case brace x ≤ 1 / x > 1",
+     "Fig 5.4 filled dot at (1, 3), open circle at (1, −1), ticks −3 … 3",
+     "Example 11 three-case brace with f(1) = 0",
+     "Fig 5.5 open circles at (1, 3) and (1, −1), no point at (1, 0)",
+     "one-sided limits 3 and −1"
+    ],
+    "matches": 5,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 1,
+    "contentType": [
+     "expansion: chapter-5 figure family",
+     "graph labels"
+    ],
+    "render": "110 dpi",
+    "claimsChecked": [
+     "Fig 5.1 filled dot (0,1), open circle (0,2), label y = f(x)"
+    ],
+    "matches": 1,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 2,
+    "contentType": [
+     "expansion: chapter-5 figure family",
+     "graph labels"
+    ],
+    "render": "110 dpi",
+    "claimsChecked": [
+     "Fig 5.2 line y = 1 with open circle at (0,1) and filled dot (0,2)"
+    ],
+    "matches": 1,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 8,
+    "contentType": [
+     "expansion: chapter-5 figure family",
+     "graph labels",
+     "piecewise"
+    ],
+    "render": "110 dpi",
+    "claimsChecked": [
+     "Fig 5.6 inverted V meeting at an open circle (0, 2), ticks −3 … 3",
+     "Fig 5.7 x² branch through (−1,1), (−2,4) and x branch through (1,1), (2,2) meeting at O"
+    ],
+    "matches": 2,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 9,
+    "contentType": [
+     "expansion: chapter-5 figure family",
+     "greatest-integer graph"
+    ],
+    "render": "110 dpi",
+    "claimsChecked": [
+     "Fig 5.8 unit segments with filled left / open right endpoints at heights −3 … 3",
+     "axis point labels (0, ±1 … ±3) and (−4,0) … (5,0)"
+    ],
+    "matches": 2,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 23,
+    "contentType": [
+     "expansion: chapter-5 figure family"
+    ],
+    "render": "110 dpi",
+    "claimsChecked": [
+     "Fig 5.9 curves y = 10ˣ, x⁴, x³, x², x; (0,1), (1,1); origin labelled 0"
+    ],
+    "matches": 1,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 24,
+    "contentType": [
+     "expansion: chapter-5 figure family"
+    ],
+    "render": "110 dpi",
+    "claimsChecked": [
+     "Fig 5.10 log₂x above logₑx above log₁₀x for x > 1, all through (1,0); origin labelled 0"
+    ],
+    "matches": 1,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 25,
+    "contentType": [
+     "expansion: chapter-5 figure family"
+    ],
+    "render": "110 dpi",
+    "claimsChecked": [
+     "Fig 5.11 y = eˣ through (0,1), y = logₑx through (1,0), dotted y = x, axis ends unprimed"
+    ],
+    "matches": 1,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 16,
+    "contentType": [
+     "derivatives",
+     "definitions",
+     "table layout",
+     "proposed erratum ERR-21"
+    ],
+    "render": "100 dpi + 300 dpi crop",
+    "claimsChecked": [
+     "f′(x) = lim_{h→0} (f(x + h) − f(x))/h and notations f′(x), d/dx(f(x)), dy/dx, y′",
+     "(u ± v)′, (uv)′, (u/v)′ = (u′v − uv′)/v² with v ≠ 0",
+     "Table 5.3 xⁿ→nxⁿ⁻¹, sin→cos, cos→−sin, tan→sec²",
+     "one-sided difference quotients with h → 0⁻, 0⁺ (300 dpi: f(c), not f(e))",
+     "end-point sentence pairing right/left limit with left/right derivative"
+    ],
+    "matches": 5,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   },
+   {
+    "file": "lemh105.pdf",
+    "pdfPage": 21,
+    "contentType": [
+     "derivatives",
+     "radicals",
+     "inverse notation",
+     "layout",
+     "proposed erratum ERR-22"
+    ],
+    "render": "100 dpi + 300 dpi crop",
+    "claimsChecked": [
+     "Example 24 dy/dx = 1/√(1 − x²) on (−1, 1); radical over 1 − x²",
+     "x ≠ ±1 from cos y ≠ 0",
+     "L-5.INVTRIG derivative and domain rows",
+     "row label printed 'f¹(x)' (superscript 1 confirmed at 300 dpi) and 'Domain off'"
+    ],
+    "matches": 4,
+    "discrepancies": [],
+    "severity": "NONE",
+    "action": "none"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+[p13:23] 3.4.3 Properties of matrix addition
+[p13:24] The addition of matrices satisfy the following properties:
+[p13:25]   (i) Commutative Law If A = [aij], B = [bij] are matrices of the same order, say
+[p13:26]       m × n, then A + B = B + A.
+[p13:27]       Now            A + B = [aij] + [bij] = [aij + bij]
+[p13:28]                              = [bij + aij] (addition of numbers is commutative)
+[p13:29]                              = ([bij] + [aij]) = B + A
+[p13:30]  (ii) Associative Law For any three matrices A = [aij], B = [bij], C = [cij] of the
+[p13:31]       same order, say m × n, (A + B) + C = A + (B + C).
+[p13:32]       Now      (A + B) + C = ([aij] + [bij]) + [cij]
+[p13:33]                              = [aij + bij] + [cij] = [(aij + bij) + cij]
+[p13:34]                              = [aij + (bij + cij)]                (Why?)
+[p13:35]                              = [aij] + [(bij + cij)] = [aij] + ([bij] + [cij]) = A + (B + C)
+[p14:0] (iii) Existence of additive identity Let A = [a ij] be an m × n matrix and
+[p14:1]       O be an m × n zero matrix, then A + O = O + A = A. In other words, O is the
+[p14:2]       additive identity for matrix addition.
+[p14:3] (iv) The existence of additive inverse Let A = [aij]m × n be any matrix, then we
+[p14:4]       have another matrix as – A = [– aij]m × n such that A + (– A) = (– A) + A= O. So
+[p14:5]       – A is the additive inverse of A or negative of A.

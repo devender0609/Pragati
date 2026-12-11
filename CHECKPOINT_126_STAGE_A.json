@@ -1,0 +1,119 @@
+{
+ "checkpoint": "126",
+ "stage": "A",
+ "version": "0.84.0-c12.18-relations",
+ "state": "FIRST_GREEN",
+ "what": "Safe default build: `npm run build` is the verified public build; preview builds need the flag AND PRAGATI_AUTHORIZED_PREVIEW_BUILD=1 (set only by npm run build:preview); a raw vite build that inherits the flag is refused.",
+ "base": {
+  "archive": "pragati-c12_17-authoring-pilot-HARDENED.zip",
+  "sha256": "a06e61d48c8fc9ca3d0d4d65fc9688d08b7d953c4059a74d53f6370bed368cbc",
+  "bytes": 156436404
+ },
+ "buildConfigurationAudit": {
+  "packageScripts": "build, build:public, build:preview, preview (vite preview of dist), dev",
+  "ciWorkflows": "none in the repository",
+  "hostingConfiguration": "none in the repository (no vercel.json, netlify.toml, firebase.json, Dockerfile, wrangler.toml or CI files); hosting dashboards not inspected",
+  "documentedCommands": "README.md and DEPLOY_WINDOWS_POWERSHELL.md name `npm run build` and output `dist` (both now state it is the verified public build); historical V0.x reports left unchanged as records",
+  "buildOutputs": {
+   "public": "dist/ (+ dist.build-evidence.json)",
+   "preview": "dist-preview/ (+ dist-preview.build-evidence.json)"
+  }
+ },
+ "adversarial": {
+  "file": "qa-results/c12_18-default-build/ADVERSARIAL_DEFAULT_BUILD.json",
+  "allPass": true,
+  "cases": [
+   {
+    "id": "1",
+    "what": "npm run build, no preview flag anywhere",
+    "exit": 0,
+    "pass": true,
+    "draftsFound": 0,
+    "drafts": 266
+   },
+   {
+    "id": "2",
+    "what": "npm run build, .env.local sets the preview flag",
+    "exit": 0,
+    "pass": true,
+    "draftsFound": 0,
+    "drafts": 266
+   },
+   {
+    "id": "3",
+    "what": "npm run build, inherited shell variable sets the preview flag",
+    "exit": 0,
+    "pass": true,
+    "draftsFound": 0,
+    "drafts": 266
+   },
+   {
+    "id": "3b",
+    "what": "npm run build, inherited flag AND inherited preview-build confirmation",
+    "exit": 0,
+    "pass": true,
+    "draftsFound": 0,
+    "drafts": 266
+   },
+   {
+    "id": "4",
+    "what": "npm run build:public",
+    "exit": 0,
+    "pass": true,
+    "draftsFound": 0,
+    "drafts": 266
+   },
+   {
+    "id": "5",
+    "what": "npm run build:preview (explicit preview)",
+    "exit": 0,
+    "pass": true,
+    "draftsFound": 266,
+    "drafts": 266
+   },
+   {
+    "id": "6",
+    "what": "raw vite build, .env.local sets the preview flag",
+    "exit": 1,
+    "pass": true,
+    "refused": true
+   },
+   {
+    "id": "7",
+    "what": "raw vite build, inherited shell variable sets the preview flag",
+    "exit": 1,
+    "pass": true,
+    "refused": true
+   },
+   {
+    "id": "8",
+    "what": "raw vite build, nothing set (low-level developer command)",
+    "exit": 0,
+    "pass": true,
+    "draftsFound": 0,
+    "drafts": 266
+   }
+  ]
+ },
+ "browserPublicSafeOnDefaultBuild": {
+  "file": "qa-results/c12_18-default-build/PUBLIC_browser_default_build.json",
+  "problems": 0,
+  "engine": "headless Chrome (Puppeteer), Linux"
+ },
+ "qa": {
+  "fullSuite": {
+   "filesDiscovered": 169,
+   "filesExecuted": 169,
+   "tests": 3494,
+   "passed": 3494,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "tsc": {
+   "exit": 0
+  }
+ },
+ "hawkscan": "not run: no API key configured; none requested or invented",
+ "notYetRecorded": "the c12.18 owner authorization is recorded at the start of Stage B (no lesson authoring in Stage A)"
+}

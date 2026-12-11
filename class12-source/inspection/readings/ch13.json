@@ -1,0 +1,290 @@
+{
+ "chapter": 13,
+ "file": "lemh207.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120 (continuation)",
+ "pages": {
+  "1": {
+   "meaning": "§13.1 introduction (axiomatic approach, equally likely outcomes, addition rule; chapter promises conditional probability, Bayes' theorem, multiplication rule, independence, and ALSO random variables, mean and variance of a probability distribution and the Binomial distribution); §13.2 conditional probability: three fair coins, S = {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}.",
+   "decorative": [
+    "portrait: Pierre de Fermat (1601-1665)"
+   ],
+   "findings": [
+    "Chapter preview, folio 406, promises 'random variable and its probability distribution … mean and variance … Binomial distribution' — none is in the 2026-27 chapter (sections 13.1–13.5 end at Bayes' theorem). Stale preview of the same kind as ERR-03; recorded under ERR-03"
+   ]
+  },
+  "2": {
+   "meaning": "Each sample point 1/8; E 'at least two heads' = {HHH, HHT, HTH, THH}, F 'first coin shows tail' = {THH, THT, TTH, TTT}; P(E) = P(F) = 1/2, E ∩ F = {THH}, P(E ∩ F) = 1/8; given F, the sample space reduces to F; P(E|F) = 1/4 — the conditional probability of E given that F has already occurred; favourable points are those of E ∩ F.",
+   "notation": {
+    "COND": "P(E|F) printed with a vertical bar between E and F (read on the page) — conditioning, not absolute value or 'divides'; P({THH}) with braces for an elementary event"
+   },
+   "otherNotation": "∩ intersection; stacked 1/8 sums"
+  },
+  "3": {
+   "meaning": "P(E|F) = n(E ∩ F)/n(F) = (n(E ∩ F)/n(S))/(n(F)/n(S)) = P(E ∩ F)/P(F) (1), valid only when P(F) ≠ 0 i.e. F ≠ φ; Definition 1 P(E|F) = P(E ∩ F)/P(F) provided P(F) ≠ 0; §13.2.1 Property 1 P(S|F) = P(F|F) = 1 (proved); Property 2 (A, B events, P(F) ≠ 0): P((A ∪ B)|F) = P(A|F) + P(B|F) − P((A ∩ B)|F).",
+   "notation": {
+    "COND": "P(E|F), P(S|F), P(F|F), P((A ∪ B)|F), P((A ∩ B)|F) — vertical bar = 'given'; the bracketed event (A ∪ B) is conditioned as a whole (read on the page)"
+   },
+   "otherNotation": "compound fraction (n(E ∩ F)/n(S))/(n(F)/n(S)); φ for the empty set"
+  },
+  "4": {
+   "meaning": "Disjoint case P((A ∪ B)|F) = P(A|F) + P(B|F); proof of Property 2 via (A ∪ B) ∩ F = (A ∩ F) ∪ (B ∩ F); Property 3 P(E′|F) = 1 − P(E|F) (from S = E ∪ E′, disjoint); Example 1 P(A) = 7/13, P(B) = 9/13, P(A ∩ B) = 4/13: P(A|B) = 4/9 (checked); Example 2 two children, both boys given at least one boy (statement).",
+   "notation": {
+    "COND": "P((A ∪ B)|F), P(A|F), P(E ∪ E′|F) = 1 — the union E ∪ E′ is conditioned on F as a whole",
+    "PRIME": "E′ is the COMPLEMENT of event E (prime on an event letter), not a derivative — read on the page"
+   },
+   "otherNotation": "compound fraction (4/13)/(9/13) = 4/9",
+   "findings": [
+    "ERR-52: proof of Property 2, folio 409 — the step (A ∪ B) ∩ F = (A ∩ F) ∪ (B ∩ F) is justified '(by distributive law of union of sets over intersection)'; the law used is the distributive law of INTERSECTION over UNION. Printed terminology error"
+   ]
+  },
+  "5": {
+   "meaning": "Example 2 S = {(b, b), (g, b), (b, g), (g, g)}, E = {(b, b)}, F = {(b, b), (g, b), (b, g)}: P(E|F) = (1/4)/(3/4) = 1/3 (checked); Example 3 cards 1–10, A even, B > 3: P(A|B) = (4/10)/(7/10) = 4/7 (checked); Example 4 1000 students, 430 girls, 10% of the girls in Class XII: find P(E|F).",
+   "notation": {
+    "COND": "P(E|F), P(A|B) — conditioning bars; compound fractions (1/4)/(3/4), (4/10)/(7/10)"
+   }
+  },
+  "6": {
+   "meaning": "Example 4: P(F) = 0.43, P(E ∩ F) = 0.043, P(E|F) = 0.1 (checked); Example 5 die thrown three times, A: 4 on the third throw (36 outcomes listed in a 3-row braced set), B: 6 then 5: P(A|B) = (1/216)/(6/216) = 1/6 (checked); Example 6 two dice, sum 6, at least one 4: E (11 outcomes), F = {(1,5), (2,4), (3,3), (4,2), (5,1)}, P(E) = 11/36, P(F) = 5/36, E ∩ F = {(2,4), (4,2)}.",
+   "notation": {
+    "COND": "P(E|F) = 0.043/0.43 = 0.1; P(A|B) with compound fraction"
+   },
+   "otherNotation": "the 3-row braced array for A is a SET written in rows (braces), not a matrix or piecewise definition — read on the page; ordered triples with ellipses"
+  },
+  "7": {
+   "meaning": "Example 6 concluded: P(E ∩ F) = 2/36, P(E|F) = 2/5 (checked); the definition also holds when elementary events are not equally likely; Example 7 coin, then coin again on head or a die on tail; E 'die shows > 4' given F 'at least one tail' (tree diagram Fig 13.1, probabilities Fig 13.2); S = {(H,H), (H,T), (T,1), …, (T,6)} with probabilities 1/4, 1/4, 1/12 × 6.",
+   "figures": {
+    "Fig 13.1": {
+     "labels": "tree: root branches to 'Head (H)' and 'Tail (T)'; Head branches to (H,H) and (H,T); Tail branches to (T,1), (T,2), (T,3), (T,4), (T,5), (T,6)",
+     "relationship": "the 8 outcomes of the two-stage experiment"
+    },
+    "Fig 13.2": {
+     "labels": "read on a 250 dpi crop: same tree; first-stage branches labelled ½ (to Head) and ½ (to Tail); Head's branches labelled ¼ to (H,H) and ¼ to (H,T); Tail's six branches labelled 1/12 (the labels sit between adjacent branches, so the attachment of each 1/12 to a particular branch is visually ambiguous, but all six values are 1/12)",
+     "relationship": "the second-level labels give the probability of each OUTCOME (joint: ½ × ½ = ¼, ½ × 1/6 = 1/12), not the conditional branch probabilities (½ and 1/6) — a convention that differs from the usual multiply-along-branches reading"
+    }
+   },
+   "notation": {
+    "COND": "P(E|F) = (2/36)/(5/36) = 2/5"
+   }
+  },
+  "8": {
+   "meaning": "Example 7 concluded: F = {(H,T), (T,1), …, (T,6)}, E = {(T,5), (T,6)}, P(F) = 1/4 + 6 × 1/12 = 3/4, P(E ∩ F) = 1/6, P(E|F) = (1/6)/(3/4) = 2/9 (checked); Exercise 13.1 Q1–6 (P(E|F) and P(F|E); P(A|B); P(A ∩ B), P(A|B), P(A ∪ B) from P(B|A); 2P(A) = P(B) = 5/13 with P(A|B) = 2/5; P(A∩B), P(A|B), P(B|A) from given values; coin tossed three times with three (E, F) pairs).",
+   "notation": {
+    "COND": "P(E|F), P(F|E) (order of conditioning matters — both asked in Q1), P(A|B), P(B|A)"
+   }
+  },
+  "9": {
+   "meaning": "Exercise 13.1 Q7–15 (two coins; die thrown three times; family picture; black and red dice; E = {1,3,5}, F = {2,3}, G = {2,3,4,5} with P(E|F), P(F|E), P(E|G), P(G|E), P((E ∪ F)|G), P((E ∩ F)|G); two children; question bank; different numbers with sum 4; die-then-die-or-coin); MCQ Q16 P(A) = ½, P(B) = 0: P(A|B) is (0, ½, not defined, 1).",
+   "notation": {
+    "COND": "P(E|F), P(F|E), P(E|G), P(G|E), P((E ∪ F)|G), P((E ∩ F)|G), P(A|B) — Q16 tests that conditioning on a zero-probability event is NOT DEFINED"
+   }
+  },
+  "10": {
+   "meaning": "MCQ Q17 P(A|B) = P(B|A) then (A ⊂ B but A ≠ B; A = B; A ∩ B = φ; P(A) = P(B)); §13.3 multiplication theorem: E ∩ F written EF; P(E ∩ F) = P(F)·P(E|F) (1), P(E ∩ F) = P(E)·P(F|E) (2); provided P(E) ≠ 0 and P(F) ≠ 0 — the multiplication rule; Example 8 urn 10 black and 5 white, two drawn without replacement, both black: find P(E ∩ F) = P(EF).",
+   "notation": {
+    "COND": "P(E|F), P(F|E); P(E ∩ F) = P(F) . P(E|F) with a BASELINE period as multiplication"
+   },
+   "otherNotation": "EF (juxtaposition) means E ∩ F — an event, not a product; Q17's correct option (D) P(A) = P(B) holds only when P(A ∩ B) ≠ 0 (otherwise (C) also gives equality 0 = 0) — option ambiguity noted, not recorded as an erratum"
+  },
+  "11": {
+   "meaning": "Example 8 solved: P(E) = 10/15, P(F|E) = 9/14, P(E ∩ F) = 3/7 (checked); multiplication rule for three events P(E ∩ F ∩ G) = P(E)P(F|E)P(G|(E ∩ F)) = P(E)P(F|E)P(G|EF), extendable to four or more; Example 9 three cards without replacement — first two kings, third an ace: P(K) = 4/52, P(K|K) = 3/51, P(A|KK) is the probability of an ace given two kings drawn (four aces in 50 cards).",
+   "notation": {
+    "COND": "P(F|E), P(G|(E ∩ F)) = P(G|EF) — the condition is the joint event, written either with ∩ or by juxtaposition EF; P(K|K) and P(A|KK): the SAME letter K names 'king on this draw' on both sides of the bar (draw-indexed events left implicit)"
+   },
+   "otherNotation": "P(KKA) juxtaposition = sequence of draws (an event), not a product"
+  },
+  "12": {
+   "meaning": "P(A|KK) = 4/50; P(KKA) = (4/52)(3/51)(4/50) = 2/5525 (checked); §13.4 independent events: spade E, ace F: P(E) = 1/4, P(F) = 1/13, P(E ∩ F) = 1/52, P(E|F) = 1/4 = P(E), P(F|E) = 1/13 = P(F) — occurrence of one does not affect the other: independent events.",
+   "notation": {
+    "COND": "P(A|KK), P(K|K), P(E|F) = (1/52)/(1/13) = 1/4, P(F|E) = (1/52)/(1/4) = 1/13 — compound fractions read on the page"
+   },
+   "otherNotation": "'multiplication law' and 'multiplication rule' used interchangeably"
+  },
+  "13": {
+   "meaning": "Definition 2 independence via P(F|E) = P(F) (P(E) ≠ 0) and P(E|F) = P(E) (P(F) ≠ 0); multiplication rule (1) gives P(E ∩ F) = P(E)·P(F) (2); Definition 3 independence as P(E ∩ F) = P(E)·P(F); Remarks: (i) dependent iff not independent; (ii) independent ≠ mutually exclusive (events with nonzero probabilities cannot be both); (iii) independent experiments; (iv) mutual independence of three events needs all three pairwise products AND the triple product.",
+   "notation": {
+    "COND": "P(F|E), P(E|F) in Definition 2 with the provisos read on the page"
+   },
+   "otherNotation": "P(E) . P(F) — baseline period as multiplication; ≠ in 'P(E ∩ F) ≠ P(E) . P(F)'"
+  },
+  "14": {
+   "meaning": "Three events not independent if any condition fails; Example 10 die: E multiple of 3 {3, 6}, F even {2, 4, 6}, E ∩ F = {6}: 1/6 = (1/3)(1/2) — independent (checked); Example 11 two throws, odd first / odd second: 1/4 = (1/2)(1/2) — independent; Example 12 three coins, E three heads or three tails, F at least two heads, G at most two heads: S listed, E = {HHH, TTT}, F = {HHH, HHT, HTH, THH}.",
+   "otherNotation": "'×' and '.' both used for multiplying probabilities on the same page"
+  },
+  "15": {
+   "meaning": "Example 12 concluded: G = {HHT, HTH, THH, HTT, THT, TTH, TTT}; E ∩ F = {HHH}, E ∩ G = {TTT}, F ∩ G = {HHT, HTH, THH}; P(E) = 1/4, P(F) = 1/2, P(G) = 7/8; P(E ∩ F) = 1/8 = P(E)P(F); P(E ∩ G) = 1/8 ≠ 7/32; P(F ∩ G) = 3/8 ≠ 7/16 — E, F independent; (E, G), (F, G) dependent (checked); Example 13 E, F independent ⇒ E, F′ independent via the Venn diagram (Fig 13.3): P(E ∩ F′) = P(E) − P(E)P(F) = P(E)(1 − P(F)) = P(E)P(F′).",
+   "figures": {
+    "Fig 13.3": {
+     "labels": "read on a 250 dpi crop: rectangle S; two overlapping circles E (left) and F (right); pointer labels (E ∩ F′) to the left crescent, (E ∩ F) to the lens, (E′ ∩ F) to the right crescent, (E′ ∩ F′) to the outside region; the two crescents shaded, the lens unshaded",
+     "relationship": "E = (E ∩ F) ∪ (E ∩ F′) as a disjoint union, used to show E and F′ are independent"
+    }
+   },
+   "notation": {
+    "PRIME": "F′, E′: COMPLEMENTS of events (not derivatives); P(F′) = 1 − P(F) — read on the page"
+   },
+   "otherNotation": "(E ∩ F) ∪ (E ∩ F′) disjoint union"
+  },
+  "16": {
+   "meaning": "Note: E′, F and E′, F′ are also independent; Example 14 P(at least one of A and B) = P(A ∪ B) = 1 − P(A′)P(B′) for independent A, B (derivation checked); Exercise 13.2 Q1–6 (P(A ∩ B) for independent A, B; two black cards without replacement; oranges approved; coin and die independence; coloured die; E, F with P(E) = 3/5, P(F) = 3/10, P(E ∩ F) = 1/5).",
+   "notation": {
+    "PRIME": "A′, B′, E′, F′ complements (prime on event letters); 1 − P(A′) P(B′)"
+   }
+  },
+  "17": {
+   "meaning": "Exercise 13.2 Q7–15 (p from P(A ∪ B) for mutually exclusive vs independent; P(A ∩ B), P(A ∪ B), P(A|B), P(B|A) for independent A, B; P(not A and not B); independence from P(not A or not B); P(A and B), P(A and not B), P(A or B), P(neither A nor B); die thrice; with-replacement draws; problem solved by A or B; independence of card events).",
+   "notation": {
+    "COND": "Q8 (iii) P(A|B), (iv) P(B|A) for independent events — equal to P(A), P(B)"
+   },
+   "otherNotation": "events described in words ('not A', 'neither A nor B') rather than with complements"
+  },
+  "18": {
+   "meaning": "Exercise 13.2 Q16 hostel newspapers (neither; English given Hindi; Hindi given English); MCQ Q17 even prime on each die (0, 1/3, 1/12, 1/36); Q18 independence iff (B) P(A′B′) = [1 − P(A)][1 − P(B)]; §13.5 Bayes' theorem: two bags (I: 2 white, 3 red; II: 4 white, 5 red), reverse probability; John Bayes 1763; §13.5.1 partition E₁, E₂, …, Eₙ of S: (a) Eᵢ ∩ Eⱼ = φ, i ≠ j.",
+   "notation": {
+    "PRIME": "Q18 (B) P(A′B′) read on a 300 dpi crop: A′ and B′ are complements and the juxtaposition A′B′ = A′ ∩ B′ (an event), not a product of derivatives"
+   },
+   "otherNotation": "subscripted events E₁ … Eₙ, Eᵢ, Eⱼ; φ empty set",
+   "findings": [
+    "Historical slip, folio 423: Bayes' theorem is attributed to 'John Bayes'; the mathematician was Thomas Bayes. Non-mathematical attribution error, recorded as an observation (not a mathematical erratum)"
+   ]
+  },
+  "19": {
+   "meaning": "Partition conditions (b) E₁ ∪ … ∪ Eₙ = S, (c) P(Eᵢ) > 0 — pairwise disjoint, exhaustive, nonzero probabilities; E and E′ partition S; {E ∩ F′, E ∩ F, E′ ∩ F, E′ ∩ F′} is a partition (Fig 13.3); partitions not unique; §13.5.2 theorem of total probability P(A) = Σⱼ₌₁ⁿ P(Eⱼ)P(A|Eⱼ); proof via A = A ∩ S = ∪(A ∩ Eᵢ) (Fig 13.4), disjointness, multiplication rule P(A ∩ Eᵢ) = P(Eᵢ)P(A|Eᵢ) as P(Eᵢ) ≠ 0 ∀ i.",
+   "figures": {
+    "Fig 13.4": {
+     "labels": "read on a 250 dpi crop: rectangle S divided by curved boundaries into regions E₁ (top-left), E₂ (bottom-left), E₃ (bottom-middle), …, Eₙ (top-right); a shaded ellipse A crossing all the regions",
+     "relationship": "A is split into the disjoint pieces A ∩ Eᵢ by the partition"
+    }
+   },
+   "notation": {
+    "COND": "P(A|E₁), …, P(A|Eₙ), P(A|Eⱼ) — conditioning on subscripted partition events; summation Σ with j = 1 below and n above (read on the page)",
+    "PRIME": "E′, F′ complements in the partition list"
+   },
+   "otherNotation": "∀ symbol; φ empty set; subscripts i, j, n"
+  },
+  "20": {
+   "meaning": "Total probability concluded; Example 15 strike B (0.65), P(A|B) = 0.32, P(A|B′) = 0.80: P(A) = 0.65 × 0.32 + 0.35 × 0.8 = 0.208 + 0.28 = 0.488 (checked); Bayes' theorem P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ)/Σⱼ₌₁ⁿ P(Eⱼ)P(A|Eⱼ) for a partition of nonempty events and P(A) > 0; proof via the conditional-probability formula, the multiplication rule and total probability.",
+   "notation": {
+    "COND": "P(Eᵢ|A) — the REVERSE conditioning (partition event given the observed event) versus P(A|Eᵢ) in the numerator; P(A|B′) conditioned on a complement",
+    "PRIME": "B′ = 'no strike', complement"
+   },
+   "otherNotation": "stacked fraction with a Σ in the denominator"
+  },
+  "21": {
+   "meaning": "Remark: hypotheses E₁ … Eₙ, priori probability P(Eᵢ), a posteriori probability P(Eᵢ|A); 'probability of causes'; Example 16 Bag I (3 red, 4 black), Bag II (5 red, 6 black), red drawn: P(E₂|A) = (½ × 5/11)/(½ × 3/7 + ½ × 5/11) = 35/68 (checked); Example 17 three boxes (gold-gold, silver-silver, gold-silver), gold drawn — statement.",
+   "notation": {
+    "COND": "P(Eᵢ|A) posterior, P(A|E₁), P(A|E₂) likelihoods, P(E₂|A) — the direction of conditioning distinguishes posterior from likelihood"
+   },
+   "otherNotation": "compound fraction with products of stacked fractions in numerator and denominator"
+  },
+  "22": {
+   "meaning": "Example 17 solved: P(E₁) = P(E₂) = P(E₃) = 1/3; P(A|E₁) = 1, P(A|E₂) = 0, P(A|E₃) = ½; P(E₁|A) = (1/3 × 1)/(1/3 × 1 + 1/3 × 0 + 1/3 × ½) = 2/3 (checked); Example 18 HIV test (90% detection, 1% false positive, prevalence 0.1%): E has HIV, A positive, {E, E′} a partition, P(E) = 0.1% = 0.001.",
+   "notation": {
+    "COND": "P(A|E₁), P(A|E₂), P(A|E₃), P(E₁|A); P(E|A) target",
+    "PRIME": "E′ complement — not having HIV"
+   },
+   "otherNotation": "percent-to-decimal 0.1% = 0.1/100 = 0.001; 'HIV+ive', 'HIV–ive' as printed",
+   "findings": [
+    "Wording slip, folio 427, Example 17: the boxes are called 'box I/II/III' in the statement but 'bag I/II/III' in the solution; observation only"
+   ]
+  },
+  "23": {
+   "meaning": "Example 18 concluded: P(E′) = 0.999, P(A|E) = 0.9, P(A|E′) = 0.01; P(E|A) = 0.001 × 0.9/(0.001 × 0.9 + 0.999 × 0.01) = 90/1089 ≈ 0.083 (checked); Example 19 machines A, B, C make 25%, 35%, 40% with 5%, 4%, 2% defective: B₁, B₂, B₃ a partition, E defective, P(E|B₁) = 0.05, P(E|B₂) = 0.04, P(E|B₃) = 0.02.",
+   "notation": {
+    "COND": "P(A|E), P(A|E′), P(E|A), P(E|B₁), P(E|B₂), P(E|B₃) — read on the page",
+    "PRIME": "E′ complement (not having HIV)"
+   },
+   "otherNotation": "OVERLOADED LETTERS: in Example 19 the machines are named A, B, C while the events are B₁, B₂, B₃ — B₂ is 'made by machine B'; E reused for 'defective' after meaning 'has HIV' in Example 18",
+   "findings": [
+    "Wording slip, folio 428: the definition of P(E|B₁) is given as the probability for machine A; correct (B₁ = machine A); no error. P(E|A) ≈ 0.083 — the low posterior for a positive test (base-rate effect) is stated without comment"
+   ]
+  },
+  "24": {
+   "meaning": "Example 19 concluded: P(B₂|E) = 0.35 × 0.04/(0.25 × 0.05 + 0.35 × 0.04 + 0.40 × 0.02) = 0.0140/0.0345 = 28/69 (checked); Example 20 doctor by train/bus/scooter/other with P = 3/10, 1/5, 1/10, 2/5 and late probabilities 1/4, 1/3, 1/12, 0: P(T₁|E) = (3/10 × 1/4)/(3/40 + 1/15 + 1/120 + 0) = (3/40)(120/18) = 1/2 (checked).",
+   "notation": {
+    "COND": "P(B₂|E), P(E|Bᵢ), P(T₁|E), P(E|Tᵢ) — posterior vs likelihood by the order across the bar"
+   },
+   "findings": [
+    "ERR-53: Example 20, folio 429 — 'P(E|T₁) = Probability that the doctor arriving late comes by train' describes P(T₁|E); P(E|T₁) is the probability that he arrives late GIVEN he comes by train (the value 1/4 used is the latter). The same wording is then (correctly) used for P(T₁|E). Printed verbal error that inverts a conditional probability"
+   ]
+  },
+  "25": {
+   "meaning": "Example 21 truth-teller (3 out of 4) reports a six: S₁ six, S₂ not six, E reports six; P(E|S₁) = 3/4, P(E|S₂) = 1/4; P(S₁|E) = (1/6 × 3/4)/(1/6 × 3/4 + 5/6 × 1/4) = (1/8)(24/8) = 3/8 (checked); Remark: a random variable is a real-valued function on the sample space; two-coin example S = {HH, HT, TH, TT}.",
+   "notation": {
+    "COND": "P(E|S₁), P(E|S₂), P(S₁|E)"
+   },
+   "otherNotation": "S₁, S₂ events vs S (sample space) — subscripted S used for events"
+  },
+  "26": {
+   "meaning": "Random variables X (number of heads: X(HH) = 2, X(HT) = X(TH) = 1, X(TT) = 0) and Y (heads minus tails: 2, 0, 0, −2) on the same S — a Remark only (no distribution, mean, variance or binomial follows); Exercise 13.3 Q1–5 (urn with added balls; two bags; hostel A grade; knows or guesses; blood test 99%, 0.5% false positive, 0.1% prevalence).",
+   "notation": {
+    "COND": "DETECTOR FALSE POSITIVE on this page: no P(·|·) printed — the conditional events are described in words in Q1–5"
+   },
+   "otherNotation": "X(HH) function notation of a random variable evaluated at an outcome; 'hostlier' typo for 'hosteller' (non-mathematical)"
+  },
+  "27": {
+   "meaning": "Exercise 13.3 Q5 concluded and Q6–13 (three coins incl. two-headed; insurance 2000/4000/6000 with accident rates 0.01, 0.03, 0.15; machines A, B 60/40 with 2%/1% defective; board groups and new product; girl with die and coin(s) — exactly one head; operators A, B, C; lost card diamond; A speaks truth 4/5, reports head — MCQ Q13 begins).",
+   "otherNotation": "all conditional statements in words; no P(·|·) symbol on this page"
+  },
+  "28": {
+   "meaning": "MCQ Q13 options (4/5, 1/2, 1/5, 2/5); Q14 A ⊂ B, P(B) ≠ 0: (A) P(A|B) = P(B)/P(A), (B) P(A|B) < P(A), (C) P(A|B) ≥ P(A), (D) none; Miscellaneous Example 22 (inside §13.5's extent): coloured balls in four boxes — table (Box I: 3 black, 4 white, 5 red, 6 blue; II: 2, 2, 2, 2; III: 1, 2, 3, 1; IV: 4, 3, 1, 5); A black ball, Eᵢ box i: P(Eᵢ) = ¼; P(A|E₁) = 3/18, P(A|E₂) = 2/8, P(A|E₃) = 1/7, P(A|E₄) = 4/13 (checked against the table totals 18, 8, 7, 13); P(E₃|A) by Bayes.",
+   "notation": {
+    "COND": "Q14 P(A | B) — in option (A) printed with SPACES around the bar 'P(A | B)', elsewhere 'P(A|B)' (same meaning); P(A|E₁) … P(A|E₄), P(E₃|A)"
+   },
+   "layouts": {
+    "L-13.BOXES": "uncaptioned table, folio 433: Box × Colour (Black, White, Red, Blue): I 3 4 5 6; II 2 2 2 2; III 1 2 3 1; IV 4 3 1 5 — the data source of Example 22 (row totals 18, 8, 7, 13 drive the likelihoods)"
+   }
+  },
+  "29": {
+   "meaning": "Example 22 concluded: P(E₃|A) = (¼ × 1/7)/(¼ × 3/18 + ¼ × ¼ + ¼ × 1/7 + ¼ × 4/13) = 0.165 (checked: 0.0357/0.2168); Example 23 A and B throw a die alternately, A first: P(A wins) = 1/6 + (5/6)²(1/6) + (5/6)⁴(1/6) + … = (1/6)/(1 − 25/36) = 6/11, P(B wins) = 5/11 (checked); Remark: infinite G.P. a + ar + ar² + … + arⁿ⁻¹ + … = a/(1 − r), |r| < 1 (Class XI A.1.3).",
+   "notation": {
+    "COND": "P(E₃|A), P(A|E₁) … P(A|E₄); the numerator prints P(E₃)·P(A|E₃) with a centred dot"
+   },
+   "otherNotation": "exponents (5/6)², (5/6)⁴ on bracketed fractions; ar², arⁿ⁻¹; |r| < 1 absolute value; P(FFS), P(FFFFS) — sequences of outcomes (juxtaposition = successive trials)"
+  },
+  "30": {
+   "meaning": "Example 24 machine set-up: B₁ correct (0.8), B₂ incorrect (0.2); P(A|B₁) = 0.9 × 0.9, P(A|B₂) = 0.4 × 0.4 (two independent acceptable items); P(B₁|A) = 0.648/0.680 = 0.95 (checked); Miscellaneous Exercise on Chapter 13 Q1–6 (P(B|A) when A ⊂ B and when A ∩ B = φ; two children; grey hair; right-handed sample; leap year with 53 Tuesdays; four boxes of marbles).",
+   "notation": {
+    "COND": "P(A|B₁), P(A|B₂), P(B₁|A); Q1 P(B|A) with P(A) ≠ 0"
+   },
+   "findings": [
+    "ERR-54 (teaching gap): Miscellaneous Exercise 13, Q4, folio 435 — 'Suppose that 90% of people are right-handed. What is the probability that at most 6 of a random sample of 10 people are right-handed?' The answer 1 − Σ_{k=7}^{10} C(10,k)(0.9)^k(0.1)^(10−k) ≈ 0.0128 is reachable WITHOUT the binomial distribution as a named topic: independence of the ten trials (multiplication rule, §13.3) gives each arrangement's probability and Class XI combinations count the arrangements. The 2026-27 chapter (13.1–13.5, ending at Bayes' theorem) supplies no worked bridge for repeated independent trials, and its introduction's promise of the binomial distribution is stale (ERR-03). Missing derivation / worked example — not out-of-scope knowledge; binomial distribution is not added to required scope (c121 reclassification of the c120 'cannot be solved' claim)"
+   ],
+   "correctionC1213": {
+    "supersededFindings": [
+     "ERR-54 (teaching gap / stale item): Miscellaneous Exercise 13, Q4, folio 435 — 'Suppose that 90% of people are right-handed. What is the probability that at most 6 of a random sample of 10 people are right-handed?' requires the BINOMIAL DISTRIBUTION, which is not taught in the 2026-27 chapter (13.1–13.5 end at Bayes' theorem; the introduction's promise of binomial distribution is stale, see ERR-03). The item cannot be solved from the chapter as printed"
+    ],
+    "reasons": [
+     "c121: the c120 text said the item cannot be solved from the chapter; it is solvable from earlier knowledge but lacks a bridge"
+    ]
+   }
+  },
+  "31": {
+   "meaning": "Miscellaneous Exercise 13 Q6 table of marbles (boxes A–D) and question (red drawn — from A?, B?, C?); Q7 heart attack with yoga/drug options; Q8 probability that a random second-order 0/1 determinant is positive; Q9 subsystems A, B with P(A fails|B has failed) and P(A fails alone); Q10 ball transferred from Bag I to Bag II; MCQ Q11 P(A) ≠ 0 and P(B | A) = 1 ⇒ (A ⊂ B, B ⊂ A, B = φ, A = φ).",
+   "layouts": {
+    "L-13.MARBLES": "uncaptioned table, folio 436: Box × Marble colour (Red, White, Black): A 1 6 3; B 6 2 2; C 8 1 1; D 0 6 4 — data for Q6 (row totals 10 each)"
+   },
+   "notation": {
+    "COND": "Q9 P(A fails|B has failed) — conditioning on a verbal event; Q11 P(B | A) with spaced bar",
+    "MAT": "DETECTOR HIT on the word 'determinant' in Q8: no array is printed; the item asks about 2 × 2 determinants with entries in {0, 1} (cross-chapter use of Chapter 4) — verified on the page"
+   },
+   "otherNotation": "Q11 options (B ⊂ A is the correct one: P(B|A) = 1 means P(A ∩ B) = P(A); as printed (A) A ⊂ B is also sufficient — answer key ambiguity not resolved here, not recorded as an erratum)"
+  },
+  "32": {
+   "meaning": "MCQ Q12 P(A|B) > P(A) ⇒ (P(B|A) < P(B); P(A ∩ B) < P(A)·P(B); P(B|A) > P(B); P(B|A) = P(B)); Q13 P(A) + P(B) − P(A and B) = P(A) ⇒ (P(B|A) = 1, P(A|B) = 1, P(B|A) = 0, P(A|B) = 0); Chapter Summary: P(E|F) = P(E ∩ F)/P(F), 0 ≤ P(E|F) ≤ 1, P(E′|F) = 1 − P(E|F), P((E ∪ F)|G) rule, multiplication rule, independence, total probability, Bayes' theorem.",
+   "notation": {
+    "COND": "P(E | F) in the Summary printed with spaced bars, P(E|F), P((E ∪ F)|G), P((E ∩ F)|G), P(Eᵢ | A), P(A|Eⱼ) — all conditioning bars, read on the page",
+    "PRIME": "E′ complement in P(E′|F) = 1 − P(E|F)"
+   },
+   "otherNotation": "Σ from j = 1 to n in Bayes' formula"
+  },
+  "33": {
+   "meaning": "Historical Note (Dante commentary 1477; Cardano's Liber de Ludo Aleae 1663; Galileo; Pascal and Fermat 1654; Chevalier de Méré; Huygens 'De Ratiociniis in Ludo Aleae'; Jacob Bernoulli 'Ars Conjectendi' 1713 and the Binomial distribution; Kolmogorov 1933). Non-instructional narrative; no mathematical expressions.",
+   "otherNotation": "non-mathematical slips: 'liber de Ludo Alcae' and 'Geronimo Carden' (Liber de Ludo Aleae, Cardano), 'Chevalier de Metre' (de Méré), 'Nicholes Bernoulli', and 'The next remarkable work on probability lies in 1993' for 1933 (the same sentence then dates Kolmogorov's book 1933) — recorded as observations, not mathematical errata"
+  }
+ },
+ "uncaptionedVisuals": [
+  "L-13.BOXES",
+  "L-13.MARBLES"
+ ],
+ "chapterFindings": []
+}

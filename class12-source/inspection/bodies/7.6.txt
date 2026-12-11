@@ -1,0 +1,320 @@
+[p35:30] 7.6 Integration by Parts
+[p35:31] In this section, we describe one more method of integration, that is found quite useful in
+[p35:32] integrating products of functions.
+[p35:33]      If u and v are any two differentiable functions of a single variable x (say). Then, by
+[p35:34] the product rule of differentiation, we have
+[p35:35]                                  d              dv    du
+[p35:36]                                     (uv ) = u + v
+[p35:37]                                  dx             dx    dx
+[p35:38] Integrating both sides, we get
+[p35:39]                                                  dv         du
+[p35:40]                                       uv = ∫ u dx + ∫ v         dx
+[p35:41]                                                  dx         dx
+[p35:42]                                    dv                du
+[p35:43] or                             ∫ u dx dx = uv – ∫ v dx dx                            ... (1)
+[p35:44]                                                        dv
+[p35:45] Let                                    u = f (x) and      = g (x). Then
+[p35:46]                                                        dx
+[p35:47]                                       du
+[p35:48]                                           = f ′(x) and v = ∫ g (x ) dx
+[p35:49]                                       dx
+[p36:0] Therefore, expression (1) can be rewritten as
+[p36:1]                           ∫ f (x) g (x) dx = f (x) ∫ g (x) dx – ∫ [∫ g (x) dx] f ′(x) dx
+[p36:2] i.e.,                     ∫ f (x) g (x) dx = f (x) ∫ g (x) dx – ∫ [ f ′ (x) ∫ g (x) dx] dx
+[p36:3]     If we take f as the first function and g as the second function, then this formula
+[p36:4] may be stated as follows:
+[p36:5]     “The integral of the product of two functions = (first function) × (integral
+[p36:6] of the second function) – Integral of [(differential coefficient of the first function)
+[p36:7] × (integral of the second function)]”
+[p36:8] Example 17 Find ∫ x cos x dx
+[p36:9] Solution Put f (x) = x (first function) and g (x) = cos x (second function).
+[p36:10] Then, integration by parts gives
+[p36:11]                                                                   d
+[p36:12]                              ∫ x cos x dx = x ∫ cos x dx – ∫ [ dx (x) ∫ cos x dx] dx
+[p36:13]                                            = x sin x – ∫ sin x dx = x sin x + cos x + C
+[p36:14] Suppose, we take                      f (x) = cos x and g (x) = x. Then
+[p36:15]                                                                   d
+[p36:16]                              ∫ x cos x dx = cos x ∫ x dx – ∫ [ dx (cos x) ∫ x dx] dx
+[p36:17]                                                          x2          x2
+[p36:18]                                            = ( cos x )      + ∫ sin x dx
+[p36:19]                                                          2           2
+[p36:20]         Thus, it shows that the integral ∫ x cos x dx is reduced to the comparatively more
+[p36:21] complicated integral having more power of x. Therefore, the proper choice of the first
+[p36:22] function and the second function is significant.
+[p36:23] Remarks
+[p36:24]  (i) It is worth mentioning that integration by parts is not applicable to product of
+[p36:25]           functions in all cases. For instance, the method does not work for ∫ x sin x dx .
+[p36:26]           The reason is that there does not exist any function whose derivative is
+[p36:27]             x sin x.
+[p36:28]  (ii) Observe that while finding the integral of the second function, we did not add
+[p36:29]       any constant of integration. If we write the integral of the second function cos x
+[p37:0]       as sin x + k, where k is any constant, then
+[p37:1]                     ∫ x cos x dx = x (sin x + k ) − ∫ (sin x + k ) dx
+[p37:2]                                  = x (sin x + k ) − ∫ (sin x dx − ∫ k dx
+[p37:3]                                  = x (sin x + k ) − cos x – kx + C = x sin x + cos x + C
+[p37:4]       This shows that adding a constant to the integral of the second function is
+[p37:5]       superfluous so far as the final result is concerned while applying the method of
+[p37:6]       integration by parts.
+[p37:7] (iii) Usually, if any function is a power of x or a polynomial in x, then we take it as the
+[p37:8]       first function. However, in cases where other function is inverse trigonometric
+[p37:9]       function or logarithmic function, then we take them as first function.
+[p37:10] Example 18 Find ∫ log x dx
+[p37:11] Solution To start with, we are unable to guess a function whose derivative is log x. We
+[p37:12] take log x as the first function and the constant function 1 as the second function. Then,
+[p37:13] the integral of the second function is x.
+[p37:14]                                                               d
+[p37:15] Hence,                      ∫ (logx.1) dx = log x ∫1 dx − ∫ [ dx (log x) ∫1 dx] dx
+[p37:16]                                                             1
+[p37:17]                                           = (log x ) ⋅ x – ∫ x dx = x log x – x + C .
+[p37:18]                                                             x
+[p37:19] Example 19 Find ∫ x e dx
+[p37:20]                          x
+[p37:21] Solution Take first function as x and second function as ex. The integral of the second
+[p37:22] function is ex.
+[p37:23]                                  ∫ x e dx = x e − ∫1 ⋅ e dx = xe – e + C.
+[p37:24]                                          x           x         x       x        x
+[p37:25] Therefore,
+[p37:26]                       x sin – 1 x
+[p37:27] Example 20 Find ∫                   dx
+[p37:28]                         1 − x2
+[p37:29]                                                                                     x
+[p37:30] Solution Let first function be sin – 1x and second function be                            .
+[p37:31]                                                                             1 − x2
+[p37:32]                                                                    x dx
+[p37:33] First we find the integral of the second function, i.e., ∫                  .
+[p37:34]                                                                    1 − x2
+[p37:35] Put t =1 – x2. Then dt = – 2x dx
+[p38:0]                                  x dx           1        dt
+[p38:1]                         ∫ 1 − x2 = – 2 ∫ t = – t = − 1 − x
+[p38:2]                                                                               2
+[p38:3] Therefore,
+[p38:4]                     ∫ 1 − x2 dx = (sin x) ( – 1 − x ) − ∫ 1 − x2 ( – 1 − x ) dx
+[p38:5]                       x sin – 1 x                   –1            2           1        2
+[p38:6] Hence,
+[p38:7]                                                                                          −1
+[p38:8]                                             = – 1 − x 2 sin − 1 x + x + C = x – 1 − x sin x + C
+[p38:9]                                                                                      2
+[p38:10] Alternatively, this integral can also be worked out by making substitution sin–1 x = θ and
+[p38:11] then integrating by parts.
+[p38:12] Example 21 Find ∫ e sin x dx
+[p38:13]                              x
+[p38:14] Solution Take ex as the first function and sin x as second function. Then, integrating
+[p38:15] by parts, we have
+[p38:16]                    I = ∫ e x sin x dx = e x ( – cos x ) + ∫ e x cos x dx
+[p38:17]                                   = – ex cos x + I1 (say)                         ... (1)
+[p38:18]         x
+[p38:19] Taking e and cos x as the first and second functions, respectively, in I1, we get
+[p38:20]                     I1 = e x sin x – ∫ e x sin x dx
+[p38:21] Substituting the value of I1 in (1), we get
+[p38:22]                    I = – ex cos x + ex sin x – I or 2I = ex (sin x – cos x)
+[p38:23]                                        ex
+[p38:24]                      I = ∫ e sin x dx =
+[p38:25]                             x
+[p38:26] Hence,                                    (sin x – cos x) + C
+[p38:27]                                        2
+[p38:28] Alternatively, above integral can also be determined by taking sin x as the first function
+[p38:29] and ex the second function.
+[p38:30] 7.6.1 Integral of the type ∫ e x [ f (x) + f ′ (x )] dx
+[p38:31]                      I = ∫ e x [ f (x ) + f ′(x )] dx = ∫ e f (x) dx + ∫ e f ′(x) dx
+[p38:32]                                                            x              x
+[p38:33] We have
+[p38:34]                        = I1 + ∫ e f ′(x) dx, where I1 = ∫ e f (x) dx
+[p38:35]                                         x                             x
+[p38:36]                                                                                            ... (1)
+[p38:37]                          x
+[p38:38]       Taking f (x) and e as the first function and second function, respectively, in I1 and
+[p38:39] integrating it by parts, we have I1 = f (x) ex – ∫ f ′(x) e dx + C
+[p38:40]                                                                           x
+[p38:41] Substituting I1 in (1), we get
+[p38:42]                      I = e f (x) − ∫ f ′(x) e dx + ∫ e f ′(x) dx + C = ex f (x) + C
+[p38:43]                                  x                       x    x
+[p39:0]                          ∫ e [ f ( x ) + f ′( x )] dx = e x f ( x ) + C
+[p39:1]                             x
+[p39:2] Thus,
+[p39:3]                                                1              (x 2 + 1) e x
+[p39:4] Example 22 Find (i) ∫ e x (tan – 1 x +
+[p39:5]                                             1 + x2
+[p39:6]                                                    ) dx (ii) ∫ (x + 1)2 dx
+[p39:7] Solution
+[p39:8]                                               1
+[p39:9]     (i) We have I = ∫ e (tan x +
+[p39:10]                        x    –1
+[p39:11]                                                   ) dx
+[p39:12]                                            1 + x2
+[p39:13]                                                  1
+[p39:14]         Consider f (x) = tan– 1x, then f ′(x) =
+[p39:15]                                               1 + x2
+[p39:16]         Thus, the given integrand is of the form ex [ f (x) + f ′(x)].
+[p39:17]                                                    1
+[p39:18]         Therefore, I = ∫ e x (tan – 1 x +              ) dx = ex tan– 1x + C
+[p39:19]                                                 1 + x2
+[p39:20]                          (x 2 + 1) e x             2
+[p39:21]                                                 x x – 1 + 1+1)
+[p39:22]     (ii) We have I = ∫                 dx = ∫ e  [             ] dx
+[p39:23]                            (x + 1) 2                 (x + 1)2
+[p39:24]                                  x2 – 1         2                   x –1     2
+[p39:25]                      = ∫ ex [           2
+[p39:26]                                           +        2
+[p39:27]                                                      ] dx = ∫ e x [      +        ] dx
+[p39:28]                                 (x + 1)     (x +1)                  x + 1 (x+1) 2
+[p39:29]                          x −1                     2
+[p39:30]         Consider f (x ) =     , then f ′(x ) =
+[p39:31]                          x +1                  (x + 1) 2
+[p39:32]         Thus, the given integrand is of the form ex [f (x) + f ′(x)].
+[p39:33]                                x2 + 1 x       x −1 x
+[p39:34]         Therefore,          ∫ (x + 1)2 e dx = x + 1 e + C
+[p39:35]                                            EXERCISE 7.6
+[p39:36] Integrate the functions in Exercises 1 to 22.
+[p39:37]    1. x sin x            2. x sin 3x          3. x2 ex                          4. x log x
+[p39:38]    5. x log 2x           6. x2 log x          7. x sin– 1x                      8. x tan–1 x
+[p39:39]             –1                        –1    2
+[p39:40]                                                                x cos−1 x
+[p39:41]   9. x cos x             10. (sin x)                     11.                   12. x sec2 x
+[p39:42]                                                                 1 − x2
+[p39:43]  13. tan –1x             14. x (log x)2                  15. (x2 + 1) log x
+[p40:0]                            x ex                             x  1 + sin x 
+[p40:1]         x
+[p40:2]  16. e (sinx + cosx) 17.                               18. e  1 + cos x 
+[p40:3]                          (1 + x) 2                                       
+[p40:4]       x 1 1                 (x − 3) e x
+[p40:5]  19. e  – 2             20.                          21. e2x sin x
+[p40:6]         x x                  (x − 1)3
+[p40:7]         – 1  2x 
+[p40:8]  22. sin         2 
+[p40:9]              1+ x 
+[p40:10] Choose the correct answer in Exercises 23 and 24.
+[p40:11]        ∫ x e dx equals
+[p40:12]             2 x3
+[p40:13]  23.
+[p40:14]                 1 x3                                          1 x2
+[p40:15]        (A)        e +C                                 (B)      e +C
+[p40:16]                 3                                             3
+[p40:17]                 1 x3                                          1 x2
+[p40:18]        (C)        e +C                                 (D)      e +C
+[p40:19]                 2                                             2
+[p40:20]        ∫ e sec x (1 + tan x) dx equals
+[p40:21]             x
+[p40:22]  24.
+[p40:23]        (A) ex cos x + C                                (B) ex sec x + C
+[p40:24]        (C) ex sin x + C                                (D) ex tan x + C
+[p40:25] 7.6.2 Integrals of some more types
+[p40:26] Here, we discuss some special types of standard integrals based on the technique of
+[p40:27] integration by parts :
+[p40:28]                                      ∫ x + a dx                        ∫ a − x dx
+[p40:29]                                                                           2   2
+[p40:30]        ∫ x − a dx
+[p40:31]                 2   2                    2        2
+[p40:32]  (i)                          (ii)                             (iii)
+[p40:33]        Let I = ∫ x − a dx
+[p40:34]                   2   2
+[p40:35]  (i)
+[p40:36]    Taking constant function 1 as the second function and integrating by parts, we
+[p40:37] have
+[p40:38]                                              1        2x
+[p40:39]                         I = x x −a −∫
+[p40:40]                                2  2
+[p40:41]                                                               x dx
+[p40:42]                                              2     x2 − a 2
+[p40:43]                                                   x2                              x2 − a 2 + a2
+[p40:44]                                                             dx = x x − a − ∫
+[p40:45]                                                                     2   2
+[p40:46]                          = x x −a −∫
+[p40:47]                                2     2                                                            dx
+[p40:48]                                                  x2 − a 2                            x 2 − a2
+[p41:0]                                                                                dx
+[p41:1]                              = x x − a − ∫ x − a dx − a ∫
+[p41:2]                                   2   2     2   2      2
+[p41:3]                                                                               x2 − a2
+[p41:4]                                                                      dx
+[p41:5]                              = x x −a −I−a ∫
+[p41:6]                                   2  2    2
+[p41:7]                                                                    x2 − a 2
+[p41:8]                                                                 dx
+[p41:9]                           2I = x x − a − a ∫
+[p41:10]                                   2   2   2
+[p41:11] or
+[p41:12]                                                               x − a2
+[p41:13]                                                                2
+[p41:14]                                           x                a2
+[p41:15] or                         I = ∫ x 2 – a 2 dx =x2 – a2 –      log x + x 2 – a 2 + C
+[p41:16]                                           2                2
+[p41:17]     Similarly, integrating other two integrals by parts, taking constant function 1 as the
+[p41:18] second function, we get
+[p41:19]                                   1                       a2
+[p41:20]  (ii)    ∫       x 2 + a 2 dx =
+[p41:21]                                   2
+[p41:22]                                     x    x2 + a2 +
+[p41:23]                                                           2
+[p41:24]                                                              log x + x 2 + a 2 + C
+[p41:25] (iii)
+[p41:26] Alternatively, integrals (i), (ii) and (iii) can also be found by making trigonometric
+[p41:27] substitution x = a secθ in (i), x = a tanθ in (ii) and x = a sinθ in (iii) respectively.
+[p41:28] Example 23 Find ∫ x + 2 x + 5 dx
+[p41:29]                    2
+[p41:30] Solution Note that
+[p41:31]         ∫ x + 2 x + 5 dx = ∫ (x + 1) + 4 dx
+[p41:32]              2                                     2
+[p41:33]      Put x + 1 = y, so that dx = dy. Then
+[p41:34]         ∫ x + 2 x + 5 dx = ∫ y + 2 dy
+[p41:35]              2                              2      2
+[p41:36]                                       1                    4
+[p41:37]                                   =     y       y2 + 4 +     log y + y 2 + 4 + C         [using 7.6.2 (ii)]
+[p41:38]                                       2                    2
+[p41:39]                                       1
+[p41:40]                                   =     (x + 1) x 2 + 2 x + 5 + 2 log x + 1 + x 2 + 2 x + 5 + C
+[p41:41]                                       2
+[p41:42] Example 24 Find ∫ 3 − 2x − x 2 dx
+[p41:43] Solution Note that ∫ 3 − 2 x − x dx = ∫ 4 − (x + 1) dx
+[p41:44]                                 2                  2
+[p42:0] Put x + 1 = y so that dx = dy.
+[p42:1]                  ∫ 3 − 2x − x dx = ∫ 4 − y dy
+[p42:2]                                   2                       2
+[p42:3] Thus
+[p42:4]                                                1            4      y
+[p42:5]                                            =     y 4 − y 2 + sin –1 + C                  [using 7.6.2 (iii)]
+[p42:6]                                                2            2      2
+[p42:7]                                                1                                   x +1 
+[p42:8]                                            =     (x + 1) 3 − 2 x − x 2 + 2 sin –1       +C
+[p42:9]                                                2                                   2 
+[p42:10]                                                EXERCISE 7.7
+[p42:11] Integrate the functions in Exercises 1 to 9.
+[p42:12]   1.     4 − x2                       2.       1 − 4x 2                3.    x2 + 4 x + 6
+[p42:13]   4.     x2 + 4x + 1                  5.       1 − 4x − x 2            6.    x2 + 4 x − 5
+[p42:14]                                                                                  x2
+[p42:15]   7.     1 + 3x − x   2               8.       x + 3x
+[p42:16]                                                 2                      9.   1+
+[p42:17]                                                                                  9
+[p42:18] Choose the correct answer in Exercises 10 to 11.
+[p42:19]        ∫ 1 + x dx is equal to
+[p42:20]                   2
+[p42:21] 10.
+[p42:22]        (A)
+[p42:23]              x
+[p42:24]              2
+[p42:25]                         1
+[p42:26]                                       (
+[p42:27]                1 + x 2 + log x + 1 + x 2
+[p42:28]                         2
+[p42:29]                                                           ) +C
+[p42:30]                           3                                                      3
+[p42:31]            2                                                      2
+[p42:32]        (B) (1 + x 2 ) 2 + C                                   (C)   x (1 + x 2 ) 2 + C
+[p42:33]            3                                                      3
+[p42:34]              x2          1
+[p42:35]        (D)      1 + x 2 + x 2 log x + 1 + x 2 + C
+[p42:36]              2           2
+[p42:37]        ∫ x − 8x + 7 dx is equal to
+[p42:38]              2
+[p42:39] 11.
+[p42:40]            1
+[p42:41]        (A)   ( x − 4)         x 2 − 8 x + 7 + 9log x − 4 + x 2 − 8 x + 7 + C
+[p42:42]            2
+[p42:43]            1
+[p42:44]        (B)   ( x + 4)         x 2 − 8 x + 7 + 9log x + 4 + x 2 − 8 x + 7 + C
+[p42:45]            2
+[p42:46]            1
+[p42:47]        (C)   ( x − 4)         x 2 − 8 x + 7 − 3 2 log x − 4 + x 2 − 8 x + 7 + C
+[p42:48]            2
+[p42:49]            1                                     9
+[p42:50]        (D)   ( x − 4)         x 2 − 8x + 7 −       log x − 4 + x 2 − 8 x + 7 + C
+[p42:51]            2                                     2

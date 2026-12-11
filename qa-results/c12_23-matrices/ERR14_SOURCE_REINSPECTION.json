@@ -1,0 +1,41 @@
+{
+ "generatedBy": "checkpoint 131 (c12.23), brief §14: ERR-14 re-inspected against the acquired source PDF (no new source acquired). Page images were rendered at 200 dpi with pdftoppm and read visually; only text-layer excerpts are stored here.",
+ "source": {
+  "file": "class12-source/pdfs/lemh103.pdf",
+  "sha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+  "edition": "NCERT Mathematics Part I, Reprint 2026-27 (footer read on the page images)"
+ },
+ "example": "Example 22: B = [2 −2 −4; −1 3 4; 1 −2 −3] written as P + Q",
+ "observations": [
+  {
+   "pdfPage": 32,
+   "folio": 65,
+   "printed": "Q = ½(B − B′) = ½[0 −1 −5; 1 0 6; 5 −6 0] = [0 −1/2 −5/2; 1/2 0 3; 5/2 −3 0]",
+   "entry31": "5/2",
+   "readFrom": "page image (200 dpi)"
+  },
+  {
+   "pdfPage": 33,
+   "folio": 66,
+   "printed": "Q′ = [0 1/2 5/3; −1/2 0 −3; −5/2 3 0] = −Q",
+   "entry13": "5/3",
+   "readFrom": "page image (200 dpi) and text layer",
+   "textLayerExcerpt": [
+    "66     MATHEMATICS",
+    "                          1       5",
+    "                      0 2         3",
+    "                                     ",
+    "                        −1",
+    "Then            Q′ =      0       −3 = − Q"
+   ]
+  }
+ ],
+ "derivation": [
+  "Q′(1,3) = Q(3,1) by the definition of the transpose; Q(3,1) is printed 5/2 on folio 65.",
+  "Q′ = −Q (the same line asserts it); −Q(1,3) = −(−5/2) = 5/2.",
+  "Both routes give 5/2; the printed 5/3 is inconsistent with the example's own Q and with Q′ = −Q."
+ ],
+ "classification": "PRINTED_MATHEMATICAL_ERROR (not an encoding or extraction defect: the page image itself shows 5/3)",
+ "pragatiCorrection": "5/2 — Pragati's correction derived from the printed mathematics; NOT an official NCERT erratum notice",
+ "authoredUse": "The MAT-08 artifact does not reproduce Example 22 for students; the teacher note states the corrected entry, the reason, and that the correction is Pragati's."
+}

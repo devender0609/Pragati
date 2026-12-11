@@ -1,0 +1,295 @@
+{
+ "authoredBy": "checkpoint 121 visible continuation (Claude); pages compared claim-by-claim against the recorded readings",
+ "scope": "inherited readings: chapters 1–6 and chapter 7 pages 1–40 (the hidden-turn provenance block)",
+ "selection": "risk-stratified: varied content types (figures, matrices, piecewise, integrals, MCQs, definitions), every page carrying a high-impact erratum in scope, none of the five c120 spot-check pages except folio 160 (ERR-25, re-rendered fresh)",
+ "pages": [
+  {
+   "chapter": 1,
+   "pdfPage": 7,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 1,
+   "pdfPage": 11,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "discrepancies": [
+    {
+     "claim": "ERR-10 classification",
+     "severity": "MEDIUM",
+     "kind": "CLASSIFICATION",
+     "found": "the reading said the minus is absent on the page; the minus position holds undefined code 0x13 in a non-embedded font, so only the digital rendering is known",
+     "action": "reading corrected (correctionC1213); ERR-10 reclassified SOURCE_ENCODING_DEFECT"
+    }
+   ]
+  },
+  {
+   "chapter": 1,
+   "pdfPage": 14,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 2,
+   "pdfPage": 2,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "discrepancies": [
+    {
+     "claim": "meaning / INV branch intervals",
+     "severity": "MEDIUM",
+     "kind": "OMISSION",
+     "found": "the rendered page shows the false branch interval '[−3π/2, π/2]' (undefined code 0x13 at the second minus); the reading did not record it",
+     "action": "reading corrected; new erratum ERR-56 (SOURCE_ENCODING_DEFECT); audit expanded to every page of the book by an exhaustive content-stream scan"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "pdfPage": 7,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 2,
+   "pdfPage": 11,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops",
+   "discrepancies": []
+  },
+  {
+   "chapter": 2,
+   "pdfPage": 13,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 2,
+   "pdfPage": 14,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 3,
+   "pdfPage": 7,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 3,
+   "pdfPage": 14,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 3,
+   "pdfPage": 21,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 3,
+   "pdfPage": 35,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 4,
+   "pdfPage": 7,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 4,
+   "pdfPage": 14,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "discrepancies": [
+    {
+     "claim": "encoding scan hit",
+     "severity": "NONE",
+     "kind": "NOTE",
+     "found": "four undefined codes (07 03 08 03) in a non-embedded font; no mathematical content visibly missing",
+     "action": "observation added to the reading; no erratum"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "pdfPage": 21,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "discrepancies": [
+    {
+     "claim": "ERR-16 classification",
+     "severity": "MEDIUM",
+     "kind": "CLASSIFICATION",
+     "found": "row-3 minus is undefined code 0x13 in a non-embedded font, not a missing glyph on the page",
+     "action": "reading corrected; ERR-16 reclassified SOURCE_ENCODING_DEFECT"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "pdfPage": 23,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "discrepancies": [
+    {
+     "claim": "ERR-17 classification",
+     "severity": "MEDIUM",
+     "kind": "CLASSIFICATION",
+     "found": "six undefined codes 0x13 in a non-embedded font sit at the missing minus signs",
+     "action": "reading corrected; ERR-17 reclassified SOURCE_ENCODING_DEFECT"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "pdfPage": 24,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "discrepancies": [
+    {
+     "claim": "ERR-17 continuation",
+     "severity": "MEDIUM",
+     "kind": "CLASSIFICATION",
+     "found": "five undefined codes 0x13 at the right-hand factor's minus signs",
+     "action": "reading corrected"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "pdfPage": 25,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 5,
+   "pdfPage": 6,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops",
+   "discrepancies": [
+    {
+     "claim": "ERR-19 negative tick labels",
+     "severity": "LOW",
+     "kind": "OVERCLAIM",
+     "found": "the strokes before the negative-axis tick labels mirror the positive-side ticks; whether minus signs are printed is undecidable. The point label (−1/3,3) is confirmed in the raster image",
+     "action": "tick-label part downgraded to unresolved (independently concurring with the earlier c121 draft edit)"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "pdfPage": 7,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops",
+   "discrepancies": []
+  },
+  {
+   "chapter": 5,
+   "pdfPage": 16,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 5,
+   "pdfPage": 21,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 5,
+   "pdfPage": 28,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 5,
+   "pdfPage": 38,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 6,
+   "pdfPage": 7,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 6,
+   "pdfPage": 8,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 6,
+   "pdfPage": 14,
+   "render": "fresh 110 dpi render (high-impact erratum ERR-25)",
+   "discrepancies": []
+  },
+  {
+   "chapter": 6,
+   "pdfPage": 16,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 6,
+   "pdfPage": 21,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 6,
+   "pdfPage": 28,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 7,
+   "pdfPage": 7,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 7,
+   "pdfPage": 14,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 7,
+   "pdfPage": 21,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 7,
+   "pdfPage": 24,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 7,
+   "pdfPage": 28,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  },
+  {
+   "chapter": 7,
+   "pdfPage": 35,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "discrepancies": []
+  }
+ ],
+ "expansion": {
+  "trigger": "material discrepancies on lemh101 p11, lemh102 p2, lemh104 p21/p23/p24",
+  "method": "exhaustive pypdf content-stream scan of all 20 source PDFs for character codes that are undefined (< 0x20 or unmapped) in non-embedded fonts",
+  "result": "exactly 7 pages, 18 occurrences: lemh101 p11 (ERR-10), lemh102 p2 (ERR-56, new), lemh104 p14 (no visible loss), lemh104 p21 (ERR-16), lemh104 p23 (ERR-17), lemh104 p24 (ERR-17), lemh1an p3 (Answers, reference only)",
+  "scope": "whole book, all chapters — this covers the sign-glyph defect class exhaustively; it does not re-verify any other kind of claim"
+ },
+ "limits": "Only the pages listed were re-compared (counts generated). Sampling does not prove the other inherited pages; the provenance disclosure in readings/PROVENANCE.json stays in force.",
+ "historyNotCounted": "inspection/history/PROVENANCE_AUDIT_C1213_DRAFT_UNATTRIBUTED.json",
+ "relatedFindings": [
+  {
+   "finding": "evidence-contract weakness concentrated in the inherited block",
+   "detail": "of the 39 family readings the c121 evidence contract rejected, 25 were INT readings on chapter 7 pages 9–40 (the inherited block) that said only 'indefinite' (or 'indefinite; constants combined'); all 39 pages were re-rendered and re-read and the readings now state bounds/definiteness and differentials; the superseded text is kept in correctionC1213",
+   "severity": "MEDIUM",
+   "kind": "WEAK_EVIDENCE"
+  }
+ ]
+}

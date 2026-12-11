@@ -1,0 +1,215 @@
+{
+ "checkpoint": "126",
+ "version": "0.84.0-c12.18-relations",
+ "verdict": "CLASS_12_RELATIONS_AND_FUNCTIONS_AUTHORING_FIRST_GREEN",
+ "qualification": [
+  "core textbook Learn scope of Chapter 1 only (C12-REL-01..06)",
+  "AI instructional review only; no human review",
+  "not published",
+  "not deployed",
+  "no authorization for the remaining 75 units"
+ ],
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_RELATIONS_AND_FUNCTIONS_COMPLETION (C12-REL-01, -02, -03, -04, -06)",
+ "base": {
+  "archive": "pragati-c12_17-authoring-pilot-HARDENED.zip",
+  "sha256": "a06e61d48c8fc9ca3d0d4d65fc9688d08b7d953c4059a74d53f6370bed368cbc",
+  "bytes": 156436404,
+  "preservedUnchanged": true
+ },
+ "stageArchives": {
+  "A": {
+   "name": "pragati-c12_18-stageA-default-build-FIRST-GREEN.zip",
+   "bytes": 156453034,
+   "sha256": "2a2d335c6c90250bf576ba162970697547816cd1142425eaf58a4996475103df"
+  },
+  "B": {
+   "name": "pragati-c12_18-stageB-relations-FIRST-GREEN.zip",
+   "bytes": 156508593,
+   "sha256": "ad5d80a1a3f090ee8afadce21bf12b1e7671668421864cf254c77aa91a69d9f8"
+  },
+  "C": {
+   "name": "pragati-c12_18-stageC-relations-FIRST-GREEN.zip",
+   "bytes": 176744088,
+   "sha256": "a4f5c957cf8969e52ebf5b3dd0fb05a40a55d5833bb2a750883f0329d298f6b0"
+  }
+ },
+ "wipArchives": {},
+ "artifactsNew": [
+  "ncert_lemh1_s1_2_relation_types_lesson",
+  "ncert_lemh1_s1_2_relation_rules_lesson",
+  "ncert_lemh1_s1_2_equivalence_lesson",
+  "ncert_lemh1_s1_3_one_one_lesson",
+  "ncert_lemh1_s1_3_onto_bijective_lesson",
+  "ncert_lemh1_s1_4_f2_invertible_lesson"
+ ],
+ "coverage": {
+  "canonicalUnits": 86,
+  "materiallyAuthoredUnits": 11,
+  "remainingUncoveredUnits": 75,
+  "distinctArtifacts": 13,
+  "status": "11_OF_11_AUTHORIZED_UNITS_MATERIALLY_AUTHORED"
+ },
+ "aiReview": {
+  "file": "class12-source/CLASS12_RELATIONS_AI_REVIEW.c12_18.json",
+  "kind": "AI_INSTRUCTIONAL_REVIEW",
+  "totals": {
+   "artifacts": 7,
+   "objectives": 22,
+   "findings": 22,
+   "corrected": 21,
+   "openObservations": 1
+  }
+ },
+ "qa": {
+  "tsc": 0,
+  "fullSuite": {
+   "filesDiscovered": 171,
+   "filesExecuted": 171,
+   "tests": 3539,
+   "passed": 3539,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "regenerateFixedPoint": true,
+  "validateDecomposition": "valid, 86 units, 157 edges, 0 violations",
+  "decompositionMutationHarness": "21/21",
+  "mutationHarness": "ok, production untouched",
+  "adversarialDefaultBuild": {
+   "file": "qa-results/c12_18-default-build/ADVERSARIAL_DEFAULT_BUILD.final.json",
+   "allPass": true,
+   "cases": 9
+  },
+  "draftDenominator": 272,
+  "publicSafe": {
+   "defaultBuild": 0,
+   "explicitPublic": 0,
+   "class12": "class12-source/inspection/CLASS12_PILOT_PUBLIC_SAFE.json, 0 problems",
+   "previewNegativeControl": "finds the drafts; 0 problems"
+  },
+  "browser": {
+   "chrome": {
+    "artifacts": 13,
+    "viewports": 5,
+    "runsEqualArtifactsTimesViewports": true,
+    "problems": 0,
+    "browser": "headless Chrome via puppeteer"
+   },
+   ".firefox": {
+    "artifacts": 13,
+    "viewports": 5,
+    "runsEqualArtifactsTimesViewports": true,
+    "problems": 0,
+    "browser": "Playwright firefox (Linux build; not a real device)"
+   },
+   ".webkit": {
+    "artifacts": 13,
+    "viewports": 5,
+    "runsEqualArtifactsTimesViewports": true,
+    "problems": 0,
+    "browser": "Playwright webkit (Linux build; not a real device, not Safari)"
+   }
+  },
+  "allFamilyPresence": "class12-source/inspection/CLASS12_PILOT_ALL_FAMILY_PRESENCE.c12_18.txt: 0 families missing",
+  "glyphControl": "qa-results/c12_18-final/GLYPH_DETECTOR_CONTROL.txt: flags U+E123, U+F8FF, U+20D7; draws the lesson characters"
+ },
+ "hawkscan": "not run: no HAWK_API_KEY configured; no credentials requested or invented",
+ "humanReview": "none; every Class 12 artifact authored_draft; nothing published or deployed",
+ "report": "V0.84.0_C12_18_CHECKPOINT_REPORT.md",
+ "checksums": {
+  "trees": {
+   "src": {
+    "files": 581,
+    "sha256": "cf62a034ddd04e73ccff78c110d07efd5f88d3b372e5f4dc3b841d267bb8d080"
+   },
+   "class12-source": {
+    "files": 245,
+    "sha256": "330f3a0960531ffc4822fddc8ccf07c27bdba3e0edaaffc18ed14c4a10a6afd7"
+   },
+   "tools": {
+    "files": 117,
+    "sha256": "63530c38ea4e8db0768c01f23359db8dfcfd589b0722e3e60394dca1dddb326a"
+   },
+   "class11-source": {
+    "files": 43,
+    "sha256": "275edc86c8b1a1bc491df7cfca77be89982acb94ca84c8da1d5dc24e1a867768"
+   },
+   "class11-review": {
+    "files": 37,
+    "sha256": "c8b1f403f7799eac04c8cf5a25654f2ae3f2695fc319e9ab9ed21fa8edc829cc"
+   },
+   "docs": {
+    "files": 29,
+    "sha256": "2198eb43aeb76000ad80347a00f32e1fdf60b6fdde6af343aeb7cb9575d41a96"
+   },
+   "qa-results/c12_17-public-bundle": {
+    "files": 8,
+    "sha256": "4bc28aec5f6a117baa6a1df6fe6f8baea209e2adecfba215200a29bdbb9dd3ae"
+   },
+   "qa-results/c12_17-browser": {
+    "files": 213,
+    "sha256": "d7c3ea5b3d0aaf7a767be956433c800db4ac20e36bbda26224ecce84c542df53"
+   },
+   "qa-results/c12_17-deps": {
+    "files": 1,
+    "sha256": "a40634771e4d2fe491ebcf02317f307daeba8b272225b3ee4a8722a9ab5689e4"
+   },
+   "qa-results/c12_18-default-build": {
+    "files": 7,
+    "sha256": "220f8b323fd8a26b28dd128ba29ee83c9a0395892462525f3b8e7a64c64c8555"
+   },
+   "qa-results/c12_18-browser": {
+    "files": 158,
+    "sha256": "ca2df1989dd27344f7b2a17b9e192d231e47610c464f5e7cf8e1e6fea4b27804"
+   },
+   "qa-results/c12_18-final": {
+    "files": 7,
+    "sha256": "43e08a94b73ba9887ed7aa94983ecf8ce60e836d7d134edde154eb94099ab91e"
+   }
+  },
+  "files": {
+   "package.json": "c71c798df7f9273abb52e588f1246d58ac19f7439071b4d3ef2c196dc22bf05f",
+   "package-lock.json": "b7c9b29f77db92554e4f14979309b0699b9968182a173520e411e9eff89f8326",
+   "vite.config.ts": "8d41cd97322aa32b4564c682cbbe8fc394f4d90eca6d179056ecd1f5e3ff25a6",
+   "V0.84.0_C12_18_CHECKPOINT_REPORT.md": "4a484c3ecd2b1e71bc6820f9b2367a75f31024c55838790873a4e143d5ae8ea7",
+   "V0.84.0_C12_17_CHECKPOINT_REPORT.md": "236916dc19804af4caf15c3a141fc449df214d34e5804cb0790140d70b96548e",
+   "CHECKPOINT_125_MANIFEST.json": "6f065df3fc5da856a59bbf1b8d6f7c51360b2a7982ab2709754a49139f27d7db",
+   "CHECKPOINT_126_STAGE_A.json": "01dc59edcff24663844a4867540f4fe680632fec4f4cf3ce7c4f20980f293abd",
+   "CHECKPOINT_126_STAGE_B.json": "8a424e9aea875330aa776ffa6f2aa06ccb35ffb3eef47eb1cac5eed80cb6dafd",
+   "tools/build/adversarialDefaultBuild.mjs": "da6ddee8ff22bfb6981d562b37bbaa7cb4d1438006a34791f2eae764233ec41f",
+   "docs/BUILD_AND_PUBLIC_SAFETY.md": "ba38fd520573949d4e09d1db6c46aba655babc25c480898c048e6c64cb8d96ab",
+   "docs/EXACT_NUMBER_CONSOLIDATION_PROPOSAL.md": "ae673736046702d38d9562e51cea79eea69de6dc93204a655f95169113e69323",
+   "src/curriculum/class12RelationsSections.ts": "c4ceb036b39dc028f6f42796bfde3a759af0a9ae7d935d209b161c0042856b48",
+   "src/features/learn/RelationFigures.tsx": "40924580afbad5b6b156343c836e6d4917afc0edd1d67ef5e01092d7f6998e9c",
+   "src/curriculum/__tests__/helpers/class12RelationsAiReview.ts": "49275d1e1d43a3332160e0e7b29c7f46e85548bbdc40936843516a8505b9aac5",
+   "class12-source/CLASS12_RELATIONS_AI_REVIEW.c12_18.json": "bcae16f81ca801608f0d8fbbcc9896f970a05c98a177d5541bdc40d46cd5b4ee",
+   "class12-source/CLASS12_SEQUENCING_EXCEPTION.json": "d723ca1cf0d37d76feded87f3a3a8195e3b8f8794794629474dc45b9392d07b8",
+   "class12-source/inspection/CLASS12_REL05_FINGERPRINT_RECONCILIATION.c12_18.json": "e8b8aa2ee25deded839af29c07e087def5c309911414f3c7ea5c86af98dfb37e",
+   "tools/build/authoredDraftExclusion.mjs": "1aeb97650d94302c2ea9bd2c21a173be200c1e60af33ec48bdf4c9a658bcea92",
+   "tools/build/authoredRegistrySnapshot.mjs": "baad6fa8c658385d74759d0b8ab73192c4afd229386ba0fef5aa209ba5824cdf",
+   "tools/build/scanBundleForDrafts.mjs": "f56e6d0ebb468aa915dfb839e1c514ae6d803273aad600d3258a10812588cd80",
+   "tools/build/buildVerified.mjs": "f8bb7ac095fd8b931efee94bec7ae526a5f52ea4dbdcbe48845f483a6a7ac745",
+   "src/curriculum/authoredSectionPayloads.ts": "cb355dcda3dffcd4e8114d07109a4170957f5a35c2a82f12d3af2d5e1c66bf7c",
+   "src/curriculum/demonstrationSectionPayload.ts": "d7cb06954e9fb7c049023b6b213c22a32958a9e792e478ade4634375690086d1",
+   "src/curriculum/authoredSections.ts": "1efd4b46ac25d46872c189467f818e04845a05d865f693b1df55a8f3fdd4da19",
+   "src/features/admin/DraftsNotInThisBuild.tsx": "330672cbedd2ff30c834d4973c6c4176a972d2316f3b713fb02711936e7285e8",
+   "src/curriculum/matrix.ts": "12de14e161995c5c2675ff525101b8c39b3a46e3b8d5b0230b0078a398cf1adb",
+   "src/curriculum/relationsFunctions.ts": "34f938f7bb7a771404b2e14913f3127c36e5d72632e6c4f66f1ac32dad248180",
+   "src/curriculum/class12Pilot.ts": "eee4e9cf14b83b88b314f47f6be7d775c7e6b28a62c5397e5920b493730b9bdd",
+   "src/curriculum/class12PilotSections.ts": "42d912367a514b3e9e2d6908ba05773c24066c97b0f46afd959a6ab339bdd988",
+   "src/features/learn/CompositionDiagram.tsx": "bce82ff24b9bf1ffb81b0af435953b61987801c53104f842eab5c9ea1cf3645e",
+   "src/features/learn/MatrixArrayFigure.tsx": "bf8baeec162ad92b4f6a5ef9ea87fe4b530521f76974d8afbb814a1939af1158",
+   "src/features/learn/PositionVectorFigure.tsx": "12087b1b52fea5c5ea72522b146695986499a871db7af77748bfd799094740fb",
+   "src/features/learn/labelPlacement.ts": "4caaeaddeb05130ad7e8b436dbfc2a075437a72519e3d1699105d5690f0274f7",
+   "class12-source/CLASS12_PILOT_ARTIFACT_LEDGER.json": "c6463d55899857d6cfbcd3b2faab85853cb17bd89566721b9636d015180445cf",
+   "class12-source/CLASS12_PILOT_GRANULARITY_LEDGER.json": "3cfd98c0ff65765c320627041c95d36c63fb9199f20a34030b5a11d4f83fe4b1",
+   "class12-source/CLASS12_PILOT_AI_REVIEW.json": "c1380e17eeb0a169068262038222cce9838adc73e212c864b95602319b6bf66f",
+   "class12-source/CLASS12_PILOT_GRANULARITY_CHALLENGE.json": "5073949d85abfd068dcec7babb4e8187d45f92aef77823b8cdd9aafe47d2d02c",
+   "class12-source/CLASS12_PILOT_ARCHITECTURE_AUDIT.json": "9aa0cefa9033f9200a6ada9723c53af8a97c5b9069cafe7dbfb54b9b950fcd3a",
+   "class12-source/CLASS12_LEARN_COVERAGE.json": "e1c49485aaea1c8def9df5c3b550cfaceeb8385dd9e3de08403fc298f6b000e1",
+   "class12-source/CLASS12_AUTHORING_QUEUE.json": "a01c45cbf44e3000e170bae71d1208deba3bf4fec62a4525cdb438e219328ed8",
+   "class12-source/CLASS12_DECOMPOSITION.json": "111359683d411ba24db9268252a6216e48fb0271a52fb246a256a38f064816d6",
+   "class12-source/CLASS12_POLICY_REGISTER.json": "0dff1c7b015592b081dcf37ee393bb3a33ac4df7f342f5fa54c38b9b478ad4f1"
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "generatedBy": "checkpoint 131 (c12.23) granularity challenge, derived from CLASS12_DECOMPOSITION.json and CLASS12_PILOT_ARTIFACT_LEDGER.json",
+ "chapter3Units": 9,
+ "chapter3Artifacts": 10,
+ "rows": [
+  {
+   "unitId": "C12-MAT-01",
+   "artifacts": [
+    "ncert_lemh1_s3_2_matrix_order_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#01.a",
+    "II.1#01.b",
+    "II.1#12.c"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#01.a",
+    "II.1#01.b",
+    "II.1#12.c"
+   ],
+   "missing": [],
+   "actions": "read and write entries by position; construct A from a rule aᵢⱼ = f(i, j)"
+  },
+  {
+   "unitId": "C12-MAT-02",
+   "artifacts": [
+    "ncert_lemh1_s3_3_types_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#03.a",
+    "II.1#03.b",
+    "II.1#03.c"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#03.a",
+    "II.1#03.b",
+    "II.1#03.c"
+   ],
+   "missing": [],
+   "actions": "classify by shape and entry pattern"
+  },
+  {
+   "unitId": "C12-MAT-03",
+   "artifacts": [
+    "ncert_lemh1_s3_3_1_equality_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#02.a"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#02.a"
+   ],
+   "missing": [],
+   "actions": "equate entries; solve the resulting equations"
+  },
+  {
+   "unitId": "C12-MAT-04",
+   "artifacts": [
+    "ncert_lemh1_s3_4_1_addition_lesson",
+    "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#06.a",
+    "II.1#07.a",
+    "II.1#08.a",
+    "II.1#08.b"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#06.a",
+    "II.1#07.a",
+    "II.1#08.a",
+    "II.1#08.b"
+   ],
+   "missing": [],
+   "actions": "entrywise operations; justify properties entrywise"
+  },
+  {
+   "unitId": "C12-MAT-05",
+   "artifacts": [
+    "ncert_lemh1_s3_4_5_matrix_product_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#09.a"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#09.a"
+   ],
+   "missing": [],
+   "actions": "check conformability; compute row-by-column"
+  },
+  {
+   "unitId": "C12-MAT-06",
+   "artifacts": [
+    "ncert_lemh1_s3_4_6_product_properties_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#09.b",
+    "II.1#10.a",
+    "II.1#11.a",
+    "II.1#11.b"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#09.b",
+    "II.1#10.a",
+    "II.1#11.a",
+    "II.1#11.b"
+   ],
+   "missing": [],
+   "actions": "verify identities; construct counterexamples"
+  },
+  {
+   "unitId": "C12-MAT-07",
+   "artifacts": [
+    "ncert_lemh1_s3_5_transpose_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#04.a"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#04.a"
+   ],
+   "missing": [],
+   "actions": "swap rows and columns; apply the four properties"
+  },
+  {
+   "unitId": "C12-MAT-08",
+   "artifacts": [
+    "ncert_lemh1_s3_6_symmetric_skew_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#05.a",
+    "II.1#05.b",
+    "II.1#05.c"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#05.a",
+    "II.1#05.b",
+    "II.1#05.c"
+   ],
+   "missing": [],
+   "actions": "test symmetry; decompose"
+  },
+  {
+   "unitId": "C12-MAT-09",
+   "artifacts": [
+    "ncert_lemh1_s3_7_invertible_lesson"
+   ],
+   "unitRequirements": [
+    "II.1#12.a",
+    "II.1#12.b"
+   ],
+   "requirementsTaughtByObjectives": [
+    "II.1#12.a",
+    "II.1#12.b"
+   ],
+   "missing": [],
+   "actions": "verify AB = BA = I; prove uniqueness"
+  }
+ ],
+ "judgements": {
+  "MAT-05 vs MAT-06": "Different reasoning actions. MAT-05 teaches deciding definedness from orders and computing entries row by column (procedure). MAT-06 uses already-computed products to reason about laws: associativity/distributivity/identity, non-commutativity in the four AB/BA cases, and zero products without cancellation (2 × 2 only). Merging would put a law-level argument before the student can compute the products it is about. Keep separate.",
+  "MAT-07 vs MAT-08": "MAT-07 is an operation defined for every m × n matrix, with its algebraic laws including (AB)′ = B′A′. MAT-08 is a pair of classifications defined only for square matrices plus the decomposition theorem (and the ERR-14 safeguard). The order restriction is the conceptual boundary the AI review (AIR23-MAT08-1) asked the lesson to state. Keep separate.",
+  "MAT-09": "Coherent independent lesson: the two-sided definition, verification of a supplied inverse, recognition of non-invertible matrices without determinants, uniqueness proof and (AB)⁻¹ = B⁻¹A⁻¹. It depends on MAT-05/06 and computes no inverse. Keep as one artifact.",
+  "MAT-04 split": "One unit, two complementary artifacts (addition/negative/difference/properties; scalar multiples/properties). The union of their objectives covers every MAT-04 requirement (see rows). This is the validated one-unit-to-multiple-artifact direction."
+ },
+ "mergesProposed": 0,
+ "splitsProposed": 0,
+ "openQuestion": "Granularity question C12-Q4 stays OPEN: the multiple-unit-to-one-artifact direction is still unvalidated for Class 12; nothing here validates it.",
+ "allUnitRequirementsTaught": true
+}

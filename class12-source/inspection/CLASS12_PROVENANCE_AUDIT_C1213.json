@@ -1,0 +1,945 @@
+{
+ "generatedBy": "tools/class12/provenanceAudit.py (checkpoint 121)",
+ "scope": "inherited readings: chapters 1–6 and chapter 7 pages 1–40 (the hidden-turn provenance block)",
+ "selection": "risk-stratified: varied content types (figures, matrices, piecewise, integrals, MCQs, definitions), every page carrying a high-impact erratum in scope, none of the five c120 spot-check pages except folio 160 (ERR-25, re-rendered fresh)",
+ "inheritedPages": 226,
+ "auditedPages": 36,
+ "auditedPerChapter": {
+  "1": 3,
+  "2": 5,
+  "3": 4,
+  "4": 6,
+  "5": 6,
+  "6": 6,
+  "7": 6
+ },
+ "perChapterMinimum": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 3,
+  "5": 3,
+  "6": 3,
+  "7": 6
+ },
+ "claimsChecked": 128,
+ "claimsMatched": 122,
+ "discrepanciesBySeverity": {
+  "MEDIUM": 5,
+  "LOW": 1
+ },
+ "pagesWithDiscrepancy": 6,
+ "expansion": {
+  "trigger": "material discrepancies on lemh101 p11, lemh102 p2, lemh104 p21/p23/p24",
+  "method": "exhaustive pypdf content-stream scan of all 20 source PDFs for character codes that are undefined (< 0x20 or unmapped) in non-embedded fonts",
+  "result": "exactly 7 pages, 18 occurrences: lemh101 p11 (ERR-10), lemh102 p2 (ERR-56, new), lemh104 p14 (no visible loss), lemh104 p21 (ERR-16), lemh104 p23 (ERR-17), lemh104 p24 (ERR-17), lemh1an p3 (Answers, reference only)",
+  "scope": "whole book, all chapters — this covers the sign-glyph defect class exhaustively; it does not re-verify any other kind of claim"
+ },
+ "relatedFindings": [
+  {
+   "finding": "evidence-contract weakness concentrated in the inherited block",
+   "detail": "of the 39 family readings the c121 evidence contract rejected, 25 were INT readings on chapter 7 pages 9–40 (the inherited block) that said only 'indefinite' (or 'indefinite; constants combined'); all 39 pages were re-rendered and re-read and the readings now state bounds/definiteness and differentials; the superseded text is kept in correctionC1213",
+   "severity": "MEDIUM",
+   "kind": "WEAK_EVIDENCE"
+  }
+ ],
+ "limits": "Only the pages listed were re-compared (counts generated). Sampling does not prove the other inherited pages; the provenance disclosure in readings/PROVENANCE.json stays in force.",
+ "exhaustive": false,
+ "provenanceDisclosure": "readings/PROVENANCE.json remains ACCEPTED_WITH_DISCLOSED_PROVENANCE; this sample does not upgrade it to independent verification of every page",
+ "historyNotCounted": "inspection/history/PROVENANCE_AUDIT_C1213_DRAFT_UNATTRIBUTED.json",
+ "fileDigests": {
+  "lemh101.pdf": "9d2abedec1052e72b51edbe1fe902f070f1debfca02c80d4d77e86003097848a",
+  "lemh102.pdf": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+  "lemh103.pdf": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+  "lemh104.pdf": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+  "lemh105.pdf": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+  "lemh106.pdf": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+  "lemh201.pdf": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f"
+ },
+ "pages": [
+  {
+   "file": "lemh101.pdf",
+   "sha256": "9d2abedec1052e72b51edbe1fe902f070f1debfca02c80d4d77e86003097848a",
+   "chapter": 1,
+   "pdfPage": 7,
+   "folio": 7,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [],
+   "claimsChecked": [
+    "meaning"
+   ],
+   "claimCount": 1,
+   "matches": 1,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh101.pdf",
+   "sha256": "9d2abedec1052e72b51edbe1fe902f070f1debfca02c80d4d77e86003097848a",
+   "chapter": 1,
+   "pdfPage": 11,
+   "folio": 11,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "contentTypes": [
+    "PIECE",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation PIECE",
+    "finding ERR-10"
+   ],
+   "claimCount": 3,
+   "matches": 2,
+   "discrepancies": [
+    {
+     "claim": "ERR-10 classification",
+     "severity": "MEDIUM",
+     "kind": "CLASSIFICATION",
+     "found": "the reading said the minus is absent on the page; the minus position holds undefined code 0x13 in a non-embedded font, so only the digital rendering is known",
+     "action": "reading corrected (correctionC1213); ERR-10 reclassified SOURCE_ENCODING_DEFECT"
+    }
+   ],
+   "severity": "MEDIUM",
+   "action": "reading corrected (correctionC1213); ERR-10 reclassified SOURCE_ENCODING_DEFECT"
+  },
+  {
+   "file": "lemh101.pdf",
+   "sha256": "9d2abedec1052e72b51edbe1fe902f070f1debfca02c80d4d77e86003097848a",
+   "chapter": 1,
+   "pdfPage": 14,
+   "folio": 14,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [],
+   "claimsChecked": [
+    "meaning"
+   ],
+   "claimCount": 1,
+   "matches": 1,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh102.pdf",
+   "sha256": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+   "chapter": 2,
+   "pdfPage": 2,
+   "folio": 19,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "contentTypes": [
+    "COMP",
+    "INV",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INV",
+    "notation COMP",
+    "finding ERR-56"
+   ],
+   "claimCount": 4,
+   "matches": 3,
+   "discrepancies": [
+    {
+     "claim": "meaning / INV branch intervals",
+     "severity": "MEDIUM",
+     "kind": "OMISSION",
+     "found": "the rendered page shows the false branch interval '[−3π/2, π/2]' (undefined code 0x13 at the second minus); the reading did not record it",
+     "action": "reading corrected; new erratum ERR-56 (SOURCE_ENCODING_DEFECT); audit expanded to every page of the book by an exhaustive content-stream scan"
+    }
+   ],
+   "severity": "MEDIUM",
+   "action": "reading corrected; new erratum ERR-56 (SOURCE_ENCODING_DEFECT); audit expanded to every page of the book by an exhaustive content-stream scan"
+  },
+  {
+   "file": "lemh102.pdf",
+   "sha256": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+   "chapter": 2,
+   "pdfPage": 7,
+   "folio": 24,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "INV",
+    "figure"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "figure Fig 2.5 (labels, relationship)",
+    "notation INV"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh102.pdf",
+   "sha256": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+   "chapter": 2,
+   "pdfPage": 11,
+   "folio": 28,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops",
+   "contentTypes": [
+    "INV"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INV"
+   ],
+   "claimCount": 2,
+   "matches": 2,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh102.pdf",
+   "sha256": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+   "chapter": 2,
+   "pdfPage": 13,
+   "folio": 30,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "INV",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INV",
+    "finding ERR-12"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh102.pdf",
+   "sha256": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+   "chapter": 2,
+   "pdfPage": 14,
+   "folio": 31,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "INV"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INV"
+   ],
+   "claimCount": 2,
+   "matches": 2,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh103.pdf",
+   "sha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "chapter": 3,
+   "pdfPage": 7,
+   "folio": 40,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "MAT",
+    "PIECE_OBSERVED"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation MAT",
+    "notation PIECE_OBSERVED"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh103.pdf",
+   "sha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "chapter": 3,
+   "pdfPage": 14,
+   "folio": 47,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "MAT",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation MAT",
+    "finding ERR-13"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh103.pdf",
+   "sha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "chapter": 3,
+   "pdfPage": 21,
+   "folio": 54,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "MAT"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation MAT"
+   ],
+   "claimCount": 2,
+   "matches": 2,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh103.pdf",
+   "sha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "chapter": 3,
+   "pdfPage": 35,
+   "folio": 68,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "INV",
+    "MAT",
+    "PRIME"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation PRIME",
+    "notation INV",
+    "notation MAT"
+   ],
+   "claimCount": 4,
+   "matches": 4,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh104.pdf",
+   "sha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "chapter": 4,
+   "pdfPage": 7,
+   "folio": 82,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "MAT"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation MAT",
+    "notation EXP"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh104.pdf",
+   "sha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "chapter": 4,
+   "pdfPage": 14,
+   "folio": 89,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "contentTypes": [
+    "MAT"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation MAT"
+   ],
+   "claimCount": 2,
+   "matches": 2,
+   "discrepancies": [
+    {
+     "claim": "encoding scan hit",
+     "severity": "NONE",
+     "kind": "NOTE",
+     "found": "four undefined codes (07 03 08 03) in a non-embedded font; no mathematical content visibly missing",
+     "action": "observation added to the reading; no erratum"
+    }
+   ],
+   "severity": "NONE",
+   "action": "observation added to the reading; no erratum"
+  },
+  {
+   "file": "lemh104.pdf",
+   "sha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "chapter": 4,
+   "pdfPage": 21,
+   "folio": 96,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "contentTypes": [
+    "MAT",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation MAT",
+    "finding ERR-16"
+   ],
+   "claimCount": 3,
+   "matches": 2,
+   "discrepancies": [
+    {
+     "claim": "ERR-16 classification",
+     "severity": "MEDIUM",
+     "kind": "CLASSIFICATION",
+     "found": "row-3 minus is undefined code 0x13 in a non-embedded font, not a missing glyph on the page",
+     "action": "reading corrected; ERR-16 reclassified SOURCE_ENCODING_DEFECT"
+    }
+   ],
+   "severity": "MEDIUM",
+   "action": "reading corrected; ERR-16 reclassified SOURCE_ENCODING_DEFECT"
+  },
+  {
+   "file": "lemh104.pdf",
+   "sha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "chapter": 4,
+   "pdfPage": 23,
+   "folio": 98,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "contentTypes": [
+    "INV",
+    "MAT",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INV",
+    "notation MAT",
+    "finding ERR-17"
+   ],
+   "claimCount": 4,
+   "matches": 3,
+   "discrepancies": [
+    {
+     "claim": "ERR-17 classification",
+     "severity": "MEDIUM",
+     "kind": "CLASSIFICATION",
+     "found": "six undefined codes 0x13 in a non-embedded font sit at the missing minus signs",
+     "action": "reading corrected; ERR-17 reclassified SOURCE_ENCODING_DEFECT"
+    }
+   ],
+   "severity": "MEDIUM",
+   "action": "reading corrected; ERR-17 reclassified SOURCE_ENCODING_DEFECT"
+  },
+  {
+   "file": "lemh104.pdf",
+   "sha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "chapter": 4,
+   "pdfPage": 24,
+   "folio": 99,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops and content-stream scan",
+   "contentTypes": [
+    "INV",
+    "MAT"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INV",
+    "notation MAT"
+   ],
+   "claimCount": 3,
+   "matches": 2,
+   "discrepancies": [
+    {
+     "claim": "ERR-17 continuation",
+     "severity": "MEDIUM",
+     "kind": "CLASSIFICATION",
+     "found": "five undefined codes 0x13 at the right-hand factor's minus signs",
+     "action": "reading corrected"
+    }
+   ],
+   "severity": "MEDIUM",
+   "action": "reading corrected"
+  },
+  {
+   "file": "lemh104.pdf",
+   "sha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "chapter": 4,
+   "pdfPage": 25,
+   "folio": 100,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "MAT",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation MAT",
+    "finding ERR-18"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh105.pdf",
+   "sha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "chapter": 5,
+   "pdfPage": 6,
+   "folio": 109,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops",
+   "contentTypes": [
+    "LIM",
+    "erratum",
+    "figure",
+    "layout"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "figure Fig 5.3 (labels, relationship)",
+    "layout L-5.TABLES",
+    "notation LIM",
+    "finding ERR-19"
+   ],
+   "claimCount": 5,
+   "matches": 4,
+   "discrepancies": [
+    {
+     "claim": "ERR-19 negative tick labels",
+     "severity": "LOW",
+     "kind": "OVERCLAIM",
+     "found": "the strokes before the negative-axis tick labels mirror the positive-side ticks; whether minus signs are printed is undecidable. The point label (−1/3,3) is confirmed in the raster image",
+     "action": "tick-label part downgraded to unresolved (independently concurring with the earlier c121 draft edit)"
+    }
+   ],
+   "severity": "LOW",
+   "action": "tick-label part downgraded to unresolved (independently concurring with the earlier c121 draft edit)"
+  },
+  {
+   "file": "lemh105.pdf",
+   "sha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "chapter": 5,
+   "pdfPage": 7,
+   "folio": 110,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121 plus 300 dpi crops",
+   "contentTypes": [
+    "LIM",
+    "PIECE",
+    "erratum",
+    "figure"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "figure Fig 5.4 (labels, relationship)",
+    "figure Fig 5.5 (labels, relationship)",
+    "notation PIECE",
+    "notation LIM",
+    "finding ERR-20"
+   ],
+   "claimCount": 6,
+   "matches": 6,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh105.pdf",
+   "sha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "chapter": 5,
+   "pdfPage": 16,
+   "folio": 119,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "FRAC",
+    "LIM",
+    "PRIME",
+    "erratum",
+    "layout"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "layout L-5.3",
+    "notation LIM",
+    "notation PRIME",
+    "notation FRAC",
+    "finding ERR-21"
+   ],
+   "claimCount": 6,
+   "matches": 6,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh105.pdf",
+   "sha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "chapter": 5,
+   "pdfPage": 21,
+   "folio": 124,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "FRAC",
+    "INV",
+    "RAD_OBSERVED",
+    "erratum",
+    "layout"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "layout L-5.INVTRIG",
+    "notation INV",
+    "notation FRAC",
+    "notation RAD_OBSERVED",
+    "finding ERR-22"
+   ],
+   "claimCount": 6,
+   "matches": 6,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh105.pdf",
+   "sha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "chapter": 5,
+   "pdfPage": 28,
+   "folio": 131,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "FRAC"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation EXP",
+    "notation FRAC"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh105.pdf",
+   "sha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "chapter": 5,
+   "pdfPage": 38,
+   "folio": 141,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "INV",
+    "PRIME",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INV",
+    "notation PRIME",
+    "finding ERR-23"
+   ],
+   "claimCount": 4,
+   "matches": 4,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh106.pdf",
+   "sha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "chapter": 6,
+   "pdfPage": 7,
+   "folio": 153,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "figure"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "figure Fig 6.2 (labels, relationship)"
+   ],
+   "claimCount": 2,
+   "matches": 2,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh106.pdf",
+   "sha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "chapter": 6,
+   "pdfPage": 8,
+   "folio": 154,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation EXP",
+    "finding ERR-24",
+    "finding ERR-02"
+   ],
+   "claimCount": 4,
+   "matches": 4,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh106.pdf",
+   "sha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "chapter": 6,
+   "pdfPage": 14,
+   "folio": 160,
+   "render": "fresh 110 dpi render (high-impact erratum ERR-25)",
+   "contentTypes": [
+    "EXP",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation EXP",
+    "finding ERR-25"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh106.pdf",
+   "sha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "chapter": 6,
+   "pdfPage": 16,
+   "folio": 162,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "erratum",
+    "figure"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "figure Fig 6.10 (labels, relationship)",
+    "finding ERR-26"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh106.pdf",
+   "sha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "chapter": 6,
+   "pdfPage": 21,
+   "folio": 167,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "PRIME",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation PRIME",
+    "notation EXP",
+    "finding ERR-27"
+   ],
+   "claimCount": 4,
+   "matches": 4,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh106.pdf",
+   "sha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "chapter": 6,
+   "pdfPage": 28,
+   "folio": 174,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "PRIME",
+    "RAD_OBSERVED"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation EXP",
+    "notation PRIME",
+    "notation RAD_OBSERVED"
+   ],
+   "claimCount": 4,
+   "matches": 4,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh201.pdf",
+   "sha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "chapter": 7,
+   "pdfPage": 7,
+   "folio": 231,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "FRAC",
+    "INT"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INT",
+    "notation EXP",
+    "notation FRAC"
+   ],
+   "claimCount": 4,
+   "matches": 4,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh201.pdf",
+   "sha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "chapter": 7,
+   "pdfPage": 14,
+   "folio": 238,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "FRAC",
+    "INT"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INT",
+    "notation FRAC"
+   ],
+   "claimCount": 3,
+   "matches": 3,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh201.pdf",
+   "sha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "chapter": 7,
+   "pdfPage": 21,
+   "folio": 245,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "FRAC",
+    "INT",
+    "INV",
+    "RAD"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INT",
+    "notation EXP",
+    "notation INV",
+    "notation RAD",
+    "notation FRAC"
+   ],
+   "claimCount": 6,
+   "matches": 6,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh201.pdf",
+   "sha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "chapter": 7,
+   "pdfPage": 24,
+   "folio": 248,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "FRAC",
+    "INT",
+    "erratum"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INT",
+    "notation EXP",
+    "notation FRAC",
+    "finding ERR-28"
+   ],
+   "claimCount": 5,
+   "matches": 5,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh201.pdf",
+   "sha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "chapter": 7,
+   "pdfPage": 28,
+   "folio": 252,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "FRAC",
+    "INT",
+    "INV",
+    "RAD_OBSERVED"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INT",
+    "notation EXP",
+    "notation INV",
+    "notation FRAC",
+    "notation RAD_OBSERVED"
+   ],
+   "claimCount": 6,
+   "matches": 6,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  },
+  {
+   "file": "lemh201.pdf",
+   "sha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "chapter": 7,
+   "pdfPage": 35,
+   "folio": 259,
+   "render": "full-page render scaled to 1000 px height (~108 dpi), fresh in c121",
+   "contentTypes": [
+    "EXP",
+    "FRAC",
+    "INT",
+    "PRIME"
+   ],
+   "claimsChecked": [
+    "meaning",
+    "notation INT",
+    "notation EXP",
+    "notation PRIME",
+    "notation FRAC"
+   ],
+   "claimCount": 5,
+   "matches": 5,
+   "discrepancies": [],
+   "severity": "NONE",
+   "action": "none"
+  }
+ ]
+}

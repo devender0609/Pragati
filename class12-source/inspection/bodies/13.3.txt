@@ -1,0 +1,78 @@
+[p10:3] 13.3 Multiplication Theorem on Probability
+[p10:4] Let E and F be two events associated with a sample space S. Clearly, the set E ∩ F
+[p10:5] denotes the event that both E and F have occurred. In other words, E ∩ F denotes the
+[p10:6] simultaneous occurrence of the events E and F. The event E ∩ F is also written as EF.
+[p10:7]      Very often we need to find the probability of the event EF. For example, in the
+[p10:8] experiment of drawing two cards one after the other, we may be interested in finding
+[p10:9] the probability of the event ‘a king and a queen’. The probability of event EF is obtained
+[p10:10] by using the conditional probability as obtained below :
+[p10:11]      We know that the conditional probability of event E given that F has occurred is
+[p10:12] denoted by P(E|F) and is given by
+[p10:13]                                           P (E ∩ F)
+[p10:14]                                P(E|F) =             , P (F) ≠ 0
+[p10:15]                                              P (F)
+[p10:16] From this result, we can write
+[p10:17]                           P (E ∩ F) = P (F) . P (E|F)                              ... (1)
+[p10:18] Also, we know that
+[p10:19]                                           P (F ∩ E)
+[p10:20]                               P (F|E) =             ,P (E) ≠ 0
+[p10:21]                                              P (E)
+[p10:22]                                           P (E ∩ F)
+[p10:23] or                            P (F|E) =             (since E ∩ F = F ∩ E)
+[p10:24]                                              P(E)
+[p10:25] Thus,                     P(E ∩ F) = P(E). P(F|E)                          .... (2)
+[p10:26] Combining (1) and (2), we find that
+[p10:27]                          P (E ∩ F) = P(E) P(F|E)
+[p10:28]                                     = P(F) P(E|F) provided P(E) ≠ 0 and P(F) ≠ 0.
+[p10:29] The above result is known as the multiplication rule of probability.
+[p10:30] Let us now take up an example.
+[p10:31] Example 8 An urn contains 10 black and 5 white balls. Two balls are drawn from the
+[p10:32] urn one after the other without replacement. What is the probability that both drawn
+[p10:33] balls are black?
+[p10:34] Solution Let E and F denote respectively the events that first and second ball drawn
+[p10:35] are black. We have to find P (E ∩ F) or P (EF).
+[p11:0]                                                         10
+[p11:1] Now            P (E) = P (black ball in first draw) =
+[p11:2]                                                         15
+[p11:3]     Also given that the first ball drawn is black, i.e., event E has occurred, now there
+[p11:4] are 9 black balls and five white balls left in the urn. Therefore, the probability that the
+[p11:5] second ball drawn is black, given that the ball in the first draw is black, is nothing but
+[p11:6] the conditional probability of F given that E has occurred.
+[p11:7]                                             9
+[p11:8] i.e.                           P(F|E) =
+[p11:9]                                            14
+[p11:10] By multiplication rule of probability, we have
+[p11:11]                             P (E ∩ F) = P (E) P (F|E)
+[p11:12]                                            10 9 3
+[p11:13]                                        =     × =
+[p11:14]                                            15 14 7
+[p11:15]      Multiplication rule of probability for more than two events If E, F and G are
+[p11:16] three events of sample space, we have
+[p11:17]           P (E ∩ F ∩ G) = P (E) P (F|E) P (G|(E ∩ F)) = P (E) P (F|E) P (G|EF)
+[p11:18]      Similarly, the multiplication rule of probability can be extended for four or
+[p11:19] more events.
+[p11:20]      The following example illustrates the extension of multiplication rule of probability
+[p11:21] for three events.
+[p11:22] Example 9 Three cards are drawn successively, without replacement from a pack of
+[p11:23] 52 well shuffled cards. What is the probability that first two cards are kings and the
+[p11:24] third card drawn is an ace?
+[p11:25] Solution Let K denote the event that the card drawn is king and A be the event that
+[p11:26] the card drawn is an ace. Clearly, we have to find P (KKA)
+[p11:27]                                             4
+[p11:28] Now                              P(K) =
+[p11:29]                                            52
+[p11:30]     Also, P (K|K) is the probability of second king with the condition that one king has
+[p11:31] already been drawn. Now there are three kings in (52 − 1) = 51 cards.
+[p11:32]                                            3
+[p11:33] Therefore                     P(K|K) =
+[p11:34]                                            51
+[p11:35]     Lastly, P(A|KK) is the probability of third drawn card to be an ace, with the condition
+[p11:36] that two kings have already been drawn. Now there are four aces in left 50 cards.
+[p12:0]                                           4
+[p12:1] Therefore                  P (A|KK) =
+[p12:2]                                          50
+[p12:3] By multiplication law of probability, we have
+[p12:4]                             P (KKA) = P(K)      P(K|K) P(A|KK)
+[p12:5]                                           4  3  4   2
+[p12:6]                                      =      × ×   =
+[p12:7]                                          52 51 50 5525

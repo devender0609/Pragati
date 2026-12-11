@@ -1,0 +1,121 @@
+[p35:23] 3.7 Invertible Matrices
+[p35:24] Definition 6 If A is a square matrix of order m, and if there exists another square
+[p35:25] matrix B of the same order m, such that AB = BA = I, then B is called the inverse
+[p35:26] matrix of A and it is denoted by A– 1. In that case A is said to be invertible.
+[p35:27]                                        2 3           2 −3 
+[p35:28] For example, let                    A=      and B =        be two matrices.
+[p35:29]                                        1 2           −1 2 
+[p35:30]                                         2 3   2 −3 
+[p35:31] Now                               AB =             
+[p35:32]                                         1 2   −1 2 
+[p35:33]                                           4 − 3 −6 + 6  1 0
+[p35:34]                                        =               =     =I
+[p35:35]                                           2 − 2 −3 + 4   0 1 
+[p35:36]                                         1 0
+[p35:37] Also                            BA =          = I . Thus B is the inverse of A, in other
+[p35:38]                                         0 1 
+[p35:39] words B = A– 1 and A is inverse of B, i.e., A = B–1
+[p36:0]  A Note
+[p36:1]      1. A rectangular matrix does not possess inverse matrix, since for products BA
+[p36:2]         and AB to be defined and to be equal, it is necessary that matrices A and B
+[p36:3]         should be square matrices of the same order.
+[p36:4]      2. If B is the inverse of A, then A is also the inverse of B.
+[p36:5] Theorem 3 (Uniqueness of inverse) Inverse of a square matrix, if it exists, is unique.
+[p36:6] Proof Let A = [aij] be a square matrix of order m. If possible, let B and C be two
+[p36:7] inverses of A. We shall show that B = C.
+[p36:8] Since B is the inverse of A
+[p36:9]                                    AB = BA = I                                        ... (1)
+[p36:10] Since C is also the inverse of A
+[p36:11]                                    AC = CA = I                                        ... (2)
+[p36:12] Thus                              B = BI = B (AC) = (BA) C = IC = C
+[p36:13] Theorem 4 If A and B are invertible matrices of the same order, then (AB)–1 = B–1 A–1.
+[p36:14] Proof From the definition of inverse of a matrix, we have
+[p36:15]                         (AB) (AB)–1 = 1
+[p36:16] or                  A–1 (AB) (AB)–1 = A –1 I            (Pre multiplying both sides by A–1)
+[p36:17] or                  (A–1A) B (AB)–1 = A –1              (Since A–1 I = A–1)
+[p36:18] or                         IB (AB)–1 = A –1
+[p36:19] or                            B (AB)–1 = A –1
+[p36:20] or                      B–1 B (AB)–1 = B –1 A–1
+[p36:21] or                            I (AB)–1 = B –1 A–1
+[p36:22] Hence                           (AB)–1 = B –1 A–1
+[p36:23]                                     EXERCISE 3.4
+[p36:24] 1. Matrices A and B will be inverse of each other only if
+[p36:25]    (A) AB = BA (B) AB = BA = 0
+[p36:26]    (C) AB = 0, BA = I (D) AB = BA = I
+[p37:0]                                Miscellaneous Examples
+[p37:1]                    cos θ sin θ                            cos nθ sin nθ 
+[p37:2] Example 23 If A =                , then prove that A n =                  , n ∈ N.
+[p37:3]                    − sin θ cos θ                          − sin nθ cos nθ
+[p37:4] Solution We shall prove the result by using principle of mathematical induction.
+[p37:5]                                  cos θ sin θ                 cos nθ sin nθ 
+[p37:6] We have           P(n) : If A =                , then A n =                 ,n∈N
+[p37:7]                                  − sin θ cos θ               − sin nθ cos nθ
+[p37:8]                               cos θ sin θ              cos θ sin θ 
+[p37:9]                                                , so A = 
+[p37:10]                                                      1
+[p37:11]                  P(1) : A =                                           
+[p37:12]                               − sin θ cos θ            − sin θ cos θ 
+[p37:13] Therefore,       the result is true for n = 1.
+[p37:14] Let the result be true for n = k. So
+[p37:15]                               cos θ sin θ               cos k θ sin k θ 
+[p37:16]                                               , then A = 
+[p37:17]                                                       k
+[p37:18]                   P(k) : A =                                               
+[p37:19]                               − sin θ cos θ             − sin k θ cos k θ 
+[p37:20] Now, we prove that the result holds for n = k +1
+[p37:21]                                     cos θ sin θ   cos k θ sin k θ 
+[p37:22]                   Ak + 1 = A ⋅ A = 
+[p37:23]                                 k
+[p37:24] Now                                                                    
+[p37:25]                                     − sin θ cos θ   − sin k θ cos k θ 
+[p37:26]                            cos θ cos k θ – sin θ sin k θ    cos θ sin k θ + sin θ cos k θ 
+[p37:27]                         =                                                                  
+[p37:28]                            − sin θ cos k θ + cos θ sin k θ − sin θ sin k θ + cos θ cos k θ 
+[p37:29]                            cos (θ + k θ) sin (θ + k θ)   cos( k + 1)θ sin (k + 1)θ 
+[p37:30]                         =                                =                             
+[p37:31]                            − sin (θ + k θ) cos (θ + k θ)   − sin (k + 1)θ cos (k + 1)θ 
+[p37:32]      Therefore, the result is true for n = k + 1. Thus by principle of mathematical induction,
+[p37:33]              cos n θ        sin n θ 
+[p37:34] we have A = 
+[p37:35]          n
+[p37:36]                                         , holds for all natural numbers.
+[p37:37]             − sin n θ       cos n θ 
+[p37:38] Example 24 If A and B are symmetric matrices of the same order, then show that AB
+[p37:39] is symmetric if and only if A and B commute, that is AB = BA.
+[p37:40] Solution Since A and B are both symmetric matrices, therefore A′ = A and B′ = B.
+[p38:0] Let         AB be symmetric, then (AB)′ = AB
+[p38:1] But                          (AB)′ = B′A′= BA (Why?)
+[p38:2] Therefore                      BA = AB
+[p38:3] Conversely, if AB = BA, then we shall show that AB is symmetric.
+[p38:4] Now                          (AB)′ = B′A′
+[p38:5]                                    = B A (as A and B are symmetric)
+[p38:6]                                    = AB
+[p38:7] Hence AB is symmetric.
+[p38:8]                     2 −1    5 2     2 5
+[p38:9] Example 25 Let A =       ,B=    ,C=     . Find a matrix D such that
+[p38:10]                     3 4     7 4     3 8
+[p38:11] CD – AB = O.
+[p38:12] Solution Since A, B, C are all square matrices of order 2, and CD – AB is well
+[p38:13] defined, D must be a square matrix of order 2.
+[p38:14]                     a b 
+[p38:15] Let              D=      . Then CD – AB = 0 gives
+[p38:16]                     c d 
+[p38:17]                   2 5  a b   2 −1  5 2
+[p38:18]                   3 8  c d  − 3 4 7 4 = O
+[p38:19]                                       
+[p38:20]                   2a + 5c 2b + 5d   3 0   0 0 
+[p38:21] or                3a + 8c 3b + 8d  −  43 22 =   
+[p38:22]                                             0 0 
+[p38:23]                   2a + 5c − 3    2b + 5d   0 0 
+[p38:24] or                3a + 8c − 43 3b + 8d − 22 =  0 0 
+[p38:25]                                                    
+[p38:26] By equality of matrices, we get
+[p38:27]                          2a + 5c – 3 = 0                                          ... (1)
+[p38:28]                         3a + 8c – 43 = 0                                          ... (2)
+[p38:29]                              2b + 5d = 0                                          ... (3)
+[p38:30] and                     3b + 8d – 22 = 0                                          ... (4)
+[p38:31]     Solving (1) and (2), we get a = –191, c = 77. Solving (3) and (4), we get b = – 110,
+[p38:32] d = 44.
+[p39:0]                                      a b   −191 −110 
+[p39:1] Therefore                        D=      =       44 
+[p39:2]                                      c d   77

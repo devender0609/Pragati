@@ -1,0 +1,1642 @@
+{
+ "generatedBy": "src/curriculum/__tests__/helpers/class12PilotLedger.ts (checkpoint 124, c12.16; batch added checkpoint 126, c12.18; Chapter 2 batch added checkpoint 128, c12.20; Chapter 3 completion added checkpoint 130, c12.22)",
+ "c12Q4": "OPEN — pilot evidence recorded; the question is not decided here",
+ "artifacts": [
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_relation_types_lesson",
+   "canonicalUnitIds": [
+    "C12-REL-01"
+   ],
+   "sourceScope": "1.2",
+   "objectives": [
+    "Recognise the empty and the universal relation on a set",
+    "State the definitions of reflexive, symmetric and transitive relations on a stated set",
+    "Check each property on a finite relation, element by element, pair by pair and chain by chain, and give a counterexample when it fails"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 5
+   },
+   "visuals": [
+    "relation_digraph",
+    "relation_digraph"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_relation_rules_lesson",
+   "canonicalUnitIds": [
+    "C12-REL-01"
+   ],
+   "sourceScope": "1.2",
+   "objectives": [
+    "Prove a property of a relation given by a rule, for arbitrary elements",
+    "Refute a property with one specific counterexample checked in the rule"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 2,
+    "independent": 3,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": []
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_equivalence_lesson",
+   "canonicalUnitIds": [
+    "C12-REL-02"
+   ],
+   "sourceScope": "1.2",
+   "objectives": [
+    "State that an equivalence relation is reflexive, symmetric and transitive at once",
+    "Verify, or refute, that a relation is an equivalence relation",
+    "Find and describe equivalence classes and explain why they partition the set"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 2,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "equivalence_partition",
+    "relation_digraph"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_3_one_one_lesson",
+   "canonicalUnitIds": [
+    "C12-REL-03"
+   ],
+   "sourceScope": "1.3",
+   "objectives": [
+    "Define one-one (injective), distinguishing domain, codomain and range",
+    "Decide one-one on a stated domain: prove it from f(x₁) = f(x₂) ⇒ x₁ = x₂, or refute it with two inputs",
+    "Show that whether a function is one-one depends on its domain"
+   ],
+   "counts": {
+    "explanation": 8,
+    "workedExamples": 4,
+    "guided": 2,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 4
+   },
+   "visuals": [
+    "function_mapping",
+    "function_mapping",
+    "function_mapping",
+    "function_mapping",
+    "real_function_graph"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_3_onto_bijective_lesson",
+   "canonicalUnitIds": [
+    "C12-REL-04"
+   ],
+   "sourceScope": "1.3",
+   "objectives": [
+    "Define onto relative to the declared codomain (range equals codomain)",
+    "Decide onto for a stated codomain: solve y = f(x) and check the solution lies in the domain",
+    "Classify a function as bijective (one-one and onto), with all four combinations"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 2,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "function_mapping",
+    "function_mapping",
+    "function_mapping",
+    "function_mapping",
+    "function_mapping"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+   "canonicalUnitIds": [
+    "C12-REL-05"
+   ],
+   "sourceScope": "1.4/F1",
+   "objectives": [
+    "Form g ∘ f (order of composition)",
+    "State where the composite is defined (range inside domain; otherwise the restricted domain)",
+    "Show that g ∘ f and f ∘ g generally differ",
+    "Distinguish composition from multiplication of function values"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "composition_diagram",
+    "composition_diagram"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "canonicalUnitIds": [
+    "C12-REL-06"
+   ],
+   "sourceScope": "1.4/F2",
+   "objectives": [
+    "Explain that f is invertible exactly when it is one-one and onto",
+    "State the domain, codomain and notation of f⁻¹, distinguishing it from 1/f and from the reverse relation",
+    "Verify f⁻¹ ∘ f = I_X and f ∘ f⁻¹ = I_Y, each on its own set",
+    "Find the inverse of a simple bijection, and make a function invertible by restricting its domain"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 2,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "function_mapping",
+    "function_mapping",
+    "function_mapping",
+    "composition_diagram"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+   "canonicalUnitIds": [
+    "C12-ITF-01"
+   ],
+   "sourceScope": "2.2",
+   "objectives": [
+    "Explain why a trigonometric function must be restricted to a branch before it has an inverse",
+    "Define each inverse trigonometric function as the inverse of a restricted trigonometric function, in NCERT notation",
+    "State the domain and principal value branch of each of the six functions, with correct endpoints and the disconnected domains",
+    "Distinguish sin⁻¹ x from (sin x)⁻¹ = 1/sin x, and an inverse from a reciprocal"
+   ],
+   "counts": {
+    "explanation": 8,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 2,
+    "misconceptions": 5,
+    "vocabulary": 5
+   },
+   "visuals": [
+    "inverse_branch_table"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_principal_values_lesson",
+   "canonicalUnitIds": [
+    "C12-ITF-02"
+   ],
+   "sourceScope": "2.2",
+   "objectives": [
+    "Define the principal value of an inverse trigonometric function as the value in its principal value branch",
+    "Find principal values at special arguments, including negative arguments and the reciprocal functions",
+    "Use f(f⁻¹(x)) = x only for x in the domain, and f⁻¹(f(θ)) = θ only for θ in the branch; simplify expressions such as sin⁻¹(sin 3π/5)"
+   ],
+   "counts": {
+    "explanation": 9,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 10,
+    "reasoning": 2,
+    "misconceptions": 5,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "inverse_branch_table"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+   "canonicalUnitIds": [
+    "C12-ITF-03"
+   ],
+   "sourceScope": "2.2",
+   "objectives": [
+    "Sketch the graph of an inverse trigonometric function as the reflection in y = x of the restricted trigonometric graph, drawing only the principal branch",
+    "Read the domain, range, endpoints and asymptotes of sin⁻¹, cos⁻¹ and tan⁻¹ from their graphs, and of cosec⁻¹, sec⁻¹ and cot⁻¹ from the required figures"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "inverse_trig_graph",
+    "inverse_trig_graph",
+    "inverse_trig_graph",
+    "inverse_trig_graph",
+    "inverse_trig_graph",
+    "inverse_trig_graph"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-01"
+   ],
+   "sourceScope": "3.2",
+   "objectives": [
+    "Represent information as a matrix of rows and columns",
+    "State the order m × n and count entries",
+    "Name entries aᵢⱼ and construct a matrix from a rule",
+    "Respect the real-entries restriction"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 5
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_types_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-02"
+   ],
+   "sourceScope": "3.3",
+   "objectives": [
+    "Recognise row, column, square, diagonal and scalar matrices",
+    "Recognise the identity matrix",
+    "Recognise zero matrices of any order",
+    "Treat the types as overlapping properties"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 8
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array",
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-03"
+   ],
+   "sourceScope": "3.3.1",
+   "objectives": [
+    "Decide equality: same order and equal corresponding entries",
+    "Find unknown entries from an equality: entry by entry, and together when entries share unknowns",
+    "Recognise when no values make two matrices equal"
+   ],
+   "counts": {
+    "explanation": 7,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-04"
+   ],
+   "sourceScope": "3.4.1",
+   "objectives": [
+    "Add matrices of the same order; recognise when addition is undefined",
+    "Form the negative and the difference",
+    "Use and justify the properties of addition"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 4
+   },
+   "visuals": [
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-04"
+   ],
+   "sourceScope": "3.4.2",
+   "objectives": [
+    "Multiply a matrix by a scalar (including 0, negative and fractional scalars)",
+    "Use the properties of scalar multiplication with addition"
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-05"
+   ],
+   "sourceScope": "3.4.5",
+   "objectives": [
+    "Decide from the orders whether AB is defined and state its order",
+    "Compute the product row by column, with integer, fractional and negative entries"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "matrix_product",
+    "matrix_product"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_6_product_properties_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-06"
+   ],
+   "sourceScope": "3.4.6",
+   "objectives": [
+    "Use the associative, distributive, scalar and identity properties of the product",
+    "Show by example that matrix multiplication is not commutative, and recognise the cases where AB = BA",
+    "Give nonzero 2 × 2 matrices A, B with AB = O, and explain why there is no cancellation law"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 4
+   },
+   "visuals": [
+    "matrix_product",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_5_transpose_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-07"
+   ],
+   "sourceScope": "3.5",
+   "objectives": [
+    "Form the transpose of a matrix and state its order",
+    "Use (A′)′ = A, (kA)′ = kA′ and (A + B)′ = A′ + B′",
+    "Use and justify (AB)′ = B′A′, and recognise that A′B′ is generally different or undefined"
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_6_symmetric_skew_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-08"
+   ],
+   "sourceScope": "3.6",
+   "objectives": [
+    "Recognise a symmetric matrix (square, A′ = A)",
+    "Recognise a skew-symmetric matrix (square, A′ = −A, zero diagonal)",
+    "Prove that A + A′ is symmetric and A − A′ skew-symmetric, and write A as the sum of its symmetric and skew-symmetric parts"
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_7_invertible_lesson",
+   "canonicalUnitIds": [
+    "C12-MAT-09"
+   ],
+   "sourceScope": "3.7",
+   "objectives": [
+    "Use the definition AB = BA = I: verify a supplied inverse in both orders, and recognise matrices with no inverse",
+    "Prove that an inverse is unique, and use (AB)⁻¹ = B⁻¹A⁻¹"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_product"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_2_order_one_two_lesson",
+   "canonicalUnitIds": [
+    "C12-DET-01"
+   ],
+   "sourceScope": "4.2.2",
+   "objectives": [
+    "Explain that only square matrices have determinants and distinguish determinant bars from absolute value",
+    "Evaluate determinants of order 1 and 2 exactly, including negative, fractional and zero values"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "determinant_expansion",
+    "determinant_expansion"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "canonicalUnitIds": [
+    "C12-DET-02"
+   ],
+   "sourceScope": "4.2.3",
+   "objectives": [
+    "Expand a 3 × 3 determinant along any row or column with the correct signs",
+    "Evaluate 3 × 3 determinants efficiently and exactly, including fractional and zero values"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "determinant_expansion",
+    "determinant_expansion",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_3_triangle_area_lesson",
+   "canonicalUnitIds": [
+    "C12-DET-03"
+   ],
+   "sourceScope": "4.3",
+   "objectives": [
+    "Compute the area of a triangle from its vertices as ½|Δ|, with exact rational coordinates",
+    "Test collinearity by a zero determinant",
+    "Find an unknown vertex coordinate from a given area, taking both signs"
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "triangle_area",
+    "triangle_area",
+    "triangle_area"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_4_minors_cofactors_lesson",
+   "canonicalUnitIds": [
+    "C12-DET-04"
+   ],
+   "sourceScope": "4.4",
+   "objectives": [
+    "Find minors of entries and distinguish the submatrix, its determinant and the minor",
+    "Find cofactors with the sign (−1)ⁱ⁺ʲ, and the matrix of cofactors",
+    "Evaluate a determinant as the sum of entries times their own cofactors along a row or column"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "determinant_expansion",
+    "determinant_expansion",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_5_adjoint_lesson",
+   "canonicalUnitIds": [
+    "C12-DET-05"
+   ],
+   "sourceScope": "4.5.1",
+   "objectives": [
+    "Form the adjoint as the transpose of the matrix of cofactors, for orders 2 and 3",
+    "Use and verify A(adj A) = (adj A)A = |A| I"
+   ],
+   "counts": {
+    "explanation": 5,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 3,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_5_inverse_lesson",
+   "canonicalUnitIds": [
+    "C12-DET-05"
+   ],
+   "sourceScope": "4.5",
+   "objectives": [
+    "Classify square matrices as singular or non-singular from the exact determinant",
+    "State and use: A⁻¹ exists if and only if |A| ≠ 0, and then A⁻¹ = (1/|A|) adj A; verify both products"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 3,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 4,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "matrix_array",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_6_consistency_lesson",
+   "canonicalUnitIds": [
+    "C12-DET-06"
+   ],
+   "sourceScope": "4.6",
+   "objectives": [
+    "Define consistent and inconsistent systems and write a system as AX = B",
+    "Decide the number of solutions by cases on |A| and (adj A)B, treating (adj A)B = O as inconclusive",
+    "Settle singular systems by worked examples: no solution and infinitely many, including (adj A)B = O both ways"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 5,
+    "guided": 3,
+    "independent": 4,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 3
+   },
+   "visuals": [
+    "matrix_equation",
+    "matrix_equation"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_6_1_inverse_method_lesson",
+   "canonicalUnitIds": [
+    "C12-DET-07"
+   ],
+   "sourceScope": "4.6.1",
+   "objectives": [
+    "Write a system in two or three variables as AX = B with a fixed order of unknowns",
+    "Solve unique-solution systems by X = A⁻¹B after checking |A| ≠ 0, and verify the solution"
+   ],
+   "counts": {
+    "explanation": 6,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 3,
+    "reasoning": 1,
+    "misconceptions": 3,
+    "vocabulary": 2
+   },
+   "visuals": [
+    "matrix_equation",
+    "matrix_array"
+   ]
+  },
+  {
+   "contentArtifactId": "ncert_lemh2_s10_2_vectors_lesson",
+   "canonicalUnitIds": [
+    "C12-VEC-01"
+   ],
+   "sourceScope": "10.2",
+   "objectives": [
+    "Distinguish scalar quantities from vector quantities",
+    "Describe a vector as a directed line segment whose magnitude is a non-negative scalar",
+    "Write the position vector of a point relative to a stated origin",
+    "Find the magnitude of a position vector exactly"
+   ],
+   "counts": {
+    "explanation": 8,
+    "workedExamples": 4,
+    "guided": 3,
+    "independent": 5,
+    "reasoning": 1,
+    "misconceptions": 5,
+    "vocabulary": 5
+   },
+   "visuals": [
+    "position_vector_3d",
+    "position_vector_3d",
+    "position_vector_3d"
+   ]
+  }
+ ],
+ "unitToArtifacts": {
+  "C12-REL-05": [
+   "ncert_lemh1_s1_4_f1_composition_lesson"
+  ],
+  "C12-MAT-01": [
+   "ncert_lemh1_s3_2_matrix_order_lesson"
+  ],
+  "C12-MAT-02": [
+   "ncert_lemh1_s3_3_types_lesson"
+  ],
+  "C12-MAT-03": [
+   "ncert_lemh1_s3_3_1_equality_lesson"
+  ],
+  "C12-MAT-04": [
+   "ncert_lemh1_s3_4_1_addition_lesson",
+   "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+  ],
+  "C12-VEC-01": [
+   "ncert_lemh2_s10_2_vectors_lesson"
+  ],
+  "C12-REL-01": [
+   "ncert_lemh1_s1_2_relation_types_lesson",
+   "ncert_lemh1_s1_2_relation_rules_lesson"
+  ],
+  "C12-REL-02": [
+   "ncert_lemh1_s1_2_equivalence_lesson"
+  ],
+  "C12-REL-03": [
+   "ncert_lemh1_s1_3_one_one_lesson"
+  ],
+  "C12-REL-04": [
+   "ncert_lemh1_s1_3_onto_bijective_lesson"
+  ],
+  "C12-REL-06": [
+   "ncert_lemh1_s1_4_f2_invertible_lesson"
+  ],
+  "C12-ITF-01": [
+   "ncert_lemh1_s2_2_inverse_domains_lesson"
+  ],
+  "C12-ITF-02": [
+   "ncert_lemh1_s2_2_principal_values_lesson"
+  ],
+  "C12-ITF-03": [
+   "ncert_lemh1_s2_2_inverse_graphs_lesson"
+  ],
+  "C12-MAT-05": [
+   "ncert_lemh1_s3_4_5_matrix_product_lesson"
+  ],
+  "C12-MAT-06": [
+   "ncert_lemh1_s3_4_6_product_properties_lesson"
+  ],
+  "C12-MAT-07": [
+   "ncert_lemh1_s3_5_transpose_lesson"
+  ],
+  "C12-MAT-08": [
+   "ncert_lemh1_s3_6_symmetric_skew_lesson"
+  ],
+  "C12-MAT-09": [
+   "ncert_lemh1_s3_7_invertible_lesson"
+  ],
+  "C12-DET-01": [
+   "ncert_lemh1_s4_2_order_one_two_lesson"
+  ],
+  "C12-DET-02": [
+   "ncert_lemh1_s4_2_3_order_three_lesson"
+  ],
+  "C12-DET-03": [
+   "ncert_lemh1_s4_3_triangle_area_lesson"
+  ],
+  "C12-DET-04": [
+   "ncert_lemh1_s4_4_minors_cofactors_lesson"
+  ],
+  "C12-DET-05": [
+   "ncert_lemh1_s4_5_adjoint_lesson",
+   "ncert_lemh1_s4_5_inverse_lesson"
+  ],
+  "C12-DET-06": [
+   "ncert_lemh1_s4_6_consistency_lesson"
+  ],
+  "C12-DET-07": [
+   "ncert_lemh1_s4_6_1_inverse_method_lesson"
+  ]
+ },
+ "decisions": [
+  {
+   "id": "GD-C12-REL05",
+   "units": [
+    "C12-REL-05"
+   ],
+   "question": "Does a REQUIRED_PREREQUISITE, NOT_SUMMATIVE unit (REL-05) work as a standalone artifact, or should it be a section of another?",
+   "decision": "ONE_UNIT_ONE_ARTIFACT",
+   "rationale": [
+    "Composition is a prerequisite for two later units in different chapters (invertible functions in §1.4 and the chain rule in §5.3); a standalone artifact can be reached from both, while a section buried inside another lesson cannot be completed or revisited on its own.",
+    "Its four objectives (order, existence, non-commutativity, composition versus product) each carry their own explanation, worked example and check, which is a full lesson rather than a sidebar.",
+    "It stays in Chapter 1 where the textbook places it, marked in the lesson list as required groundwork, so its prerequisite role is visible without inventing a chapter."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s1_4_f1_composition_lesson"
+    ],
+    "objectives": 4,
+    "workedExamples": 4,
+    "studentChecks": 9
+   }
+  },
+  {
+   "id": "GD-C12-MAT0203",
+   "units": [
+    "C12-MAT-02",
+    "C12-MAT-03"
+   ],
+   "question": "Can MAT-02 (types of matrices) and MAT-03 (equality of matrices) share one Learn artifact without hiding either objective?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "The shared candidate was assembled from the same content blocks (see measured.sharedCandidate). In the five-stage renderer its \"Worked examples\" stage would hold the classification examples followed by the equation-solving examples with no division between them, and its \"Try it\" stage would interleave recognition checks with solving checks. Both objectives would still be present, but neither would be identifiable as a unit of work on screen.",
+    "The two units are independent: each needs only MAT-01, and neither needs the other. One artifact would turn classification into a de-facto gate for equality (or the reverse), creating a dependency the decomposition does not contain.",
+    "They exercise different actions on different representations: MAT-02 recognises properties of a numeric matrix, while MAT-03 solves equations from matrices containing unknown entries. MAT-03 introduces the unknown-entry representation; MAT-02 never uses it.",
+    "Progress is recorded per artifact. In a shared artifact a student who can classify but cannot yet solve for unknown entries would show the same state as one who can do both.",
+    "The granularity question (C12-Q4 in the policy register) stays open: this records the pilot’s evidence for this pair, not a rule for other units sharing a source key."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_3_types_lesson",
+     "ncert_lemh1_s3_3_1_equality_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s3_3_types_lesson",
+      "explanation": 7,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 4
+     },
+     {
+      "id": "ncert_lemh1_s3_3_1_equality_lesson",
+      "explanation": 7,
+      "workedExamples": 5,
+      "checks": 9,
+      "visuals": 3
+     }
+    ],
+    "sharedCandidate": {
+     "explanation": 14,
+     "workedExamples": 9,
+     "checks": 17,
+     "visuals": 7,
+     "objectives": 7
+    },
+    "eachObjectiveIdentifiable": true,
+    "unknownEntryRepresentationUsedBy": [
+     "ncert_lemh1_s3_3_1_equality_lesson"
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-MAT04",
+   "units": [
+    "C12-MAT-04"
+   ],
+   "question": "Is MAT-04 (addition and scalar multiplication with their properties) better taught in one artifact or in complementary artifacts?",
+   "decision": "SPLIT_INTO_COMPLEMENTARY_ARTIFACTS",
+   "rationale": [
+    "The two operations combine different objects under different conditions: addition combines two matrices and exists only for equal orders; scalar multiplication combines a number with a matrix and exists for every order. Teaching both definitions in one artifact puts the most important restriction of one operation next to an operation that has no such restriction.",
+    "Their property sets are separate CBSE requirements (II.1#08.a for addition, II.1#08.b for scalar multiplication), and the distributive properties of scalar multiplication need addition already in place. Two artifacts make that order explicit: the scalar artifact lists the addition artifact as its prerequisite.",
+    "Each artifact carries complete material for its own objectives (explanations, worked examples, checks and a figure), and together they cover all four MAT-04 requirements, so the unit is taught once, in two connected parts, without duplicating any objective.",
+    "This is a teaching decision for this unit, not an artifact-count target; C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_4_1_addition_lesson",
+     "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+    ],
+    "requirementsByArtifact": [
+     {
+      "id": "ncert_lemh1_s3_4_1_addition_lesson",
+      "requirements": [
+       "II.1#06.a",
+       "II.1#08.a"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+      "requirements": [
+       "II.1#07.a",
+       "II.1#08.b"
+      ]
+     }
+    ],
+    "prerequisiteLink": [
+     {
+      "id": "ncert_lemh1_s3_4_1_addition_lesson",
+      "prerequisites": [
+       "ncert_lemh1_s3_2_matrix_order_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+      "prerequisites": [
+       "ncert_lemh1_s3_4_1_addition_lesson"
+      ]
+     }
+    ],
+    "singleCandidate": {
+     "explanation": 11,
+     "workedExamples": 8,
+     "checks": 16
+    }
+   }
+  },
+  {
+   "id": "GD-C12-VEC01",
+   "units": [
+    "C12-VEC-01"
+   ],
+   "question": "Does VEC-01 (scalars and vectors, magnitude, position vector) fit one artifact, given that §10.1 introduces it and §10.2 continues into types of vectors?",
+   "decision": "ONE_UNIT_ONE_ARTIFACT",
+   "rationale": [
+    "The unit’s three requirements (scalar versus vector, magnitude, position vector) build on one another inside a single argument: a vector is defined by having a direction, its magnitude is the scalar part, and the position vector is the first vector a student can measure. Splitting them would leave the first artifact with nothing to compute.",
+    "The §10.1 introduction is used as the opening of this artifact rather than as a separate lesson, because it carries the only definition of a scalar in the book and has no material of its own beyond that definition.",
+    "Types of vectors, which §10.2–10.3 continue into, belong to C12-VEC-02 and are named as not introduced; this artifact stops at the position vector and its magnitude.",
+    "This is a teaching decision for this unit, not an artifact-count target; the granularity question stays open in the policy register."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh2_s10_2_vectors_lesson"
+    ],
+    "objectives": 4,
+    "workedExamples": 4,
+    "studentChecks": 9,
+    "visuals": 3
+   }
+  },
+  {
+   "id": "GD-C12-REL01",
+   "units": [
+    "C12-REL-01"
+   ],
+   "question": "REL-01 was flagged as a multi-artifact risk. Is it better taught in one artifact or in complementary artifacts?",
+   "decision": "SPLIT_INTO_COMPLEMENTARY_ARTIFACTS",
+   "rationale": [
+    "The unit asks for two different reasoning actions on two different representations. On a finite set each property is decided by checking every element, pair or chain, with the relation drawn as a diagram and every counterexample computed. On an infinite set given by a rule (Z, R, lines) nothing can be listed: a property is proved for arbitrary elements, or refuted with specific numbers checked in the rule.",
+    "The second needs the first: the definitions, vacuous truth and the \"relative to the stated set\" restriction are taught once, in the finite artifact, and the rule-based artifact lists it as its prerequisite. No definition is taught twice.",
+    "A single candidate would hold seven explanation paragraphs of finite checking followed by six of proof writing, with seven worked examples and over a dozen checks in one \"Try it\" stage; the finite checks and the proof checks would be interleaved with no division on screen (see measured.singleCandidate).",
+    "Both artifacts map to C12-REL-01; the CBSE requirement for checking properties on given relations (I.1#01.d) is met by both, and the definitions (I.1#01.a–c) by the first. This is a teaching decision for this unit, not an artifact-count target; C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s1_2_relation_types_lesson",
+     "ncert_lemh1_s1_2_relation_rules_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s1_2_relation_types_lesson",
+      "explanation": 7,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 2,
+      "objectives": 3,
+      "requirements": [
+       "I.1#01.a",
+       "I.1#01.b",
+       "I.1#01.c",
+       "I.1#01.d"
+      ],
+      "prerequisites": []
+     },
+     {
+      "id": "ncert_lemh1_s1_2_relation_rules_lesson",
+      "explanation": 6,
+      "workedExamples": 3,
+      "checks": 6,
+      "visuals": 0,
+      "objectives": 2,
+      "requirements": [
+       "I.1#01.d"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s1_2_relation_types_lesson"
+      ]
+     }
+    ],
+    "singleCandidate": {
+     "explanation": 13,
+     "workedExamples": 7,
+     "checks": 14,
+     "objectives": 5
+    },
+    "definitionsTaughtIn": [
+     "ncert_lemh1_s1_2_relation_types_lesson"
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-REL02",
+   "units": [
+    "C12-REL-02"
+   ],
+   "question": "Does REL-02 (equivalence relations and classes) fit one artifact, and should it share one with REL-01?",
+   "decision": "ONE_UNIT_ONE_ARTIFACT",
+   "rationale": [
+    "Its three requirements (definition, verification, classes) form one argument: the classes only exist once all three properties are established, and the lesson ends by showing why transitivity is what makes them a partition.",
+    "It introduces a new mathematical object, the partition, with its own representation (the set divided into classes); the decomposition split it from REL-01 for this reason, and the authored content confirms it: no REL-01 artifact draws a partition.",
+    "Sharing an artifact with REL-01 was not adopted: REL-01 is already two artifacts, and adding classes to either would put a new object at the end of a lesson about checking properties. C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s1_2_equivalence_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s1_2_equivalence_lesson",
+      "explanation": 6,
+      "workedExamples": 3,
+      "checks": 7,
+      "visuals": 2,
+      "objectives": 3,
+      "requirements": [
+       "I.1#02.a",
+       "I.1#02.b",
+       "I.1#02.c"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s1_2_relation_types_lesson"
+      ]
+     }
+    ],
+    "partitionDrawnBy": [
+     "ncert_lemh1_s1_2_equivalence_lesson"
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-REL0304",
+   "units": [
+    "C12-REL-03",
+    "C12-REL-04"
+   ],
+   "question": "One-one (REL-03) and onto/bijective (REL-04) use the same diagrams (Fig 1.2). Should they share one artifact?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "Sharing was evaluated, because both units read the same four maps of Fig 1.2 and the same real functions. It was not adopted: the two units ask different questions of different sets. One-one compares images of DOMAIN elements (prove from f(x₁) = f(x₂), refute with two inputs); onto checks every element of the CODOMAIN (solve y = f(x), then check the solution lies in the domain). The decomposition split them for this reason, and CBSE lists them as separate requirements (I.1#03, I.1#04).",
+    "REL-04 needs REL-03: bijective is defined as one-one AND onto, so the onto artifact lists the one-one artifact as its prerequisite and does not re-teach one-one; it re-uses Fig 1.2 with the onto question, which is the complementary reading of the same figure, not a duplicate objective.",
+    "A shared artifact would put eight Fig 1.2 diagrams (each map asked two questions) and two proof methods in one \"See it\" and one \"Try it\" stage; progress could not show a student who can prove one-one but not yet onto.",
+    "No multiple-unit-to-one-artifact implementation is manufactured to close C12-Q4; that direction remains untested in the product and C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s1_3_one_one_lesson",
+     "ncert_lemh1_s1_3_onto_bijective_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s1_3_one_one_lesson",
+      "explanation": 8,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 5,
+      "objectives": 3,
+      "requirements": [
+       "I.1#03.a",
+       "I.1#03.b"
+      ],
+      "prerequisites": []
+     },
+     {
+      "id": "ncert_lemh1_s1_3_onto_bijective_lesson",
+      "explanation": 7,
+      "workedExamples": 4,
+      "checks": 7,
+      "visuals": 5,
+      "objectives": 3,
+      "requirements": [
+       "I.1#04.a",
+       "I.1#04.b",
+       "I.1#04.c"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s1_3_one_one_lesson"
+      ]
+     }
+    ],
+    "sharedCandidate": {
+     "explanation": 15,
+     "workedExamples": 8,
+     "checks": 15,
+     "visuals": 10
+    },
+    "onePerUnit": true
+   }
+  },
+  {
+   "id": "GD-C12-REL06",
+   "units": [
+    "C12-REL-06"
+   ],
+   "question": "Should REL-06 (invertible functions, a REQUIRED_PREREQUISITE outside summative scope) be its own artifact or a section of REL-04 or REL-05?",
+   "decision": "ONE_UNIT_ONE_ARTIFACT",
+   "rationale": [
+    "It needs both REL-04 (bijective) and REL-05 (composition): an invertible function is a bijection whose inverse composes to the identities. Placing it inside either would make the other a hidden dependency; as its own artifact it lists both as prerequisites and sits after REL-05 in Chapter 1, where the textbook places §1.4 fragment F2.",
+    "Its role differs from REL-03 and REL-04: it is a REQUIRED_PREREQUISITE for inverse trigonometric functions (§2.2), not summative content, and the catalogue marks it so. Folding it into a summative lesson would blur that status.",
+    "It carries four objectives with their own explanations, worked examples and checks, a full lesson rather than a sidebar. C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s1_4_f2_invertible_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s1_4_f2_invertible_lesson",
+      "explanation": 7,
+      "workedExamples": 4,
+      "checks": 7,
+      "visuals": 4,
+      "objectives": 4,
+      "requirements": [],
+      "prerequisites": [
+       "ncert_lemh1_s1_3_onto_bijective_lesson",
+       "ncert_lemh1_s1_4_f1_composition_lesson"
+      ]
+     }
+    ],
+    "role": [
+     "REQUIRED_PREREQUISITE"
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-ITF0102",
+   "units": [
+    "C12-ITF-01",
+    "C12-ITF-02"
+   ],
+   "question": "ITF-01 (domains and ranges) and ITF-02 (principal values) share one section (§2.2) and one table. Should they share one artifact?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "Sharing was evaluated, because both units read the same branch table and the same section. It was not adopted. The two units ask for different actions: ITF-01 asks why and where each function is restricted, a conceptual reading of domains, ranges and endpoints. ITF-02 asks for a computation, the one angle in the branch, and for the conditions under which an inverse cancels its function. The decomposition split them for this reason, and CBSE lists them as separate requirements (I.2#01, I.2#02).",
+    "ITF-02 needs ITF-01: a principal value is defined by its branch. So the principal-values artifact lists the domains artifact as its prerequisite and only recalls the table; no domain or range is taught twice.",
+    "A shared artifact would hold fifteen explanation paragraphs, ten worked examples and over twenty checks in one lesson, with the conceptual restriction argument and the cancellation conditions in one \"Try it\" stage (see measured.sharedCandidate).",
+    "No multiple-unit-to-one-artifact implementation is manufactured to close C12-Q4; it stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s2_2_inverse_domains_lesson",
+     "ncert_lemh1_s2_2_principal_values_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s2_2_inverse_domains_lesson",
+      "explanation": 8,
+      "workedExamples": 5,
+      "checks": 10,
+      "visuals": 1,
+      "objectives": 4,
+      "requirements": [
+       "I.2#01.a",
+       "I.2#01.b",
+       "I.2#01.c"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s1_4_f2_invertible_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s2_2_principal_values_lesson",
+      "explanation": 9,
+      "workedExamples": 5,
+      "checks": 15,
+      "visuals": 1,
+      "objectives": 3,
+      "requirements": [
+       "I.2#02.a",
+       "I.2#02.b"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s2_2_inverse_domains_lesson"
+      ]
+     }
+    ],
+    "sharedCandidate": {
+     "explanation": 17,
+     "workedExamples": 10,
+     "checks": 25
+    },
+    "onePerUnit": true
+   }
+  },
+  {
+   "id": "GD-C12-ITF03",
+   "units": [
+    "C12-ITF-03"
+   ],
+   "question": "Should the six graphs (Fig 2.1–2.6) be one artifact, or should each graph join the lesson where its function is defined?",
+   "decision": "ONE_UNIT_ONE_ARTIFACT",
+   "rationale": [
+    "The unit has one action, reflecting a restricted graph in y = x and reading it, applied to six functions. The six graphs share that action and that representation, so one artifact teaches it once and practises it six times.",
+    "Moving the graphs into ITF-01 was evaluated and not adopted. ITF-01 already holds the table and the restriction argument. The graphs are a different representation (the decomposition split them for that reason), and they need the branches first: the artifact lists ITF-01 as its prerequisite.",
+    "Granularity question C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s2_2_inverse_graphs_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+      "explanation": 6,
+      "workedExamples": 4,
+      "checks": 9,
+      "visuals": 6,
+      "objectives": 2,
+      "requirements": [
+       "I.2#03.a"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s2_2_inverse_domains_lesson"
+      ]
+     }
+    ],
+    "graphs": [
+     "itf03_fig_sin",
+     "itf03_fig_cos",
+     "itf03_fig_cosec",
+     "itf03_fig_sec",
+     "itf03_fig_tan",
+     "itf03_fig_cot"
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-MAT0506",
+   "units": [
+    "C12-MAT-05",
+    "C12-MAT-06"
+   ],
+   "question": "MAT-05 (computing AB) and MAT-06 (its properties) share §3.4 and the same row-by-column operation. Should they share one artifact?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "Sharing was evaluated and not adopted. The units ask for different actions: MAT-05 is a procedure (decide conformability, compute row by column), MAT-06 is reasoning about a whole operation (which laws hold, which fail, and the difference between a check, a counterexample and a proof). CBSE lists them as separate requirements (II.1#09.a; II.1#09.b, #10.a, #11.a, #11.b).",
+    "MAT-06 needs MAT-05: every property is about products the student can already compute. The properties artifact lists the product artifact as its only prerequisite and does not re-teach the rule.",
+    "A shared artifact would hold the measured totals in measured.sharedCandidate in one lesson, with the counterexamples of MAT-06 competing with the procedure of MAT-05 in one \"Try it\" stage.",
+    "No multiple-unit-to-one-artifact implementation is manufactured to close C12-Q4; it stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_4_5_matrix_product_lesson",
+     "ncert_lemh1_s3_4_6_product_properties_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+      "explanation": 6,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 2,
+      "objectives": 2,
+      "requirements": [
+       "II.1#09.a"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s3_2_matrix_order_lesson",
+       "ncert_lemh1_s3_4_2_scalar_multiple_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s3_4_6_product_properties_lesson",
+      "explanation": 6,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 2,
+      "objectives": 3,
+      "requirements": [
+       "II.1#09.b",
+       "II.1#10.a",
+       "II.1#11.a",
+       "II.1#11.b"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s3_4_5_matrix_product_lesson"
+      ]
+     }
+    ],
+    "sharedCandidate": {
+     "explanation": 12,
+     "workedExamples": 8,
+     "checks": 16
+    },
+    "onePerUnit": true
+   }
+  },
+  {
+   "id": "GD-C12-MAT0708",
+   "units": [
+    "C12-MAT-07",
+    "C12-MAT-08"
+   ],
+   "question": "MAT-08 (symmetric and skew-symmetric matrices) is defined entirely through the transpose (MAT-07). Should the two share one artifact?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "Sharing was evaluated and not adopted. MAT-07 is an operation and its four laws (one of them the order reversal (AB)′ = B′A′); MAT-08 is a classification and a theorem (the decomposition) built on those laws. NCERT gives them separate sections (§3.5, §3.6) and CBSE separate requirements (II.1#04.a; II.1#05.a–c).",
+    "MAT-08 carries an erratum safeguard (ERR-14) and a square-only restriction that MAT-07 does not have; in one artifact the restriction would appear to apply to the transpose, which is defined for every order.",
+    "The symmetric-skew artifact lists the transpose artifact as its prerequisite and only recalls the properties it uses.",
+    "Granularity question C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_5_transpose_lesson",
+     "ncert_lemh1_s3_6_symmetric_skew_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s3_5_transpose_lesson",
+      "explanation": 5,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 2,
+      "objectives": 3,
+      "requirements": [
+       "II.1#04.a"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s3_4_5_matrix_product_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s3_6_symmetric_skew_lesson",
+      "explanation": 5,
+      "workedExamples": 3,
+      "checks": 8,
+      "visuals": 3,
+      "objectives": 3,
+      "requirements": [
+       "II.1#05.a",
+       "II.1#05.b",
+       "II.1#05.c"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s3_5_transpose_lesson"
+      ]
+     }
+    ],
+    "sharedCandidate": {
+     "explanation": 10,
+     "workedExamples": 7,
+     "checks": 16
+    },
+    "onePerUnit": true
+   }
+  },
+  {
+   "id": "GD-C12-MAT09",
+   "units": [
+    "C12-MAT-09"
+   ],
+   "question": "Should invertible matrices (MAT-09) be its own artifact, or a closing section of the properties artifact (MAT-06)?",
+   "decision": "ONE_UNIT_ONE_ARTIFACT",
+   "rationale": [
+    "The unit has its own definition, a proof the syllabus requires (uniqueness, II.1#12.b) and a second theorem ((AB)⁻¹ = B⁻¹A⁻¹); it is a full lesson, not a sidebar.",
+    "Placing it inside MAT-06 was evaluated and not adopted: MAT-06 is already the longest artifact of the batch, and the inverse is the hand-off to Chapter 4, where finding inverses begins. Its own artifact keeps that boundary visible: here an inverse is only verified.",
+    "Granularity question C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s3_7_invertible_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s3_7_invertible_lesson",
+      "explanation": 6,
+      "workedExamples": 3,
+      "checks": 8,
+      "visuals": 1,
+      "objectives": 2,
+      "requirements": [
+       "II.1#12.a",
+       "II.1#12.b"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s3_4_6_product_properties_lesson"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-DET0102",
+   "units": [
+    "C12-DET-01",
+    "C12-DET-02"
+   ],
+   "question": "Should order 1–2 determinants (DET-01) and order-3 expansion (DET-02) share one artifact?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "DET-01 is conceptual (what a determinant is; bars are not modulus; square only) with a short procedure; DET-02 is a long procedure (expansion along any line, signs, choosing a line). Sharing was evaluated and not adopted: the order-3 procedure would crowd out the conceptual distinctions.",
+    "Each has its own CBSE child (II.2#01.a/c; II.2#01.b) and its own safeguard (ERR-03; ERR-18). DET-02 lists DET-01 as its prerequisite.",
+    "Granularity question C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s4_2_order_one_two_lesson",
+     "ncert_lemh1_s4_2_3_order_three_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s4_2_order_one_two_lesson",
+      "explanation": 6,
+      "workedExamples": 4,
+      "checks": 8,
+      "visuals": 2,
+      "objectives": 2,
+      "requirements": [
+       "II.2#01.a",
+       "II.2#01.c"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s3_2_matrix_order_lesson",
+       "ncert_lemh1_s3_3_types_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s4_2_3_order_three_lesson",
+      "explanation": 6,
+      "workedExamples": 3,
+      "checks": 8,
+      "visuals": 3,
+      "objectives": 2,
+      "requirements": [
+       "II.2#01.b"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s4_2_order_one_two_lesson"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-DET04",
+   "units": [
+    "C12-DET-04",
+    "C12-DET-02"
+   ],
+   "question": "Minors and cofactors (DET-04) are the parts of the order-3 expansion (DET-02). Merge them, or keep a separate artifact without duplicating DET-02?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "DET-02 teaches the expansion procedure; DET-04 names its parts (submatrix, minor, cofactor), builds the matrix of cofactors and the \"own row versus another row\" fact that DET-05 needs. DET-04 recalls the procedure in one sentence and does not repeat it (duplication risk controlled).",
+    "Omission risk: merging would hide II.2#02.a–c inside a procedural lesson. Granularity question C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s4_2_3_order_three_lesson",
+     "ncert_lemh1_s4_4_minors_cofactors_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s4_2_3_order_three_lesson",
+      "explanation": 6,
+      "workedExamples": 3,
+      "checks": 8,
+      "visuals": 3,
+      "objectives": 2,
+      "requirements": [
+       "II.2#01.b"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s4_2_order_one_two_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s4_4_minors_cofactors_lesson",
+      "explanation": 6,
+      "workedExamples": 3,
+      "checks": 8,
+      "visuals": 3,
+      "objectives": 3,
+      "requirements": [
+       "II.2#02.a",
+       "II.2#02.b",
+       "II.2#02.c"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s4_2_3_order_three_lesson"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-DET05",
+   "units": [
+    "C12-DET-05"
+   ],
+   "question": "DET-05 has four requirements and HIGH/HIGH demand (GR-030). One artifact, or complementary artifacts?",
+   "decision": "SPLIT_INTO_COMPLEMENTARY_ARTIFACTS",
+   "rationale": [
+    "The adjoint artifact teaches the construction (cofactors in place, then transpose) and A(adj A) = |A| I (II.2#04.a–b); the inverse artifact teaches singularity and A⁻¹ = adj A / |A| with its existence condition and two-sided checks (II.2#04.c–d). Each needs its own order-2 and order-3 worked examples; together they would be the longest artifact in the course.",
+    "The two artifacts share one matrix (Q) so the second reuses the first’s adjoint rather than recomputing it — complementary, not duplicated. Union coverage of II.2#04.a–d is tested.",
+    "This is the validated one-unit-to-multiple-artifact direction (as MAT-04). Granularity question C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s4_5_adjoint_lesson",
+     "ncert_lemh1_s4_5_inverse_lesson"
+    ],
+    "split": [
+     {
+      "id": "ncert_lemh1_s4_5_adjoint_lesson",
+      "explanation": 5,
+      "workedExamples": 3,
+      "checks": 7,
+      "visuals": 3,
+      "objectives": 2,
+      "requirements": [
+       "II.2#04.a",
+       "II.2#04.b"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s4_4_minors_cofactors_lesson",
+       "ncert_lemh1_s3_5_transpose_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s4_5_inverse_lesson",
+      "explanation": 6,
+      "workedExamples": 3,
+      "checks": 8,
+      "visuals": 2,
+      "objectives": 2,
+      "requirements": [
+       "II.2#04.c",
+       "II.2#04.d"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s4_5_adjoint_lesson",
+       "ncert_lemh1_s3_7_invertible_lesson"
+      ]
+     }
+    ],
+    "unionRequirements": [
+     "II.2#04.a",
+     "II.2#04.b",
+     "II.2#04.c",
+     "II.2#04.d"
+    ]
+   }
+  },
+  {
+   "id": "GD-C12-DET0607",
+   "units": [
+    "C12-DET-06",
+    "C12-DET-07"
+   ],
+   "question": "Consistency (DET-06) and the inverse-matrix method (DET-07) both use AX = B. One artifact or two?",
+   "decision": "SEPARATE_ARTIFACTS",
+   "rationale": [
+    "DET-06 classifies (three outcomes, with elimination for the inconclusive case and the II.2#05 worked singular examples); DET-07 solves unique systems by the required method X = A⁻¹B. One artifact would mix a classification procedure that uses elimination with a solving method that must not be elimination.",
+    "NCERT orders them §4.6 then §4.6.1; DET-07 lists DET-06 as helpful, not required. Granularity question C12-Q4 stays OPEN."
+   ],
+   "measured": {
+    "artifacts": [
+     "ncert_lemh1_s4_6_consistency_lesson",
+     "ncert_lemh1_s4_6_1_inverse_method_lesson"
+    ],
+    "separate": [
+     {
+      "id": "ncert_lemh1_s4_6_consistency_lesson",
+      "explanation": 6,
+      "workedExamples": 5,
+      "checks": 8,
+      "visuals": 2,
+      "objectives": 3,
+      "requirements": [
+       "II.2#05.a",
+       "II.2#05.b",
+       "II.2#05.c"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s4_5_inverse_lesson"
+      ]
+     },
+     {
+      "id": "ncert_lemh1_s4_6_1_inverse_method_lesson",
+      "explanation": 6,
+      "workedExamples": 4,
+      "checks": 7,
+      "visuals": 2,
+      "objectives": 2,
+      "requirements": [
+       "II.2#06.a",
+       "II.2#06.b"
+      ],
+      "prerequisites": [
+       "ncert_lemh1_s4_5_inverse_lesson",
+       "ncert_lemh1_s4_6_consistency_lesson",
+       "ncert_lemh1_s3_4_5_matrix_product_lesson"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "noArtifactCountTarget": true
+}

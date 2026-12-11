@@ -1,0 +1,22 @@
+[p14:13] 10.5.2 Vector joining two points
+[p14:14] If P1(x1, y1, z1) and P2(x2, y2, z2) are any two
+[p14:15] points, then the vector joining P1 and P2 is the
+[p14:16] vector       (Fig 10.15).
+[p14:17]     Joining the points P1 and P2 with the origin
+[p14:18] O, and applying triangle law, from the triangle
+[p14:19] OP1P2 , we have
+[p14:20]                  =
+[p14:21]    Using the properties of vector addition, the
+[p14:22] above equation becomes                                                     Fig 10.15
+[p14:23]                    =
+[p14:24] i.e.               = ( x2iˆ + y2 ˆj + z2 kˆ ) − ( x1iˆ + y1 ˆj + z1kˆ )
+[p14:25]                    = ( x2 − x1 )iˆ + ( y2 − y1 ) ˆj + ( z2 − z1 ) kˆ
+[p14:26] The magnitude of vector           is given by
+[p14:27]             |    |=     ( x2 − x1 ) 2 + ( y2 − y1 )2 + ( z2 − z1 ) 2
+[p15:0] Example 10 Find the vector joining the points P(2, 3, 0) and Q(– 1, – 2, – 4) directed
+[p15:1] from P to Q.
+[p15:2] Solution Since the vector is to be directed from P to Q, clearly P is the initial point
+[p15:3] and Q is the terminal point. So, the required vector joining P and Q is the vector ,
+[p15:4] given by
+[p15:5]                                         = (−1 − 2)iˆ + (−2 − 3) ˆj + ( − 4 − 0) kˆ
+[p15:6] i.e.                                    = −3iˆ − 5 ˆj − 4kˆ.

@@ -1,0 +1,417 @@
+{
+ "generatedBy": "src/curriculum/__tests__/helpers/class12PilotLedger.ts (checkpoint 124, c12.16; batch added checkpoint 126, c12.18; Chapter 2 batch added checkpoint 128, c12.20; Chapter 3 completion added checkpoint 130, c12.22)",
+ "canonicalUnits": 86,
+ "authorizedPilotUnits": 26,
+ "materiallyAuthoredUnits": 26,
+ "distinctArtifacts": 29,
+ "requiredAuthoredCoverage": "26/86",
+ "remainingUncoveredUnits": 60,
+ "remainingUnitIds": [
+  "C12-CTY-01",
+  "C12-CTY-02",
+  "C12-CTY-03",
+  "C12-CTY-04",
+  "C12-CTY-05",
+  "C12-CTY-06",
+  "C12-CTY-07",
+  "C12-CTY-08",
+  "C12-CTY-09",
+  "C12-CTY-10",
+  "C12-AOD-01",
+  "C12-AOD-02",
+  "C12-AOD-03",
+  "C12-AOD-04",
+  "C12-AOD-05",
+  "C12-AOD-06",
+  "C12-INT-01",
+  "C12-INT-02",
+  "C12-INT-03",
+  "C12-INT-04",
+  "C12-INT-05",
+  "C12-INT-06",
+  "C12-INT-07",
+  "C12-INT-08",
+  "C12-INT-09",
+  "C12-INT-10",
+  "C12-INT-11",
+  "C12-INT-12",
+  "C12-INT-13",
+  "C12-INT-14",
+  "C12-INT-15",
+  "C12-AOI-01",
+  "C12-AOI-02",
+  "C12-DE-01",
+  "C12-DE-02",
+  "C12-DE-03",
+  "C12-DE-04",
+  "C12-DE-05",
+  "C12-VEC-02",
+  "C12-VEC-03",
+  "C12-VEC-04",
+  "C12-VEC-05",
+  "C12-VEC-06",
+  "C12-VEC-07",
+  "C12-VEC-08",
+  "C12-VEC-09",
+  "C12-3DG-01",
+  "C12-3DG-02",
+  "C12-3DG-03",
+  "C12-3DG-04",
+  "C12-3DG-05",
+  "C12-LP-01",
+  "C12-LP-02",
+  "C12-LP-03",
+  "C12-PRB-01",
+  "C12-PRB-02",
+  "C12-PRB-03",
+  "C12-PRB-04",
+  "C12-PRB-05",
+  "C12-PRB-06"
+ ],
+ "representationCompleteness": [
+  {
+   "unitId": "C12-REL-05",
+   "required": 1,
+   "modelValid": 1,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-01",
+   "required": 1,
+   "modelValid": 1,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-02",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-03",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-04",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-VEC-01",
+   "required": 1,
+   "modelValid": 1,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-REL-01",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-REL-02",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-REL-03",
+   "required": 1,
+   "modelValid": 1,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-REL-04",
+   "required": 1,
+   "modelValid": 1,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-REL-06",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-ITF-01",
+   "required": 1,
+   "modelValid": 1,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-ITF-02",
+   "required": 1,
+   "modelValid": 1,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-ITF-03",
+   "required": 6,
+   "modelValid": 6,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-05",
+   "required": 1,
+   "modelValid": 1,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-06",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-07",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-08",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-MAT-09",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-DET-01",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-DET-02",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-DET-03",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-DET-04",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-DET-05",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-DET-06",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  },
+  {
+   "unitId": "C12-DET-07",
+   "required": 0,
+   "modelValid": 0,
+   "rendererAndBrowser": "inspection/CLASS12_PILOT_BROWSER_QA.c12_22{,.firefox,.webkit}.json (29 artifacts x 5 viewports x 3 engines, served build identified) and qa-results/c12_22-browser/ALL_FAMILY_PRESENCE.txt"
+  }
+ ],
+ "sourceAlignment": [
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_relation_types_lesson",
+   "sourceKind": "official_section",
+   "scope": "1.2",
+   "reference": "lemh101 pp1–3 (§1.1 the definition of a relation; §1.2 empty and universal relations, reflexive, symmetric and transitive relations); class12-source/inspection/readings/ch01.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_relation_rules_lesson",
+   "sourceKind": "official_section",
+   "scope": "1.2",
+   "reference": "lemh101 pp2–7 (§1.2 relations given by a rule, Fig 1.1, Exercise 1.1); class12-source/inspection/readings/ch01.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_2_equivalence_lesson",
+   "sourceKind": "official_section",
+   "scope": "1.2",
+   "reference": "lemh101 pp3–7 (§1.2: the definition of an equivalence relation, its examples and equivalence classes); class12-source/inspection/readings/ch01.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_3_one_one_lesson",
+   "sourceKind": "official_section",
+   "scope": "1.3",
+   "reference": "lemh101 pp7–11 (§1.3: the definition of one-one, Fig 1.2, Figs 1.3–1.4; Exercise 1.2, the signum function); class12-source/inspection/readings/ch01.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_3_onto_bijective_lesson",
+   "sourceKind": "official_section",
+   "scope": "1.3",
+   "reference": "lemh101 pp7–11 (§1.3: the definitions of onto and bijective, Fig 1.2, Exercise 1.2); class12-source/inspection/readings/ch01.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_4_f1_composition_lesson",
+   "sourceKind": "scope_fragment",
+   "scope": "1.4/F1",
+   "reference": "lemh101 p12 (Definition 8, Fig 1.5, Examples 15–16); class12-source/inspection/readings/ch01.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "sourceKind": "scope_fragment",
+   "scope": "1.4/F2",
+   "reference": "lemh101 p12 onwards (§1.4 fragment F2: Definition 9, invertible exactly when one-one and onto, with Example 17); class12-source/inspection/readings/ch01.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+   "sourceKind": "official_section",
+   "scope": "2.2",
+   "reference": "lemh102 pp1–8 (folios 18–25): §2.1 recall that an inverse needs a bijection; §2.2 restrictions of the six functions, their inverses, the principal value branches and the table on folio 25; the Note on folio 26 distinguishing sin⁻¹ x from (sin x)⁻¹; class12-source/inspection/readings/ch02.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_principal_values_lesson",
+   "sourceKind": "official_section",
+   "scope": "2.2",
+   "reference": "lemh102 pp2–9 (folios 19–26): principal value branches, the Note on principal values and Examples 1–2; with §2.3 fragment F1 (folio 27: sin(sin⁻¹ x) = x on [−1, 1] and sin⁻¹(sin x) = x on [−π/2, π/2]) and Miscellaneous Example 6 (folio 30: sin⁻¹(sin 3π/5)); class12-source/inspection/readings/ch02.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+   "sourceKind": "official_section",
+   "scope": "2.2",
+   "reference": "lemh102 pp2–8 (folios 19–25): Remarks (i)–(ii) on folio 20 (the graph of an inverse is the reflection in y = x, obtained by interchanging the axes) and Fig 2.1–2.6; class12-source/inspection/readings/ch02.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_2_matrix_order_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.2",
+   "reference": "lemh103 pp1–5 (folios 34–38): §3.2, Definition 1, §3.2.1, Examples 1–3; class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_types_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.3",
+   "reference": "lemh103 pp6–8 (folios 39–41): §3.3 (i)–(vii); class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_3_1_equality_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.3.1",
+   "reference": "lemh103 pp8–9 (folios 41–42): §3.3.1, Definition 2, Examples 4–5; class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_1_addition_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.4.1",
+   "reference": "lemh103 pp10–14 (folios 43–47): §3.4.1, Example 6, Note; negative and difference; §3.4.3; class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_2_scalar_multiple_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.4.2",
+   "reference": "lemh103 pp11–15 (folios 44–48): §3.4.2, §3.4.4, Examples 7–8; class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.4.5",
+   "reference": "lemh103 pp17–20 (folios 50–53): §3.4.5, the motivating price example, the definition cᵢₖ = aᵢ₁ b₁ₖ + … + aᵢₙ bₙₖ, L-3.ROWBYCOL (folio 52), Example 12 and the Remark; class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_4_6_product_properties_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.4.6",
+   "reference": "lemh103 pp20–24 (folios 53–57): the Remark and Examples 13–15 at the end of §3.4.5 (non-commutativity, diagonal matrices, a zero product); §3.4.6 (associative, distributive, identity), Examples 16–18; class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_5_transpose_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.5",
+   "reference": "lemh103 pp28–30 (folios 61–63): §3.5 Definition 3, §3.5.1 (properties stated without proof), Examples 20–21; class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_6_symmetric_skew_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.6",
+   "reference": "lemh103 pp30–33 (folios 63–66): §3.6 Definitions 4–5, Theorem 1 and Theorem 2 with proofs, Example 22 (ERR-14 at folio 66); class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s3_7_invertible_lesson",
+   "sourceKind": "official_section",
+   "scope": "3.7",
+   "reference": "lemh103 pp35–36 (folios 68–69): §3.7 Definition 6 with its 2 × 2 example, the Note on rectangular matrices, Theorems 3 and 4 with proofs; class12-source/inspection/readings/ch03.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_2_order_one_two_lesson",
+   "sourceKind": "official_section",
+   "scope": "4.2.2",
+   "reference": "lemh104 pp1–2 (folios 76–77): §4.1 (a system written as a matrix equation), §4.2 (the determinant as a number attached to a square matrix; notation |A|, det A, Δ; the Remarks that |A| is not a modulus and that only square matrices have determinants), §4.2.1, §4.2.2 and Examples 1–2; class12-source/inspection/readings/ch04.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "sourceKind": "official_section",
+   "scope": "4.2.3",
+   "reference": "lemh104 pp2–6 (folios 77–81): expansion along R1, R2 and C1 shown equal; the Remarks; Examples 3–5. Exercise headings on folio 100 carry stale references (ERR-18); properties of determinants are not in this edition; class12-source/inspection/readings/ch04.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_3_triangle_area_lesson",
+   "sourceKind": "official_section",
+   "scope": "4.3",
+   "reference": "lemh104 pp7–8 (folios 82–83): §4.3, the Remarks, Example 6, Example 7 (a line through two points via a zero-area determinant; an unknown coordinate from a given area); class12-source/inspection/readings/ch04.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_4_minors_cofactors_lesson",
+   "sourceKind": "official_section",
+   "scope": "4.4",
+   "reference": "lemh104 pp9–12 (folios 84–87): Definition 1 (Mᵢⱼ), Definition 2 (Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ), Examples 8–11; the Remark on folio 85 that names \"Example 21\" refers to Example 10 on the same page (ERR-15); class12-source/inspection/readings/ch04.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_5_adjoint_lesson",
+   "sourceKind": "official_section",
+   "scope": "4.5.1",
+   "reference": "lemh104 pp12–14 (folios 87–89): Definition 3, Example 12, the Remark with L-4.ADJ2, Theorem 1 and its verification; class12-source/inspection/readings/ch04.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_5_inverse_lesson",
+   "sourceKind": "official_section",
+   "scope": "4.5",
+   "reference": "lemh104 pp14–18 (folios 89–93): Definitions 4–5, Theorems 2–4, Examples 13–15; class12-source/inspection/readings/ch04.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_6_consistency_lesson",
+   "sourceKind": "official_section",
+   "scope": "4.6",
+   "reference": "lemh104 pp18–20 (folios 93–95): definitions, Note, Case I, Case II; no worked example of a singular system appears (obligation II.2#05); class12-source/inspection/readings/ch04.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s4_6_1_inverse_method_lesson",
+   "sourceKind": "official_section",
+   "scope": "4.6.1",
+   "reference": "lemh104 pp19–24 (folios 94–99): Case I; Examples 16–18; Miscellaneous Example 19 (folios 98–99). Example 18 and Example 19 carry rendering defects (ERR-16, ERR-17): this lesson does not reuse their renderings; class12-source/inspection/readings/ch04.json"
+  },
+  {
+   "contentArtifactId": "ncert_lemh2_s10_2_vectors_lesson",
+   "sourceKind": "official_section",
+   "scope": "10.2",
+   "reference": "lemh204 pp1–3 (folios 338–340): §10.1, §10.2, Definition 1, Fig 10.1, Fig 10.2; class12-source/inspection/readings/ch10.json"
+  }
+ ],
+ "reviewReadiness": "NOT_ASSESSED — no human review packet is built for Class 12",
+ "aiReview": "CLASS12_PILOT_AI_REVIEW.json (c12.17, the seven pilot artifacts), CLASS12_RELATIONS_AI_REVIEW.c12_18.json (c12.18, the six new artifacts and the changed REL-05 artifact) CLASS12_RELATIONS_AI_REVIEW.c12_19.json (c12.19, the seven Chapter 1 artifacts) CLASS12_INVERSE_TRIG_AI_REVIEW.c12_20.json (c12.20, the Chapter 2 artifacts) and CLASS12_MATRICES_AI_REVIEW.c12_22.json (c12.22, the five Chapter 3 completion artifacts): AI instructional reviews, NOT human review; they change no lifecycle state",
+ "humanReviewLifecycle": {
+  "sent": 0,
+  "reviewed": 0,
+  "adjudicated": 0
+ },
+ "publication": {
+  "published": 0,
+  "deployed": false
+ },
+ "status": "26_OF_26_AUTHORIZED_UNITS_MATERIALLY_AUTHORED"
+}

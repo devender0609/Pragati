@@ -1,0 +1,387 @@
+[p19:33] 7.4 Integrals of Some Particular Functions
+[p19:34] In this section, we mention below some important formulae of integrals and apply them
+[p19:35] for integrating many other related standard integrals:
+[p19:36]             dx        1      x–a
+[p19:37]  (1) ∫ 2         2
+[p19:38]                    =     log      +C
+[p19:39]           x –a       2 a     x +a
+[p20:0]            dx            1        a+x
+[p20:1]  (2)   ∫ a 2 – x 2 = 2a log a – x + C
+[p20:2]            dx         1               x
+[p20:3]        ∫ x 2 + a 2 = a tan
+[p20:4]                               –1
+[p20:5]  (3)                                    +C
+[p20:6]                                       a
+[p20:7]               dx
+[p20:8]        ∫ x 2 – a 2 = log x + x – a + C
+[p20:9]                                            2     2
+[p20:10]  (4)
+[p20:11]               dx             –1 x
+[p20:12]  (5)   ∫ a 2 – x 2 = sin          a
+[p20:13]                                       +C
+[p20:14]               dx
+[p20:15]        ∫ x 2 + a 2 = log x + x + a + C
+[p20:16]                                            2     2
+[p20:17]  (6)
+[p20:18]        We now prove the above results:
+[p20:19]                       1              1
+[p20:20]  (1) We have               =
+[p20:21]                      2
+[p20:22]                     x –a 2
+[p20:23]                              (x – a ) (x + a )
+[p20:24]                                        1  (x + a) – (x – a)  1  1      1 
+[p20:25]                                                             =        –
+[p20:26]                                       2a  (x – a) (x + a)  2a  x – a x + a 
+[p20:27]                                                                  
+[p20:28]                                   =
+[p20:29]                              dx           1         dx      dx 
+[p20:30]        Therefore,    ∫ x2 – a 2 = 2a  ∫ x – a – ∫ x + a 
+[p20:31]                                            1
+[p20:32]                                       =      [log | (x – a)| – log | (x + a)|] + C
+[p20:33]                                           2a
+[p20:34]                                            1     x–a
+[p20:35]                                       =      log     +C
+[p20:36]                                           2a     x+a
+[p20:37]  (2) In view of (1) above, we have
+[p20:38]            1      1  (a + x) + (a − x)    1  1     1 
+[p20:39]                 =                       =        +
+[p20:40]           2
+[p20:41]          a –x 2
+[p20:42]                   2a  (a + x) (a − x)  2a  a − x a + x 
+[p20:43]                                               
+[p21:0]                      dx          1     dx         dx 
+[p21:1]    Therefore,    ∫ a 2 – x 2 = 2a  ∫ a − x + ∫ a + x 
+[p21:2]                                 1
+[p21:3]                              =    [ − log | a − x | + log | a + x |] + C
+[p21:4]                                2a
+[p21:5]                                 1       a+ x
+[p21:6]                              =    log           +C
+[p21:7]                                2a       a−x
+[p21:8] ANote The technique used in (1) will be explained in Section 7.5.
+[p21:9] (3) Put x = a tan θ. Then dx = a sec2 θ dθ.
+[p21:10]                        dx
+[p21:11]     Therefore,     ∫ x2 + a2 =
+[p21:12]                                        1        1         1    x
+[p21:13]                                        a ∫
+[p21:14]                                          = dθ = θ + C = tan – 1 + C
+[p21:15]                                                  a        a    a
+[p21:16] (4) Let x = a sec θ. Then dx = a sec θ tan θ d θ.
+[p21:17]                             dx             a secθ tanθ dθ
+[p21:18]     Therefore,         ∫ x 2 − a 2 = ∫ a2 sec2θ − a2
+[p21:19]                                          = ∫ secθ dθ = log secθ + tanθ + C1
+[p21:20]                                                  x   x2
+[p21:21]                                          = log     +    – 1 + C1
+[p21:22]                                                  a   a2
+[p21:23]                                          = log x + x – a − log a + C1
+[p21:24]                                                     2   2
+[p21:25]                                          = log x + x – a + C , where C = C1 – log |a|
+[p21:26]                                                     2   2
+[p21:27] (5) Let x = a sinθ. Then dx = a cosθ dθ.
+[p21:28]                                  dx               a cosθ dθ
+[p21:29]     Therefore,             ∫ a2 − x 2 = ∫ a2 – a 2 sin 2θ
+[p21:30]                                                                 –1 x
+[p21:31]                                          = ∫ dθ = θ + C = sin           +C
+[p21:32]                                                                     a
+[p21:33] (6) Let x = a tan θ. Then dx = a sec2 θ dθ.
+[p21:34]                                  dx               a sec 2θ dθ
+[p21:35]     Therefore,            ∫ x 2 + a 2 = ∫ a 2 tan 2θ + a 2
+[p21:36]                                          =   ∫ secθ dθ = log (secθ + tanθ) + C1
+[p22:0]                                              x   x2
+[p22:1]                                      = log     +    + 1 + C1
+[p22:2]                                              a   a2
+[p22:3]                                                     2
+[p22:4]                                      = log x + x + a − log | a | + C1
+[p22:5]                                                 2
+[p22:6]                                                     2
+[p22:7]                                      = log x + x + a + C, where C = C1 – log |a|
+[p22:8]                                                 2
+[p22:9]       Applying these standard formulae, we now obtain some more formulae which
+[p22:10]       are useful from applications point of view and can be applied directly to evaluate
+[p22:11]       other integrals.
+[p22:12]                                  dx
+[p22:13]  (7) To find the integral ∫               , we write
+[p22:14]                               ax + bx + c
+[p22:15]                                  2
+[p22:16]                            2 b       c             b   c b2 
+[p22:17]                                                            2
+[p22:18]              2          a
+[p22:19]            ax + bx + c =   x +   x +      = a   x +     + –     
+[p22:20]                                a     a           2a   a 4a 2  
+[p22:21]                     b                                c b2
+[p22:22]                       = t so that dx = dt and writing – 2 = ± k . We find the
+[p22:23]                                                                2
+[p22:24]       Now, put x +
+[p22:25]                    2a                                a 4a
+[p22:26]                                   1    dt                              c b2 
+[p22:27]       integral reduced to the form ∫ 2     depending upon the sign of  – 2 
+[p22:28]                                   a t ± k2                             a 4a 
+[p22:29]       and hence can be evaluated.
+[p22:30]  (8) To find the integral of the type                      , proceeding as in (7), we
+[p22:31]       obtain the integral using the standard formulae.
+[p22:32]                                               px + q
+[p22:33]  (9) To find the integral of the type ∫                 dx , where p, q, a, b, c are
+[p22:34]                                            ax + bx + c
+[p22:35]                                                    2
+[p22:36]       constants, we are to find real numbers A, B such that
+[p22:37]                             d
+[p22:38]                  px + q = A    (ax 2 + bx + c) + B = A (2ax + b) + B
+[p22:39]                             dx
+[p22:40]       To determine A and B, we equate from both sides the coefficients of x and the
+[p22:41]       constant terms. A and B are thus obtained and hence the integral is reduced to
+[p22:42]       one of the known forms.
+[p23:0]                                                                               ( px + q) dx
+[p23:1] (10) For the evaluation of the integral of the type ∫                                        , we proceed
+[p23:2]                                                              ax 2 + bx + c
+[p23:3]         as in (9) and transform the integral into known standard forms.
+[p23:4]         Let us illustrate the above methods by some examples.
+[p23:5] Example 8 Find the following integrals:
+[p23:6]               dx                                dx
+[p23:7]  (i)    ∫ x 2 − 16              (ii)    ∫ 2x − x2
+[p23:8] Solution
+[p23:9]                           dx        dx    1    x–4
+[p23:10]  (i) We have ∫                 =∫ 2      = log     + C [by 7.4 (1)]
+[p23:11]                         x − 16
+[p23:12]                          2
+[p23:13]                                  x –4  2
+[p23:14]                                           8    x+4
+[p23:15]  (ii)
+[p23:16]         Put x – 1 = t. Then dx = dt.
+[p23:17]                                         dx                 dt
+[p23:18]         Therefore,             ∫ 2 x − x 2 = ∫ 1 – t 2 = sin – 1 (t ) + C                      [by 7.4 (5)]
+[p23:19]                                                  = sin
+[p23:20]                                                           –1
+[p23:21]                                                                (x – 1) + C
+[p23:22] Example 9 Find the following integrals :
+[p23:23]                    dx                                dx                             dx
+[p23:24]  (i)    ∫ x2 − 6 x + 13         (ii)    ∫ 3x 2 + 13x − 10           (iii)   ∫ 5x2 − 2 x
+[p23:25] Solution
+[p23:26]  (i) We have x2 – 6x + 13 = x2 – 6x + 32 – 32 + 13 = (x – 3)2 + 4
+[p23:27]                                        dx                       1
+[p23:28]         So,                  ∫ x2 − 6 x + 13 = ∫ ( x – 3)2 + 22 dx
+[p23:29]         Let                                 x – 3 = t. Then dx = dt
+[p23:30]                                        dx                  dt         1      –1 t
+[p23:31]         Therefore,           ∫ x2 − 6 x + 13 = ∫ t 2 + 22 = 2 tan               2
+[p23:32]                                                                                     +C         [by 7.4 (3)]
+[p23:33]                                                       1         x–3
+[p23:34]                                                  =      tan – 1     +C
+[p23:35]                                                       2          2
+[p24:0]  (ii) The given integral is of the form 7.4 (7). We write the denominator of the integrand,
+[p24:1]                                         2 13x 10 
+[p24:2]                   3 x 2 + 13x – 10 = 3  x +   – 
+[p24:3]                                             3  3
+[p24:4]                                            13   17  
+[p24:5]                                                  2       2
+[p24:6]                                    = 3  x + 6  –  6   (completing the square)
+[p24:7]                                                 
+[p24:8]                        dx            1                 dx
+[p24:9]       Thus      ∫ 3x 2 + 13x − 10 = 3 ∫               2
+[p24:10]                                               13   17 
+[p24:11]                                                                 2
+[p24:12]                                           x +  − 
+[p24:13]                                               6  6
+[p24:14]                 13
+[p24:15]       Put x +      = t . Then dx = dt.
+[p24:16]                  6
+[p24:17]                               dx               1           dt
+[p24:18]       Therefore,      ∫ 3x 2 + 13x − 10 = 3 ∫ 2  17 2
+[p24:19]                                                    t − 
+[p24:20]                                                        6
+[p24:21]                                                              17
+[p24:22]                                                                 t–
+[p24:23]                                                    1          6 +C
+[p24:24]                                            =          log         1            [by 7.4 (i)]
+[p24:25]                                                    17        17
+[p24:26]                                              3× 2×        t+
+[p24:27]                                                     6         6
+[p24:28]                                                       13 17
+[p24:29]                                                         –  x+
+[p24:30]                                               1        6 6 +C
+[p24:31]                                            =    log          1
+[p24:32]                                              17       13 17
+[p24:33]                                                     x+ +
+[p24:34]                                                        6 6
+[p24:35]                                                 1     6x − 4
+[p24:36]                                            =      log          + C1
+[p24:37]                                                17     6 x + 30
+[p24:38]                                                 1     3x − 2        1   1
+[p24:39]                                            =      log        + C1 + log
+[p24:40]                                                17      x+5         17   3
+[p24:41]                                                 1     3x − 2                      1   1
+[p24:42]                                            =      log        + C , where C = C1 + log
+[p24:43]                                                17      x+5                       17   3
+[p25:0]                           dx                   dx
+[p25:1] (iii) We have ∫           2
+[p25:2]                                    =∫
+[p25:3]                       5x − 2 x                     2x 
+[p25:4]                                             5 x2 –    
+[p25:5]                                                    5 
+[p25:6]                                         1        dx
+[p25:7]                                    =
+[p25:8]                                          5
+[p25:9]                                            ∫      2     2
+[p25:10]                                                           (completing the square)
+[p25:11]                                                1 1
+[p25:12]                                              x–  – 
+[p25:13]                                                5 5
+[p25:14]                  1
+[p25:15]        Put x –     = t . Then dx = dt.
+[p25:16]                  5
+[p25:17]                                    dx               1            dt
+[p25:18]        Therefore,              ∫ 5x2 − 2 x =         5
+[p25:19]                                                        ∫                 2
+[p25:20]                                                                    1
+[p25:21]                                                               t2 –  
+[p25:22]                                                                    5
+[p25:23]                                                                               2
+[p25:24]                                                  1                1
+[p25:25]                                                =    log t + t 2 –               +C        [by 7.4 (4)]
+[p25:26]                                                   5               5
+[p25:27]                                                     1                1        2x
+[p25:28]                                                =           log x –     + x2 –    +C
+[p25:29]                                                        5             5        5
+[p25:30] Example 10 Find the following integrals:
+[p25:31]              x+2                                    x+3
+[p25:32]  (i)   ∫ 2 x 2 + 6 x + 5 dx         (ii)     ∫ 5 − 4 x – x2 dx
+[p25:33] Solution
+[p25:34]  (i) Using the formula 7.4 (9), we express
+[p25:35]        x+2= A
+[p25:36]                   d
+[p25:37]                  dx
+[p25:38]                       (                 )
+[p25:39]                      2 x 2 + 6 x + 5 + B = A (4 x + 6) + B
+[p25:40]        Equating the coefficients of x and the constant terms from both sides, we get
+[p25:41]                                                     1        1
+[p25:42]        4A = 1 and 6A + B = 2 or              A=       and B = .
+[p25:43]                                                     4        2
+[p25:44]                                   x+2              1         4x + 6           1        dx
+[p25:45]        Therefore,         ∫ 2 x 2 + 6 x + 5 = 4 ∫ 2 x 2 + 6 x + 5 dx + 2 ∫ 2x 2 + 6 x + 5
+[p25:46]                                                    1     1
+[p25:47]                                                =     I1 + I2          (say)                      ... (1)
+[p25:48]                                                    4     2
+[p26:0]       In I1, put 2x2 + 6x + 5 = t, so that (4x + 6) dx = dt
+[p26:1]                                                  dt
+[p26:2]       Therefore,                      I1 = ∫        = log t + C1
+[p26:3]                                                  t
+[p26:4]                                             = log | 2 x + 6 x + 5 | + C1
+[p26:5]                                                        2
+[p26:6]                                                                                      ... (2)
+[p26:7]                                                      dx        1      dx
+[p26:8]       and                             I2 = ∫                  = ∫
+[p26:9]                                                  2 x + 6 x + 5 2 x 2 + 3x + 5
+[p26:10]                                                    2
+[p26:11]                                                                             2
+[p26:12]                                                 1          dx
+[p26:13]                                             =     ∫
+[p26:14]                                                 2          2
+[p26:15]                                                           3 1
+[p26:16]                                                                  2
+[p26:17]                                                      x +     +
+[p26:18]                                                              
+[p26:19]                                                          2 2
+[p26:20]                 3
+[p26:21]       Put x +     = t , so that dx = dt, we get
+[p26:22]                 2
+[p26:23]                                    1      dt        1
+[p26:24]                             I2 =     ∫
+[p26:25]                                    2 2 1     2 =    1
+[p26:26]                                                         tan –1 2t + C 2         [by 7.4 (3)]
+[p26:27]                                        t +       2×
+[p26:28]                                            2        2
+[p26:29]                                    –1    3
+[p26:30]                              = tan 2  x +  + C2 = tan ( 2 x + 3 ) + C 2
+[p26:31]                                                        –1
+[p26:32]                                                                                      ... (3)
+[p26:33]                                          2 
+[p26:34]       Using (2) and (3) in (1), we get
+[p26:35]             x+2             1                          1
+[p26:36]       ∫ 2 x 2 + 6 x + 5 dx = 4 log 2 x + 6 x + 5 + 2 tan ( 2x + 3) + C
+[p26:37]                                       2                     –1
+[p26:38]                                           C1 C2
+[p26:39]       where,                          C=     +
+[p26:40]                                           4     2
+[p26:41]  (ii) This integral is of the form given in 7.4 (10). Let us express
+[p26:42]                  d
+[p26:43]       x+3= A        (5 – 4 x – x 2 ) + B = A (– 4 – 2x) + B
+[p26:44]                 dx
+[p26:45]       Equating the coefficients of x and the constant terms from both sides, we get
+[p26:46]                                                        1
+[p26:47]       – 2A = 1 and – 4 A + B = 3, i.e., A = –            and B = 1
+[p26:48]                                                        2
+[p27:0]                            x+3                        1       ( – 4 – 2 x ) dx                  dx
+[p27:1]        Therefore,     ∫ 5 − 4x − x 2 dx = – 2 ∫ 5 − 4 x − x2 + ∫ 5 − 4 x − x2
+[p27:2]                                                       1
+[p27:3]                                               = –       I +I                                               ... (1)
+[p27:4]                                                       2 1 2
+[p27:5]        In I1, put 5 – 4x – x2 = t, so that (– 4 – 2x) dx = dt.
+[p27:6]                                                       ( – 4 − 2 x ) dx           dt
+[p27:7]        Therefore,                        I1 =        ∫ 5 − 4 x − x 2 = ∫ t = 2 t + C1
+[p27:8]                                               = 2 5 – 4 x – x 2 + C1                                       ... (2)
+[p27:9]                                                                dx                         dx
+[p27:10]        Now consider                   I2 = ∫                               =∫
+[p27:11]                                                        5 − 4x − x      2
+[p27:12]                                                                                   9 – (x + 2) 2
+[p27:13]        Put x + 2 = t, so that dx = dt.
+[p27:14]                                                           dt         t
+[p27:15]        Therefore,                     I2 = ∫                = sin – 1 + C 2                          [by 7.4 (5)]
+[p27:16]                                                        3 −t
+[p27:17]                                                           2      2   3
+[p27:18]                                                        –1 x + 2
+[p27:19]                                               = sin                  + C2                                  ... (3)
+[p27:20]                                                                 3
+[p27:21]        Substituting (2) and (3) in (1), we obtain
+[p27:22]              x+3                                          –1 x + 2                                   C1
+[p27:23]        ∫ 5 – 4 x – x 2 = – 5 – 4x – x + sin                          + C , where C = C2 –
+[p27:24]                                              2
+[p27:25]                                                                  3                                   2
+[p27:26]                                     EXERCISE 7.4
+[p27:27]      Integrate the functions in Exercises 1 to 23.
+[p27:28]         3x 2                             1                                            1
+[p27:29] 1.                            2.                                      3.
+[p27:30]        x6 + 1                       1 + 4x       2
+[p27:31]                                                                                 (2 – x) +1
+[p27:32]                                                                                            2
+[p27:33]             1                       3x                                     x2
+[p27:34] 4.                            5.                                      6.
+[p27:35]          9 – 25 x 2              1 + 2x4                                 1 − x6
+[p27:36]          x –1                            x2                                      sec 2 x
+[p27:37] 7.                            8.                                      9.
+[p27:38]          x2 – 1                     x6 + a6                                     tan 2 x + 4
+[p28:0]                     1                     1                                     1
+[p28:1] 10.                             11.                               12.
+[p28:2]          x + 2x + 2
+[p28:3]             2                         9x + 6x + 5
+[p28:4]                                         2
+[p28:5]                                                                           7 – 6 x – x2
+[p28:6]                      1                        1                                     1
+[p28:7] 13.                             14.                               15.
+[p28:8]          ( x – 1)( x – 2 )             8 + 3x – x       2
+[p28:9]                                                                          ( x – a )( x – b )
+[p28:10]             4x + 1                     x+2                                 5x − 2
+[p28:11] 16.                             17.                               18.
+[p28:12]          2x + x – 3
+[p28:13]                 2                       2
+[p28:14]                                        x –1                             1 + 2x + 3x2
+[p28:15]                 6x + 7                  x+2                                    x+2
+[p28:16] 19.                             20.                               21.
+[p28:17]          ( x – 5 )( x – 4 )            4x – x     2
+[p28:18]                                                                           x + 2x + 3
+[p28:19]                                                                            2
+[p28:20]          x+3                                5x + 3
+[p28:21] 22.                             23.                          .
+[p28:22]        x – 2x − 5
+[p28:23]         2
+[p28:24]                                        x + 4 x + 10
+[p28:25]                                         2
+[p28:26] Choose the correct answer in Exercises 24 and 25.
+[p28:27]                     dx
+[p28:28] 24.    ∫ x 2 + 2 x + 2 equals
+[p28:29]       (A) x tan–1 (x + 1) + C                  (B) tan–1 (x + 1) + C
+[p28:30]       (C) (x + 1) tan–1x + C                   (D) tan–1x + C
+[p28:31]                     dx
+[p28:32] 25.    ∫ 9 x − 4 x 2 equals
+[p28:33]                 1 –1  9 x − 8                             1         8x − 9 
+[p28:34]       (A)         sin         +C                (B)         sin –1         +C
+[p28:35]                 9      8                                  2         9 
+[p28:36]                 1 –1  9 x − 8                             1         9x − 8 
+[p28:37]       (C)         sin         +C             (D)            sin –1         +C
+[p28:38]                 3      8                                  2         9 
