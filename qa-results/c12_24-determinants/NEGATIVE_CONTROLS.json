@@ -1,0 +1,251 @@
+{
+ "generatedBy": "tools/class12/c1224NegativeControlLayers.py (checkpoint 132, c12.24)",
+ "rule": "A layer is credited only when exercised. Fixtures are isolated (jsdom DOM, or defects injected into the served page only). No production evidence is mutated. Screenshot inspection is credited only for acceptance screenshots that were viewed, never for a planted defect.",
+ "retainedControls": [
+  {
+   "control": "c125 hidden matrix column (retained control)",
+   "runsWithExpectedProblem": 5,
+   "runs": 5,
+   "fires": true,
+   "file": "qa-results/c12_24-determinants/negative-controls/nc1224_1.json"
+  },
+  {
+   "control": "c12.22 product figure: hidden column of the left matrix (retained control)",
+   "runsWithExpectedProblem": 5,
+   "runs": 5,
+   "fires": true,
+   "file": "qa-results/c12_24-determinants/negative-controls/nc1224_2.json"
+  },
+  {
+   "control": "c12.23 clipped matrix column (retained control)",
+   "runsWithExpectedProblem": 5,
+   "runs": 5,
+   "fires": true,
+   "file": "qa-results/c12_24-determinants/negative-controls/nc1224_3.json"
+  }
+ ],
+ "defects": [
+  {
+   "defect": "missing determinant entry",
+   "modelValidator": {
+    "notApplicable": "entries come from the matrix; a hole is refused by assertNumericMatrix"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · missing determinant entry"
+   },
+   "browserWalkthrough": {
+    "control": "missing determinant entry",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_4.json"
+   }
+  },
+  {
+   "defect": "missing determinant bar",
+   "modelValidator": {
+    "notApplicable": "rendering"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · missing determinant bar"
+   },
+   "browserWalkthrough": {
+    "control": "missing determinant bar",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_5.json"
+   }
+  },
+  {
+   "defect": "determinant bars drawn as brackets",
+   "modelValidator": {
+    "notApplicable": "rendering"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · bars drawn as brackets"
+   },
+   "browserWalkthrough": {
+    "control": "determinant bars drawn as matrix brackets",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_6.json"
+   }
+  },
+  {
+   "defect": "wrong deleted row or column",
+   "modelValidator": {
+    "notApplicable": "derived from the term position"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · wrong deleted row"
+   },
+   "browserWalkthrough": {
+    "control": "wrong deleted row or column",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_7.json"
+   }
+  },
+  {
+   "defect": "wrong pivot highlight",
+   "modelValidator": {
+    "notApplicable": "derived from the term position"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · wrong pivot highlight"
+   },
+   "browserWalkthrough": {
+    "control": "wrong pivot highlight",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_8.json"
+   }
+  },
+  {
+   "defect": "minor array differs from the surviving entries",
+   "modelValidator": {
+    "notApplicable": "the minor is computed by expansion()"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · minor array ≠ surviving entries"
+   },
+   "browserWalkthrough": {
+    "control": "minor array differs from the surviving entries",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_9.json"
+   }
+  },
+  {
+   "defect": "wrong minor value",
+   "modelValidator": {
+    "notApplicable": "computed"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · wrong minor value"
+   },
+   "browserWalkthrough": {
+    "notExercised": "covered in the browser by the same check as the minor array and the term value; no separate run"
+   }
+  },
+  {
+   "defect": "wrong cofactor sign",
+   "modelValidator": {
+    "notApplicable": "computed"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · wrong cofactor sign"
+   },
+   "browserWalkthrough": {
+    "control": "wrong cofactor sign",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_10.json"
+   }
+  },
+  {
+   "defect": "written total inconsistent",
+   "modelValidator": {
+    "notApplicable": "computed"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · written total inconsistent"
+   },
+   "browserWalkthrough": {
+    "control": "written total inconsistent with the terms",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_11.json"
+   }
+  },
+  {
+   "defect": "omitted term panel",
+   "modelValidator": {
+    "test": "validateDeterminantExpansion / validateTriangleArea / validateMatrixEquation (every Chapter 4 visual validates: C1224 Lessons B1)"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · omitted term panel"
+   },
+   "browserWalkthrough": {
+    "control": "omitted term panel",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_12.json"
+   }
+  },
+  {
+   "defect": "clipped determinant column at 320 px",
+   "modelValidator": {
+    "notApplicable": "layout"
+   },
+   "componentTest": {
+    "notExercised": "jsdom computes no layout"
+   },
+   "browserWalkthrough": {
+    "control": "clipped determinant column (320 px and every width)",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_13.json"
+   }
+  },
+  {
+   "defect": "wrong area",
+   "modelValidator": {
+    "notApplicable": "computed by triangleArea"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · wrong area"
+   },
+   "browserWalkthrough": {
+    "control": "wrong area",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_14.json"
+   }
+  },
+  {
+   "defect": "collinear points drawn as a triangle",
+   "modelValidator": {
+    "notApplicable": "the shape is chosen from the exact collinearity"
+   },
+   "componentTest": {
+    "test": "v0840C1224Lessons P1 · collinear points drawn as a triangle"
+   },
+   "browserWalkthrough": {
+    "control": "collinear points drawn as a triangle",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_15.json"
+   }
+  },
+  {
+   "defect": "missing equation",
+   "modelValidator": {
+    "test": "validateDeterminantExpansion / validateTriangleArea / validateMatrixEquation (every Chapter 4 visual validates: C1224 Lessons B1)"
+   },
+   "componentTest": {
+    "notExercised": "no component case; the walker check counts equations"
+   },
+   "browserWalkthrough": {
+    "control": "missing equation",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_24-determinants/negative-controls/nc1224_16.json"
+   }
+  }
+ ],
+ "allBrowserControlsFire": true,
+ "allDefectsDetectedByAnExercisedLayer": true
+}

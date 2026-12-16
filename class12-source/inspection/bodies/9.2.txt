@@ -1,0 +1,134 @@
+[p1:25] 9.2 Basic Concepts
+[p1:26] We are already familiar with the equations of the type:
+[p1:27]                          x2 – 3x + 3 = 0                                            ... (1)
+[p1:28]                        sin x + cos x = 0                                            ... (2)
+[p1:29]                                x+y=7                                                ... (3)
+[p2:0] Let us consider the equation:
+[p2:1]                   dy
+[p2:2]                 x     +y =0                                                           ... (4)
+[p2:3]                   dx
+[p2:4]     We see that equations (1), (2) and (3) involve independent and/or dependent variable
+[p2:5] (variables) only but equation (4) involves variables as well as derivative of the dependent
+[p2:6] variable y with respect to the independent variable x. Such an equation is called a
+[p2:7] differential equation.
+[p2:8]     In general, an equation involving derivative (derivatives) of the dependent variable
+[p2:9] with respect to independent variable (variables) is called a differential equation.
+[p2:10]     A differential equation involving derivatives of the dependent variable with respect
+[p2:11] to only one independent variable is called an ordinary differential equation, e.g.,
+[p2:12]                         3
+[p2:13]            d 2 y  dy 
+[p2:14]         2 2 +   = 0 is an ordinary differential equation                     .... (5)
+[p2:15]            dx     dx 
+[p2:16]     Of course, there are differential equations involving derivatives with respect to
+[p2:17] more than one independent variables, called partial differential equations but at this
+[p2:18] stage we shall confine ourselves to the study of ordinary differential equations only.
+[p2:19] Now onward, we will use the term ‘differential equation’ for ‘ordinary differential
+[p2:20] equation’.
+[p2:21]  A Note
+[p2:22]     1. We shall prefer to use the following notations for derivatives:
+[p2:23]        dy         d2y       d3y
+[p2:24]            = y ′ , 2 = y ′′, 3 = y ′′′
+[p2:25]        dx         dx        dx
+[p2:26]     2. For derivatives of higher order, it will be inconvenient to use so many dashes
+[p2:27]                                                                                      dn y
+[p2:28]         as supersuffix therefore, we use the notation yn for nth order derivative         .
+[p2:29]                                                                                      dx n
+[p2:30] 9.2.1. Order of a differential equation
+[p2:31] Order of a differential equation is defined as the order of the highest order derivative of
+[p2:32] the dependent variable with respect to the independent variable involved in the given
+[p2:33] differential equation.
+[p2:34]     Consider the following differential equations:
+[p2:35]                                     dy
+[p2:36]                                        = ex                                           ... (6)
+[p2:37]                                     dx
+[p3:0]                                  d2y
+[p3:1]                                       +y =0                                            ... (7)
+[p3:2]                                  dx 2
+[p3:3]                                        3
+[p3:4]                    d3y  2  d 2y 
+[p3:5]                    3 + x  2  = 0                                                   ... (8)
+[p3:6]                    dx      dx 
+[p3:7]      The equations (6), (7) and (8) involve the highest derivative of first, second and
+[p3:8] third order respectively. Therefore, the order of these equations are 1, 2 and 3 respectively.
+[p3:9] 9.2.2 Degree of a differential equation
+[p3:10] To study the degree of a differential equation, the key point is that the differential
+[p3:11] equation must be a polynomial equation in derivatives, i.e., y′, y″, y″′ etc. Consider the
+[p3:12] following differential equations:
+[p3:13]                              2
+[p3:14]              d 3 y  d 2 y  dy
+[p3:15]                   + 2 2  − + y = 0                                                   ... (9)
+[p3:16]              dx 3     dx  dx
+[p3:17]                       2
+[p3:18]                 dy   dy 
+[p3:19]                  +   − sin y = 0
+[p3:20]                               2
+[p3:21]                                                                                       ... (10)
+[p3:22]                   
+[p3:23]                  dx     dx
+[p3:24]                           dy        dy 
+[p3:25]                              + sin   = 0                                            ... (11)
+[p3:26]                           dx        dx 
+[p3:27]      We observe that equation (9) is a polynomial equation in y″′, y″ and y′, equation (10)
+[p3:28] is a polynomial equation in y′ (not a polynomial in y though). Degree of such differential
+[p3:29] equations can be defined. But equation (11) is not a polynomial equation in y′ and
+[p3:30] degree of such a differential equation can not be defined.
+[p3:31]     By the degree of a differential equation, when it is a polynomial equation in
+[p3:32] derivatives, we mean the highest power (positive integral index) of the highest order
+[p3:33] derivative involved in the given differential equation.
+[p3:34]      In view of the above definition, one may observe that differential equations (6), (7),
+[p3:35] (8) and (9) each are of degree one, equation (10) is of degree two while the degree of
+[p3:36] differential equation (11) is not defined.
+[p3:37]  ANote Order and degree (if defined) of a differential equation are always
+[p3:38]  positive integers.
+[p4:0] Example 1 Find the order and degree, if defined, of each of the following differential
+[p4:1] equations:
+[p4:2]                                                                    2
+[p4:3]         dy                                         d2y     dy   dy
+[p4:4]  (i)       − cos x = 0                      (ii) xy 2 + x   − y    =0
+[p4:5]         dx                                         dx      dx   dx
+[p4:6] (iii)   y ′′′ + y 2 + e y ′ = 0
+[p4:7] Solution
+[p4:8]                                                                                            dy
+[p4:9]  (i) The highest order derivative present in the differential equation is                     , so its
+[p4:10]                                                                                            dx
+[p4:11]                                                                                                   dy
+[p4:12]         order is one. It is a polynomial equation in y′ and the highest power raised to
+[p4:13]                                                                                                   dx
+[p4:14]         is one, so its degree is one.
+[p4:15]                                                                                  d2y
+[p4:16]  (ii) The highest order derivative present in the given differential equation is      , so
+[p4:17]                                                                                  dx 2
+[p4:18]                                                                        d2y      dy
+[p4:19]         its order is two. It is a polynomial equation in                  2 and    and the highest
+[p4:20]                                                                        dx       dx
+[p4:21]                                   d2y
+[p4:22]         power raised to                is one, so its degree is one.
+[p4:23]                                   dx 2
+[p4:24] (iii) The highest order derivative present in the differential equation is y′′′ , so its
+[p4:25]       order is three. The given differential equation is not a polynomial equation in its
+[p4:26]       derivatives and so its degree is not defined.
+[p4:27]                                              EXERCISE 9.1
+[p4:28] Determine order and degree (if defined) of differential equations given in Exercises
+[p4:29] 1 to 10.
+[p4:30]                                                                              4
+[p4:31]         d4y                                                           ds   d 2s
+[p4:32]   1.        + sin( y ′′′) = 0          2. y′ + 5y = 0             3.   + 3s 2 = 0
+[p4:33]         dx4                                                           dt   dt
+[p4:34]                  2
+[p4:35]       d2y       dy                                                  d2y
+[p4:36]   4.  2  + cos   = 0                                          5.         = cos3x + sin 3x
+[p4:37]       dx        dx                                                  dx 2
+[p4:38]   6. ( y ′′′) 2 + (y″)3 + (y′)4 + y5 = 0                          7. y′′′ + 2y″ + y′ = 0
+[p5:0]  8. y′ + y = ex           9. y″ + (y′)2 + 2y = 0 10. y″ + 2y′ + sin y = 0
+[p5:1] 11. The degree of the differential equation
+[p5:2]                3
+[p5:3]          d 2 y   dy 2  dy 
+[p5:4]          2  +   + sin   + 1 = 0 is
+[p5:5]          dx   dx       dx 
+[p5:6]     (A) 3               (B) 2              (C) 1                    (D) not defined
+[p5:7] 12. The order of the differential equation
+[p5:8]            d2y     dy
+[p5:9]         2x 2  2
+[p5:10]                 − 3 + y = 0 is
+[p5:11]            dx      dx
+[p5:12]        (A) 2           (B) 1                    (C) 0               (D) not defined

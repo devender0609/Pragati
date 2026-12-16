@@ -1,0 +1,345 @@
+{
+ "checkpoint": "135",
+ "harness": "isolated copy /tmp/mut135/pragati (src copied, node_modules linked); each mutation applied, the three calculus test files run, the file restored",
+ "testFiles": [
+  "src/curriculum/__tests__/v0840C1226CalculusModel.test.ts",
+  "src/curriculum/__tests__/v0840C1227CalculusHardening.test.ts",
+  "src/curriculum/__tests__/v0840C1226ContinuityLessons.test.tsx",
+  "src/curriculum/__tests__/v0840C1227ContinuityLessons.test.tsx"
+ ],
+ "baseline": "all four calculus test files passing before the run",
+ "summary": {
+  "controls": 23,
+  "detected": 22,
+  "undetected": [
+   "H05"
+  ],
+  "equivalentMutants": [
+   "H05"
+  ]
+ },
+ "note": "Re-run against the final c12.27 source (after the graph verifier, the point-label check and the Stage B lesson edits). An earlier attempt ran two harness processes against one copy and was discarded.",
+ "controls": [
+  {
+   "id": "M01",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "simplification loses the excluded point (restricted form defined everywhere)",
+   "layer": "mathematical model validation",
+   "detected": true,
+   "failingTests": [
+    "L2",
+    "O5",
+    "Z1",
+    "Z2"
+   ]
+  },
+  {
+   "id": "M02",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "a quotient evaluated at a zero denominator (returns 0)",
+   "layer": "semantic evaluation",
+   "detected": true,
+   "failingTests": [
+    "C3",
+    "D3",
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "L1",
+    "L3",
+    "O1",
+    "O3",
+    "O4",
+    "O6",
+    "Q1",
+    "Q2",
+    "Q3",
+    "R1",
+    "S1",
+    "S2",
+    "X1",
+    "X2"
+   ]
+  },
+  {
+   "id": "M03",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "overlapping incompatible piecewise conditions accepted",
+   "layer": "semantic validation",
+   "detected": true,
+   "failingTests": [
+    "R1",
+    "V2",
+    "V3"
+   ]
+  },
+  {
+   "id": "M04",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "wrong boundary branch (an open end treated as closed)",
+   "layer": "semantic validation / model",
+   "detected": true,
+   "failingTests": [
+    "L2",
+    "O5",
+    "V2",
+    "Z1",
+    "Z2"
+   ]
+  },
+  {
+   "id": "M05",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "a jump reported as continuous (side disagreement ignored)",
+   "layer": "mathematical model validation",
+   "detected": true,
+   "failingTests": [
+    "O3",
+    "O4",
+    "R1"
+   ]
+  },
+  {
+   "id": "M06",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "a wrong isolated point value ignored by continuity classification",
+   "layer": "mathematical model validation",
+   "detected": true,
+   "failingTests": [
+    "D1",
+    "O3",
+    "O4",
+    "R1"
+   ]
+  },
+  {
+   "id": "M07",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "a finite sample treated as proof of a limit (value at c ± 1/1000 reported as the limit)",
+   "layer": "mathematical model validation",
+   "detected": true,
+   "failingTests": [
+    "C1",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "G2",
+    "G3",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O6",
+    "Q1",
+    "R1",
+    "S2",
+    "X3",
+    "Z1"
+   ]
+  },
+  {
+   "id": "M08",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "a continuous corner reported as differentiable (one-sided derivatives not compared)",
+   "layer": "mathematical model validation",
+   "detected": true,
+   "failingTests": [
+    "D1",
+    "D5",
+    "G3",
+    "O4"
+   ]
+  },
+  {
+   "id": "M09",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "matching derivative formulas accepted at a discontinuity (each side uses its own limit instead of f(c))",
+   "layer": "model assertion (Theorem 3) + model validation",
+   "detected": true,
+   "failingTests": [
+    "D1",
+    "D2",
+    "D4",
+    "D5",
+    "O2",
+    "R1"
+   ]
+  },
+  {
+   "id": "M10",
+   "origin": "retained from c12.26 (re-anchored to the hardened code)",
+   "mutation": "an unsupported expression reported as mathematically undefined",
+   "layer": "mathematical model validation",
+   "detected": true,
+   "failingTests": [
+    "B1",
+    "D3",
+    "G2",
+    "L1",
+    "O6",
+    "R1"
+   ]
+  },
+  {
+   "id": "H01",
+   "origin": "new at c12.27",
+   "mutation": "compose drops the inner function when the outer function is constant (the c12.26 behaviour, D135-01)",
+   "layer": "expression semantics (composition)",
+   "detected": true,
+   "failingTests": [
+    "H3",
+    "K1",
+    "K3"
+   ]
+  },
+  {
+   "id": "H02",
+   "origin": "new at c12.27",
+   "mutation": "rational conversion forgets denominator restrictions (the c12.26 behaviour, D135-02)",
+   "layer": "rational conversion (domain tracking)",
+   "detected": true,
+   "failingTests": [
+    "K3",
+    "O2",
+    "O5",
+    "Q1",
+    "R1",
+    "Z1",
+    "Z2",
+    "Z3"
+   ]
+  },
+  {
+   "id": "H03",
+   "origin": "new at c12.27",
+   "mutation": "multiplication short-circuits on a zero factor (0·(1/x) defined at 0)",
+   "layer": "semantic evaluation (strictness)",
+   "detected": true,
+   "failingTests": [
+    "K2",
+    "Q1",
+    "Q2",
+    "Q3",
+    "R1",
+    "X2"
+   ]
+  },
+  {
+   "id": "H04",
+   "origin": "new at c12.27",
+   "mutation": "a power with exponent 0 skips its base (1 at a point where the base is undefined)",
+   "layer": "semantic evaluation (strictness)",
+   "detected": true,
+   "failingTests": [
+    "K2",
+    "Q1",
+    "R1"
+   ]
+  },
+  {
+   "id": "H05",
+   "origin": "new at c12.27",
+   "mutation": "side resolution replaces a zero modulus by a bare 0 (the argument's domain is dropped)",
+   "layer": "side resolution (domain tracking)",
+   "detected": false,
+   "failingTests": [],
+   "assessment": "EQUIVALENT_MUTANT: side resolution is used only for limits on a punctured neighbourhood; a non-zero restriction removes finitely many points (irrelevant to a limit), and an identically zero restriction (nowhere defined) is refused by ratLocalSign BEFORE the sign is used. given(0, a) is kept as defence in depth; no test can observe the difference, and none is claimed."
+  },
+  {
+   "id": "H06",
+   "origin": "new at c12.27",
+   "mutation": "cancellation keeps only the cancelled point as a gap (the c12.26 contract, D135-03)",
+   "layer": "domain-preserving cancellation",
+   "detected": true,
+   "failingTests": [
+    "Z2"
+   ]
+  },
+  {
+   "id": "H07",
+   "origin": "new at c12.27",
+   "mutation": "intermediate results stored in the bounded Rational (the c12.26 behaviour, D135-04)",
+   "layer": "exact arithmetic",
+   "detected": true,
+   "failingTests": [
+    "L1",
+    "R1",
+    "X1",
+    "X2"
+   ]
+  },
+  {
+   "id": "H08",
+   "origin": "new at c12.27",
+   "mutation": "the degree budget is not checked before a power is expanded (D135-05)",
+   "layer": "resource safeguard",
+   "detected": true,
+   "failingTests": [
+    "B1"
+   ]
+  },
+  {
+   "id": "H09",
+   "origin": "new at c12.27",
+   "mutation": "a sparse piece array is skipped instead of refused (D135-06)",
+   "layer": "piecewise validation",
+   "detected": true,
+   "failingTests": [
+    "R1",
+    "V2"
+   ]
+  },
+  {
+   "id": "H10",
+   "origin": "new at c12.27",
+   "mutation": "a validated function keeps the caller's objects (no snapshot, D135-07)",
+   "layer": "ownership",
+   "detected": true,
+   "failingTests": [
+    "GN19",
+    "O1",
+    "O3"
+   ]
+  },
+  {
+   "id": "H11",
+   "origin": "new at c12.27",
+   "mutation": "x/(1/2) formatted as x/1/2 (D135-09)",
+   "layer": "formatting",
+   "detected": true,
+   "failingTests": [
+    "P1",
+    "R1"
+   ]
+  },
+  {
+   "id": "H12",
+   "origin": "new at c12.27",
+   "mutation": "an irrational exclusion ignored (excluded points claimed complete)",
+   "layer": "graph domain completeness",
+   "detected": true,
+   "failingTests": [
+    "R1",
+    "S1"
+   ]
+  },
+  {
+   "id": "H13",
+   "origin": "new at c12.27",
+   "mutation": "a nowhere-defined domain reported as continuous on its domain",
+   "layer": "whole-domain evidence",
+   "detected": true,
+   "failingTests": [
+    "K3",
+    "Q1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+[p14:6] 3.4.4 Properties of scalar multiplication of a matrix
+[p14:7] If A = [aij] and B = [bij] be two matrices of the same order, say m × n, and k and l are
+[p14:8] scalars, then
+[p14:9]  (i) k(A +B) = k A + kB, (ii) (k + l)A = k A + l A
+[p14:10]  (ii) k (A + B) = k ([aij] + [bij])
+[p14:11]                  = k [aij + bij] = [k (aij + bij)] = [(k aij) + (k bij)]
+[p14:12]                  = [k aij] + [k bij] = k [aij] + k [bij] = kA + kB
+[p14:13] (iii) ( k + l) A = (k + l) [aij]
+[p14:14]                  = [(k + l) aij] + [k aij] + [l aij] = k [aij] + l [aij] = k A + l A
+[p14:15]                  8 0           2 −2
+[p14:16]                                      
+[p14:17] Example 8 If A = 4 −2 and B =  4 2  , then find the matrix X, such that
+[p14:18]                  3 6        −5 1 
+[p14:19] 2A + 3X = 5B.
+[p14:20] Solution We have 2A + 3X = 5B
+[p14:21] or            2A + 3X – 2A = 5B – 2A
+[p14:22] or               2A – 2A + 3X = 5B – 2A                 (Matrix addition is commutative)
+[p14:23] or               O + 3X = 5B – 2A                       (– 2A is the additive inverse of 2A)
+[p14:24] or               3X = 5B – 2A                           (O is the additive identity)
+[p14:25]                       1
+[p14:26] or               X=     (5B – 2A)
+[p14:27]                       3
+[p14:28]                        2 −2       8 0           10 −10   −16 0  
+[p14:29]                     1                       1                  
+[p14:30] or               X =  5  4 2  − 2  4 −2   =   20 10  +  −8 4  
+[p14:31]                     3                            3   −25 5   −6 −12  
+[p14:32]                        −5 1      3 6                      
+[p15:0]                                                                   −10 
+[p15:1]                                                               −2 3 
+[p15:2]                        10 − 16 −10 + 0       − 6 −10              
+[p15:3]                     1                      1            4 14 
+[p15:4]                    =     20 − 8 10 + 4   = 3  12  14   = 
+[p15:5]                     3                                               3 
+[p15:6]                        −25 − 6 5 − 12      −31 −7             
+[p15:7]                                                               −31 −7 
+[p15:8]                                                               3   3 
+[p15:9]                                    5 2              3 6 
+[p15:10] Example 9 Find X and Y, if X + Y =      and X − Y =      .
+[p15:11]                                    0 9               0 −1
+[p15:12]                                          5 2 3 6 
+[p15:13] Solution We have ( X + Y ) + ( X − Y ) =      +     .
+[p15:14]                                           0 9   0 −1
+[p15:15]                                      8 8        8 8 
+[p15:16] or               (X + X) + (Y – Y) =     ⇒ 2X =     
+[p15:17]                                      0 8        0 8 
+[p15:18]                                        1 8 8 4 4 
+[p15:19] or                               X=          =   
+[p15:20]                                        2 0 8 0 4 
+[p15:21]                                      5 2   3 6 
+[p15:22] Also             (X + Y) – (X – Y) =      −     
+[p15:23]                                       0 9   0 −1
+[p15:24]                                      5 − 3 2 − 6          2 −4 
+[p15:25] or               (X – X) + (Y + Y) =              ⇒ 2Y =       
+[p15:26]                                       0    9 +1           0 10 
+[p15:27]                                        1  2 − 4   1 −2 
+[p15:28] or                               Y=               =
+[p15:29]                                        2  0 10  0 5 
+[p15:30] Example 10 Find the values of x and y from the following equation:
+[p15:31]                          x     5  3 −4    7 6
+[p15:32]                         2          +    =      
+[p15:33]                          7   y − 3 1 2    15 14
+[p15:34] Solution We have
+[p15:35]         x     5   3 −4      7 6     2x   10   3 − 4   7 6 
+[p15:36]        2           +                   ⇒ 
+[p15:37]         7   y − 3 1 2 
+[p15:38]                               =                    +      =
+[p15:39]                                                           2  15 14
+[p15:40]                                 15 14   14 2 y − 6 1
+[p16:0]         2x + 3    10 − 4       7 6      2x + 3    6  7 6
+[p16:1] or       14 + 1 2 y − 6 + 2  =         ⇒                 =
+[p16:2]                                       
+[p16:3]                                  15 14     15    2 y − 4 15 14 
+[p16:4] or              2x + 3 = 7          and        2y – 4 = 14       (Why?)
+[p16:5] or                  2x = 7 – 3      and            2y = 18
+[p16:6]                          4                               18
+[p16:7] or                   x=             and              y=
+[p16:8]                          2                                2
+[p16:9] i.e.                 x =2           and              y = 9.
+[p16:10] Example 11 Two farmers Ramkishan and Gurcharan Singh cultivates only three
+[p16:11] varieties of rice namely Basmati, Permal and Naura. The sale (in Rupees) of these
+[p16:12] varieties of rice by both the farmers in the month of September and October are given
+[p16:13] by the following matrices A and B.
+[p16:14]    (i) Find the combined sales in September and October for each farmer in each
+[p16:15]        variety.
+[p16:16]   (ii) Find the decrease in sales from September to October.
+[p16:17]  (iii) If both farmers receive 2% profit on gross sales, compute the profit for each
+[p16:18]        farmer and for each variety sold in October.
+[p16:19] Solution
+[p16:20]  (i) Combined sales in September and October for each farmer in each variety is
+[p16:21]       given by
+[p17:0]  (ii) Change in sales from September to October is given by
+[p17:1]                      2
+[p17:2] (iii) 2% of B =         × B = 0.02 × B
+[p17:3]                     100
+[p17:4]                 = 0.02
+[p17:5]                 =
+[p17:6]     Thus, in October Ramkishan receives ` 100, ` 200 and ` 120 as profit in the
+[p17:7] sale of each variety of rice, respectively, and Grucharan Singh receives profit of ` 400,
+[p17:8] ` 200 and ` 200 in the sale of each variety of rice, respectively.

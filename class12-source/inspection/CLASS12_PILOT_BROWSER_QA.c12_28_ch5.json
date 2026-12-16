@@ -1,0 +1,3663 @@
+{
+ "generatedBy": "tools/browser-qa/walkClass12Pilot.mjs (checkpoint 124)",
+ "stage": "c12_28_ch5",
+ "servedBuild": {
+  "origin": "http://localhost:42101/",
+  "dir": "dist-preview",
+  "mode": "preview",
+  "indexSha256": "9ed67037ba136c8e226ba952b942b6de290d2865c2c11956590ec259908f8c35",
+  "entryScripts": [
+   {
+    "path": "/assets/main-D7gS2A1-.js",
+    "sha256": "d892b560e9973fe280e6fbfd073674f447c70bc9706ea188df0faf6ce57b5ff7"
+   }
+  ],
+  "evidence": {
+   "file": "dist-preview.build-evidence.json",
+   "mode": "preview",
+   "scanOk": true,
+   "draftSections": 293
+  },
+  "verifiedAt": "2026-12-15T01:27:57.726Z"
+ },
+ "build": "vite preview build with VITE_ENABLE_AUTHORED_LEARN_PREVIEW=true, served on :4173",
+ "browser": "headless Chrome via puppeteer",
+ "viewports": [
+  "320x700",
+  "390x844",
+  "768x1024",
+  "1024x768",
+  "1440x900"
+ ],
+ "lessons": [
+  {
+   "id": "ncert_lemh1_s5_2_continuity_point_lesson",
+   "kinds": [
+    "continuity_graph"
+   ],
+   "mastery": 0
+  },
+  {
+   "id": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+   "kinds": [
+    "continuity_graph"
+   ],
+   "mastery": 0
+  },
+  {
+   "id": "ncert_lemh1_s5_3_differentiability_lesson",
+   "kinds": [
+    "continuity_graph"
+   ],
+   "mastery": 0
+  },
+  {
+   "id": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+   "kinds": [
+    "continuity_graph"
+   ],
+   "mastery": 5
+  },
+  {
+   "id": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+   "kinds": [
+    "parametric_curve"
+   ],
+   "mastery": 4
+  }
+ ],
+ "runs": 25,
+ "problems": 0,
+ "results": [
+  {
+   "viewport": "320x700",
+   "id": "ncert_lemh1_s5_2_continuity_point_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 513,
+     "alt": 143,
+     "minFont": 18.2,
+     "minSvgTextPx": 12.9,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 493,
+     "alt": 97,
+     "minFont": 18.2,
+     "minSvgTextPx": 12.9,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 419,
+     "alt": 100,
+     "minFont": 18.2,
+     "minSvgTextPx": 12.9,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 612,
+     "alt": 195,
+     "minFont": 18.2,
+     "minSvgTextPx": 12.9,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 516,
+     "alt": 162,
+     "minFont": 20.6,
+     "minSvgTextPx": 12.8,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     641,
+     700
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     472,
+     516
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "320x700",
+   "id": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 456,
+     "alt": 109,
+     "minFont": 18.2,
+     "minSvgTextPx": 12.9,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 542,
+     "alt": 156,
+     "minFont": 15.8,
+     "minSvgTextPx": 12.9,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     641,
+     700
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     472,
+     516
+    ],
+    "gap": 124,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "320x700",
+   "id": "ncert_lemh1_s5_3_differentiability_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 441,
+     "alt": 141,
+     "minFont": 18.2,
+     "minSvgTextPx": 12.9,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 583,
+     "alt": 131,
+     "minFont": 13.3,
+     "minSvgTextPx": 12.8,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 12,
+   "answerBands": 5,
+   "workedExampleCards": 5,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     641,
+     700
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     472,
+     516
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "320x700",
+   "id": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 525,
+     "alt": 139,
+     "minFont": 13.3,
+     "minSvgTextPx": 12.8,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 230,
+     "h": 494,
+     "alt": 121,
+     "minFont": 18.2,
+     "minSvgTextPx": 12.9,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 15,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 5,
+    "shown": 5,
+    "withWhy": 5
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     641,
+     700
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     472,
+     516
+    ],
+    "gap": 124,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "320x700",
+   "id": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 230,
+     "h": 789,
+     "alt": 242,
+     "minFont": 13.3,
+     "minSvgTextPx": 12.8,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 230,
+     "h": 564,
+     "alt": 160,
+     "minFont": 23,
+     "minSvgTextPx": 12.8,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 230,
+     "h": 642,
+     "alt": 198,
+     "minFont": 13.3,
+     "minSvgTextPx": 12.8,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 4,
+    "shown": 4,
+    "withWhy": 4
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     641,
+     700
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     472,
+     516
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "390x844",
+   "id": "ncert_lemh1_s5_2_continuity_point_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 537,
+     "alt": 143,
+     "minFont": 18.2,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 518,
+     "alt": 97,
+     "minFont": 18.2,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 466,
+     "alt": 100,
+     "minFont": 18.2,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 609,
+     "alt": 195,
+     "minFont": 18.2,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 541,
+     "alt": 162,
+     "minFont": 20.6,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     785,
+     844
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     616,
+     660
+    ],
+    "gap": 124,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "390x844",
+   "id": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 439,
+     "alt": 109,
+     "minFont": 18.2,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 555,
+     "alt": 156,
+     "minFont": 15.8,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     785,
+     844
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     616,
+     660
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "390x844",
+   "id": "ncert_lemh1_s5_3_differentiability_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 466,
+     "alt": 141,
+     "minFont": 18.2,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 646,
+     "alt": 131,
+     "minFont": 13.3,
+     "minSvgTextPx": 17,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 12,
+   "answerBands": 5,
+   "workedExampleCards": 5,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     785,
+     844
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     616,
+     660
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "390x844",
+   "id": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 563,
+     "alt": 139,
+     "minFont": 13.3,
+     "minSvgTextPx": 17,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 300,
+     "h": 503,
+     "alt": 121,
+     "minFont": 18.2,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 15,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 5,
+    "shown": 5,
+    "withWhy": 5
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     785,
+     844
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     616,
+     660
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "390x844",
+   "id": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 300,
+     "h": 864,
+     "alt": 242,
+     "minFont": 13.3,
+     "minSvgTextPx": 17,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 300,
+     "h": 589,
+     "alt": 160,
+     "minFont": 23,
+     "minSvgTextPx": 17.1,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 300,
+     "h": 691,
+     "alt": 198,
+     "minFont": 13.3,
+     "minSvgTextPx": 17,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 4,
+    "shown": 4,
+    "withWhy": 4
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     785,
+     844
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     616,
+     660
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "768x1024",
+   "id": "ncert_lemh1_s5_2_continuity_point_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 143,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 97,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 100,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 579,
+     "alt": 195,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 162,
+     "minFont": 20.6,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "768x1024",
+   "id": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 368,
+     "alt": 109,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 539,
+     "alt": 156,
+     "minFont": 15.8,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "768x1024",
+   "id": "ncert_lemh1_s5_3_differentiability_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 141,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 654,
+     "alt": 131,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 12,
+   "answerBands": 5,
+   "workedExampleCards": 5,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "768x1024",
+   "id": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 526,
+     "alt": 139,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 509,
+     "alt": 121,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 15,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 5,
+    "shown": 5,
+    "withWhy": 5
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "768x1024",
+   "id": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 818,
+     "alt": 242,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 492,
+     "alt": 160,
+     "minFont": 23,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 620,
+     "alt": 198,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 4,
+    "shown": 4,
+    "withWhy": 4
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1024x768",
+   "id": "ncert_lemh1_s5_2_continuity_point_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 143,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 97,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 100,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 579,
+     "alt": 195,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 162,
+     "minFont": 20.6,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1024x768",
+   "id": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 368,
+     "alt": 109,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 539,
+     "alt": 156,
+     "minFont": 15.8,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1024x768",
+   "id": "ncert_lemh1_s5_3_differentiability_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 141,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 654,
+     "alt": 131,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 12,
+   "answerBands": 5,
+   "workedExampleCards": 5,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1024x768",
+   "id": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 526,
+     "alt": 139,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 509,
+     "alt": 121,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 15,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 5,
+    "shown": 5,
+    "withWhy": 5
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1024x768",
+   "id": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 818,
+     "alt": 242,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 492,
+     "alt": 160,
+     "minFont": 23,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 620,
+     "alt": 198,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 4,
+    "shown": 4,
+    "withWhy": 4
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1440x900",
+   "id": "ncert_lemh1_s5_2_continuity_point_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 143,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 97,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 100,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 579,
+     "alt": 195,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 162,
+     "minFont": 20.6,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1440x900",
+   "id": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 368,
+     "alt": 109,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 539,
+     "alt": 156,
+     "minFont": 15.8,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1440x900",
+   "id": "ncert_lemh1_s5_3_differentiability_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 462,
+     "alt": 141,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 654,
+     "alt": 131,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 12,
+   "answerBands": 5,
+   "workedExampleCards": 5,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "mastery": {
+    "present": false,
+    "items": 0,
+    "shown": 0,
+    "withWhy": 0
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1440x900",
+   "id": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 526,
+     "alt": 139,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "continuity_graph",
+     "w": 638,
+     "h": 509,
+     "alt": 121,
+     "minFont": 18.2,
+     "minSvgTextPx": 21.4,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 15,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 5,
+    "shown": 5,
+    "withWhy": 5
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1440x900",
+   "id": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 818,
+     "alt": 242,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 492,
+     "alt": 160,
+     "minFont": 23,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [],
+     "kind": "parametric_curve",
+     "w": 638,
+     "h": 620,
+     "alt": 198,
+     "minFont": 13.3,
+     "minSvgTextPx": 21.3,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": [],
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 13,
+   "answerBands": 6,
+   "workedExampleCards": 6,
+   "feedback": {
+    "toggles": 9,
+    "shown": 9,
+    "withWhy": 9
+   },
+   "mastery": {
+    "present": true,
+    "items": 4,
+    "shown": 4,
+    "withWhy": 4
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  }
+ ]
+}

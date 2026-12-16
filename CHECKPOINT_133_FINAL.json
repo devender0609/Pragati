@@ -1,0 +1,136 @@
+{
+ "checkpoint": "133",
+ "version": "0.84.0-c12.25-determinants-hardened",
+ "verdict": "CLASS_12_DETERMINANTS_HARDENED — AWAITING_CALCULUS_PILOT_AUTHORIZATION",
+ "qualification": [
+  "Chapter 4 core textbook Learn scope",
+  "26 authored draft units overall",
+  "II.2#05 satisfied in draft (re-verified by AI inspection)",
+  "three authoring obligations remain OPEN",
+  "Rational-only numerical determinant computation",
+  "broader arithmetic consolidation remains incomplete",
+  "AI instructional review only",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "remaining 60 units not authorized",
+  "calculus architecture remains planning-only",
+  "SECURITY_SCAN_NOT_EXECUTED"
+ ],
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_DETERMINANTS_HARDENING (C12-Q17; no units)",
+ "base": {
+  "archive": "pragati-c12_24-determinants-FIRST-GREEN.zip",
+  "sha256": "c95291d8e13077ebfb590533fcb6d1e344e9ce95cd840283f57cdee126f1b68f",
+  "bytes": 358418721
+ },
+ "stageArchives": [
+  {
+   "stage": "A (determinant model)",
+   "archive": "pragati-c12_25-determinant-model-HARDENED.zip",
+   "sha256": "c2c452d34f74162335e10c3bff331abd410820967b10c98a168038f20d92ba90",
+   "bytes": 358593981,
+   "suite": [
+    191,
+    3872
+   ]
+  }
+ ],
+ "confirmedDefects": [
+  "DET-HARD-01 expansion() returned caller-owned entries",
+  "DET-HARD-02 triangleArea lost the collinearity verdict when the area could not be stored"
+ ],
+ "modelHardening": [
+  "triangleFacts",
+  "witness re-verification in classifySystem",
+  "freeUnknowns",
+  "witnessRepresentation",
+  "consistent-branch assertion",
+  "exact displayed order-2 products"
+ ],
+ "oracles": "qa-results/c12_25-determinants/ORACLE_COVERAGE.json (450 matrices, 450 systems, 150 triangles; not exhaustive)",
+ "aiReview": {
+  "file": "class12-source/CLASS12_DETERMINANTS_AI_REVIEW.c12_25.json",
+  "new": 9,
+  "major": 0,
+  "minor": 6,
+  "observation": 3,
+  "corrected": 9,
+  "historyReconciled": true,
+  "notHumanReview": true
+ },
+ "obligations": {
+  "II.2#05": "SATISFIED_IN_DRAFT_AUTHORING",
+  "III.4#02": "OPEN",
+  "IV.1#03": "OPEN",
+  "IV.1#08": "OPEN"
+ },
+ "obligationControls": {
+  "structural": "6/6 detected",
+  "content": "6/7 detected; 1 review-only (not automatically detectable)"
+ },
+ "prerequisite": "DET-06 → DET-07 HELPFUL (unchanged); artifact-level MAY_ASSUME_VOCABULARY; no access gating",
+ "granularity": {
+  "units": 7,
+  "artifacts": 8,
+  "det05": "split preserved",
+  "c12Q4": "OPEN"
+ },
+ "representation": {
+  "brackets": "square brackets with corner serifs (matrixBrackets.ts)",
+  "browserControls": "24/24 fire at 5/5 widths",
+  "brief29Defects": "14/15 detected by an exercised layer; 1 review-only"
+ },
+ "browser": {
+  "servedPreviewIndex": "3f1405ad8f2c",
+  "acceptance": {
+   "chrome": 145,
+   "firefox": 145,
+   "webkit": 145,
+   "problems": 0
+  },
+  "chapters3and4AllWidths": {
+   "runs": 90,
+   "problems": 0
+  },
+  "allFamilyPresence": "0 missing",
+  "glyphControl": "ok"
+ },
+ "publicBuild": {
+  "adversarialCases": "9/9",
+  "publicIndex": "6c6aca061795",
+  "draftsExposed": "0/288",
+  "previewDrafts": "288/288",
+  "markerNbspNormalized": true
+ },
+ "priorGrade": {
+  "preChapter4Class12Fingerprints": "21/21 unchanged",
+  "footprintPin": "unchanged apart from declared matrixBrackets.ts"
+ },
+ "coverage": {
+  "canonicalUnits": 86,
+  "authoredUnits": 26,
+  "artifacts": 29,
+  "notStarted": 60
+ },
+ "finalGate": {
+  "testFiles": 192,
+  "tests": 3903,
+  "failures": 0,
+  "skipped": 0,
+  "typecheck": "clean",
+  "manifestVerified": true
+ },
+ "calculus": {
+  "doc": "docs/CALCULUS_ARCHITECTURE_HANDOFF.md",
+  "implemented": false,
+  "proposedPilot": [
+   "C12-CTY-01",
+   "C12-CTY-02",
+   "C12-CTY-03"
+  ],
+  "authorizationNeeded": "OWNER_AUTHORIZED_CLASS_12_CALCULUS_PILOT"
+ },
+ "granularityNote": "Granularity question C12-Q4 stays OPEN.",
+ "security": "SECURITY_SCAN_NOT_EXECUTED",
+ "next": "stop; Continuity and Differentiability needs separate owner authorization"
+}

@@ -1,0 +1,41 @@
+{
+  "checkpoint": "134",
+  "controls": [
+    {
+      "id": "N1",
+      "defect": "open and filled swapped at a jump",
+      "detectedBy": "model consistency (graphAgainstModel)"
+    },
+    {
+      "id": "N2",
+      "defect": "two parts joined into one branch across a break",
+      "detectedBy": "structural validator (validateContinuityGraph)"
+    },
+    {
+      "id": "N3",
+      "defect": "break removed and parts joined without a vertical segment",
+      "detectedBy": "model consistency (discontinuity with no break)"
+    },
+    {
+      "id": "N4",
+      "defect": "value at a break not drawn (the printed ERR-20 defect)",
+      "detectedBy": "model consistency"
+    },
+    {
+      "id": "N5",
+      "defect": "excluded point drawn filled",
+      "detectedBy": "model consistency"
+    },
+    {
+      "id": "N6",
+      "defect": "branch right to left; malformed point",
+      "detectedBy": "structural validator"
+    },
+    {
+      "id": "G3",
+      "defect": "unsigned negative tick or missing brace",
+      "detectedBy": "rendered DOM check (ContinuityGraphFigure)"
+    }
+  ],
+  "result": "every control detected in this run"
+}

@@ -1,0 +1,1942 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16)",
+ "visualItems": 120,
+ "figures": 101,
+ "layouts": 19,
+ "linkedRequired": [
+  "Fig 1.2",
+  "Fig 1.5",
+  "Fig 10.16",
+  "Fig 10.17",
+  "Fig 10.19",
+  "Fig 10.2",
+  "Fig 10.20",
+  "Fig 10.23",
+  "Fig 10.3",
+  "Fig 10.5",
+  "Fig 10.7",
+  "Fig 10.9",
+  "Fig 11.1",
+  "Fig 11.3",
+  "Fig 11.4",
+  "Fig 11.6",
+  "Fig 11.7",
+  "Fig 12.2",
+  "Fig 12.5",
+  "Fig 12.6",
+  "Fig 13.4",
+  "Fig 2.1",
+  "Fig 2.2",
+  "Fig 2.3",
+  "Fig 2.4",
+  "Fig 2.5",
+  "Fig 2.6",
+  "Fig 5.1",
+  "Fig 5.2",
+  "Fig 6.19",
+  "Fig 7.1",
+  "Fig 8.1",
+  "Fig 8.2",
+  "Fig 8.3",
+  "Fig 8.5",
+  "Fig 8.7",
+  "L-12.CORNER",
+  "L-12.CORNER.EX4",
+  "L-2.TABLE",
+  "L-3.ROWBYCOL",
+  "L-3.ROWCOL",
+  "L-5.INVTRIG",
+  "L-6.FDT",
+  "L-6.SIGN",
+  "L-7.2"
+ ],
+ "linkedOptionalOnly": [
+  "Fig 1.1",
+  "Fig 1.3",
+  "Fig 1.4",
+  "Fig 10.1",
+  "Fig 10.10",
+  "Fig 10.11",
+  "Fig 10.12",
+  "Fig 10.13",
+  "Fig 10.14",
+  "Fig 10.15",
+  "Fig 10.18",
+  "Fig 10.21",
+  "Fig 10.22",
+  "Fig 10.24",
+  "Fig 10.25",
+  "Fig 10.26",
+  "Fig 10.27",
+  "Fig 10.28",
+  "Fig 10.4",
+  "Fig 10.6",
+  "Fig 10.8",
+  "Fig 11.2",
+  "Fig 11.5",
+  "Fig 12.1",
+  "Fig 12.3",
+  "Fig 12.4",
+  "Fig 13.1",
+  "Fig 13.2",
+  "Fig 13.3",
+  "Fig 5.10",
+  "Fig 5.11",
+  "Fig 5.3",
+  "Fig 5.4",
+  "Fig 5.5",
+  "Fig 5.6",
+  "Fig 5.7",
+  "Fig 5.8",
+  "Fig 5.9",
+  "Fig 6.1",
+  "Fig 6.10",
+  "Fig 6.11",
+  "Fig 6.12",
+  "Fig 6.13",
+  "Fig 6.14",
+  "Fig 6.15",
+  "Fig 6.16",
+  "Fig 6.17",
+  "Fig 6.18",
+  "Fig 6.2",
+  "Fig 6.20",
+  "Fig 6.21",
+  "Fig 6.22",
+  "Fig 6.23",
+  "Fig 6.3",
+  "Fig 6.4",
+  "Fig 6.5",
+  "Fig 6.6",
+  "Fig 6.7",
+  "Fig 6.8",
+  "Fig 6.9",
+  "Fig 8.10",
+  "Fig 8.4",
+  "Fig 8.6",
+  "Fig 8.8",
+  "Fig 8.9",
+  "L-12.CORNER.EX3",
+  "L-12.DEALER",
+  "L-13.BOXES",
+  "L-4.ADJ2",
+  "L-4.CROSS",
+  "L-5.3",
+  "L-5.TABLES",
+  "L-6.SIGN13",
+  "L-7.1"
+ ],
+ "withoutUnit": {
+  "L-13.MARBLES": "data table for a Miscellaneous Exercise item (Q6); practice material, not a teaching representation"
+ },
+ "indexingNote": "the visual inventory indexes each figure under a section; c12.15 derives presence from caption page/line against the extents of every cited section, subsection and Miscellaneous-Examples segment, so a subsection-owned unit no longer loses figures indexed under its parent section",
+ "records": [
+  {
+   "item": "Fig 1.1",
+   "kind": "FIGURE",
+   "file": "lemh101.pdf",
+   "page": 3,
+   "line": 17,
+   "indexedSegment": "1.2",
+   "type": "GEOMETRIC_MODEL",
+   "links": [
+    {
+     "unitId": "C12-REL-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 1.2",
+   "kind": "FIGURE",
+   "file": "lemh101.pdf",
+   "page": 8,
+   "line": 0,
+   "indexedSegment": "1.3",
+   "type": "ARROW_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-REL-03",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C12-REL-04",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 1.3",
+   "kind": "FIGURE",
+   "file": "lemh101.pdf",
+   "page": 9,
+   "line": 5,
+   "indexedSegment": "1.3",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-REL-03",
+     "strength": "OPTIONAL"
+    },
+    {
+     "unitId": "C12-REL-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 1.4",
+   "kind": "FIGURE",
+   "file": "lemh101.pdf",
+   "page": 9,
+   "line": 21,
+   "indexedSegment": "1.3",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-REL-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 1.5",
+   "kind": "FIGURE",
+   "file": "lemh101.pdf",
+   "page": 12,
+   "line": 4,
+   "indexedSegment": "1.4",
+   "type": "ARROW_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-REL-05",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.1",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 2,
+   "line": 0,
+   "indexedSegment": "10.2",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.10",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 8,
+   "line": 6,
+   "indexedSegment": "10.4",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.11",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 8,
+   "line": 14,
+   "indexedSegment": "10.4",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.12",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 9,
+   "line": 24,
+   "indexedSegment": "10.5",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-05",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.13",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 10,
+   "line": 13,
+   "indexedSegment": "10.5",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-05",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.14",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 10,
+   "line": 16,
+   "indexedSegment": "10.5",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-05",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.15",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 14,
+   "line": 22,
+   "indexedSegment": "10.5",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-05",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.16",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 15,
+   "line": 16,
+   "indexedSegment": "10.5",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-06",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.17",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 16,
+   "line": 7,
+   "indexedSegment": "10.5",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-06",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.18",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 18,
+   "line": 9,
+   "indexedSegment": "10.5",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.19",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 19,
+   "line": 2,
+   "indexedSegment": "10.6",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-07",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.2",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 3,
+   "line": 0,
+   "indexedSegment": "10.2",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-01",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.20",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 20,
+   "line": 33,
+   "indexedSegment": "10.6",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-08",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.21",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 23,
+   "line": 22,
+   "indexedSegment": "10.6",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.22",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 26,
+   "line": 5,
+   "indexedSegment": "10.6",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-09",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.23",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 26,
+   "line": 13,
+   "indexedSegment": "10.6",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-09",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.24",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 27,
+   "line": 8,
+   "indexedSegment": "10.6",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-09",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.25",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 27,
+   "line": 17,
+   "indexedSegment": "10.6",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-09",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.26",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 28,
+   "line": 11,
+   "indexedSegment": "10.6",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-09",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.27",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 28,
+   "line": 20,
+   "indexedSegment": "10.6",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-09",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.28",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 32,
+   "line": 19,
+   "indexedSegment": "10.6",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-VEC-05",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.3",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 3,
+   "line": 2,
+   "indexedSegment": "10.2",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-02",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.4",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 4,
+   "line": 29,
+   "indexedSegment": "10.3",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.5",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 5,
+   "line": 11,
+   "indexedSegment": "10.3",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.6",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 5,
+   "line": 27,
+   "indexedSegment": "10.3",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.7",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 6,
+   "line": 6,
+   "indexedSegment": "10.4",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-04",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.8",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 6,
+   "line": 24,
+   "indexedSegment": "10.4",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 10.9",
+   "kind": "FIGURE",
+   "file": "lemh204.pdf",
+   "page": 7,
+   "line": 20,
+   "indexedSegment": "10.4",
+   "type": "VECTOR_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-VEC-04",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 11.1",
+   "kind": "FIGURE",
+   "file": "lemh205.pdf",
+   "page": 2,
+   "line": 0,
+   "indexedSegment": "11.2",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-3DG-01",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 11.2",
+   "kind": "FIGURE",
+   "file": "lemh205.pdf",
+   "page": 3,
+   "line": 15,
+   "indexedSegment": "11.2",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-3DG-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 11.3",
+   "kind": "FIGURE",
+   "file": "lemh205.pdf",
+   "page": 6,
+   "line": 11,
+   "indexedSegment": "11.3",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-3DG-02",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 11.4",
+   "kind": "FIGURE",
+   "file": "lemh205.pdf",
+   "page": 7,
+   "line": 19,
+   "indexedSegment": "11.4",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-3DG-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 11.5",
+   "kind": "FIGURE",
+   "file": "lemh205.pdf",
+   "page": 9,
+   "line": 43,
+   "indexedSegment": "11.5",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-3DG-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 11.6",
+   "kind": "FIGURE",
+   "file": "lemh205.pdf",
+   "page": 10,
+   "line": 28,
+   "indexedSegment": "11.5",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-3DG-04",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 11.7",
+   "kind": "FIGURE",
+   "file": "lemh205.pdf",
+   "page": 11,
+   "line": 30,
+   "indexedSegment": "11.5",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-3DG-05",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 12.1",
+   "kind": "FIGURE",
+   "file": "lemh206.pdf",
+   "page": 4,
+   "line": 35,
+   "indexedSegment": "12.2",
+   "type": "FEASIBLE_REGION",
+   "links": [
+    {
+     "unitId": "C12-LP-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 12.2",
+   "kind": "FIGURE",
+   "file": "lemh206.pdf",
+   "page": 7,
+   "line": 6,
+   "indexedSegment": "12.2",
+   "type": "FEASIBLE_REGION",
+   "links": [
+    {
+     "unitId": "C12-LP-02",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 12.3",
+   "kind": "FIGURE",
+   "file": "lemh206.pdf",
+   "page": 7,
+   "line": 21,
+   "indexedSegment": "12.2",
+   "type": "FEASIBLE_REGION",
+   "links": [
+    {
+     "unitId": "C12-LP-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 12.4",
+   "kind": "FIGURE",
+   "file": "lemh206.pdf",
+   "page": 8,
+   "line": 24,
+   "indexedSegment": "12.2",
+   "type": "FEASIBLE_REGION",
+   "links": [
+    {
+     "unitId": "C12-LP-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 12.5",
+   "kind": "FIGURE",
+   "file": "lemh206.pdf",
+   "page": 9,
+   "line": 16,
+   "indexedSegment": "12.2",
+   "type": "FEASIBLE_REGION",
+   "links": [
+    {
+     "unitId": "C12-LP-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 12.6",
+   "kind": "FIGURE",
+   "file": "lemh206.pdf",
+   "page": 10,
+   "line": 23,
+   "indexedSegment": "12.2",
+   "type": "FEASIBLE_REGION",
+   "links": [
+    {
+     "unitId": "C12-LP-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 13.1",
+   "kind": "FIGURE",
+   "file": "lemh207.pdf",
+   "page": 7,
+   "line": 24,
+   "indexedSegment": "13.2",
+   "type": "TREE_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-PRB-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 13.2",
+   "kind": "FIGURE",
+   "file": "lemh207.pdf",
+   "page": 7,
+   "line": 36,
+   "indexedSegment": "13.2",
+   "type": "TREE_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-PRB-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 13.3",
+   "kind": "FIGURE",
+   "file": "lemh207.pdf",
+   "page": 15,
+   "line": 31,
+   "indexedSegment": "13.4",
+   "type": "VENN_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-PRB-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 13.4",
+   "kind": "FIGURE",
+   "file": "lemh207.pdf",
+   "page": 19,
+   "line": 25,
+   "indexedSegment": "13.5",
+   "type": "VENN_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-PRB-05",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 2.1",
+   "kind": "FIGURE",
+   "file": "lemh102.pdf",
+   "page": 3,
+   "line": 8,
+   "indexedSegment": "2.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-ITF-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 2.2",
+   "kind": "FIGURE",
+   "file": "lemh102.pdf",
+   "page": 4,
+   "line": 12,
+   "indexedSegment": "2.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-ITF-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 2.3",
+   "kind": "FIGURE",
+   "file": "lemh102.pdf",
+   "page": 5,
+   "line": 14,
+   "indexedSegment": "2.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-ITF-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 2.4",
+   "kind": "FIGURE",
+   "file": "lemh102.pdf",
+   "page": 6,
+   "line": 19,
+   "indexedSegment": "2.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-ITF-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 2.5",
+   "kind": "FIGURE",
+   "file": "lemh102.pdf",
+   "page": 7,
+   "line": 19,
+   "indexedSegment": "2.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-ITF-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 2.6",
+   "kind": "FIGURE",
+   "file": "lemh102.pdf",
+   "page": 8,
+   "line": 5,
+   "indexedSegment": "2.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-ITF-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.1",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 1,
+   "line": 33,
+   "indexedSegment": "5.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-01",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.10",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 24,
+   "line": 36,
+   "indexedSegment": "5.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-07",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.11",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 25,
+   "line": 15,
+   "indexedSegment": "5.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-07",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.2",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 2,
+   "line": 22,
+   "indexedSegment": "5.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-01",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.3",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 6,
+   "line": 35,
+   "indexedSegment": "5.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.4",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 7,
+   "line": 19,
+   "indexedSegment": "5.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.5",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 7,
+   "line": 39,
+   "indexedSegment": "5.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.6",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 8,
+   "line": 16,
+   "indexedSegment": "5.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.7",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 8,
+   "line": 30,
+   "indexedSegment": "5.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.8",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 9,
+   "line": 23,
+   "indexedSegment": "5.2",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 5.9",
+   "kind": "FIGURE",
+   "file": "lemh105.pdf",
+   "page": 23,
+   "line": 12,
+   "indexedSegment": "5.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-CTY-07",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.1",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 6,
+   "line": 22,
+   "indexedSegment": "6.3",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.10",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 16,
+   "line": 17,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.11",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 17,
+   "line": 0,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.12",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 17,
+   "line": 21,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.13",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 18,
+   "line": 19,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.14",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 19,
+   "line": 3,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.15",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 20,
+   "line": 31,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-04",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.16",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 23,
+   "line": 15,
+   "indexedSegment": "6.4",
+   "type": "GEOMETRIC_MODEL",
+   "links": [
+    {
+     "unitId": "C12-AOD-06",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.17",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 23,
+   "line": 28,
+   "indexedSegment": "6.4",
+   "type": "GEOMETRIC_MODEL",
+   "links": [
+    {
+     "unitId": "C12-AOD-06",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.18",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 25,
+   "line": 13,
+   "indexedSegment": "6.4",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-AOD-06",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.19",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 26,
+   "line": 0,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-05",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.2",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 7,
+   "line": 6,
+   "indexedSegment": "6.3",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.20",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 32,
+   "line": 18,
+   "indexedSegment": "6.4",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-AOD-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.21",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 33,
+   "line": 8,
+   "indexedSegment": "6.4",
+   "type": "GEOMETRIC_MODEL",
+   "links": [
+    {
+     "unitId": "C12-AOD-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.22",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 34,
+   "line": 2,
+   "indexedSegment": "6.4",
+   "type": "NUMBER_LINE_SIGN_CHART",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.23",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 36,
+   "line": 3,
+   "indexedSegment": "6.4",
+   "type": "THREE_D_DIAGRAM",
+   "links": [
+    {
+     "unitId": "C12-AOD-06",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.3",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 9,
+   "line": 10,
+   "indexedSegment": "6.3",
+   "type": "NUMBER_LINE_SIGN_CHART",
+   "links": [
+    {
+     "unitId": "C12-AOD-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.4",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 9,
+   "line": 26,
+   "indexedSegment": "6.3",
+   "type": "NUMBER_LINE_SIGN_CHART",
+   "links": [
+    {
+     "unitId": "C12-AOD-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.5",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 10,
+   "line": 24,
+   "indexedSegment": "6.3",
+   "type": "NUMBER_LINE_SIGN_CHART",
+   "links": [
+    {
+     "unitId": "C12-AOD-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.6",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 11,
+   "line": 21,
+   "indexedSegment": "6.3",
+   "type": "NUMBER_LINE_SIGN_CHART",
+   "links": [
+    {
+     "unitId": "C12-AOD-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.7",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 15,
+   "line": 0,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.8",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 15,
+   "line": 11,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 6.9",
+   "kind": "FIGURE",
+   "file": "lemh106.pdf",
+   "page": 15,
+   "line": 22,
+   "indexedSegment": "6.4",
+   "type": "FUNCTION_GRAPH",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 7.1",
+   "kind": "FIGURE",
+   "file": "lemh201.pdf",
+   "page": 43,
+   "line": 25,
+   "indexedSegment": "7.8",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-INT-13",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.1",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 1,
+   "line": 35,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-01",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.10",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 6,
+   "line": 27,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.2",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 2,
+   "line": 13,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-01",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.3",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 2,
+   "line": 21,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-01",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.4",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 3,
+   "line": 0,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.5",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 3,
+   "line": 13,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-02",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.6",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 4,
+   "line": 13,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.7",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 4,
+   "line": 42,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-02",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.8",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 5,
+   "line": 10,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "Fig 8.9",
+   "kind": "FIGURE",
+   "file": "lemh202.pdf",
+   "page": 6,
+   "line": 12,
+   "indexedSegment": "8.2",
+   "type": "SHADED_AREA_REGION",
+   "links": [
+    {
+     "unitId": "C12-AOI-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-12.CORNER",
+   "kind": "LAYOUT",
+   "file": "lemh206.pdf",
+   "page": 7,
+   "line": null,
+   "indexedSegment": "12.2",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-LP-02",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "L-12.CORNER.EX3",
+   "kind": "LAYOUT",
+   "file": "lemh206.pdf",
+   "page": 8,
+   "line": null,
+   "indexedSegment": "12.2",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-LP-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-12.CORNER.EX4",
+   "kind": "LAYOUT",
+   "file": "lemh206.pdf",
+   "page": 9,
+   "line": null,
+   "indexedSegment": "12.2",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-LP-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "L-12.DEALER",
+   "kind": "LAYOUT",
+   "file": "lemh206.pdf",
+   "page": 5,
+   "line": null,
+   "indexedSegment": "12.2",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-LP-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-13.BOXES",
+   "kind": "LAYOUT",
+   "file": "lemh207.pdf",
+   "page": 28,
+   "line": null,
+   "indexedSegment": "13.5",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-PRB-06",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-13.MARBLES",
+   "kind": "LAYOUT",
+   "file": "lemh207.pdf",
+   "page": 31,
+   "line": null,
+   "indexedSegment": "13.5",
+   "type": "TABLE",
+   "links": []
+  },
+  {
+   "item": "L-2.TABLE",
+   "kind": "LAYOUT",
+   "file": "lemh102.pdf",
+   "page": 8,
+   "line": null,
+   "indexedSegment": "2.2",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-ITF-01",
+     "strength": "REQUIRED"
+    },
+    {
+     "unitId": "C12-ITF-02",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "L-3.ROWBYCOL",
+   "kind": "LAYOUT",
+   "file": "lemh103.pdf",
+   "page": 19,
+   "line": null,
+   "indexedSegment": "3.4",
+   "type": "ANNOTATED_ARRAY",
+   "links": [
+    {
+     "unitId": "C12-MAT-05",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "L-3.ROWCOL",
+   "kind": "LAYOUT",
+   "file": "lemh103.pdf",
+   "page": 2,
+   "line": null,
+   "indexedSegment": "3.2",
+   "type": "ANNOTATED_ARRAY",
+   "links": [
+    {
+     "unitId": "C12-MAT-01",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "L-4.ADJ2",
+   "kind": "LAYOUT",
+   "file": "lemh104.pdf",
+   "page": 13,
+   "line": null,
+   "indexedSegment": "4.5",
+   "type": "ANNOTATED_ARRAY",
+   "links": [
+    {
+     "unitId": "C12-DET-05",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-4.CROSS",
+   "kind": "LAYOUT",
+   "file": "lemh104.pdf",
+   "page": 2,
+   "line": null,
+   "indexedSegment": "4.2",
+   "type": "ANNOTATED_ARRAY",
+   "links": [
+    {
+     "unitId": "C12-DET-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-5.3",
+   "kind": "LAYOUT",
+   "file": "lemh105.pdf",
+   "page": 16,
+   "line": null,
+   "indexedSegment": "5.3",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-CTY-03",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-5.INVTRIG",
+   "kind": "LAYOUT",
+   "file": "lemh105.pdf",
+   "page": 21,
+   "line": null,
+   "indexedSegment": "5.3",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-CTY-06",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "L-5.TABLES",
+   "kind": "LAYOUT",
+   "file": "lemh105.pdf",
+   "page": 6,
+   "line": null,
+   "indexedSegment": "5.2",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-CTY-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-6.FDT",
+   "kind": "LAYOUT",
+   "file": "lemh106.pdf",
+   "page": 19,
+   "line": null,
+   "indexedSegment": "6.4",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-AOD-03",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "L-6.SIGN",
+   "kind": "LAYOUT",
+   "file": "lemh106.pdf",
+   "page": 10,
+   "line": null,
+   "indexedSegment": "6.3",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-AOD-02",
+     "strength": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "item": "L-6.SIGN13",
+   "kind": "LAYOUT",
+   "file": "lemh106.pdf",
+   "page": 12,
+   "line": null,
+   "indexedSegment": "6.3",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-AOD-02",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-7.1",
+   "kind": "LAYOUT",
+   "file": "lemh201.pdf",
+   "page": 3,
+   "line": null,
+   "indexedSegment": "7.2",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-INT-01",
+     "strength": "OPTIONAL"
+    }
+   ]
+  },
+  {
+   "item": "L-7.2",
+   "kind": "LAYOUT",
+   "file": "lemh201.pdf",
+   "page": 29,
+   "line": null,
+   "indexedSegment": "7.5",
+   "type": "TABLE",
+   "links": [
+    {
+     "unitId": "C12-INT-08",
+     "strength": "REQUIRED"
+    }
+   ]
+  }
+ ]
+}

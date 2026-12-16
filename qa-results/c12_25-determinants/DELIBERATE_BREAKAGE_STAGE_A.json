@@ -1,0 +1,81 @@
+[
+ {
+  "mutation": "expansion returns the caller's entry (c12.24 behaviour)",
+  "detected": true,
+  "failingTests": [
+   "I1",
+   "I2"
+  ]
+ },
+ {
+  "mutation": "triangleFacts throws when the area cannot be stored",
+  "detected": true,
+  "failingTests": [
+   "T1"
+  ]
+ },
+ {
+  "mutation": "collinearity decided by the stored area",
+  "detected": true,
+  "failingTests": [
+   "T1"
+  ]
+ },
+ {
+  "mutation": "null direction sign dropped, internal witness check still on",
+  "detected": true,
+  "failingTests": [
+   "K2",
+   "K3"
+  ]
+ },
+ {
+  "mutation": "null direction sign dropped AND internal witness check disabled",
+  "detected": true,
+  "failingTests": [
+   "C1",
+   "C3",
+   "C4",
+   "C8",
+   "K2",
+   "K3",
+   "R1"
+  ]
+ },
+ {
+  "mutation": "freeUnknowns hard-coded to 1",
+  "detected": true,
+  "failingTests": [
+   "C2",
+   "C5"
+  ]
+ },
+ {
+  "mutation": "witnessRepresentation inverted",
+  "detected": true,
+  "failingTests": [
+   "C9"
+  ]
+ },
+ {
+  "mutation": "cross() products by Number multiplication",
+  "detected": true,
+  "failingTests": [
+   "E1"
+  ]
+ },
+ {
+  "mutation": "cross() skips the products again (c12.24 text)",
+  "detected": true,
+  "failingTests": [
+   "E1"
+  ]
+ },
+ {
+  "mutation": "expansion selector check weakened",
+  "detected": true,
+  "failingTests": [
+   "V2"
+  ]
+ }
+]

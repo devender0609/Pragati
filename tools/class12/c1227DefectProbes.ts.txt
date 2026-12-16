@@ -1,0 +1,101 @@
+import * as E from '../../src/curriculum/calculusExpression';
+import * as C from '../../src/curriculum/continuity';
+import { exact } from '../../src/curriculum/exactRational';
+const out: Record<string, unknown> = {};
+const tr = (k: string, f: () => unknown) => { try { out[k] = f(); } catch (e) { out[k] = `THROW ${(e as Error).name}: ${(e as Error).message}`.slice(0, 160); } };
+const x = E.v('x');
+// §3 composition
+const g = E.fn(E.num(5), 't' as never); const f = E.fn(E.div(E.num(1), x));
+tr('compose_const_outer_expr', () => { const c = E.compose(E.fn(E.num(5)), f); return E.formatExpr(c.expr); });
+tr('compose_const_outer_value_at_0', () => C.valueAt(E.compose(E.fn(E.num(5)), f), 0));
+tr('compose_const_outer_continuity_at_0', () => C.continuityAt(E.compose(E.fn(E.num(5)), f), 0));
+// §5 nested quotients
+const A = E.fn(E.div(E.num(1), E.div(E.num(1), E.sub(x, E.num(1)))));
+tr('A_value_at_1', () => C.valueAt(A, 1)); tr('A_limit_at_1', () => C.limitAt(A, 1)); tr('A_excluded', () => C.excludedPointsIn(A.expr, exact(-5), exact(5)));
+tr('A_continuityOnDomain', () => C.continuityOnDomain(A));
+const B = E.fn(E.div(E.num(1), E.div(E.num(1), E.sub(x, x))));
+tr('B_value_at_3', () => C.valueAt(B, 3)); tr('B_limit_at_3', () => C.limitAt(B, 3)); tr('B_continuity_at_3', () => C.continuityAt(B, 3));
+const Cq = E.fn(E.div(E.div(E.num(1), E.sub(x, E.num(2))), E.div(E.num(1), E.sub(x, E.num(2)))));
+tr('C_value_at_2', () => C.valueAt(Cq, 2)); tr('C_limit_at_2', () => C.limitAt(Cq, 2)); tr('C_excluded', () => C.excludedPointsIn(Cq.expr, exact(-5), exact(5)));
+const D = E.fn(E.mul(E.num(0), E.div(E.num(1), x)));
+tr('D_value_at_0', () => C.valueAt(D, 0)); tr('D_limit_at_0', () => C.limitAt(D, 0)); tr('D_excluded', () => C.excludedPointsIn(D.expr, exact(-5), exact(5)));
+tr('D_continuityOnDomain', () => C.continuityOnDomain(D));
+const Ee = E.fn(E.pow(E.div(E.num(1), x), 0));
+tr('E_value_at_0', () => C.valueAt(Ee, 0)); tr('E_excluded', () => C.excludedPointsIn(Ee.expr, exact(-5), exact(5)));
+// §7 cancellation with two exclusions
+const two = E.fn(E.div(E.sub(E.pow(x, 2), E.num(1)), E.mul(E.sub(x, E.num(1)), E.sub(x, E.num(2)))));
+tr('cancel_two', () => { const r = C.cancelCommonFactor(two, 1); return { excluded: r.excluded, simplified: E.formatExpr(r.simplifiedRule), at2: C.valueAt(r.restricted, 2), at1: C.valueAt(r.restricted, 1) }; });
+// §8 intermediate
+const M = Number.MAX_SAFE_INTEGER;
+tr('intermediate_MxM', () => E.evaluateExpr(E.sub(E.mul(E.num(M), E.num(2)), E.mul(E.num(M), E.num(2))), exact(0)));
+tr('intermediate_quot', () => E.evaluateExpr(E.div(E.mul(E.num(M), E.num(4)), E.mul(E.num(M), E.num(2))), exact(0)));
+tr('limit_big_coeffs', () => C.limitAt(E.fn(E.div(E.sub(E.mul(E.num(M), E.pow(x, 2)), E.num(M)), E.sub(x, E.num(1)))), 1));
+// §10 resources: nested powers
+tr('nested_pow', () => { let e: E.Expr = E.add(x, E.num(1)); for (let i = 0; i < 4; i++) e = E.pow(e, 12); const t0 = Date.now(); const r = C.limitAt(E.fn(e), 0); return { r: JSON.stringify(r).slice(0, 80), ms: Date.now() - t0 }; });
+// §12 sparse piecewise
+const sparse: any = [, [C.below(0, true), E.num(1)]];
+tr('sparse_piecewise', () => { const p = C.piecewise(sparse); return p.pieces.length; });
+tr('null_piece', () => C.piecewise([null as any]));
+tr('missing_flag', () => C.piecewise([[{ lo: null, hi: exact(0) } as any, E.num(1)]]));
+// §13 immutability
+tr('mutate_child', () => { const inner: any = E.add(x, E.num(1)); const F = E.fn(inner); const before = C.valueAt(F, 1); try { (inner.right as any).value = exact(100); } catch (e) { return 'frozen child: ' + (e as Error).message.slice(0, 60); } return { before, after: C.valueAt(F, 1) }; });
+tr('mutate_condition', () => { const cond: any = C.below(0, true); const P = C.piecewise([[cond, E.num(1)], [C.above(0, false), E.num(2)]]); const b = C.valueAt(P, 0); try { cond.hiClosed = false; } catch (e) { return 'frozen cond'; } return { b, a: C.valueAt(P, 0) }; });
+// §14 floor
+tr('floor', () => [E.floorRational(exact(-1, 2)), E.floorRational(exact(-3, 2)), E.floorRational(exact(7, 2)), E.floorRational(exact(0))]);
+tr('floorRational_malformed', () => E.floorRational({ num: 1, den: 0 } as any));
+// §23 formatting
+const fm = (e: E.Expr) => E.formatExpr(e);
+tr('fmt', () => ({ a_bc: fm(E.div(E.div(x, E.num(2)), E.num(3))), a_b_c: fm(E.div(x, E.div(E.num(2), E.num(3)))), x_half: fm(E.div(x, E.cst(exact(1, 2)))), negsq: fm(E.pow(E.neg(x), 2)), neg_x2: fm(E.neg(E.pow(x, 2))), xm1sq: fm(E.pow(E.sub(x, E.num(1)), 2)), sub_grp: fm(E.sub(x, E.sub(E.num(2), x))), half_pow: fm(E.pow(E.cst(exact(1, 2)), 2)), negc_pow: fm(E.pow(E.num(-2), 2)), mulgrp: fm(E.mul(E.add(x, E.num(1)), E.sub(x, E.num(1)))) }));
+// §21 B: x for x≠0, f(0)=1
+const DB = C.piecewise([[C.below(0, false), x], [C.at(0), E.num(1)], [C.above(0, false), x]]);
+tr('diff_B', () => C.differentiabilityAt(DB, 0));
+const iso = C.piecewise([[C.at(0), E.num(1)], [C.between(1, 2, true, true), x]]);
+tr('diff_isolated', () => C.differentiabilityAt(iso, 0)); tr('cont_isolated', () => C.continuityAt(iso, 0));
+tr('floor_domain_whole', () => C.continuityOnDomain(E.fn(E.floor(x))));
+console.log(JSON.stringify(out, (k, v) => (typeof v === 'bigint' ? `${v}n` : v), 1));
+import * as E from '../../src/curriculum/calculusExpression';
+import * as C from '../../src/curriculum/continuity';
+import { exact } from '../../src/curriculum/exactRational';
+const out: Record<string, unknown> = {};
+const tr = (k: string, f: () => unknown) => { const t0 = Date.now(); try { out[k] = f(); } catch (e) { out[k] = `THROW ${(e as Error).name}: ${(e as Error).message}`.slice(0, 160); } out[k + '_ms'] = Date.now() - t0; };
+const x = E.v('x');
+const B = E.fn(E.div(E.num(1), E.div(E.num(1), E.sub(x, x))));
+tr('B_excluded', () => C.excludedPointsIn(B.expr, exact(-5), exact(5)));
+tr('B_onDomain', () => C.continuityOnDomain(B));
+tr('B_oneSided', () => C.oneSidedLimit(B, 3, 'left'));
+// plain caller-owned objects
+tr('plain_obj_mutation', () => { const raw: any = { op: 'add', left: { op: 'var', name: 'x' }, right: { op: 'const', value: { num: 1, den: 1 } } }; const F = E.fn(raw); const b = C.valueAt(F, 1); raw.right.value = { num: 100, den: 1 }; return { b, a: C.valueAt(F, 1), frozenRaw: Object.isFrozen(raw) }; });
+tr('plain_cond_mutation', () => { const cond: any = { lo: null, loClosed: false, hi: { num: 0, den: 1 }, hiClosed: true }; const P = C.piecewise([[cond, E.num(1)], [C.above(0, false), E.num(2)]]); const b = C.valueAt(P, 0); cond.hiClosed = false; return { b, a: C.valueAt(P, 0), frozen: Object.isFrozen(cond) }; });
+// degree blow-up with unit coefficients
+tr('degree_blowup', () => { let e: E.Expr = x; for (let i = 0; i < 3; i++) e = E.pow(e, 12); return JSON.stringify(C.limitAt(E.fn(E.div(E.num(1), e)), 1)).slice(0, 80); });
+tr('degree_blowup4', () => { let e: E.Expr = x; for (let i = 0; i < 4; i++) e = E.pow(e, 12); return JSON.stringify(C.limitAt(E.fn(E.div(E.num(1), E.sub(e, E.num(1)))), 1)).slice(0, 80); });
+tr('excluded_blowup', () => { let e: E.Expr = E.sub(x, E.num(1)); for (let i = 0; i < 3; i++) e = E.pow(e, 12); const r = C.excludedPointsIn(E.div(E.num(1), e), exact(-5), exact(5)); return r; });
+// composition with outer restriction
+tr('compose_outer_restr', () => { const c = E.compose(E.fn(E.div(E.num(1), E.v('x'))), E.fn(E.sub(x, E.num(2)))); return [E.formatExpr(c.expr), C.valueAt(c, 2)]; });
+tr('compose_nowhere', () => { const c = E.compose(E.fn(E.div(E.num(1), x)), E.fn(E.num(0))); return [E.formatExpr(c.expr), C.valueAt(c, 3), C.limitAt(c, 3)]; });
+tr('compose_both', () => { const c = E.compose(E.fn(E.div(E.num(1), E.sub(x, E.num(1)))), E.fn(E.div(E.num(1), x))); return [E.formatExpr(c.expr), C.valueAt(c, 0), C.valueAt(c, 1), C.limitAt(c, 1)]; });
+// piecewise validation
+tr('reversed', () => C.piecewise([[{ lo: exact(2), loClosed: true, hi: exact(1), hiClosed: true } as any, E.num(1)]]));
+tr('empty_open', () => C.piecewise([[{ lo: exact(1), loClosed: false, hi: exact(1), hiClosed: true } as any, E.num(1)]]));
+tr('inf_closed', () => C.piecewise([[{ lo: null, loClosed: true, hi: exact(1), hiClosed: true } as any, E.num(1)]]));
+tr('many_branches', () => C.piecewise(Array.from({ length: 5000 }, (_, i) => [C.at(i), E.num(1)] as any)).pieces.length);
+tr('nonarray', () => C.piecewise({} as any));
+tr('piece_missing_expr', () => C.piecewise([[C.everywhere()] as any]));
+// expression validation
+tr('unknown_op', () => E.fn({ op: 'sin', arg: x } as any));
+tr('missing_operand', () => E.fn({ op: 'add', left: x } as any));
+tr('zero_den', () => E.fn({ op: 'const', value: { num: 1, den: 0 } } as any));
+tr('unsafe', () => E.fn({ op: 'const', value: { num: 2 ** 60, den: 1 } } as any));
+tr('approx_pi', () => E.num(Math.PI));
+tr('cyclic', () => { const a: any = { op: 'neg', arg: null }; a.arg = a; return E.fn(a); });
+tr('bad_fn_obj', () => C.valueAt({ kind: 'expression_function', variable: 'x' } as any, 1));
+tr('evaluate_unvalidated', () => E.evaluateExpr({ op: 'add', left: x } as any, exact(1)));
+tr('approx_unvalidated', () => E.approximateExpr({ op: 'bogus' } as any, 1));
+tr('format_unvalidated', () => E.formatExpr({ op: 'bogus' } as any));
+// abs local reasoning
+tr('abs_nowhere', () => C.limitAt(E.fn(E.abs(E.div(E.num(1), E.sub(x, x)))), 0));
+tr('abs_x_over_x', () => [C.oneSidedLimit(E.fn(E.div(x, E.abs(x))), 0, 'left'), C.oneSidedLimit(E.fn(E.div(x, E.abs(x))), 0, 'right')]);
+tr('nested_abs', () => [C.oneSidedLimit(E.fn(E.abs(E.sub(E.abs(x), E.num(1)))), 1, 'left'), C.differentiabilityAt(E.fn(E.abs(E.sub(E.abs(x), E.num(1)))), 1).verdict]);
+tr('floor_unbounded', () => C.limitAt(E.fn(E.floor(E.div(E.num(1), x))), 0));
+tr('product_discont', () => C.continuityAt(E.combine(E.fn(E.div(E.abs(x), x)), 'mul', E.fn(E.div(E.abs(x), x))), 0));
+console.log(JSON.stringify(out, null, 0).replace(/,"/g, ',\n"'));

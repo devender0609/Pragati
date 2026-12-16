@@ -1,0 +1,110 @@
+[
+ {
+  "mutation": "simplification loses the excluded point (restricted form defined everywhere)",
+  "layer": "mathematical model validation",
+  "detected": true,
+  "failingTests": [
+   "O5"
+  ]
+ },
+ {
+  "mutation": "a quotient evaluated at a zero denominator (returns 0)",
+  "layer": "semantic evaluation",
+  "detected": true,
+  "failingTests": [
+   "D3",
+   "L1",
+   "L3",
+   "O1",
+   "O4",
+   "O6",
+   "R1",
+   "X1"
+  ]
+ },
+ {
+  "mutation": "overlapping incompatible piecewise conditions accepted",
+  "layer": "semantic validation",
+  "detected": true,
+  "failingTests": [
+   "V3"
+  ]
+ },
+ {
+  "mutation": "wrong boundary branch (an open end treated as closed)",
+  "layer": "semantic validation / model",
+  "detected": true,
+  "failingTests": [
+   "O5"
+  ]
+ },
+ {
+  "mutation": "a jump reported as continuous (side disagreement ignored)",
+  "layer": "mathematical model validation",
+  "detected": true,
+  "failingTests": [
+   "O3",
+   "O4",
+   "R1"
+  ]
+ },
+ {
+  "mutation": "a wrong isolated point value ignored by continuity classification",
+  "layer": "mathematical model validation",
+  "detected": true,
+  "failingTests": [
+   "O3",
+   "O4",
+   "R1"
+  ]
+ },
+ {
+  "mutation": "a finite sample treated as proof of a limit (value at c + 1/1000 reported as the limit)",
+  "layer": "mathematical model validation",
+  "detected": true,
+  "failingTests": [
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5",
+   "L2",
+   "L3",
+   "L4",
+   "O1",
+   "O2",
+   "O4",
+   "O6",
+   "R1"
+  ]
+ },
+ {
+  "mutation": "a continuous corner reported as differentiable (only the right derivative used)",
+  "layer": "mathematical model validation",
+  "detected": true,
+  "failingTests": [
+   "D1",
+   "D5",
+   "O4"
+  ]
+ },
+ {
+  "mutation": "matching derivative formulas accepted at a discontinuity (each side uses its own rule's value)",
+  "layer": "model assertion (Theorem 3) + model validation",
+  "detected": true,
+  "failingTests": [
+   "D2",
+   "D4",
+   "D5"
+  ]
+ },
+ {
+  "mutation": "an unsupported expression reported as mathematically undefined",
+  "layer": "mathematical model validation",
+  "detected": true,
+  "failingTests": [
+   "D3",
+   "O6"
+  ]
+ }
+]

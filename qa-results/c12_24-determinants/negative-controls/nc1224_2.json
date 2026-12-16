@@ -1,0 +1,695 @@
+{
+ "generatedBy": "tools/browser-qa/walkClass12Pilot.mjs (checkpoint 124)",
+ "stage": "nc1224_2",
+ "NEGATIVE_CONTROL_injectedCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+ "servedBuild": {
+  "origin": "http://localhost:38635/",
+  "dir": "dist-preview",
+  "mode": "preview",
+  "indexSha256": "d696af3e66290bfd1c7d148d0ae77784bc3cdee31c641d37062c6a8612715cb1",
+  "entryScripts": [
+   {
+    "path": "/assets/main--dsqVYmq.js",
+    "sha256": "be5c9a14ae8be9da337e4c2c2d11e52ca41b1c5ad94e611aae296614f10f4dc0"
+   }
+  ],
+  "evidence": {
+   "file": "dist-preview.build-evidence.json",
+   "mode": "preview",
+   "scanOk": true,
+   "draftSections": 288
+  },
+  "verifiedAt": "2026-12-10T23:10:28.716Z"
+ },
+ "build": "vite preview build with VITE_ENABLE_AUTHORED_LEARN_PREVIEW=true, served on :4173",
+ "browser": "headless Chrome via puppeteer",
+ "viewports": [
+  "320x700",
+  "390x844",
+  "768x1024",
+  "1024x768",
+  "1440x900"
+ ],
+ "lessons": [
+  {
+   "id": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "kinds": [
+    "matrix_product"
+   ]
+  }
+ ],
+ "runs": 5,
+ "problems": 5,
+ "results": [
+  {
+   "viewport": "320x700",
+   "id": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "problems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 320px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 230,
+     "h": 1598,
+     "alt": 367,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 4,
+     "productProblems": [
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible"
+     ]
+    },
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 230,
+     "h": 438,
+     "alt": 183,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 1,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 6,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 7,
+    "shown": 7,
+    "withWhy": 7
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     641,
+     700
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     472,
+     516
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "390x844",
+   "id": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "problems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 390px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 300,
+     "h": 1034,
+     "alt": 367,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 4,
+     "productProblems": [
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible"
+     ]
+    },
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 300,
+     "h": 282,
+     "alt": 183,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 1,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 6,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 7,
+    "shown": 7,
+    "withWhy": 7
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     785,
+     844
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     616,
+     660
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "768x1024",
+   "id": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "problems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 768px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 638,
+     "h": 902,
+     "alt": 367,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 4,
+     "productProblems": [
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible"
+     ]
+    },
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 638,
+     "h": 250,
+     "alt": 183,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 1,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 6,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 7,
+    "shown": 7,
+    "withWhy": 7
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1024x768",
+   "id": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "problems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 1024px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 638,
+     "h": 902,
+     "alt": 367,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 4,
+     "productProblems": [
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible"
+     ]
+    },
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 638,
+     "h": 250,
+     "alt": 183,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 1,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 6,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 7,
+    "shown": 7,
+    "withWhy": 7
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1440x900",
+   "id": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "problems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 1440px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 638,
+     "h": 902,
+     "alt": 367,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 4,
+     "productProblems": [
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible",
+      "left cell 1,3 not fully visible",
+      "left cell 2,3 not fully visible"
+     ]
+    },
+    {
+     "stage": "See it",
+     "kind": "matrix_product",
+     "w": 638,
+     "h": 250,
+     "alt": 183,
+     "minFont": 14,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": 1,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 6,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 7,
+    "shown": 7,
+    "withWhy": 7
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  }
+ ]
+}

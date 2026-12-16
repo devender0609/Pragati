@@ -1,0 +1,225 @@
+{
+ "generatedBy": "checkpoint 131 (c12.23), brief §3–§7: runtime behaviour of the UNMODIFIED c12.22 matrix.ts / exactRational.ts (fresh extraction of pragati-c12_22-matrices-FIRST-GREEN.zip, sha256 c5b46a57…), exercised with real JavaScript values (sparse arrays with holes, null, non-arrays, forged objects), not TypeScript types. Script: tools/class12/reproductions/c12_22MatrixRuntime.ts.txt (kept verbatim; .txt so it is not type-checked against the hardened code).",
+ "results": [
+  {
+   "case": "outer array with a missing row: matrix([[1,2], <hole>, [5,6]])",
+   "outcome": "RETURNED {\"kind\":\"matrix\",\"rows\":3,\"cols\":2,\"entries\":[[{\"num\":1,\"den\":1},{\"num\":2,\"den\":1}],\"<undefined>\",[{\"num\":5,\"den\":1},{\"num\":6,\"den\":1}]]}"
+  },
+  {
+   "case": "inner row with a missing entry: matrix([[1, <hole>, 3]])",
+   "outcome": "RETURNED {\"kind\":\"matrix\",\"rows\":1,\"cols\":3,\"entries\":[[{\"num\":1,\"den\":1},\"<undefined>\",{\"num\":3,\"den\":1}]]}"
+  },
+  {
+   "case": "matrix([[1, <hole>, 3], [4, 5, 6]]) then entry(1,2)",
+   "outcome": "RETURNED \"<undefined>\""
+  },
+  {
+   "case": "matrix([null])",
+   "outcome": "THREW TypeError: Cannot read properties of null (reading 'length')"
+  },
+  {
+   "case": "matrix([undefined])",
+   "outcome": "THREW TypeError: Cannot read properties of undefined (reading 'length')"
+  },
+  {
+   "case": "non-array row: matrix([[1,2], \"ab\"])",
+   "outcome": "THREW TypeError: r.map is not a function"
+  },
+  {
+   "case": "non-array row object with length: matrix([[1,2], {length:2}])",
+   "outcome": "THREW TypeError: r.map is not a function"
+  },
+  {
+   "case": "empty row: matrix([[1],[]])",
+   "outcome": "THREW MatrixError RAGGED_ARRAY: row 2 has 0 entries but row 1 has 1"
+  },
+  {
+   "case": "ragged rows: matrix([[1,2],[3]])",
+   "outcome": "THREW MatrixError RAGGED_ARRAY: row 2 has 1 entries but row 1 has 2"
+  },
+  {
+   "case": "matrixFromRule(2, 2, rule returning undefined)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: entry (1, 1) is not an exact rational"
+  },
+  {
+   "case": "add(forged ragged 2x2, valid 2x2)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: an entry is not an exact rational"
+  },
+  {
+   "case": "classify(forged ragged)",
+   "outcome": "THREW TypeError: Cannot read properties of undefined (reading 'num')"
+  },
+  {
+   "case": "matricesEqual(forged ragged, valid)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: an entry is not an exact rational"
+  },
+  {
+   "case": "multiply(forged sparse 1x3, valid 3x1)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: entry (1, 1) of the product is not an exact rational"
+  },
+  {
+   "case": "transpose(forged sparse 1x3)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: entry (2, 1) is not an exact rational"
+  },
+  {
+   "case": "scale(2, forged sparse 1x3)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: an entry is not an exact rational"
+  },
+  {
+   "case": "negate(forged ragged)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: an entry is not an exact rational"
+  },
+  {
+   "case": "row(forged sparse 1x3, 1)",
+   "outcome": "RETURNED [{\"num\":1,\"den\":1},\"<undefined>\",{\"num\":3,\"den\":1}]"
+  },
+  {
+   "case": "add(forged: claims 1x1, holds 1x2, valid 1x1)",
+   "outcome": "RETURNED {\"kind\":\"matrix\",\"rows\":1,\"cols\":1,\"entries\":[[{\"num\":2,\"den\":1}]]}"
+  },
+  {
+   "case": "classify(forged unnormalized {2,4})",
+   "outcome": "RETURNED {\"row\":true,\"column\":true,\"square\":true,\"diagonal\":true,\"scalar\":true,\"identity\":false,\"zero\":false}"
+  },
+  {
+   "case": "add(symbolic, numeric)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: an entry is not an exact rational"
+  },
+  {
+   "case": "classify(symbolic)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: an entry is not an exact rational"
+  },
+  {
+   "case": "multiply(symbolic, numeric)",
+   "outcome": "THREW MatrixError SYMBOLIC_ENTRY: A has unknown entries; a numeric operation needs numbers"
+  },
+  {
+   "case": "productOrder(zero order, {rows:2, cols:3})",
+   "outcome": "RETURNED {\"rows\":0,\"cols\":3}"
+  },
+  {
+   "case": "productOrder(negative order, {rows:2, cols:3})",
+   "outcome": "RETURNED {\"rows\":-1,\"cols\":3}"
+  },
+  {
+   "case": "productOrder(fraction order, {rows:2, cols:3})",
+   "outcome": "RETURNED {\"rows\":1.5,\"cols\":3}"
+  },
+  {
+   "case": "productOrder(NaN order, {rows:2, cols:3})",
+   "outcome": "RETURNED {\"rows\":null,\"cols\":3}"
+  },
+  {
+   "case": "productOrder(Infinity order, {rows:2, cols:3})",
+   "outcome": "RETURNED {\"rows\":null,\"cols\":3}"
+  },
+  {
+   "case": "productOrder(unsafe order, {rows:2, cols:3})",
+   "outcome": "RETURNED {\"rows\":1152921504606847000,\"cols\":3}"
+  },
+  {
+   "case": "productOrder(malformed order {}, {})",
+   "outcome": "RETURNED {\"rows\":\"<undefined>\",\"cols\":\"<undefined>\"}"
+  },
+  {
+   "case": "sameOrder(NaN order, NaN order)",
+   "outcome": "RETURNED false"
+  },
+  {
+   "case": "sameOrder({rows:0,cols:0},{rows:0,cols:0})",
+   "outcome": "RETURNED true"
+  },
+  {
+   "case": "mutate input after construction",
+   "outcome": "RETURNED \"[1 2]\""
+  },
+  {
+   "case": "mutate input Rational after construction",
+   "outcome": "RETURNED \"[1/2]\""
+  },
+  {
+   "case": "mutate returned row array",
+   "outcome": "THREW TypeError: Cannot add property 2, object is not extensible"
+  },
+  {
+   "case": "mutate returned entry",
+   "outcome": "THREW TypeError: Cannot assign to read only property 'num' of object '#<Object>'"
+  },
+  {
+   "case": "row() result mutable?",
+   "outcome": "RETURNED false"
+  },
+  {
+   "case": "symbolicMatrix frozen?",
+   "outcome": "RETURNED [false,false]"
+  },
+  {
+   "case": "transposeSymbolic frozen?",
+   "outcome": "RETURNED [false,false]"
+  },
+  {
+   "case": "matrix([[approx]])",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: entry (1, 1) came from an approximate (floating-point) computation"
+  },
+  {
+   "case": "matrixFromRule(1,1,()=>approx)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: entry (1, 1) came from an approximate (floating-point) computation"
+  },
+  {
+   "case": "scale(approx, I2)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: the scalar came from an approximate (floating-point) computation"
+  },
+  {
+   "case": "qMul(approx, 1) (legacy wrapper)",
+   "outcome": "RETURNED {\"num\":5854679515581645,\"den\":2251799813685248}"
+  },
+  {
+   "case": "qAdd(approx, 0) then matrix([[result]])",
+   "outcome": "RETURNED {\"kind\":\"matrix\",\"rows\":1,\"cols\":1,\"entries\":[[{\"num\":5854679515581645,\"den\":2251799813685248}]]}"
+  },
+  {
+   "case": "lin(approx) (symbolic constant)",
+   "outcome": "THREW MatrixError NON_EXACT_ENTRY: the constant came from an approximate (floating-point) computation"
+  },
+  {
+   "case": "add(forged approx, [[0]])",
+   "outcome": "RETURNED {\"kind\":\"matrix\",\"rows\":1,\"cols\":1,\"entries\":[[{\"num\":5854679515581645,\"den\":2251799813685248}]]}"
+  },
+  {
+   "case": "classify(forged approx)",
+   "outcome": "RETURNED {\"row\":true,\"column\":true,\"square\":true,\"diagonal\":true,\"scalar\":true,\"identity\":false,\"zero\":false}"
+  },
+  {
+   "case": "matricesEqual(forged approx, itself)",
+   "outcome": "RETURNED true"
+  },
+  {
+   "case": "rSumOfProducts sparse array [<hole>, [1,1]]",
+   "outcome": "THREW ExactRationalError MALFORMED_RATIONAL: each term must be a pair [a, b]"
+  },
+  {
+   "case": "rSumOfProducts sparse pair [[1, <hole>]]",
+   "outcome": "THREW ExactRationalError MALFORMED_RATIONAL: not a rational object"
+  },
+  {
+   "case": "rSumOfProducts with approx factor",
+   "outcome": "RETURNED {\"num\":5854679515581645,\"den\":2251799813685248}"
+  },
+  {
+   "case": "rSumOfProducts with negative denominator {1,-2}",
+   "outcome": "RETURNED {\"num\":-1,\"den\":1}"
+  },
+  {
+   "case": "zeroMatrix(2**31, 2**31) (separate process)",
+   "outcome": "PROCESS CRASHED: 'FATAL ERROR: invalid table size Allocation failed - JavaScript heap out of memory' (exit 134 after 12 s); no typed error"
+  },
+  {
+   "case": "ordersWithEntryCount(2**53 + 2) (unsafe integer; separate process)",
+   "outcome": "DID NOT TERMINATE: killed after ~295 s (exit 137); no typed error"
+  },
+  {
+   "case": "zeroMatrix(5000, 5000) (separate process)",
+   "outcome": "RETURNED after ~5 s: 25,000,000 frozen entries allocated; no resource limit"
+  }
+ ]
+}

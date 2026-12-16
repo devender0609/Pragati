@@ -1,0 +1,131 @@
+{
+  "generatedBy": "v0840C1228CalculusBatch2 R2 (checkpoint 136, c12.28)",
+  "notHumanReview": true,
+  "review": "adversarial AI instructional review of CTY-04 and CTY-09 after authoring, with CTY-01..03 re-read for regressions; NOT human review",
+  "criteria": [
+    "mathematicalAccuracy",
+    "sourceAlignment",
+    "conceptualExplanation",
+    "proceduralReasoning",
+    "workedExamples",
+    "studentChecks",
+    "answerFeedback",
+    "misconceptions",
+    "representations",
+    "prerequisiteUse",
+    "summary",
+    "scopeBoundaries"
+  ],
+  "counts": {
+    "findings": 6,
+    "MAJOR": 2,
+    "MINOR": 3,
+    "OBSERVATION": 1,
+    "corrected": 5,
+    "unresolvedMajorOrCritical": 0
+  },
+  "reviews": [
+    {
+      "contentArtifactId": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+      "units": [
+        "C12-CTY-04"
+      ],
+      "criteria": {
+        "mathematicalAccuracy": "all 18 algebraic derivative formulas verified as exact identities with exact domain comparison (claims C04-01..27); chain-rule applicability at 8 points decided by checkChainRule; four trigonometric results AI-derived (A04-01..05)",
+        "sourceAlignment": "§5.3.1, Theorem 4 (stated without proof in NCERT) and the three-function extension; Example 21 and Exercise 5.2 cited by folio, not reproduced; ERR-23 handled by principle, its printed item not used",
+        "conceptualExplanation": "rates multiply (with the Δu ≠ 0 caveat stated); hypotheses are sufficient, not necessary; the outer derivative is taken at the inner value",
+        "proceduralReasoning": "name layers, differentiate outer at the inner value, multiply by the inner derivative, state the domain; when a hypothesis fails decide directly from the difference quotient",
+        "workedExamples": "six: polynomial, rational with exclusions, three-layer nested, trigonometric, |x|² (hypotheses fail yet differentiable) with a contrasting corner, and a simplification that hides a restriction",
+        "studentChecks": "four guided, five independent and five mastery items, including applicability (g3, mc3, mc5) and error identification (i3, mc4, we6)",
+        "answerFeedback": "every answer states the derivative with where it holds and a reason; values at points come from the exact derivative",
+        "misconceptions": "five: missing inner derivative, outer at x, failed hypothesis read as \"no\", dropped restriction after simplifying, Leibniz cancellation as proof",
+        "representations": "Leibniz and prime notation side by side; |x|² with both one-sided slopes 0; 5 ∘ (1/x) as a line with a gap at 0 — both graphs verified against the function",
+        "prerequisiteUse": "REL-05 composition and its domain, CTY-03 differentiability, Class 11 derivatives and the formative chain-rule lesson (examples not repeated)",
+        "summary": "states the theorem with hypotheses, the per-layer procedure, the domain rule and what to do when a hypothesis fails",
+        "scopeBoundaries": "implicit, inverse-trig, exponential, logarithmic and second derivatives excluded; CTY-09 named as next"
+      }
+    },
+    {
+      "contentArtifactId": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+      "units": [
+        "C12-CTY-09"
+      ],
+      "criteria": {
+        "mathematicalAccuracy": "ten slope formulas verified as exact identities wherever dx/dt ≠ 0, with excluded parameter values compared exactly (C09-01..25); nine point analyses from checkParametricPoint; trigonometric and curve-shape statements AI-derived (A09-01..14)",
+        "sourceAlignment": "§5.6: dy/dx = g′(t)/f′(t) \"whenever f′(t) ≠ 0\"; Examples 31–34 and Exercise 5.6 cited, not reproduced; the lesson's curves and numbers are its own",
+        "conceptualExplanation": "parameter value versus point; the quotient as the limit of chord slopes; dx/dt = 0 makes the formula unavailable and nothing more",
+        "proceduralReasoning": "differentiate both coordinates, divide only where dx/dt ≠ 0, find the t that gives the point; at dx/dt = 0 analyse chord slopes or the curve's equation",
+        "workedExamples": "six: cusp, horizontal tangent, rational with restricted domain, ellipse (trigonometric), 0/0 with slope 1, node with two tangents",
+        "studentChecks": "four guided, five independent and four mastery items, including a true/false on dx/dt = 0, a reversed quotient and a 0/0 point with a slope",
+        "answerFeedback": "each answer gives the slope with its parameter restriction, or the local behaviour with its reason",
+        "misconceptions": "five: reversed quotient, dx/dt = 0 as \"no tangent\", 0/0 as 0, parameter value confused with point, graph as proof",
+        "representations": "three curves drawn from the parametrization with direction arrows, exact markers (one with two parameter values) and only established tangents; verified mathematically and in the rendered DOM",
+        "prerequisiteUse": "CTY-04 (the chain rule justifies the quotient) and CTY-03; no implicit, inverse-trig or logarithmic prerequisite",
+        "summary": "restates the formula with its condition, the parameter-to-point step, and the four behaviours possible at dx/dt = 0",
+        "scopeBoundaries": "second derivatives (CTY-10) and implicit differentiation (CTY-05) excluded"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "AIR28-CTY04-1",
+      "artifact": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+      "severity": "MAJOR",
+      "criterion": "mathematicalAccuracy",
+      "finding": "Explanation 4 said a composite's derivative \"exists only where the composite is defined and the rule's hypotheses can be met\", contradicting explanation 7 (|x|² is differentiable at 0 where the hypotheses fail).",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "A derivative can exist only at points where the composite is defined, and the chain rule may be used only where its hypotheses hold",
+      "gone": "exists only where the composite is defined and the rule's hypotheses can be met"
+    },
+    {
+      "id": "AIR28-CTY04-2",
+      "artifact": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+      "severity": "MINOR",
+      "criterion": "summary",
+      "finding": "The summary said the rule's hypotheses \"decide\" where a derivative holds — the same imprecision as AIR28-CTY04-1.",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "The rule may be used only where its hypotheses hold; where one fails, decide the composite directly",
+      "gone": "the composite's domain and the rule's hypotheses decide that"
+    },
+    {
+      "id": "AIR28-CTY04-3",
+      "artifact": "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+      "severity": "MINOR",
+      "criterion": "mathematicalAccuracy",
+      "finding": "Explanation 3 quoted 20(3x − 1)¹⁹·3 for (3x − 1)²⁰, which the exact model cannot represent (exponents above 12): the claim would have been unverified by the model.",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "For (3x − 1)¹² expanding means thirteen terms",
+      "gone": "(3x − 1)²⁰"
+    },
+    {
+      "id": "AIR28-CTY09-1",
+      "artifact": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+      "severity": "MAJOR",
+      "criterion": "mathematicalAccuracy",
+      "finding": "The derivation said that, whenever dx/dt ≠ 0, the curve is locally the graph of a function of x. That needs dx/dt continuous (counterexample x = t + 2t² sin(1/t) at 0). True for every curve in the lesson, but stated without the hypothesis.",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "For the curves in this lesson dx/dt is itself continuous",
+      "gone": "(Equivalently, near such a point the curve is the graph"
+    },
+    {
+      "id": "AIR28-CTY03-1",
+      "artifact": "ncert_lemh1_s5_3_differentiability_lesson",
+      "severity": "MINOR",
+      "criterion": "scopeBoundaries",
+      "finding": "CTY-03's next step said §5.3.1 \"is not authorized in this pilot\" — no longer true once CTY-04 is authored; the learner was sent nowhere.",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "Next: derivatives of composite functions — the chain rule (§5.3.1, C12-CTY-04)",
+      "gone": "it is not authorized in this pilot"
+    },
+    {
+      "id": "AIR28-CTY09-2",
+      "artifact": "ncert_lemh1_s5_6_parametric_derivatives_lesson",
+      "severity": "OBSERVATION",
+      "criterion": "representations",
+      "finding": "At the ellipse point (3, 0) the lesson says \"the tangent is vertical\"; the curve turns back there (x has a maximum), so the right statement is about the tangent LINE, which is what the lesson says. No graph of the ellipse is drawn (trigonometric parametrizations are outside the figure builder's exact sampling).",
+      "disposition": "NO_CHANGE_REQUIRED",
+      "present": "where the tangent is vertical",
+      "gone": null
+    }
+  ]
+}

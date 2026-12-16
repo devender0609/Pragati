@@ -1,0 +1,293 @@
+[p28:39] 7.5 Integration by Partial Fractions
+[p28:40] Recall that a rational function is defined as the ratio of two polynomials in the form
+[p28:41] P(x)
+[p28:42]      , where P (x) and Q(x) are polynomials in x and Q(x) ≠ 0. If the degree of P(x)
+[p28:43] Q(x)
+[p28:44] is less than the degree of Q(x), then the rational function is called proper, otherwise, it
+[p28:45] is called improper. The improper rational functions can be reduced to the proper rational
+[p29:0]                                                P(x)                   P(x)         P (x)
+[p29:1] functions by long division process. Thus, if        is improper, then      = T(x) + 1 ,
+[p29:2]                                                Q(x)                   Q(x)         Q(x)
+[p29:3]                                         P1 (x)
+[p29:4] where T(x) is a polynomial in x and            is a proper rational function. As we know
+[p29:5]                                         Q(x)
+[p29:6] how to integrate polynomials, the integration of any rational function is reduced to the
+[p29:7] integration of a proper rational function. The rational functions which we shall consider
+[p29:8] here for integration purposes will be those whose denominators can be factorised into
+[p29:9]                                                                    P(x )            P(x)
+[p29:10] linear and quadratic factors. Assume that we want to evaluate ∫          dx , where
+[p29:11]                                                                    Q(x )            Q(x)
+[p29:12] is proper rational function. It is always possible to write the integrand as a sum of
+[p29:13] simpler rational functions by a method called partial fraction decomposition. After this,
+[p29:14] the integration can be carried out easily using the already known methods. The following
+[p29:15] Table 7.2 indicates the types of simpler partial fractions that are to be associated with
+[p29:16] various kind of rational functions.
+[p29:17]                                          Table 7.2
+[p29:18]  S.No. Form of the rational function                    Form of the partial fraction
+[p29:19]               px + q                                      A
+[p29:20]                                                             +
+[p29:21]                                                               B
+[p29:22]   1.                    ,a≠b
+[p29:23]           (x –a) (x –b)                                  x–a x–b
+[p29:24]            px + q                                          A       B
+[p29:25]   2.                                                          +
+[p29:26]           (x – a ) 2                                     x – a ( x – a )2
+[p29:27]                px 2 + qx + r                               A    B   C
+[p29:28]   3.                                                         +    +
+[p29:29]           (x – a) (x – b) (x – c)                        x –a x –b x –c
+[p29:30]             px 2 + qx + r                                  A      B         C
+[p29:31]   4.                                                          +        2
+[p29:32]                                                                          +
+[p29:33]           (x – a) 2 (x – b)                              x – a (x – a)     x–b
+[p29:34]               px 2 + qx + r                                A     Bx + C ,
+[p29:35]   5.                                                          + 2
+[p29:36]           (x – a) (x 2 + bx + c)                         x – a x + bx + c
+[p29:37]          where x2 + bx + c cannot be factorised further
+[p29:38]     In the above table, A, B and C are real numbers to be determined suitably.
+[p30:0]                            dx
+[p30:1] Example 11 Find ∫
+[p30:2]                      (x + 1) (x + 2)
+[p30:3] Solution The integrand is a proper rational function. Therefore, by using the form of
+[p30:4] partial fraction [Table 7.2 (i)], we write
+[p30:5]                                1           A     B
+[p30:6]                                         =     +                                    ... (1)
+[p30:7]                         (x + 1) (x + 2)   x +1 x + 2
+[p30:8] where, real numbers A and B are to be determined suitably. This gives
+[p30:9]                                     1 = A (x + 2) + B (x + 1).
+[p30:10] Equating the coefficients of x and the constant term, we get
+[p30:11]                                 A+B=0
+[p30:12] and                           2A + B = 1
+[p30:13] Solving these equations, we get A =1 and B = – 1.
+[p30:14] Thus, the integrand is given by
+[p30:15]                                1            1   –1
+[p30:16]                                         =     +
+[p30:17]                         (x + 1) (x + 2)   x +1 x + 2
+[p30:18]                               dx              dx         dx
+[p30:19] Therefore,            ∫ (x + 1) (x + 2) = ∫ x + 1 – ∫ x + 2
+[p30:20]                                          = log x + 1 − log x + 2 + C
+[p30:21]                                                  x +1
+[p30:22]                                          = log        +C
+[p30:23]                                                  x+2
+[p30:24] Remark The equation (1) above is an identity, i.e. a statement true for all (permissible)
+[p30:25] values of x. Some authors use the symbol ‘≡’ to indicate that the statement is an
+[p30:26] identity and use the symbol ‘=’ to indicate that the statement is an equation, i.e., to
+[p30:27] indicate that the statement is true only for certain values of x.
+[p30:28]                          x2 + 1
+[p30:29] Example 12 Find ∫                 dx
+[p30:30]                      x 2 − 5x + 6
+[p30:31]                                  x2 + 1
+[p30:32] Solution Here the integrand 2            is not proper rational function, so we divide
+[p30:33]                               x – 5x + 6
+[p30:34] x2 + 1 by x2 – 5x + 6 and find that
+[p31:0]                               x2 + 1         5x – 5          5x – 5
+[p31:1]                                       = 1+ 2         =1+
+[p31:2]                            x – 5x + 6
+[p31:3]                             2             x – 5x + 6     (x – 2) (x – 3)
+[p31:4]                            5x – 5         A        B
+[p31:5] Let                                    =       +
+[p31:6]                        (x – 2) (x – 3)   x–2 x–3
+[p31:7] So that                         5x – 5 = A (x – 3) + B (x – 2)
+[p31:8]     Equating the coefficients of x and constant terms on both sides, we get A + B = 5
+[p31:9] and 3A + 2B = 5. Solving these equations, we get A = – 5 and B = 10
+[p31:10]                               x2 + 1         5   10
+[p31:11] Thus,                                 = 1−     +
+[p31:12]                            x – 5x + 6
+[p31:13]                             2
+[p31:14]                                            x –2 x –3
+[p31:15]                         x2 + 1                       1              dx
+[p31:16] Therefore,        ∫ x 2 – 5 x + 6 dx = ∫ dx − 5 ∫ x – 2 dx + 10∫ x – 3
+[p31:17]                                       = x – 5 log | x – 2 | + 10 log | x – 3 | + C.
+[p31:18]                        3x − 2
+[p31:19] Example 13 Find ∫                  dx
+[p31:20]                   (x + 1)2 (x + 3)
+[p31:21] Solution The integrand is of the type as given in Table 7.2 (4). We write
+[p31:22]                             3x – 2         A       B         C
+[p31:23]                                         =      +          +
+[p31:24]                         (x + 1) (x + 3)
+[p31:25]                                2
+[p31:26]                                           x + 1 (x + 1) 2
+[p31:27]                                                             x+3
+[p31:28] So that                      3x – 2 = A (x + 1) (x + 3) + B (x + 3) + C (x + 1)2
+[p31:29]                                     = A (x2 + 4x + 3) + B (x + 3) + C (x2 + 2x + 1 )
+[p31:30]    Comparing coefficient of x 2 , x and constant term on both sides, we get
+[p31:31] A + C = 0, 4A + B + 2C = 3 and 3A + 3B + C = – 2. Solving these equations, we get
+[p31:32]       11      –5         –11 . Thus the integrand is given by
+[p31:33] A=       ,B =    and C =
+[p31:34]        4      2           4
+[p31:35]                             3x − 2           11           5            11
+[p31:36]                                         = 4 (x + 1) –             –
+[p31:37]                                                                     4 (x + 3)
+[p31:38]                         (x + 1) (x + 3)
+[p31:39]                                2
+[p31:40]                                                       2 (x + 1) 2
+[p31:41]                             3x − 2          11   dx     5     dx       11       dx
+[p31:42] Therefore,            ∫ (x + 1)2 (x + 3) = 4 ∫ x + 1 – 2 ∫ (x + 1)2 − 4 ∫ x + 3
+[p31:43]                                             11                5     11
+[p31:44]                                         =      log x +1 +          − log x + 3 + C
+[p31:45]                                              4            2 (x + 1) 4
+[p31:46]                                             11     x +1      5
+[p31:47]                                         =      log      +          +C
+[p31:48]                                              4     x + 3 2 (x + 1)
+[p32:0]                              x2
+[p32:1] Example 14 Find ∫                        dx
+[p32:2]                      (x 2 + 1) (x 2 + 4)
+[p32:3]                         x2
+[p32:4] Solution Consider 2                  and put x2 = y.
+[p32:5]                  ( x + 1) ( x 2 + 4)
+[p32:6]                            x2                 y
+[p32:7] Then                                 =
+[p32:8]                      (x + 1) (x + 4)
+[p32:9]                        2       2
+[p32:10]                                        (y + 1) (y + 4)
+[p32:11]                                y           A     B
+[p32:12] Write                                   =     +
+[p32:13]                         (y + 1) (y + 4)   y +1 y + 4
+[p32:14] So that                           y = A (y + 4) + B (y + 1)
+[p32:15]     Comparing coefficients of y and constant terms on both sides, we get A + B = 1
+[p32:16] and 4A + B = 0, which give
+[p32:17]                                               1             4
+[p32:18]                                       A= −        and B =
+[p32:19]                                               3             3
+[p32:20]                            x2                1         4
+[p32:21] Thus,                                = –          +
+[p32:22]                      (x + 1) (x + 4)
+[p32:23]                        2       2
+[p32:24]                                          3 (x + 1) 3 (x + 4)
+[p32:25]                                              2         2
+[p32:26]                            x 2 dx           1     dx      4     dx
+[p32:27] Therefore,         ∫ (x2 + 1) (x 2 + 4) = – 3 ∫ x 2 + 1 + 3 ∫ x2 + 4
+[p32:28]                                             1 –1    4 1    –1 x
+[p32:29]                                          = – tan x + × tan      +C
+[p32:30]                                             3       3 2       2
+[p32:31]                                            1 –1      2    –1 x
+[p32:32]                                       = – tan x + tan          +C
+[p32:33]                                            3         3       2
+[p32:34]     In the above example, the substitution was made only for the partial fraction part
+[p32:35] and not for the integration part. Now, we consider an example, where the integration
+[p32:36] involves a combination of the substitution method and the partial fraction method.
+[p32:37]                      ( 3 sin φ – 2 ) cos φ d φ
+[p32:38] Example 15 Find ∫
+[p32:39]                      5 – cos2 φ – 4 sin φ
+[p32:40] Solution Let y = sinφ
+[p32:41] Then                                 dy = cosφ dφ
+[p33:0]                  ( 3 sinφ – 2 ) cosφ                       (3y – 2) dy
+[p33:1] Therefore,    ∫ 5 – cos 2φ – 4 sinφ d φ = ∫ 5 – (1 – y 2 ) – 4 y
+[p33:2]                                                      3y – 2
+[p33:3]                                              = ∫              dy
+[p33:4]                                                    y – 4y + 4
+[p33:5]                                                        2
+[p33:6]                                                  3y – 2
+[p33:7]                                              = ∫ y – 2 2 = I (say)
+[p33:8]                                                    (          )
+[p33:9]                                3y – 2             A       B
+[p33:10] Now, we write                                =        +                   [by Table 7.2 (2)]
+[p33:11]                               ( y – 2)   2
+[p33:12]                                                  y − 2 (y − 2) 2
+[p33:13] Therefore,                     3y – 2 = A (y – 2) + B
+[p33:14]    Comparing the coefficients of y and constant term, we get A = 3 and B – 2A = – 2,
+[p33:15] which gives A = 3 and B = 4.
+[p33:16] Therefore, the required integral is given by
+[p33:17]                         3       4                 dy        dy
+[p33:18]              I = ∫[        +          ] dy = 3 ∫     +4∫
+[p33:19]                       y – 2 (y – 2) 2            y–2     (y – 2) 2
+[p33:20]                                      1 
+[p33:21]                 = 3 log y − 2 + 4  –   +C
+[p33:22]                                    y−2
+[p33:23]                                              4
+[p33:24]                 = 3 log sin φ − 2 +                +C
+[p33:25]                                          2 – sin φ
+[p33:26]                                              4
+[p33:27]                 = 3 log (2 − sin φ) +              + C (since, 2 – sin φ is always positive)
+[p33:28]                                          2 − sin φ
+[p33:29]                    x 2 + x + 1 dx
+[p33:30] Example 16 Find ∫
+[p33:31]                   (x + 2) (x 2 + 1)
+[p33:32] Solution The integrand is a proper rational function. Decompose the rational function
+[p33:33] into partial fraction [Table 2.2(5)]. Write
+[p33:34]                            x2 + x + 1       A    Bx + C
+[p33:35]                                         =       + 2
+[p33:36]                         (x + 1) (x + 2)
+[p33:37]                           2
+[p33:38]                                           x + 2  (x + 1)
+[p33:39] Therefore,                   x2 + x + 1 = A (x2 + 1) + (Bx + C) (x + 2)
+[p34:0]    Equating the coefficients of x2, x and of constant term of both sides, we get
+[p34:1] A + B =1, 2B + C = 1 and A + 2C = 1. Solving these equations, we get
+[p34:2]     3      2         1
+[p34:3] A = , B = and C =
+[p34:4]    5       5         5
+[p34:5]    Thus, the integrand is given by
+[p34:6]                                                          2    1
+[p34:7]                                                            x+
+[p34:8]                                 x2 + x + 1         3                3     1  2x + 1 
+[p34:9]                                              =          + 2 5 =
+[p34:10]                                                          5               +  2       
+[p34:11]                              (x + 1) (x + 2)
+[p34:12]                                2
+[p34:13]                                                5 (x + 2) x + 1  5 (x + 2) 5  x + 1 
+[p34:14]                            x2 + x + 1         3 dx        1    2x         1     1
+[p34:15]       Therefore,       ∫ (x2 +1) (x + 2) dx = 5 ∫ x + 2 + 5 ∫ x2 + 1 dx + 5 ∫ x2 + 1 dx
+[p34:16]                                                    3            1             1
+[p34:17]                                                =     log x + 2 + log x 2 + 1 + tan –1 x + C
+[p34:18]                                                    5            5             5
+[p34:19]                                          EXERCISE 7.5
+[p34:20] Integrate the rational functions in Exercises 1 to 21.
+[p34:21]                x                         1                                    3x – 1
+[p34:22]   1.                              2.                            3.
+[p34:23]         (x + 1) (x + 2)                  2
+[p34:24]                                        x –9                          (x – 1) (x – 2) (x – 3)
+[p34:25]                    x                  2x                               1 – x2
+[p34:26]   4.                            5. 2                            6.
+[p34:27]         (x – 1) (x – 2) (x – 3)    x + 3x + 2                        x (1 – 2 x)
+[p34:28]               x                               x                         3x + 5
+[p34:29]   7.                              8.                            9.
+[p34:30]         (x + 1) (x – 1)
+[p34:31]           2
+[p34:32]                                        (x – 1) (x + 2)
+[p34:33]                                                2
+[p34:34]                                                                      x – x2 − x + 1
+[p34:35]                                                                       3
+[p34:36]             2x − 3                            5x                     x3 + x + 1
+[p34:37] 10.                              11.                           12.
+[p34:38]         (x – 1) (2x + 3)
+[p34:39]           2
+[p34:40]                                        (x + 1) (x 2 − 4)               x2 − 1
+[p34:41]                 2                       3x – 1                         1
+[p34:42] 13.                              14.                           15.
+[p34:43]         (1 − x) (1 + x 2 )             (x + 2) 2                     x −1
+[p34:44]                                                                       4
+[p34:45]               1
+[p34:46] 16.                   [Hint: multiply numerator and denominator by x n – 1 and put xn = t ]
+[p34:47]         x (x n + 1)
+[p34:48]                  cos x
+[p34:49] 17.                                    [Hint : Put sin x = t]
+[p34:50]         (1 – sin x) (2 – sin x)
+[p35:0]        (x 2 + 1) (x 2 + 2)                   2x                          1
+[p35:1] 18.                              19.                           20.
+[p35:2]        (x 2 + 3) (x 2 + 4)             (x + 1) (x 2 + 3)
+[p35:3]                                          2
+[p35:4]                                                                      x (x 4 – 1)
+[p35:5]          1
+[p35:6] 21.      x      [Hint : Put ex = t]
+[p35:7]      (e – 1)
+[p35:8] Choose the correct answer in each of the Exercises 22 and 23.
+[p35:9]              x dx
+[p35:10] 22. ∫                    equals
+[p35:11]        ( x − 1) ( x − 2)
+[p35:12]                   ( x − 1)2                                      ( x − 2) 2
+[p35:13]       (A) log               +C                        (B) log               +C
+[p35:14]                     x−2                                             x −1
+[p35:15]                              2
+[p35:16]                x −1 
+[p35:17]       (C) log        +C                             (D) log ( x − 1) ( x − 2) + C
+[p35:18]                x−2
+[p35:19]              dx
+[p35:20] 23.    ∫ x ( x 2 + 1) equals
+[p35:21]                   1                                              1
+[p35:22]       (A) log x − log (x +1) + C                      (B) log x + log (x +1) + C
+[p35:23]                         2                                               2
+[p35:24]                   2                                              2
+[p35:25]                     1                                     1
+[p35:26]                                                       (D) log x + log (x +1) + C
+[p35:27]                                                                         2
+[p35:28]       (C) − log x + log (x 2 +1) + C
+[p35:29]                     2                                     2

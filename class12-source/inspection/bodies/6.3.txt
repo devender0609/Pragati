@@ -1,0 +1,245 @@
+[p6:4] 6.3 Increasing and Decreasing Functions
+[p6:5] In this section, we will use differentiation to find out whether a function is increasing or
+[p6:6] decreasing or none.
+[p6:7]      Consider the function f given by f (x) = x2, x Î R. The graph of this function is a
+[p6:8] parabola as given in Fig 6.1.
+[p6:9]       Values left to origin                                       Values right to origin
+[p6:10]          x      f (x) = x2                                           x         f (x) = x2
+[p6:11]         –2          4                                                0             0
+[p6:12]          3          9                                                1             1
+[p6:13]        
+[p6:14]          2          4                                                2             4
+[p6:15]         –1          1                                                1             1
+[p6:16]          1          1                                                3             9
+[p6:17]        
+[p6:18]          2          4                                                2             4
+[p6:19]          0          0                                                2             4
+[p6:20] as we move from left to right, the                         as we move from left to right, the
+[p6:21] height of the graph decreases                              height of the graph increases
+[p6:22]                                           Fig 6.1
+[p6:23]     First consider the graph (Fig 6.1) to the right of the origin. Observe that as we
+[p6:24] move from left to right along the graph, the height of the graph continuously increases.
+[p6:25] For this reason, the function is said to be increasing for the real numbers x > 0.
+[p6:26]     Now consider the graph to the left of the origin and observe here that as we move
+[p6:27] from left to right along the graph, the height of the graph continuously decreases.
+[p6:28] Consequently, the function is said to be decreasing for the real numbers x < 0.
+[p6:29]     We shall now give the following analytical definitions for a function which is
+[p6:30] increasing or decreasing on an interval.
+[p6:31] Definition 1 Let I be an interval contained in the domain of a real valued function f.
+[p6:32] Then f is said to be
+[p6:33]   (i) increasing on I if x1 < x2 in I Þ f (x1) < f (x2) for all x1, x2 Î I.
+[p6:34]  (ii) decreasing on I, if x1 < x2 in I Þ f (x1) > f (x2) for all x1, x2 Î I.
+[p6:35] (iii) constant on I, if f(x) = c for all x Î I, where c is a constant.
+[p7:0] (iv) strictly increasing on I if x1 < x2 in I Þ f (x1) < f (x2) for all x1, x2 Î I.
+[p7:1]  (v) strictly decreasing on I if x1 < x2 in I Þ f (x1) > f (x2) for all x1, x2 Î I.
+[p7:2]     For graphical representation of such functions see Fig 6.2.
+[p7:3]     Strictly Increasing function   Strictly Decreasing function    Neither Increasing nor
+[p7:4]                 (i)                            (ii)                 Decreasing function
+[p7:5]                                                                             (iii)
+[p7:6]                                           Fig 6.2
+[p7:7]     We shall now define when a function is increasing or decreasing at a point.
+[p7:8] Definition 2 Let x0 be a point in the domain of definition of a real valued function f.
+[p7:9] Then f is said to be increasing, decreasing at x0 if there exists an open interval I
+[p7:10] containing x0 such that f is increasing, decreasing, respectively, in I.
+[p7:11] Let us clarify this definition for the case of increasing function.
+[p7:12] Example 7 Show that the function given by f (x) = 7x – 3 is increasing on R.
+[p7:13] Solution Let x1 and x2 be any two numbers in R. Then
+[p7:14]              x1 < x2 Þ 7x1 < 7x2 Þ 7x1 – 3 < 7x2 – 3 Þ f (x1) < f (x2)
+[p7:15]     Thus, by Definition 1, it follows that f is strictly increasing on R.
+[p7:16]    We shall now give the first derivative test for increasing and decreasing functions.
+[p7:17] The proof of this test requires the Mean Value Theorem studied in Chapter 5.
+[p7:18] Theorem 1 Let f be continuous on [a, b] and differentiable on the open interval
+[p7:19] (a,b). Then
+[p7:20]  (a) f is increasing in [a,b] if f ¢(x) > 0 for each x Î (a, b)
+[p7:21]  (b) f is decreasing in [a,b] if f ¢(x) < 0 for each x Î (a, b)
+[p7:22]  (c) f is a constant function in [a,b] if f ¢(x) = 0 for each x Î (a, b)
+[p8:0] Proof (a) Let x1, x2 Î [a, b] be such that x1 < x2.
+[p8:1]     Then, by Mean Value Theorem (Theorem 8 in Chapter 5), there exists a point c
+[p8:2] between x1 and x2 such that
+[p8:3]                                     f (x2) – f (x1) = f ¢(c) (x2 – x1)
+[p8:4] i.e.                                f (x2) – f (x1) > 0                     (as f ¢(c) > 0 (given))
+[p8:5] i.e.                                f (x2) > f (x 1)
+[p8:6] Thus, we have
+[p8:7]                       x1  x2  f ( x1 )  f ( x2 ), for all x1 , x2 [ a, b ]
+[p8:8] Hence, f is an increasing function in [a,b].
+[p8:9] The proofs of part (b) and (c) are similar. It is left as an exercise to the reader.
+[p8:10] Remarks
+[p8:11] There is a more generalised theorem, which states that if f¢(x) > 0 for x in an interval
+[p8:12] excluding the end points and f is continuous in the interval, then f is increasing. Similarly,
+[p8:13] if f¢(x) < 0 for x in an interval excluding the end points and f is continuous in the
+[p8:14] interval, then f is decreasing.
+[p8:15] Example 8 Show that the function f given by
+[p8:16]                                      f (x) = x3 – 3x2 + 4x, x Î R
+[p8:17] is increasing on R.
+[p8:18] Solution Note that
+[p8:19]                                     f ¢(x) = 3x2 – 6x + 4
+[p8:20]                                            = 3(x2 – 2x + 1) + 1
+[p8:21]                                       = 3(x – 1)2 + 1 > 0, in every interval of R
+[p8:22] Therefore, the function f is increasing on R.
+[p8:23] Example 9 Prove that the function given by f (x) = cos x is
+[p8:24]  (a) decreasing in (0, p)
+[p8:25]  (b) increasing in (p, 2p), and
+[p8:26]  (c) neither increasing nor decreasing in (0, 2p).
+[p9:0] Solution Note that f ′(x) = – sin x
+[p9:1]  (a) Since for each x ∈ (0, π), sin x > 0, we have f ′(x) < 0 and so f is decreasing in
+[p9:2]      (0, π).
+[p9:3]  (b) Since for each x ∈ (π, 2π), sin x < 0, we have f ′(x) > 0 and so f is increasing in
+[p9:4]      (π, 2π).
+[p9:5]  (c) Clearly by (a) and (b) above, f is neither increasing nor decreasing in (0, 2π).
+[p9:6] Example 10 Find the intervals in which the function f given by f (x) = x2 – 4x + 6 is
+[p9:7]      (a) increasing         (b) decreasing
+[p9:8] Solution We have
+[p9:9]                 f (x) = x2 – 4x + 6
+[p9:10]                                                                      Fig 6.3
+[p9:11]     or          f ′(x) = 2x – 4
+[p9:12]     Therefore, f ′(x) = 0 gives x = 2. Now the point x = 2 divides the real line into two
+[p9:13] disjoint intervals namely, (– ∞, 2) and (2, ∞) (Fig 6.3). In the interval (– ∞, 2), f ′(x) = 2x
+[p9:14] – 4 < 0.
+[p9:15]     Therefore, f is decreasing in this interval. Also, in the interval (2, ∞) , f ′ ( x) > 0
+[p9:16] and so the function f is increasing in this interval.
+[p9:17]     Example 11 Find the intervals in which the function f given by f (x) = 4x3 – 6x2 – 72x
+[p9:18] + 30 is (a) increasing (b) decreasing.
+[p9:19]     Solution We have
+[p9:20]                 f (x) = 4x3 – 6x2 – 72x + 30
+[p9:21]     or               f ′(x) = 12x2 – 12x – 72
+[p9:22]                             = 12(x2 – x – 6)
+[p9:23]                             = 12(x – 3) (x + 2)
+[p9:24]     Therefore, f ′(x) = 0 gives x = – 2, 3. The
+[p9:25] points x = – 2 and x = 3 divides the real line into
+[p9:26] three disjoint intervals, namely, (– ∞, – 2), (– 2, 3)                 Fig 6.4
+[p9:27] and (3, ∞).
+[p10:0]      In the intervals (– ∞, – 2) and (3, ∞), f ′(x) is positive while in the interval (– 2, 3),
+[p10:1] f ′(x) is negative. Consequently, the function f is increasing in the intervals
+[p10:2] (– ∞, – 2) and (3, ∞) while the function is decreasing in the interval (– 2, 3). However,
+[p10:3] f is neither increasing nor decreasing in R.
+[p10:4]                 Interval         Sign of f ′(x)           Nature of function f
+[p10:5]                (– ∞, – 2)         (–) (–) > 0                f is increasing
+[p10:6]                 (– 2, 3)          (–) (+) < 0               f is decreasing
+[p10:7]                  (3, ∞)           (+) (+) > 0                f is increasing
+[p10:8]                                                                               π
+[p10:9] Example 12 Find intervals in which the function given by f (x) = sin 3x, x ∈ 0,  is
+[p10:10]                                                                               2
+[p10:11] (a) increasing (b) decreasing.
+[p10:12] Solution We have
+[p10:13]                                     f (x) = sin 3x
+[p10:14]       or                           f ′(x) = 3cos 3x
+[p10:15]                                                                      π 3π          π
+[p10:16]       Therefore, f ′(x) = 0 gives cos 3x = 0 which in turn gives 3x = ,   (as x ∈  0, 
+[p10:17]                                                                      2 2           2
+[p10:18]                3π             π     π         π                      π
+[p10:19] implies 3x ∈ 0,  ). So x = and . The point x = divides the interval  0, 
+[p10:20]                2              6     2         6                      2
+[p10:21]                              π       π π
+[p10:22] into two disjoint intervals 0,  and  ,  .
+[p10:23]                               6      6 2
+[p10:24]                                                                          Fig 6.5
+[p10:25]                                    π            π           π
+[p10:26]     Now, f ′ ( x) > 0 for all x ∈ 0,  as 0 ≤ x < ⇒ 0 ≤ 3 x < and f ′ ( x) < 0 for
+[p10:27]                                    6            6           2
+[p10:28]         π π       π       π     π      3 π
+[p10:29] all x ∈  ,  as < x < ⇒ < 3x <              .
+[p10:30]         6 2       6       2     2       2
+[p10:31]                                      π                    π π
+[p10:32]       Therefore, f is increasing in 0,  and decreasing in  ,  .
+[p10:33]                                      6                    6 2
+[p11:0]                                                               π
+[p11:1]     Also, the given function is continuous at x = 0 and x =     . Therefore, by Theorem 1,
+[p11:2]                                                               6
+[p11:3]                     π                     π π
+[p11:4] f is increasing on  0,  and decreasing on  ,  .
+[p11:5]                     6                     6 2
+[p11:6] Example 13 Find the intervals in which the function f given by
+[p11:7]                             f (x) = sin x + cos x, 0 ≤ x ≤ 2π
+[p11:8] is increasing or decreasing.
+[p11:9] Solution We have
+[p11:10]                                     f(x) = sin x + cos x,
+[p11:11]     or                            f ′(x) = cos x – sin x
+[p11:12]                                                                    π 5π
+[p11:13]     Now f ′ ( x) = 0 gives sin x = cos x which gives that x =       ,   as 0 ≤ x ≤ 2π
+[p11:14]                                                                    4 4
+[p11:15]                      π         5π
+[p11:16]     The points x =     and x =    divide the interval [0, 2π] into three disjoint intervals,
+[p11:17]                      4          4
+[p11:18]          π   π 5π      5π   
+[p11:19] namely, 0,  ,  ,  and  , 2π  .
+[p11:20]          4 4 4         4    
+[p11:21]                                                                       Fig 6.6
+[p11:22]                                       π   5π     
+[p11:23]     Note that     f ′( x) > 0 if x ∈ 0,  ∪  , 2π 
+[p11:24]                                       4  4       
+[p11:25]                                                    π       5π   
+[p11:26]     or           f is increasing in the intervals 0,  and  , 2π 
+[p11:27]                                                    4       4    
+[p11:28]                                        π 5π 
+[p11:29]     Also          f ′ ( x ) < 0 if x ∈ , 
+[p11:30]                                       4 4
+[p11:31]                                       π 5π 
+[p11:32]     or           f is decreasing in  , 
+[p11:33]                                        4 4
+[p12:0]                 Interval      Sign of f ′ ( x)        Nature of function
+[p12:1]                  π
+[p12:2]                 0, 4            >0                 f is increasing
+[p12:3]                 π 5π 
+[p12:4]                 ,               <0                 f is decreasing
+[p12:5]                  4 4
+[p12:6]                 5π   
+[p12:7]                 , 2π              >0                 f is increasing
+[p12:8]                  4   
+[p12:9]                                  EXERCISE 6.2
+[p12:10]  1. Show that the function given by f (x) = 3x + 17 is increasing on R.
+[p12:11]  2. Show that the function given by f (x) = e2x is increasing on R.
+[p12:12]  3. Show that the function given by f (x) = sin x is
+[p12:13]                         π                                π 
+[p12:14]     (a) increasing in  0,           (b) decreasing in  , π 
+[p12:15]                         2                                2 
+[p12:16]     (c) neither increasing nor decreasing in (0, π)
+[p12:17]  4. Find the intervals in which the function f given by f (x) = 2x2 – 3x is
+[p12:18]     (a) increasing                    (b) decreasing
+[p12:19]  5. Find the intervals in which the function f given by f (x) = 2x3 – 3x2 – 36x + 7 is
+[p12:20]     (a) increasing                    (b) decreasing
+[p12:21]  6. Find the intervals in which the following functions are strictly increasing or
+[p12:22]     decreasing:
+[p12:23]     (a) x2 + 2x – 5                   (b) 10 – 6x – 2x2
+[p12:24]     (c) –2x3 – 9x2 – 12x + 1          (d) 6 – 9x – x2
+[p12:25]     (e) (x + 1)3 (x – 3)3
+[p12:26]                                   2x
+[p12:27]  7. Show that y = log(1 + x ) −        , x > – 1, is an increasing function of x
+[p12:28]                                  2+ x
+[p12:29]     throughout its domain.
+[p12:30]  8. Find the values of x for which y = [x(x – 2)]2 is an increasing function.
+[p12:31]                        4sin θ                                              π
+[p12:32]  9. Prove that y =               − θ is an increasing function of θ in  0,  .
+[p12:33]                      (2 + cos θ)                                        2 
+[p13:0] 10. Prove that the logarithmic function is increasing on (0, ∞).
+[p13:1] 11. Prove that the function f given by f (x) = x2 – x + 1 is neither strictly increasing
+[p13:2]     nor decreasing on (– 1, 1).
+[p13:3]                                                                   π
+[p13:4] 12. Which of the following functions are decreasing on 0,           ?
+[p13:5]                                                                   2
+[p13:6]     (A) cos x           (B) cos 2x       (C) cos 3x         (D) tan x
+[p13:7] 13. On which of the following intervals is the function f given by f (x) = x100 + sin x –1
+[p13:8]     decreasing ?
+[p13:9]                                π                  π
+[p13:10]       (A) (0,1)              (B) ,π     (C) 0,           (D) None of these
+[p13:11]                                2                  2
+[p13:12] 14. For what values of a the function f given by f (x) = x2 + ax + 1 is increasing on
+[p13:13]     [1, 2]?
+[p13:14] 15. Let I be any interval disjoint from [–1, 1]. Prove that the function f given by
+[p13:15]                       1
+[p13:16]        f ( x) = x +     is increasing on I.
+[p13:17]                       x
+[p13:18]                                                                            π
+[p13:19] 16. Prove that the function f given by f (x) = log sin x is increasing on  0,  and
+[p13:20]                                                                            2
+[p13:21]                     π 
+[p13:22]       decreasing on  , π .
+[p13:23]                     2 
+[p13:24]                                                                              π
+[p13:25] 17. Prove that the function f given by f (x) = log |cos x| is decreasing on  0,  and
+[p13:26]                                                                              2
+[p13:27]                     3π     
+[p13:28]     increasing on  , 2π  .
+[p13:29]                     2      
+[p13:30] 18. Prove that the function given by f (x) = x3 – 3x2 + 3x – 100 is increasing in R.
+[p13:31] 19. The interval in which y = x2 e–x is increasing is
+[p13:32]     (A) (– ∞, ∞)        (B) (– 2, 0)      (C) (2, ∞)        (D) (0, 2)

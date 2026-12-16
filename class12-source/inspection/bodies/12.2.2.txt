@@ -1,0 +1,231 @@
+[p4:4] 12.2.2 Graphical method of solving linear programming problems
+[p4:5] In Class XI, we have learnt how to graph a system of linear inequalities involving two
+[p4:6] variables x and y and to find its solutions graphically. Let us refer to the problem of
+[p4:7] investment in tables and chairs discussed in Section 12.2. We will now solve this problem
+[p4:8] graphically. Let us graph the constraints stated as linear inequalities:
+[p4:9]                                 5x + y ≤ 100                                       ... (1)
+[p4:10]                                   x + y ≤ 60                                       ... (2)
+[p4:11]                                       x≥0                                          ... (3)
+[p4:12]                                       y≥0                                          ... (4)
+[p4:13]      The graph of this system (shaded region) consists of the points common to all half
+[p4:14] planes determined by the inequalities (1) to (4) (Fig 12.1). Each point in this region
+[p4:15] represents a feasible choice open to the dealer for investing in tables and chairs. The
+[p4:16] region, therefore, is called the feasible region for the problem. Every point of this
+[p4:17] region is called a feasible solution to the problem. Thus, we have,
+[p4:18] Feasible region The common region determined by all the constraints including
+[p4:19] non-negative constraints x, y ≥ 0 of a linear programming problem is called the feasible
+[p4:20] region (or solution region) for the problem. In Fig 12.1, the region OABC (shaded) is
+[p4:21] the feasible region for the problem. The region other than feasible region is called an
+[p4:22] infeasible region.
+[p4:23] Feasible solutions Points within and on the
+[p4:24] boundary of the feasible region represent
+[p4:25] feasible solutions of the constraints. In
+[p4:26] Fig 12.1, every point within and on the
+[p4:27] boundary of the feasible region OABC
+[p4:28] represents feasible solution to the problem.
+[p4:29] For example, the point (10, 50) is a feasible
+[p4:30] solution of the problem and so are the points
+[p4:31] (0, 60), (20, 0) etc.
+[p4:32]      Any point outside the feasible region is
+[p4:33] called an infeasible solution. For example,
+[p4:34] the point (25, 40) is an infeasible solution of
+[p4:35] the problem.                                                    Fig 12.1
+[p5:0] Optimal (feasible) solution: Any point in the feasible region that gives the optimal
+[p5:1] value (maximum or minimum) of the objective function is called an optimal solution.
+[p5:2]     Now, we see that every point in the feasible region OABC satisfies all the constraints
+[p5:3] as given in (1) to (4), and since there are infinitely many points, it is not evident how
+[p5:4] we should go about finding a point that gives a maximum value of the objective function
+[p5:5] Z = 250x + 75y. To handle this situation, we use the following theorems which are
+[p5:6] fundamental in solving linear programming problems. The proofs of these theorems
+[p5:7] are beyond the scope of the book.
+[p5:8] Theorem 1 Let R be the feasible region (convex polygon) for a linear programming
+[p5:9] problem and let Z = ax + by be the objective function. When Z has an optimal value
+[p5:10] (maximum or minimum), where the variables x and y are subject to constraints described
+[p5:11] by linear inequalities, this optimal value must occur at a corner point* (vertex) of the
+[p5:12] feasible region.
+[p5:13] Theorem 2 Let R be the feasible region for a linear programming problem, and let
+[p5:14] Z = ax + by be the objective function. If R is bounded**, then the objective function
+[p5:15] Z has both a maximum and a minimum value on R and each of these occurs at a
+[p5:16] corner point (vertex) of R.
+[p5:17] Remark If R is unbounded, then a maximum or a minimum value of the objective
+[p5:18] function may not exist. However, if it exists, it must occur at a corner point of R.
+[p5:19] (By Theorem 1).
+[p5:20]      In the above example, the corner points (vertices) of the bounded (feasible) region
+[p5:21] are: O, A, B and C and it is easy to find their coordinates as (0, 0), (20, 0), (10, 50) and
+[p5:22] (0, 60) respectively. Let us now compute the values of Z at these points.
+[p5:23] We have
+[p5:24]                   Vertex of the                      Corresponding value
+[p5:25]                  Feasible Region                         of Z (in Rs)
+[p5:26]                  O (0,0)                                        0
+[p5:27]                  C (0,60)                                     4500
+[p5:28]                  B (10,50)                                    6250        ←            Maximum
+[p5:29]                  A (20,0)                                     5000
+[p5:30] * A corner point of a feasible region is a point in the region which is the intersection of two boundary lines.
+[p5:31] ** A feasible region of a system of linear inequalities is said to be bounded if it can be enclosed within a
+[p5:32]    circle. Otherwise, it is called unbounded. Unbounded means that the feasible region does extend
+[p5:33]    indefinitely in any direction.
+[p6:0]      We observe that the maximum profit to the dealer results from the investment
+[p6:1] strategy (10, 50), i.e. buying 10 tables and 50 chairs.
+[p6:2]    This method of solving linear programming problem is referred as Corner Point
+[p6:3] Method. The method comprises of the following steps:
+[p6:4]   1. Find the feasible region of the linear programming problem and determine its
+[p6:5]      corner points (vertices) either by inspection or by solving the two equations of
+[p6:6]      the lines intersecting at that point.
+[p6:7]   2. Evaluate the objective function Z = ax + by at each corner point. Let M and m,
+[p6:8]      respectively denote the largest and smallest values of these points.
+[p6:9]   3. (i) When the feasible region is bounded, M and m are the maximum and
+[p6:10]          minimum values of Z.
+[p6:11]       (ii) In case, the feasible region is unbounded, we have:
+[p6:12]   4. (a) M is the maximum value of Z, if the open half plane determined by
+[p6:13]          ax + by > M has no point in common with the feasible region. Otherwise, Z
+[p6:14]          has no maximum value.
+[p6:15]       (b) Similarly, m is the minimum value of Z, if the open half plane determined by
+[p6:16]           ax + by < m has no point in common with the feasible region. Otherwise, Z
+[p6:17]           has no minimum value.
+[p6:18]    We will now illustrate these steps of Corner Point Method by considering some
+[p6:19] examples:
+[p6:20] Example 1 Solve the following linear programming problem graphically:
+[p6:21] Maximise Z = 4x + y                                                                ... (1)
+[p6:22] subject to the constraints:
+[p6:23]                    x + y ≤ 50                                                      ... (2)
+[p6:24]                  3x + y ≤ 90                                                       ... (3)
+[p6:25]                 x ≥ 0, y ≥ 0                                                       ... (4)
+[p6:26] Solution The shaded region in Fig 12.2 is the feasible region determined by the system
+[p6:27] of constraints (2) to (4). We observe that the feasible region OABC is bounded. So,
+[p6:28] we now use Corner Point Method to determine the maximum value of Z.
+[p6:29]      The coordinates of the corner points O, A, B and C are (0, 0), (30, 0), (20, 30) and
+[p6:30] (0, 50) respectively. Now we evaluate Z at each corner point.
+[p7:0]                                     Corner Point Corresponding value
+[p7:1]                                                         of Z
+[p7:2]                                          (0, 0)              0
+[p7:3]                                         (30, 0)            120   ←      Maximum
+[p7:4]                                        (20, 30)            110
+[p7:5]                                         (0, 50)             50
+[p7:6]                                       Fig 12.2
+[p7:7] Hence, maximum value of Z is 120 at the point (30, 0).
+[p7:8] Example 2 Solve the following linear programming problem graphically:
+[p7:9] Minimise Z = 200 x + 500 y                                                    ... (1)
+[p7:10] subject to the constraints:
+[p7:11]                     x + 2y ≥ 10                                               ... (2)
+[p7:12]                   3x + 4y ≤ 24                                                ... (3)
+[p7:13]                   x ≥ 0, y ≥ 0                                                ... (4)
+[p7:14] Solution The shaded region in Fig 12.3 is the feasible region ABC determined by the
+[p7:15] system of constraints (2) to (4), which is bounded. The coordinates of corner points
+[p7:16]                                       Corner Point Corresponding value
+[p7:17]                                                           of Z
+[p7:18]                                          (0, 5)             2500
+[p7:19]                                          (4, 3)             2300   ←      Minimum
+[p7:20]                                          (0, 6)             3000
+[p7:21]                                       Fig 12.3
+[p8:0] A, B and C are (0,5), (4,3) and (0,6) respectively. Now we evaluate Z = 200x + 500y
+[p8:1] at these points.
+[p8:2] Hence, minimum value of Z is 2300 attained at the point (4, 3)
+[p8:3] Example 3 Solve the following problem graphically:
+[p8:4] Minimise and Maximise Z = 3x + 9y                                                    ... (1)
+[p8:5] subject to the constraints: x + 3y ≤ 60                                              ... (2)
+[p8:6]                               x + y ≥ 10                                             ... (3)
+[p8:7]                                   x≤y                                                ... (4)
+[p8:8]                                x ≥ 0, y ≥ 0                                          ... (5)
+[p8:9] Solution First of all, let us graph the feasible region of the system of linear inequalities
+[p8:10] (2) to (5). The feasible region ABCD is shown in the Fig 12.4. Note that the region is
+[p8:11] bounded. The coordinates of the corner points A, B, C and D are (0, 10), (5, 5), (15,15)
+[p8:12] and (0, 20) respectively.
+[p8:13]                                           Corner        Corresponding value of
+[p8:14]                                            Point             Z = 3x + 9y
+[p8:15]                                            A (0, 10)              90
+[p8:16]                                            B (5, 5)              60   ←           Minimum
+[p8:17]                                            C (15, 15)
+[p8:18]                                            D (0, 20)
+[p8:19]                                                                  180
+[p8:20]                                                                  180 }←           Maximum
+[p8:21]                                                                                   (Multiple
+[p8:22]                                                                                   optimal
+[p8:23]                                                                                   solutions)
+[p8:24]                                          Fig 12.4
+[p8:25]     We now find the minimum and maximum value of Z. From the table, we find that
+[p8:26] the minimum value of Z is 60 at the point B (5, 5) of the feasible region.
+[p8:27]     The maximum value of Z on the feasible region occurs at the two corner points
+[p8:28] C (15, 15) and D (0, 20) and it is 180 in each case.
+[p8:29] Remark Observe that in the above example, the problem has multiple optimal solutions
+[p8:30] at the corner points C and D, i.e. the both points produce same maximum value 180. In
+[p8:31] such cases, you can see that every point on the line segment CD joining the two corner
+[p8:32] points C and D also give the same maximum value. Same is also true in the case if the
+[p8:33] two points produce same minimum value.
+[p9:0] Example 4 Determine graphically the minimum value of the objective function
+[p9:1]                                  Z = – 50x + 20y                            ... (1)
+[p9:2] subject to the constraints:
+[p9:3]                                 2x – y ≥ – 5                                ... (2)
+[p9:4]                                 3x + y ≥ 3                                  ... (3)
+[p9:5]                                 2x – 3y ≤ 12                                ... (4)
+[p9:6]                                  x ≥ 0, y ≥ 0                               ... (5)
+[p9:7] Solution First of all, let us graph the feasible region of the system of inequalities (2) to
+[p9:8] (5). The feasible region (shaded) is shown in the Fig 12.5. Observe that the feasible
+[p9:9] region is unbounded.
+[p9:10] We now evaluate Z at the corner points.
+[p9:11]                                               Corner Point     Z = – 50x + 20y
+[p9:12]                                                     (0, 5)            100
+[p9:13]                                                     (0, 3)             60
+[p9:14]                                                     (1, 0)            –50
+[p9:15]                                                     (6, 0)           – 300   ← smallest
+[p9:16]                                          Fig 12.5
+[p9:17]      From this table, we find that – 300 is the smallest value of Z at the corner point
+[p9:18] (6, 0). Can we say that minimum value of Z is – 300? Note that if the region would
+[p9:19] have been bounded, this smallest value of Z is the minimum value of Z (Theorem 2).
+[p9:20] But here we see that the feasible region is unbounded. Therefore, – 300 may or may
+[p9:21] not be the minimum value of Z. To decide this issue, we graph the inequality
+[p9:22]                           – 50x + 20y < – 300 (see Step 3(ii) of corner Point Method.)
+[p9:23] i.e.,                        – 5x + 2y < – 30
+[p9:24] and check whether the resulting open half plane has points in common with feasible
+[p9:25] region or not. If it has common points, then –300 will not be the minimum value of Z.
+[p9:26] Otherwise, –300 will be the minimum value of Z.
+[p10:0]     As shown in the Fig 12.5, it has common points. Therefore, Z = –50 x + 20 y
+[p10:1] has no minimum value subject to the given constraints.
+[p10:2]     In the above example, can you say whether z = – 50 x + 20 y has the maximum
+[p10:3] value 100 at (0,5)? For this, check whether the graph of – 50 x + 20 y > 100 has points
+[p10:4] in common with the feasible region. (Why?)
+[p10:5] Example 5 Minimise Z = 3x + 2y
+[p10:6] subject to the constraints:
+[p10:7]                                   x+y≥8                                             ... (1)
+[p10:8]                                3x + 5y ≤ 15                                         ... (2)
+[p10:9]                                x ≥ 0, y ≥ 0                                         ... (3)
+[p10:10] Solution Let us graph the inequalities (1) to (3) (Fig 12.6). Is there any feasible region?
+[p10:11] Why is so?
+[p10:12]     From Fig 12.6, you can see that
+[p10:13] there is no point satisfying all the
+[p10:14] constraints simultaneously. Thus, the
+[p10:15] problem is having no feasible region and
+[p10:16] hence no feasible solution.
+[p10:17] Remarks From the examples which we
+[p10:18] have discussed so far, we notice some
+[p10:19] general features of linear programming
+[p10:20] problems:
+[p10:21]  (i) The feasible region is always a
+[p10:22]      convex region.
+[p10:23]                                                                  Fig 12.6
+[p10:24]  (ii) The maximum (or minimum)
+[p10:25]       solution of the objective function occurs at the vertex (corner) of the feasible
+[p10:26]       region. If two corner points produce the same maximum (or minimum) value
+[p10:27]       of the objective function, then every point on the line segment joining these
+[p10:28]       points will also give the same maximum (or minimum) value.
+[p10:29]                                    EXERCISE 12.1
+[p10:30] Solve the following Linear Programming Problems graphically:
+[p10:31]   1. Maximise Z = 3x + 4y
+[p10:32]       subject to the constraints : x + y ≤ 4, x ≥ 0, y ≥ 0.
+[p11:0]   2. Minimise Z = – 3x + 4 y
+[p11:1]         subject to x + 2y ≤ 8, 3x + 2y ≤ 12, x ≥ 0, y ≥ 0.
+[p11:2]   3. Maximise Z = 5x + 3y
+[p11:3]         subject to 3x + 5y ≤ 15, 5x + 2y ≤ 10, x ≥ 0, y ≥ 0.
+[p11:4]   4. Minimise Z = 3x + 5y
+[p11:5]         such that x + 3y ≥ 3, x + y ≥ 2, x, y ≥ 0.
+[p11:6]   5. Maximise Z = 3x + 2y
+[p11:7]         subject to x + 2y ≤ 10, 3x + y ≤ 15, x, y ≥ 0.
+[p11:8]   6. Minimise Z = x + 2y
+[p11:9]         subject to 2x + y ≥ 3, x + 2y ≥ 6, x, y ≥ 0.
+[p11:10] Show that the minimum of Z occurs at more than two points.
+[p11:11]   7. Minimise and Maximise Z = 5x + 10 y
+[p11:12]         subject to x + 2y ≤ 120, x + y ≥ 60, x – 2y ≥ 0, x, y ≥ 0.
+[p11:13]   8. Minimise and Maximise Z = x + 2y
+[p11:14]         subject to x + 2y ≥ 100, 2x – y ≤ 0, 2x + y ≤ 200; x, y ≥ 0.
+[p11:15]   9. Maximise Z = – x + 2y, subject to the constraints:
+[p11:16]         x ≥ 3, x + y ≥ 5, x + 2y ≥ 6, y ≥ 0.
+[p11:17] 10. Maximise Z = x + y, subject to x – y ≤ –1, –x + y ≤ 0, x, y ≥ 0.

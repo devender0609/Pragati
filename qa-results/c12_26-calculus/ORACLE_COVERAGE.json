@@ -1,0 +1,35 @@
+{
+ "checkpoint": "134",
+ "seed": 20261211,
+ "generatedInputs": {
+  "rationalFunctions": 300,
+  "polynomials": 200,
+  "stepFunctions": 150,
+  "rootsRange": [
+   -4,
+   4
+  ],
+  "coefficientRange": [
+   -6,
+   6
+  ]
+ },
+ "counts": {
+  "validationCases": 15,
+  "limit_FINITE": 378,
+  "rationalFunctions": 300,
+  "limit_NEGATIVE_INFINITY": 109,
+  "limit_POSITIVE_INFINITY": 113,
+  "polynomials": 200,
+  "step_LIMIT_DOES_NOT_EXIST": 138,
+  "stepFunctions": 150,
+  "step_LIMIT_DIFFERS_FROM_VALUE": 3,
+  "step_CONTINUOUS": 9,
+  "floorIntegerPoints": 7,
+  "piecewiseLinear_NOT_DIFFERENTIABLE": 119,
+  "piecewiseLinear": 120,
+  "piecewiseLinear_DIFFERENTIABLE": 1
+ },
+ "independence": "expected values from known factorizations, coefficient power rule, constructed step functions and hand-derived fixtures; no production helper computes an expected value",
+ "notExhaustive": "bounded generated families only; nothing here is a proof over arbitrary real functions"
+}

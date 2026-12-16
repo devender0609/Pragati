@@ -1,0 +1,94 @@
+{
+ "generatedBy": "v0840C1225Lessons O2–O3",
+ "obligation": "II.2#05",
+ "note": "Structural checks establish completeness of evidence, not instructional quality. The REVIEW-ONLY control shows a defect only instructional review can find.",
+ "tsControls": [
+  {
+   "control": "remove a singular consistent example (det06.we3)",
+   "detected": true,
+   "problems": "cited item det06.we3 is not in the artifact",
+   "layer": "TS evidence validator + generator (cited item missing from the ledger)"
+  },
+  {
+   "control": "remove a singular inconsistent example (det06.we2)",
+   "detected": true,
+   "problems": "cited item det06.we2 is not in the artifact",
+   "layer": "TS evidence validator + generator"
+  },
+  {
+   "control": "replace the inconclusive explanation with a false decisive rule",
+   "detected": true,
+   "problems": "false decisive rule: \"if a solution X existed, (adj A)B = (adj A)AX = |A| X = O.) Step 3 — if |A| = 0 and (adj A)B = O, the system has infinit\"",
+   "layer": "TS evidence validator (sentence rule)"
+  },
+  {
+   "control": "remove the relevant student check (det06.g3)",
+   "detected": true,
+   "problems": "cited item det06.g3 is not in the artifact",
+   "layer": "TS evidence validator + generator"
+  },
+  {
+   "control": "keep the obligation ID but delete the substantive instruction of det06.we4",
+   "detected": true,
+   "problems": "det06.we4: its student-facing text does not show the cited system | det06.we4: its text does not state the outcome (NONE) | det06.we4: its student-facing text does not show the cited system | det06.we4: its text does not state the outcome (INFINITE)",
+   "layer": "TS evidence validator (system and outcome must appear in the item)"
+  },
+  {
+   "control": "point the satisfaction evidence at an unrelated artifact",
+   "detected": true,
+   "problems": "record names ncert_lemh1_s3_7_invertible_lesson, not this artifact",
+   "layer": "TS evidence validator + generator + decomposition validator"
+  },
+  {
+   "control": "REVIEW-ONLY: replace the elimination reasoning of det06.we5 with a plausible but irrelevant sentence, keeping the system and the outcome",
+   "detected": false,
+   "problems": null,
+   "layer": "NOT DETECTED automatically: needs instructional review (the reason given is wrong; repeated coefficients alone decide nothing)"
+  }
+ ],
+ "pythonControls": {
+  "baseline": {
+   "generatorAccepts": true,
+   "validatorAccepts": true
+  },
+  "controls": [
+   {
+    "control": "satisfaction evidence pointed at an unrelated artifact (Chapter 3 invertible lesson)",
+    "generatorAccepts": false,
+    "validatorAccepts": false,
+    "detected": true
+   },
+   {
+    "control": "cited singular consistent example det06.we3 removed from the artifact",
+    "generatorAccepts": false,
+    "validatorAccepts": true,
+    "detected": true
+   },
+   {
+    "control": "cited singular inconsistent example det06.we2 removed from the artifact",
+    "generatorAccepts": false,
+    "validatorAccepts": true,
+    "detected": true
+   },
+   {
+    "control": "cited student check det06.g3 removed from the artifact",
+    "generatorAccepts": false,
+    "validatorAccepts": true,
+    "detected": true
+   },
+   {
+    "control": "obligation child II.2#05.c no longer carried by any objective",
+    "generatorAccepts": false,
+    "validatorAccepts": false,
+    "detected": true
+   },
+   {
+    "control": "record claims human review",
+    "generatorAccepts": false,
+    "validatorAccepts": false,
+    "detected": true
+   }
+  ],
+  "allDetected": true
+ }
+}

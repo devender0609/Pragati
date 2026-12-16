@@ -1,0 +1,2817 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16)",
+ "nodes": {
+  "class12": 86,
+  "class11Referenced": 30
+ },
+ "class11UnitsReferenced": {
+  "C11-3DG-02": "Coordinates of a point in space",
+  "C11-3DG-03": "Distance between two points in space",
+  "C11-3DG-FO10": "Section formula in three dimensions",
+  "C11-CON-03": "The circle",
+  "C11-CON-04": "The parabola and its standard equations",
+  "C11-CON-05": "The ellipse and its standard equations",
+  "C11-INQ-02": "Algebraic solution of a linear inequality in one variable",
+  "C11-INQ-FO6": "Graphical solution of linear inequalities in two variables",
+  "C11-LIM-01": "The derivative as a rate of change",
+  "C11-LIM-02": "The intuitive idea of a limit",
+  "C11-LIM-03": "Limits of polynomials and rational functions",
+  "C11-LIM-04": "Limits of trigonometric, exponential and logarithmic functions",
+  "C11-LIM-05": "The derivative from first principles",
+  "C11-LIM-06": "Algebra of derivatives",
+  "C11-LIM-FO11": "Derivatives of composite functions",
+  "C11-PNC-05": "Combinations",
+  "C11-PRB-03": "Exhaustive and mutually exclusive events",
+  "C11-PRB-05": "Probabilities of equally likely outcomes",
+  "C11-PRB-06": "Probability of not, and, or events",
+  "C11-RF-02": "Relations",
+  "C11-RF-03": "Functions as a special kind of relation",
+  "C11-RF-04": "The standard real functions and their graphs",
+  "C11-RF-FO2": "Composition of functions",
+  "C11-SET-01": "Sets and their representations",
+  "C11-SET-09": "Union and intersection of sets",
+  "C11-STL-04": "Slope-intercept, two-point and intercept forms",
+  "C11-TRG-03": "Trigonometric functions on the unit circle",
+  "C11-TRG-04": "Signs of the trigonometric functions by quadrant",
+  "C11-TRG-05": "Domain, range and graphs of the trigonometric functions",
+  "C11-TRG-07": "Identities for multiple and half angles"
+ },
+ "edgeCounts": {
+  "PRIOR_GRADE": 40,
+  "WITHIN_SECTION": 32,
+  "WITHIN_CHAPTER": 52,
+  "CROSS_CHAPTER": 33
+ },
+ "strengthCounts": {
+  "REQUIRED": 132,
+  "HELPFUL": 25
+ },
+ "validation": {
+  "allIdsResolve": true,
+  "acyclic": true,
+  "noSelfDependencies": true,
+  "noBlanketDependencies": true,
+  "everyEdgeHasRationale": true
+ },
+ "rule": "REQUIRED = the unit cannot be taught defensibly without it; HELPFUL = useful prior knowledge only. Edges are unit-to-unit; no chapter or grade blankets.",
+ "topologicalOrder": [
+  "C12-REL-01",
+  "C12-REL-02",
+  "C12-REL-03",
+  "C12-REL-04",
+  "C12-REL-05",
+  "C12-REL-06",
+  "C12-ITF-01",
+  "C12-ITF-02",
+  "C12-ITF-03",
+  "C12-MAT-01",
+  "C12-MAT-02",
+  "C12-MAT-03",
+  "C12-MAT-04",
+  "C12-MAT-05",
+  "C12-MAT-06",
+  "C12-MAT-07",
+  "C12-MAT-08",
+  "C12-MAT-09",
+  "C12-DET-01",
+  "C12-DET-02",
+  "C12-DET-03",
+  "C12-DET-04",
+  "C12-DET-05",
+  "C12-DET-06",
+  "C12-DET-07",
+  "C12-CTY-01",
+  "C12-CTY-02",
+  "C12-CTY-03",
+  "C12-CTY-04",
+  "C12-CTY-05",
+  "C12-CTY-06",
+  "C12-CTY-07",
+  "C12-CTY-08",
+  "C12-CTY-09",
+  "C12-CTY-10",
+  "C12-AOD-01",
+  "C12-AOD-02",
+  "C12-AOD-03",
+  "C12-AOD-04",
+  "C12-AOD-05",
+  "C12-AOD-06",
+  "C12-INT-01",
+  "C12-INT-02",
+  "C12-INT-03",
+  "C12-INT-04",
+  "C12-INT-05",
+  "C12-INT-06",
+  "C12-INT-07",
+  "C12-INT-08",
+  "C12-INT-09",
+  "C12-INT-10",
+  "C12-INT-11",
+  "C12-INT-12",
+  "C12-INT-13",
+  "C12-INT-14",
+  "C12-INT-15",
+  "C12-AOI-01",
+  "C12-AOI-02",
+  "C12-DE-01",
+  "C12-DE-02",
+  "C12-DE-03",
+  "C12-DE-04",
+  "C12-DE-05",
+  "C12-VEC-01",
+  "C12-VEC-02",
+  "C12-VEC-03",
+  "C12-VEC-04",
+  "C12-VEC-05",
+  "C12-VEC-06",
+  "C12-VEC-07",
+  "C12-VEC-08",
+  "C12-VEC-09",
+  "C12-3DG-01",
+  "C12-3DG-02",
+  "C12-3DG-03",
+  "C12-3DG-04",
+  "C12-3DG-05",
+  "C12-LP-01",
+  "C12-LP-02",
+  "C12-LP-03",
+  "C12-PRB-01",
+  "C12-PRB-02",
+  "C12-PRB-03",
+  "C12-PRB-04",
+  "C12-PRB-05",
+  "C12-PRB-06"
+ ],
+ "edges": [
+  {
+   "from": "C11-RF-02",
+   "to": "C12-REL-01",
+   "strength": "REQUIRED",
+   "rationale": "a relation is a subset of a Cartesian product (Class 11 definition reused by §1.1)",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-SET-01",
+   "to": "C12-REL-01",
+   "strength": "HELPFUL",
+   "rationale": "set-builder notation is used to state relations",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-REL-01",
+   "to": "C12-REL-02",
+   "strength": "REQUIRED",
+   "rationale": "an equivalence relation is defined as one with all three properties",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-SET-09",
+   "to": "C12-REL-02",
+   "strength": "HELPFUL",
+   "rationale": "classes are disjoint and their union is the set",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C11-RF-03",
+   "to": "C12-REL-03",
+   "strength": "REQUIRED",
+   "rationale": "a function's domain and codomain are needed to state injectivity",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-REL-03",
+   "to": "C12-REL-04",
+   "strength": "REQUIRED",
+   "rationale": "bijective = one-one and onto",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-RF-03",
+   "to": "C12-REL-04",
+   "strength": "REQUIRED",
+   "rationale": "range versus codomain",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-RF-FO2",
+   "to": "C12-REL-05",
+   "strength": "HELPFUL",
+   "rationale": "Class 11 met composition formatively; §1.4 re-teaches it, so this is review, not an eligibility dependency",
+   "kind": "PRIOR_GRADE",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C11-RF-03",
+   "to": "C12-REL-05",
+   "strength": "REQUIRED",
+   "rationale": "functions with domains",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-REL-04",
+   "to": "C12-REL-06",
+   "strength": "REQUIRED",
+   "rationale": "invertibility is characterised by bijectivity",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-REL-05",
+   "to": "C12-REL-06",
+   "strength": "REQUIRED",
+   "rationale": "the inverse is defined through compositions with identities",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-REL-06",
+   "to": "C12-ITF-01",
+   "strength": "REQUIRED",
+   "rationale": "§2.2 builds on Definition 9 (invertible ⇔ bijective)",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-TRG-05",
+   "to": "C12-ITF-01",
+   "strength": "REQUIRED",
+   "rationale": "domains, ranges and graphs of the trigonometric functions",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-ITF-01",
+   "to": "C12-ITF-02",
+   "strength": "REQUIRED",
+   "rationale": "branches are restrictions of the functions just defined",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-TRG-04",
+   "to": "C12-ITF-02",
+   "strength": "REQUIRED",
+   "rationale": "quadrant signs locate the principal angle",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-ITF-01",
+   "to": "C12-ITF-03",
+   "strength": "REQUIRED",
+   "rationale": "the restricted function being reflected",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-TRG-05",
+   "to": "C12-ITF-03",
+   "strength": "REQUIRED",
+   "rationale": "trigonometric graphs",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-01",
+   "to": "C12-MAT-02",
+   "strength": "REQUIRED",
+   "rationale": "types are defined by order and entries",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-01",
+   "to": "C12-MAT-03",
+   "strength": "REQUIRED",
+   "rationale": "order and entries",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-01",
+   "to": "C12-MAT-04",
+   "strength": "REQUIRED",
+   "rationale": "entrywise definitions",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-03",
+   "to": "C12-MAT-04",
+   "strength": "HELPFUL",
+   "rationale": "matrix equations",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-MAT-01",
+   "to": "C12-MAT-05",
+   "strength": "REQUIRED",
+   "rationale": "conformability is decided from the orders m × n",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-MAT-04",
+   "to": "C12-MAT-05",
+   "strength": "HELPFUL",
+   "rationale": "fluency with entrywise arithmetic on arrays",
+   "kind": "WITHIN_SECTION",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-MAT-05",
+   "to": "C12-MAT-06",
+   "strength": "REQUIRED",
+   "rationale": "properties of an operation already computed",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-05",
+   "to": "C12-MAT-07",
+   "strength": "REQUIRED",
+   "rationale": "(AB)′ = B′A′ involves products",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-07",
+   "to": "C12-MAT-08",
+   "strength": "REQUIRED",
+   "rationale": "both definitions and the decomposition use transpose properties",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-06",
+   "to": "C12-MAT-09",
+   "strength": "REQUIRED",
+   "rationale": "the definition uses products and the identity",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-REL-06",
+   "to": "C12-MAT-09",
+   "strength": "HELPFUL",
+   "rationale": "inverse as undoing",
+   "kind": "CROSS_CHAPTER",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-MAT-02",
+   "to": "C12-DET-01",
+   "strength": "REQUIRED",
+   "rationale": "square matrices",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DET-01",
+   "to": "C12-DET-02",
+   "strength": "REQUIRED",
+   "rationale": "expansion reduces to order-2 determinants",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DET-02",
+   "to": "C12-DET-03",
+   "strength": "REQUIRED",
+   "rationale": "3 × 3 evaluation",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DET-02",
+   "to": "C12-DET-04",
+   "strength": "REQUIRED",
+   "rationale": "evaluation along a row by cofactors restates the order-3 expansion; minors are order-2 determinants",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-DET-04",
+   "to": "C12-DET-05",
+   "strength": "REQUIRED",
+   "rationale": "the adjoint is built from cofactors",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-09",
+   "to": "C12-DET-05",
+   "strength": "REQUIRED",
+   "rationale": "definition of the inverse",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-MAT-07",
+   "to": "C12-DET-05",
+   "strength": "REQUIRED",
+   "rationale": "adjoint is a transpose",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DET-05",
+   "to": "C12-DET-06",
+   "strength": "REQUIRED",
+   "rationale": "the test uses |A| and adj A",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DET-05",
+   "to": "C12-DET-07",
+   "strength": "REQUIRED",
+   "rationale": "A⁻¹ by adjoint",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DET-06",
+   "to": "C12-DET-07",
+   "strength": "HELPFUL",
+   "rationale": "consistency vocabulary; uniqueness for solving needs only |A| ≠ 0 (from DET-05), so this is source ordering, not an eligibility dependency",
+   "kind": "WITHIN_SECTION",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-MAT-05",
+   "to": "C12-DET-07",
+   "strength": "REQUIRED",
+   "rationale": "the product A⁻¹B",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-LIM-02",
+   "to": "C12-CTY-01",
+   "strength": "REQUIRED",
+   "rationale": "limits and one-sided limits",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-LIM-03",
+   "to": "C12-CTY-01",
+   "strength": "REQUIRED",
+   "rationale": "evaluating limits of polynomial and rational functions",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-RF-04",
+   "to": "C12-CTY-01",
+   "strength": "HELPFUL",
+   "rationale": "modulus, signum and greatest-integer graphs used in the examples",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-CTY-01",
+   "to": "C12-CTY-02",
+   "strength": "REQUIRED",
+   "rationale": "continuity at each point",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-REL-05",
+   "to": "C12-CTY-02",
+   "strength": "REQUIRED",
+   "rationale": "Theorem 2 is stated for f∘g",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-LIM-05",
+   "to": "C12-CTY-03",
+   "strength": "REQUIRED",
+   "rationale": "derivative from first principles",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-01",
+   "to": "C12-CTY-03",
+   "strength": "REQUIRED",
+   "rationale": "continuity to compare with",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-REL-05",
+   "to": "C12-CTY-04",
+   "strength": "REQUIRED",
+   "rationale": "the chain rule differentiates a composition g∘f",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-LIM-06",
+   "to": "C12-CTY-04",
+   "strength": "REQUIRED",
+   "rationale": "algebra of derivatives",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-LIM-FO11",
+   "to": "C12-CTY-04",
+   "strength": "HELPFUL",
+   "rationale": "Class 11 met the chain rule formatively",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-CTY-04",
+   "to": "C12-CTY-05",
+   "strength": "REQUIRED",
+   "rationale": "y-terms are differentiated by the chain rule",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-05",
+   "to": "C12-CTY-06",
+   "strength": "REQUIRED",
+   "rationale": "derived implicitly",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-ITF-02",
+   "to": "C12-CTY-06",
+   "strength": "REQUIRED",
+   "rationale": "principal branches fix the sign of the derivative",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-LIM-04",
+   "to": "C12-CTY-07",
+   "strength": "HELPFUL",
+   "rationale": "exponential and logarithmic limits underlie the results",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C11-LIM-06",
+   "to": "C12-CTY-07",
+   "strength": "REQUIRED",
+   "rationale": "the results extend the algebra of derivatives",
+   "kind": "PRIOR_GRADE",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-CTY-04",
+   "to": "C12-CTY-07",
+   "strength": "HELPFUL",
+   "rationale": "composite exponentials such as e^(sin x) use the chain rule",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-CTY-07",
+   "to": "C12-CTY-08",
+   "strength": "REQUIRED",
+   "rationale": "log laws and derivatives",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-05",
+   "to": "C12-CTY-08",
+   "strength": "REQUIRED",
+   "rationale": "implicit differentiation",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-04",
+   "to": "C12-CTY-09",
+   "strength": "REQUIRED",
+   "rationale": "chain rule justifies the quotient",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-04",
+   "to": "C12-CTY-10",
+   "strength": "REQUIRED",
+   "rationale": "second derivatives of composites",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-09",
+   "to": "C12-CTY-10",
+   "strength": "HELPFUL",
+   "rationale": "parametric second derivatives",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C11-LIM-01",
+   "to": "C12-AOD-01",
+   "strength": "REQUIRED",
+   "rationale": "the derivative as a rate of change, informally",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-04",
+   "to": "C12-AOD-01",
+   "strength": "REQUIRED",
+   "rationale": "related rates use the chain rule",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-03",
+   "to": "C12-AOD-02",
+   "strength": "REQUIRED",
+   "rationale": "differentiability",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-INQ-02",
+   "to": "C12-AOD-02",
+   "strength": "HELPFUL",
+   "rationale": "solving inequalities in one variable for sign intervals",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-AOD-02",
+   "to": "C12-AOD-03",
+   "strength": "REQUIRED",
+   "rationale": "sign of f′ around c",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-AOD-03",
+   "to": "C12-AOD-04",
+   "strength": "REQUIRED",
+   "rationale": "critical points",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-10",
+   "to": "C12-AOD-04",
+   "strength": "REQUIRED",
+   "rationale": "second derivatives",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-AOD-03",
+   "to": "C12-AOD-05",
+   "strength": "REQUIRED",
+   "rationale": "critical points",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-AOD-04",
+   "to": "C12-AOD-06",
+   "strength": "REQUIRED",
+   "rationale": "classifying the optimum",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-AOD-05",
+   "to": "C12-AOD-06",
+   "strength": "REQUIRED",
+   "rationale": "a modelled quantity lives on a restricted domain: a global optimum needs endpoint/global reasoning, not only a local test (ERR-25)",
+   "kind": "WITHIN_SECTION",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C11-LIM-06",
+   "to": "C12-INT-01",
+   "strength": "REQUIRED",
+   "rationale": "known derivatives are reversed",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-01",
+   "to": "C12-INT-02",
+   "strength": "REQUIRED",
+   "rationale": "integrals as families",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-07",
+   "to": "C12-INT-02",
+   "strength": "REQUIRED",
+   "rationale": "the table contains ∫eˣ dx and ∫dx/x, reversed from Theorem 5",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-CTY-06",
+   "to": "C12-INT-02",
+   "strength": "REQUIRED",
+   "rationale": "the table contains ∫dx/√(1 − x²) and ∫dx/(1 + x²), reversed from the inverse-trig derivatives",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-INT-02",
+   "to": "C12-INT-03",
+   "strength": "REQUIRED",
+   "rationale": "standard forms after substitution",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-04",
+   "to": "C12-INT-03",
+   "strength": "REQUIRED",
+   "rationale": "substitution reverses the chain rule",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-TRG-07",
+   "to": "C12-INT-04",
+   "strength": "REQUIRED",
+   "rationale": "multiple-angle and sum-to-product identities",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-02",
+   "to": "C12-INT-04",
+   "strength": "REQUIRED",
+   "rationale": "after rewriting, the pieces are standard integrals",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-INT-03",
+   "to": "C12-INT-04",
+   "strength": "HELPFUL",
+   "rationale": "the alternative substitution route",
+   "kind": "WITHIN_SECTION",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-INT-03",
+   "to": "C12-INT-05",
+   "strength": "REQUIRED",
+   "rationale": "derivations use substitution",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-ITF-01",
+   "to": "C12-INT-05",
+   "strength": "REQUIRED",
+   "rationale": "results are inverse trigonometric functions",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-05",
+   "to": "C12-INT-06",
+   "strength": "REQUIRED",
+   "rationale": "target standard forms",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-06",
+   "to": "C12-INT-07",
+   "strength": "REQUIRED",
+   "rationale": "the second part reduces to a completed-square form",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-03",
+   "to": "C12-INT-07",
+   "strength": "REQUIRED",
+   "rationale": "the first part is a substitution",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-05",
+   "to": "C12-INT-08",
+   "strength": "HELPFUL",
+   "rationale": "quadratic factors lead to tan⁻¹ forms",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-INT-02",
+   "to": "C12-INT-08",
+   "strength": "REQUIRED",
+   "rationale": "∫dx/(x − a) = log|x − a|",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-02",
+   "to": "C12-INT-09",
+   "strength": "REQUIRED",
+   "rationale": "integrals of the second function",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-LIM-06",
+   "to": "C12-INT-09",
+   "strength": "REQUIRED",
+   "rationale": "product rule reversed",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-09",
+   "to": "C12-INT-10",
+   "strength": "REQUIRED",
+   "rationale": "derived by parts",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-09",
+   "to": "C12-INT-11",
+   "strength": "REQUIRED",
+   "rationale": "derived by parts",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-06",
+   "to": "C12-INT-11",
+   "strength": "REQUIRED",
+   "rationale": "completing the square",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-02",
+   "to": "C12-INT-12",
+   "strength": "REQUIRED",
+   "rationale": "antiderivatives",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-12",
+   "to": "C12-INT-13",
+   "strength": "REQUIRED",
+   "rationale": "the definite integral whose evaluation the second theorem justifies",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-03",
+   "to": "C12-INT-14",
+   "strength": "REQUIRED",
+   "rationale": "the change of variable itself",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-12",
+   "to": "C12-INT-14",
+   "strength": "REQUIRED",
+   "rationale": "evaluating F(b) − F(a) at the new limits",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-14",
+   "to": "C12-INT-15",
+   "strength": "REQUIRED",
+   "rationale": "properties are proved by substitution",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-12",
+   "to": "C12-AOI-01",
+   "strength": "REQUIRED",
+   "rationale": "areas are evaluated as definite integrals F(b) − F(a)",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-INT-13",
+   "to": "C12-AOI-01",
+   "strength": "HELPFUL",
+   "rationale": "the area function motivates ∫ as area",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C11-STL-04",
+   "to": "C12-AOI-01",
+   "strength": "HELPFUL",
+   "rationale": "equations of lines bounding regions",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-AOI-01",
+   "to": "C12-AOI-02",
+   "strength": "REQUIRED",
+   "rationale": "the area method",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-11",
+   "to": "C12-AOI-02",
+   "strength": "REQUIRED",
+   "rationale": "∫√(a² − x²) dx",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-CON-03",
+   "to": "C12-AOI-02",
+   "strength": "REQUIRED",
+   "rationale": "circle in standard form",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-CON-04",
+   "to": "C12-AOI-02",
+   "strength": "REQUIRED",
+   "rationale": "parabola in standard form",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-CON-05",
+   "to": "C12-AOI-02",
+   "strength": "REQUIRED",
+   "rationale": "ellipse in standard form",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-10",
+   "to": "C12-DE-01",
+   "strength": "REQUIRED",
+   "rationale": "higher-order derivatives",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DE-01",
+   "to": "C12-DE-02",
+   "strength": "REQUIRED",
+   "rationale": "what a differential equation is",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-CTY-10",
+   "to": "C12-DE-02",
+   "strength": "REQUIRED",
+   "rationale": "verification differentiates the candidate",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DE-02",
+   "to": "C12-DE-03",
+   "strength": "REQUIRED",
+   "rationale": "what counts as a solution",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-02",
+   "to": "C12-DE-03",
+   "strength": "REQUIRED",
+   "rationale": "both sides are integrated with standard integrals",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-INT-03",
+   "to": "C12-DE-03",
+   "strength": "HELPFUL",
+   "rationale": "many separated integrals need a substitution",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-DE-03",
+   "to": "C12-DE-04",
+   "strength": "REQUIRED",
+   "rationale": "the substitution leads to a separable equation",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-DE-02",
+   "to": "C12-DE-05",
+   "strength": "REQUIRED",
+   "rationale": "general solutions with one arbitrary constant",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-INT-02",
+   "to": "C12-DE-05",
+   "strength": "REQUIRED",
+   "rationale": "∫P dx and ∫Q·I.F. dx are integrals",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-INT-09",
+   "to": "C12-DE-05",
+   "strength": "HELPFUL",
+   "rationale": "many ∫Q·I.F. integrals need parts",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-CTY-07",
+   "to": "C12-DE-05",
+   "strength": "REQUIRED",
+   "rationale": "I.F. = e^(∫P dx) and e^(log g) = g need exponentials and logs",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-3DG-02",
+   "to": "C12-VEC-01",
+   "strength": "REQUIRED",
+   "rationale": "coordinates of a point in space",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-3DG-03",
+   "to": "C12-VEC-01",
+   "strength": "REQUIRED",
+   "rationale": "distance formula gives magnitude",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-01",
+   "to": "C12-VEC-02",
+   "strength": "REQUIRED",
+   "rationale": "direction cosines divide components by the magnitude",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-01",
+   "to": "C12-VEC-03",
+   "strength": "REQUIRED",
+   "rationale": "vectors and magnitude",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-03",
+   "to": "C12-VEC-04",
+   "strength": "REQUIRED",
+   "rationale": "free and negative vectors",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-04",
+   "to": "C12-VEC-05",
+   "strength": "REQUIRED",
+   "rationale": "component form is a sum of scaled unit vectors",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-01",
+   "to": "C12-VEC-05",
+   "strength": "REQUIRED",
+   "rationale": "position vectors of the end points",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-05",
+   "to": "C12-VEC-06",
+   "strength": "REQUIRED",
+   "rationale": "vector joining two points",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-3DG-FO10",
+   "to": "C12-VEC-06",
+   "strength": "HELPFUL",
+   "rationale": "Class 11 coordinate section formula",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-VEC-05",
+   "to": "C12-VEC-07",
+   "strength": "REQUIRED",
+   "rationale": "the component formula a₁b₁ + a₂b₂ + a₃b₃",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-TRG-03",
+   "to": "C12-VEC-07",
+   "strength": "HELPFUL",
+   "rationale": "cosine of an angle",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-VEC-07",
+   "to": "C12-VEC-08",
+   "strength": "REQUIRED",
+   "rationale": "projection is a dot product with a unit vector",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-05",
+   "to": "C12-VEC-09",
+   "strength": "REQUIRED",
+   "rationale": "the component formula uses î, ĵ, k̂ components",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-DET-02",
+   "to": "C12-VEC-09",
+   "strength": "REQUIRED",
+   "rationale": "3 × 3 determinant expansion",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-07",
+   "to": "C12-VEC-09",
+   "strength": "HELPFUL",
+   "rationale": "contrast with the scalar product",
+   "kind": "WITHIN_SECTION",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-VEC-02",
+   "to": "C12-3DG-01",
+   "strength": "REQUIRED",
+   "rationale": "direction cosines of a vector",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-3DG-03",
+   "to": "C12-3DG-01",
+   "strength": "REQUIRED",
+   "rationale": "distance between points",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-3DG-01",
+   "to": "C12-3DG-02",
+   "strength": "REQUIRED",
+   "rationale": "direction ratios",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-05",
+   "to": "C12-3DG-02",
+   "strength": "REQUIRED",
+   "rationale": "position vectors",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-3DG-02",
+   "to": "C12-3DG-03",
+   "strength": "REQUIRED",
+   "rationale": "lines and their direction vectors",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-07",
+   "to": "C12-3DG-03",
+   "strength": "REQUIRED",
+   "rationale": "cos θ from the dot product of the directions",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-3DG-02",
+   "to": "C12-3DG-04",
+   "strength": "REQUIRED",
+   "rationale": "vector equations",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-09",
+   "to": "C12-3DG-04",
+   "strength": "REQUIRED",
+   "rationale": "the common normal b⃗₁ × b⃗₂",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-VEC-07",
+   "to": "C12-3DG-04",
+   "strength": "REQUIRED",
+   "rationale": "projection onto the normal by a dot product",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-3DG-02",
+   "to": "C12-3DG-05",
+   "strength": "REQUIRED",
+   "rationale": "both lines in vector form with a common direction b⃗",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C12-VEC-09",
+   "to": "C12-3DG-05",
+   "strength": "REQUIRED",
+   "rationale": "the distance is |b⃗ × (a⃗₂ − a⃗₁)|/|b⃗|",
+   "kind": "CROSS_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-3DG-04",
+   "to": "C12-3DG-05",
+   "strength": "HELPFUL",
+   "rationale": "contrast with the skew case",
+   "kind": "WITHIN_SECTION",
+   "audit": "CHANGED_C1215"
+  },
+  {
+   "from": "C11-INQ-FO6",
+   "to": "C12-LP-01",
+   "strength": "REQUIRED",
+   "rationale": "linear inequalities in two variables and their half-planes",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-LP-01",
+   "to": "C12-LP-02",
+   "strength": "REQUIRED",
+   "rationale": "the formulated problem",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-INQ-FO6",
+   "to": "C12-LP-02",
+   "strength": "REQUIRED",
+   "rationale": "shading the common region of several inequalities",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-STL-04",
+   "to": "C12-LP-02",
+   "strength": "HELPFUL",
+   "rationale": "equations of boundary lines",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-LP-02",
+   "to": "C12-LP-03",
+   "strength": "REQUIRED",
+   "rationale": "corner-point evaluation",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-PRB-06",
+   "to": "C12-PRB-01",
+   "strength": "REQUIRED",
+   "rationale": "probability of intersections",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-PRB-05",
+   "to": "C12-PRB-01",
+   "strength": "REQUIRED",
+   "rationale": "equally likely outcomes",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-PRB-01",
+   "to": "C12-PRB-02",
+   "strength": "REQUIRED",
+   "rationale": "properties are proved from the definition of P(E|F)",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-PRB-01",
+   "to": "C12-PRB-03",
+   "strength": "REQUIRED",
+   "rationale": "rearranged definition",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-PRB-03",
+   "to": "C12-PRB-04",
+   "strength": "REQUIRED",
+   "rationale": "independence is the case P(F|E) = P(F)",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-PRB-03",
+   "to": "C12-PRB-04",
+   "strength": "REQUIRED",
+   "rationale": "mutually exclusive events",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-PNC-05",
+   "to": "C12-PRB-04",
+   "strength": "HELPFUL",
+   "rationale": "counting repeated independent trials",
+   "kind": "PRIOR_GRADE",
+   "audit": "HELPFUL_REVIEW_ONLY"
+  },
+  {
+   "from": "C12-PRB-03",
+   "to": "C12-PRB-05",
+   "strength": "REQUIRED",
+   "rationale": "each term is a multiplication-rule product",
+   "kind": "WITHIN_CHAPTER",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C11-PRB-03",
+   "to": "C12-PRB-05",
+   "strength": "REQUIRED",
+   "rationale": "exhaustive, mutually exclusive events",
+   "kind": "PRIOR_GRADE",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  },
+  {
+   "from": "C12-PRB-05",
+   "to": "C12-PRB-06",
+   "strength": "REQUIRED",
+   "rationale": "the denominator is total probability",
+   "kind": "WITHIN_SECTION",
+   "audit": "CONFIRMED_ESSENTIAL_C1215"
+  }
+ ],
+ "separation": {
+  "essentialStudentPrerequisites": {
+   "edges": 132,
+   "meaning": "REQUIRED edges; the queue is ordered by these (Class 12 to Class 12) only"
+  },
+  "helpfulReview": {
+   "edges": 25,
+   "meaning": "documented preferences; never eligibility blockers"
+  },
+  "implementationDependencies": {
+   "records": [
+    {
+     "unit": "C12-REL-02",
+     "dependsOnModelIntroducedBy": "C12-REL-01",
+     "domainModel": "relations and functions (properties, injectivity/surjectivity, composition, inverse)"
+    },
+    {
+     "unit": "C12-REL-03",
+     "dependsOnModelIntroducedBy": "C12-REL-01",
+     "domainModel": "relations and functions (properties, injectivity/surjectivity, composition, inverse)"
+    },
+    {
+     "unit": "C12-REL-04",
+     "dependsOnModelIntroducedBy": "C12-REL-01",
+     "domainModel": "relations and functions (properties, injectivity/surjectivity, composition, inverse)"
+    },
+    {
+     "unit": "C12-REL-06",
+     "dependsOnModelIntroducedBy": "C12-REL-01",
+     "domainModel": "relations and functions (properties, injectivity/surjectivity, composition, inverse)"
+    },
+    {
+     "unit": "C12-ITF-02",
+     "dependsOnModelIntroducedBy": "C12-ITF-01",
+     "domainModel": "inverse trigonometric branches"
+    },
+    {
+     "unit": "C12-ITF-03",
+     "dependsOnModelIntroducedBy": "C12-ITF-01",
+     "domainModel": "inverse trigonometric branches"
+    },
+    {
+     "unit": "C12-MAT-02",
+     "dependsOnModelIntroducedBy": "C12-MAT-01",
+     "domainModel": "matrix dimensions and operations"
+    },
+    {
+     "unit": "C12-MAT-03",
+     "dependsOnModelIntroducedBy": "C12-MAT-01",
+     "domainModel": "matrix dimensions and operations"
+    },
+    {
+     "unit": "C12-MAT-04",
+     "dependsOnModelIntroducedBy": "C12-MAT-01",
+     "domainModel": "matrix dimensions and operations"
+    },
+    {
+     "unit": "C12-MAT-05",
+     "dependsOnModelIntroducedBy": "C12-MAT-01",
+     "domainModel": "matrix dimensions and operations"
+    },
+    {
+     "unit": "C12-MAT-06",
+     "dependsOnModelIntroducedBy": "C12-MAT-01",
+     "domainModel": "matrix dimensions and operations"
+    },
+    {
+     "unit": "C12-MAT-07",
+     "dependsOnModelIntroducedBy": "C12-MAT-01",
+     "domainModel": "matrix dimensions and operations"
+    },
+    {
+     "unit": "C12-MAT-08",
+     "dependsOnModelIntroducedBy": "C12-MAT-01",
+     "domainModel": "matrix dimensions and operations"
+    },
+    {
+     "unit": "C12-MAT-09",
+     "dependsOnModelIntroducedBy": "C12-MAT-01",
+     "domainModel": "matrix dimensions and operations"
+    },
+    {
+     "unit": "C12-DET-02",
+     "dependsOnModelIntroducedBy": "C12-DET-01",
+     "domainModel": "determinants and linear-system consistency"
+    },
+    {
+     "unit": "C12-DET-03",
+     "dependsOnModelIntroducedBy": "C12-DET-01",
+     "domainModel": "determinants and linear-system consistency"
+    },
+    {
+     "unit": "C12-DET-04",
+     "dependsOnModelIntroducedBy": "C12-DET-01",
+     "domainModel": "determinants and linear-system consistency"
+    },
+    {
+     "unit": "C12-DET-05",
+     "dependsOnModelIntroducedBy": "C12-DET-01",
+     "domainModel": "determinants and linear-system consistency"
+    },
+    {
+     "unit": "C12-DET-06",
+     "dependsOnModelIntroducedBy": "C12-DET-01",
+     "domainModel": "determinants and linear-system consistency"
+    },
+    {
+     "unit": "C12-DET-07",
+     "dependsOnModelIntroducedBy": "C12-DET-01",
+     "domainModel": "determinants and linear-system consistency"
+    },
+    {
+     "unit": "C12-CTY-02",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-CTY-03",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-CTY-04",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-CTY-05",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-CTY-06",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-CTY-07",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-CTY-08",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-CTY-09",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-CTY-10",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-AOD-01",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-AOD-02",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-AOD-03",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-AOD-04",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-AOD-05",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-AOD-06",
+     "dependsOnModelIntroducedBy": "C12-CTY-01",
+     "domainModel": "continuity and derivative reasoning"
+    },
+    {
+     "unit": "C12-INT-02",
+     "dependsOnModelIntroducedBy": "C12-INT-01",
+     "domainModel": "antiderivative families"
+    },
+    {
+     "unit": "C12-INT-04",
+     "dependsOnModelIntroducedBy": "C12-INT-03",
+     "domainModel": "integration transformations"
+    },
+    {
+     "unit": "C12-INT-05",
+     "dependsOnModelIntroducedBy": "C12-INT-01",
+     "domainModel": "antiderivative families"
+    },
+    {
+     "unit": "C12-INT-06",
+     "dependsOnModelIntroducedBy": "C12-INT-03",
+     "domainModel": "integration transformations"
+    },
+    {
+     "unit": "C12-INT-07",
+     "dependsOnModelIntroducedBy": "C12-INT-03",
+     "domainModel": "integration transformations"
+    },
+    {
+     "unit": "C12-INT-08",
+     "dependsOnModelIntroducedBy": "C12-INT-03",
+     "domainModel": "integration transformations"
+    },
+    {
+     "unit": "C12-INT-09",
+     "dependsOnModelIntroducedBy": "C12-INT-03",
+     "domainModel": "integration transformations"
+    },
+    {
+     "unit": "C12-INT-10",
+     "dependsOnModelIntroducedBy": "C12-INT-01",
+     "domainModel": "antiderivative families"
+    },
+    {
+     "unit": "C12-INT-11",
+     "dependsOnModelIntroducedBy": "C12-INT-01",
+     "domainModel": "antiderivative families"
+    },
+    {
+     "unit": "C12-INT-12",
+     "dependsOnModelIntroducedBy": "C12-INT-01",
+     "domainModel": "antiderivative families"
+    },
+    {
+     "unit": "C12-INT-13",
+     "dependsOnModelIntroducedBy": "C12-INT-01",
+     "domainModel": "antiderivative families"
+    },
+    {
+     "unit": "C12-INT-14",
+     "dependsOnModelIntroducedBy": "C12-INT-03",
+     "domainModel": "integration transformations"
+    },
+    {
+     "unit": "C12-INT-15",
+     "dependsOnModelIntroducedBy": "C12-INT-03",
+     "domainModel": "integration transformations"
+    },
+    {
+     "unit": "C12-AOI-02",
+     "dependsOnModelIntroducedBy": "C12-AOI-01",
+     "domainModel": "geometric area regions"
+    },
+    {
+     "unit": "C12-DE-02",
+     "dependsOnModelIntroducedBy": "C12-DE-01",
+     "domainModel": "differential equations"
+    },
+    {
+     "unit": "C12-DE-03",
+     "dependsOnModelIntroducedBy": "C12-DE-01",
+     "domainModel": "differential equations"
+    },
+    {
+     "unit": "C12-DE-04",
+     "dependsOnModelIntroducedBy": "C12-DE-01",
+     "domainModel": "differential equations"
+    },
+    {
+     "unit": "C12-DE-05",
+     "dependsOnModelIntroducedBy": "C12-DE-01",
+     "domainModel": "differential equations"
+    },
+    {
+     "unit": "C12-VEC-02",
+     "dependsOnModelIntroducedBy": "C12-VEC-01",
+     "domainModel": "vector operations"
+    },
+    {
+     "unit": "C12-VEC-03",
+     "dependsOnModelIntroducedBy": "C12-VEC-01",
+     "domainModel": "vector operations"
+    },
+    {
+     "unit": "C12-VEC-04",
+     "dependsOnModelIntroducedBy": "C12-VEC-01",
+     "domainModel": "vector operations"
+    },
+    {
+     "unit": "C12-VEC-05",
+     "dependsOnModelIntroducedBy": "C12-VEC-01",
+     "domainModel": "vector operations"
+    },
+    {
+     "unit": "C12-VEC-06",
+     "dependsOnModelIntroducedBy": "C12-VEC-01",
+     "domainModel": "vector operations"
+    },
+    {
+     "unit": "C12-VEC-07",
+     "dependsOnModelIntroducedBy": "C12-VEC-01",
+     "domainModel": "vector operations"
+    },
+    {
+     "unit": "C12-VEC-08",
+     "dependsOnModelIntroducedBy": "C12-VEC-01",
+     "domainModel": "vector operations"
+    },
+    {
+     "unit": "C12-VEC-09",
+     "dependsOnModelIntroducedBy": "C12-VEC-01",
+     "domainModel": "vector operations"
+    },
+    {
+     "unit": "C12-3DG-02",
+     "dependsOnModelIntroducedBy": "C12-3DG-01",
+     "domainModel": "three-dimensional line geometry"
+    },
+    {
+     "unit": "C12-3DG-03",
+     "dependsOnModelIntroducedBy": "C12-3DG-01",
+     "domainModel": "three-dimensional line geometry"
+    },
+    {
+     "unit": "C12-3DG-04",
+     "dependsOnModelIntroducedBy": "C12-3DG-01",
+     "domainModel": "three-dimensional line geometry"
+    },
+    {
+     "unit": "C12-3DG-05",
+     "dependsOnModelIntroducedBy": "C12-3DG-01",
+     "domainModel": "three-dimensional line geometry"
+    },
+    {
+     "unit": "C12-LP-02",
+     "dependsOnModelIntroducedBy": "C12-LP-01",
+     "domainModel": "feasible regions and optimization"
+    },
+    {
+     "unit": "C12-LP-03",
+     "dependsOnModelIntroducedBy": "C12-LP-01",
+     "domainModel": "feasible regions and optimization"
+    },
+    {
+     "unit": "C12-PRB-02",
+     "dependsOnModelIntroducedBy": "C12-PRB-01",
+     "domainModel": "conditional probability and Bayes reasoning"
+    },
+    {
+     "unit": "C12-PRB-03",
+     "dependsOnModelIntroducedBy": "C12-PRB-01",
+     "domainModel": "conditional probability and Bayes reasoning"
+    },
+    {
+     "unit": "C12-PRB-04",
+     "dependsOnModelIntroducedBy": "C12-PRB-01",
+     "domainModel": "conditional probability and Bayes reasoning"
+    },
+    {
+     "unit": "C12-PRB-05",
+     "dependsOnModelIntroducedBy": "C12-PRB-01",
+     "domainModel": "conditional probability and Bayes reasoning"
+    },
+    {
+     "unit": "C12-PRB-06",
+     "dependsOnModelIntroducedBy": "C12-PRB-01",
+     "domainModel": "conditional probability and Bayes reasoning"
+    }
+   ],
+   "meaning": "a unit needing a domain model first built for an earlier unit; NOT a student prerequisite and not an edge"
+  },
+  "textbookOrdering": {
+   "records": [
+    {
+     "unit": "C12-AOD-06",
+     "prerequisite": "C12-AOD-05",
+     "strength": "REQUIRED",
+     "note": "the prerequisite's primary scope is numbered after the dependent unit's primary scope (a subsection of the same section): authoring order must follow the graph, not the numbering"
+    },
+    {
+     "unit": "C12-PRB-06",
+     "prerequisite": "C12-PRB-05",
+     "strength": "REQUIRED",
+     "note": "the prerequisite's primary scope is numbered after the dependent unit's primary scope (a subsection of the same section): authoring order must follow the graph, not the numbering"
+    }
+   ],
+   "meaning": "source numbering; it does not decide eligibility"
+  }
+ },
+ "transitiveRedundancy": {
+  "redundantRequiredEdges": [
+   {
+    "from": "C12-MAT-05",
+    "to": "C12-DET-07",
+    "impliedVia": "another REQUIRED path",
+    "keptBecause": "X = A⁻¹B is itself a matrix product computed in every example"
+   },
+   {
+    "from": "C12-CTY-04",
+    "to": "C12-INT-03",
+    "impliedVia": "another REQUIRED path",
+    "keptBecause": "substitution is taught as the chain rule read backwards"
+   },
+   {
+    "from": "C12-ITF-01",
+    "to": "C12-INT-05",
+    "impliedVia": "another REQUIRED path",
+    "keptBecause": "the six standard forms produce inverse trigonometric functions whose branches must be known"
+   },
+   {
+    "from": "C12-INT-03",
+    "to": "C12-INT-07",
+    "impliedVia": "another REQUIRED path",
+    "keptBecause": "the first step of each worked example is a substitution"
+   },
+   {
+    "from": "C12-CTY-10",
+    "to": "C12-DE-02",
+    "impliedVia": "another REQUIRED path",
+    "keptBecause": "verifying a solution differentiates the candidate twice"
+   },
+   {
+    "from": "C12-CTY-07",
+    "to": "C12-DE-05",
+    "impliedVia": "another REQUIRED path",
+    "keptBecause": "the integrating factor e^(∫P dx) and e^(log g) = g are used directly"
+   },
+   {
+    "from": "C12-VEC-01",
+    "to": "C12-VEC-05",
+    "impliedVia": "another REQUIRED path",
+    "keptBecause": "AB⃗ = OB⃗ − OA⃗ uses position vectors directly"
+   }
+  ],
+  "count": 7,
+  "note": "an edge implied by another REQUIRED path is reported; it is kept only where the rationale names a direct use"
+ },
+ "edgeAudit": {
+  "checkpoint": 123,
+  "note": "every REQUIRED edge was read against the dependent objective in checkpoint 123; edges not listed in EDGE_CHANGES were CONFIRMED as essential student prerequisites",
+  "changes": [
+   {
+    "from": "C11-RF-FO2",
+    "to": "C12-REL-05",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "Class 11 composition vs Class 12 recall: §1.4 re-teaches composition",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-MAT-04",
+    "to": "C12-MAT-05",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "a product needs orders and number arithmetic, not matrix addition",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-MAT-01",
+    "to": "C12-MAT-05",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "conformability comes from the orders",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-DET-06",
+    "to": "C12-DET-07",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "uniqueness for solving needs only |A| ≠ 0 (DET-05); keeps consistency analysis and solving separate",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-CTY-04",
+    "to": "C12-CTY-07",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "d/dx eˣ and d/dx log x do not need the chain rule; composite cases do",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C11-LIM-06",
+    "to": "C12-CTY-07",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "derivatives of eˣ, log x extend the algebra of derivatives",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-AOD-05",
+    "to": "C12-AOD-06",
+    "verdict": "UPGRADED_TO_REQUIRED",
+    "reason": "optimisation and endpoint analysis: a global optimum on a restricted domain",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-CTY-07",
+    "to": "C12-INT-01",
+    "verdict": "MOVED",
+    "reason": "antiderivative concept does not need exp/log; the TABLE does (moved to INT-02)",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-CTY-07",
+    "to": "C12-INT-02",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "∫eˣ dx and ∫dx/x in the table",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-CTY-06",
+    "to": "C12-INT-02",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "∫dx/√(1 − x²), ∫dx/(1 + x²) in the table",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-INT-02",
+    "to": "C12-INT-04",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "rewritten integrands are standard integrals",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-INT-01",
+    "to": "C12-INT-13",
+    "verdict": "REMOVED_REDUNDANT",
+    "reason": "antiderivatives versus definite integration: implied through INT-12 → INT-02 → INT-01",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-INT-13",
+    "to": "C12-AOI-01",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "area methods need definite-integral evaluation (INT-12), not the area-function theorem",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-INT-12",
+    "to": "C12-AOI-01",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "areas are evaluated as F(b) − F(a)",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-INT-03",
+    "to": "C12-DE-03",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "separation needs integration of both sides; substitution only for some",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-INT-02",
+    "to": "C12-DE-03",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "both sides are integrated",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-INT-09",
+    "to": "C12-DE-05",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "the method does not need by-parts; only some ∫Q·I.F. integrals do",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-INT-02",
+    "to": "C12-DE-05",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "∫P dx and ∫Q·I.F. dx",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-VEC-07",
+    "to": "C12-VEC-09",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "the cross product is defined from |a||b| sin θ n̂, not from the dot product",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-VEC-05",
+    "to": "C12-VEC-09",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "component formula",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-3DG-04",
+    "to": "C12-3DG-05",
+    "verdict": "DOWNGRADED_TO_HELPFUL",
+    "reason": "the parallel-line distance has its own formula; contrast only",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-3DG-02",
+    "to": "C12-3DG-05",
+    "verdict": "ADDED_REQUIRED",
+    "reason": "lines in vector form with a common direction",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C11-STL-01",
+    "to": "C12-DET-03",
+    "verdict": "REMOVED_WRONG_OBJECT",
+    "reason": "slope of a line is not 'coordinates of points'",
+    "reflectedInGraph": true
+   },
+   {
+    "from": "C12-DET-02",
+    "to": "C12-DET-04",
+    "verdict": "RATIONALE_CORRECTED",
+    "reason": "determinant minors/cofactors versus order-three expansion: cofactor evaluation restates the expansion",
+    "reflectedInGraph": true
+   }
+  ],
+  "auditedRequiredEdges": [
+   [
+    "C11-3DG-02",
+    "C12-VEC-01"
+   ],
+   [
+    "C11-3DG-03",
+    "C12-3DG-01"
+   ],
+   [
+    "C11-3DG-03",
+    "C12-VEC-01"
+   ],
+   [
+    "C11-CON-03",
+    "C12-AOI-02"
+   ],
+   [
+    "C11-CON-04",
+    "C12-AOI-02"
+   ],
+   [
+    "C11-CON-05",
+    "C12-AOI-02"
+   ],
+   [
+    "C11-INQ-FO6",
+    "C12-LP-01"
+   ],
+   [
+    "C11-INQ-FO6",
+    "C12-LP-02"
+   ],
+   [
+    "C11-LIM-01",
+    "C12-AOD-01"
+   ],
+   [
+    "C11-LIM-02",
+    "C12-CTY-01"
+   ],
+   [
+    "C11-LIM-03",
+    "C12-CTY-01"
+   ],
+   [
+    "C11-LIM-05",
+    "C12-CTY-03"
+   ],
+   [
+    "C11-LIM-06",
+    "C12-CTY-04"
+   ],
+   [
+    "C11-LIM-06",
+    "C12-CTY-07"
+   ],
+   [
+    "C11-LIM-06",
+    "C12-INT-01"
+   ],
+   [
+    "C11-LIM-06",
+    "C12-INT-09"
+   ],
+   [
+    "C11-PRB-03",
+    "C12-PRB-04"
+   ],
+   [
+    "C11-PRB-03",
+    "C12-PRB-05"
+   ],
+   [
+    "C11-PRB-05",
+    "C12-PRB-01"
+   ],
+   [
+    "C11-PRB-06",
+    "C12-PRB-01"
+   ],
+   [
+    "C11-RF-02",
+    "C12-REL-01"
+   ],
+   [
+    "C11-RF-03",
+    "C12-REL-03"
+   ],
+   [
+    "C11-RF-03",
+    "C12-REL-04"
+   ],
+   [
+    "C11-RF-03",
+    "C12-REL-05"
+   ],
+   [
+    "C11-TRG-04",
+    "C12-ITF-02"
+   ],
+   [
+    "C11-TRG-05",
+    "C12-ITF-01"
+   ],
+   [
+    "C11-TRG-05",
+    "C12-ITF-03"
+   ],
+   [
+    "C11-TRG-07",
+    "C12-INT-04"
+   ],
+   [
+    "C12-3DG-01",
+    "C12-3DG-02"
+   ],
+   [
+    "C12-3DG-02",
+    "C12-3DG-03"
+   ],
+   [
+    "C12-3DG-02",
+    "C12-3DG-04"
+   ],
+   [
+    "C12-3DG-02",
+    "C12-3DG-05"
+   ],
+   [
+    "C12-AOD-02",
+    "C12-AOD-03"
+   ],
+   [
+    "C12-AOD-03",
+    "C12-AOD-04"
+   ],
+   [
+    "C12-AOD-03",
+    "C12-AOD-05"
+   ],
+   [
+    "C12-AOD-04",
+    "C12-AOD-06"
+   ],
+   [
+    "C12-AOD-05",
+    "C12-AOD-06"
+   ],
+   [
+    "C12-AOI-01",
+    "C12-AOI-02"
+   ],
+   [
+    "C12-CTY-01",
+    "C12-CTY-02"
+   ],
+   [
+    "C12-CTY-01",
+    "C12-CTY-03"
+   ],
+   [
+    "C12-CTY-03",
+    "C12-AOD-02"
+   ],
+   [
+    "C12-CTY-04",
+    "C12-AOD-01"
+   ],
+   [
+    "C12-CTY-04",
+    "C12-CTY-05"
+   ],
+   [
+    "C12-CTY-04",
+    "C12-CTY-09"
+   ],
+   [
+    "C12-CTY-04",
+    "C12-CTY-10"
+   ],
+   [
+    "C12-CTY-04",
+    "C12-INT-03"
+   ],
+   [
+    "C12-CTY-05",
+    "C12-CTY-06"
+   ],
+   [
+    "C12-CTY-05",
+    "C12-CTY-08"
+   ],
+   [
+    "C12-CTY-06",
+    "C12-INT-02"
+   ],
+   [
+    "C12-CTY-07",
+    "C12-CTY-08"
+   ],
+   [
+    "C12-CTY-07",
+    "C12-DE-05"
+   ],
+   [
+    "C12-CTY-07",
+    "C12-INT-02"
+   ],
+   [
+    "C12-CTY-10",
+    "C12-AOD-04"
+   ],
+   [
+    "C12-CTY-10",
+    "C12-DE-01"
+   ],
+   [
+    "C12-CTY-10",
+    "C12-DE-02"
+   ],
+   [
+    "C12-DE-01",
+    "C12-DE-02"
+   ],
+   [
+    "C12-DE-02",
+    "C12-DE-03"
+   ],
+   [
+    "C12-DE-02",
+    "C12-DE-05"
+   ],
+   [
+    "C12-DE-03",
+    "C12-DE-04"
+   ],
+   [
+    "C12-DET-01",
+    "C12-DET-02"
+   ],
+   [
+    "C12-DET-02",
+    "C12-DET-03"
+   ],
+   [
+    "C12-DET-02",
+    "C12-DET-04"
+   ],
+   [
+    "C12-DET-02",
+    "C12-VEC-09"
+   ],
+   [
+    "C12-DET-04",
+    "C12-DET-05"
+   ],
+   [
+    "C12-DET-05",
+    "C12-DET-06"
+   ],
+   [
+    "C12-DET-05",
+    "C12-DET-07"
+   ],
+   [
+    "C12-INT-01",
+    "C12-INT-02"
+   ],
+   [
+    "C12-INT-02",
+    "C12-DE-03"
+   ],
+   [
+    "C12-INT-02",
+    "C12-DE-05"
+   ],
+   [
+    "C12-INT-02",
+    "C12-INT-03"
+   ],
+   [
+    "C12-INT-02",
+    "C12-INT-04"
+   ],
+   [
+    "C12-INT-02",
+    "C12-INT-08"
+   ],
+   [
+    "C12-INT-02",
+    "C12-INT-09"
+   ],
+   [
+    "C12-INT-02",
+    "C12-INT-12"
+   ],
+   [
+    "C12-INT-03",
+    "C12-INT-05"
+   ],
+   [
+    "C12-INT-03",
+    "C12-INT-07"
+   ],
+   [
+    "C12-INT-03",
+    "C12-INT-14"
+   ],
+   [
+    "C12-INT-05",
+    "C12-INT-06"
+   ],
+   [
+    "C12-INT-06",
+    "C12-INT-07"
+   ],
+   [
+    "C12-INT-06",
+    "C12-INT-11"
+   ],
+   [
+    "C12-INT-09",
+    "C12-INT-10"
+   ],
+   [
+    "C12-INT-09",
+    "C12-INT-11"
+   ],
+   [
+    "C12-INT-11",
+    "C12-AOI-02"
+   ],
+   [
+    "C12-INT-12",
+    "C12-AOI-01"
+   ],
+   [
+    "C12-INT-12",
+    "C12-INT-13"
+   ],
+   [
+    "C12-INT-12",
+    "C12-INT-14"
+   ],
+   [
+    "C12-INT-14",
+    "C12-INT-15"
+   ],
+   [
+    "C12-ITF-01",
+    "C12-INT-05"
+   ],
+   [
+    "C12-ITF-01",
+    "C12-ITF-02"
+   ],
+   [
+    "C12-ITF-01",
+    "C12-ITF-03"
+   ],
+   [
+    "C12-ITF-02",
+    "C12-CTY-06"
+   ],
+   [
+    "C12-LP-01",
+    "C12-LP-02"
+   ],
+   [
+    "C12-LP-02",
+    "C12-LP-03"
+   ],
+   [
+    "C12-MAT-01",
+    "C12-MAT-02"
+   ],
+   [
+    "C12-MAT-01",
+    "C12-MAT-03"
+   ],
+   [
+    "C12-MAT-01",
+    "C12-MAT-04"
+   ],
+   [
+    "C12-MAT-01",
+    "C12-MAT-05"
+   ],
+   [
+    "C12-MAT-02",
+    "C12-DET-01"
+   ],
+   [
+    "C12-MAT-05",
+    "C12-DET-07"
+   ],
+   [
+    "C12-MAT-05",
+    "C12-MAT-06"
+   ],
+   [
+    "C12-MAT-05",
+    "C12-MAT-07"
+   ],
+   [
+    "C12-MAT-06",
+    "C12-MAT-09"
+   ],
+   [
+    "C12-MAT-07",
+    "C12-DET-05"
+   ],
+   [
+    "C12-MAT-07",
+    "C12-MAT-08"
+   ],
+   [
+    "C12-MAT-09",
+    "C12-DET-05"
+   ],
+   [
+    "C12-PRB-01",
+    "C12-PRB-02"
+   ],
+   [
+    "C12-PRB-01",
+    "C12-PRB-03"
+   ],
+   [
+    "C12-PRB-03",
+    "C12-PRB-04"
+   ],
+   [
+    "C12-PRB-03",
+    "C12-PRB-05"
+   ],
+   [
+    "C12-PRB-05",
+    "C12-PRB-06"
+   ],
+   [
+    "C12-REL-01",
+    "C12-REL-02"
+   ],
+   [
+    "C12-REL-03",
+    "C12-REL-04"
+   ],
+   [
+    "C12-REL-04",
+    "C12-REL-06"
+   ],
+   [
+    "C12-REL-05",
+    "C12-CTY-02"
+   ],
+   [
+    "C12-REL-05",
+    "C12-CTY-04"
+   ],
+   [
+    "C12-REL-05",
+    "C12-REL-06"
+   ],
+   [
+    "C12-REL-06",
+    "C12-ITF-01"
+   ],
+   [
+    "C12-VEC-01",
+    "C12-VEC-02"
+   ],
+   [
+    "C12-VEC-01",
+    "C12-VEC-03"
+   ],
+   [
+    "C12-VEC-01",
+    "C12-VEC-05"
+   ],
+   [
+    "C12-VEC-02",
+    "C12-3DG-01"
+   ],
+   [
+    "C12-VEC-03",
+    "C12-VEC-04"
+   ],
+   [
+    "C12-VEC-04",
+    "C12-VEC-05"
+   ],
+   [
+    "C12-VEC-05",
+    "C12-3DG-02"
+   ],
+   [
+    "C12-VEC-05",
+    "C12-VEC-06"
+   ],
+   [
+    "C12-VEC-05",
+    "C12-VEC-07"
+   ],
+   [
+    "C12-VEC-05",
+    "C12-VEC-09"
+   ],
+   [
+    "C12-VEC-07",
+    "C12-3DG-03"
+   ],
+   [
+    "C12-VEC-07",
+    "C12-3DG-04"
+   ],
+   [
+    "C12-VEC-07",
+    "C12-VEC-08"
+   ],
+   [
+    "C12-VEC-09",
+    "C12-3DG-04"
+   ],
+   [
+    "C12-VEC-09",
+    "C12-3DG-05"
+   ]
+  ],
+  "verdictCounts": {
+   "CONFIRMED_ESSENTIAL_C1215": 120,
+   "HELPFUL_REVIEW_ONLY": 16,
+   "CHANGED_C1215": 21
+  }
+ },
+ "queueTopologicalOrderRequiredOnly": [
+  "C12-REL-01",
+  "C12-REL-02",
+  "C12-REL-03",
+  "C12-REL-04",
+  "C12-REL-05",
+  "C12-REL-06",
+  "C12-ITF-01",
+  "C12-ITF-02",
+  "C12-ITF-03",
+  "C12-MAT-01",
+  "C12-MAT-02",
+  "C12-MAT-03",
+  "C12-MAT-04",
+  "C12-MAT-05",
+  "C12-MAT-06",
+  "C12-MAT-07",
+  "C12-MAT-08",
+  "C12-MAT-09",
+  "C12-DET-01",
+  "C12-DET-02",
+  "C12-DET-03",
+  "C12-DET-04",
+  "C12-DET-05",
+  "C12-DET-06",
+  "C12-DET-07",
+  "C12-CTY-01",
+  "C12-CTY-02",
+  "C12-CTY-03",
+  "C12-CTY-04",
+  "C12-CTY-05",
+  "C12-CTY-06",
+  "C12-CTY-07",
+  "C12-CTY-08",
+  "C12-CTY-09",
+  "C12-CTY-10",
+  "C12-AOD-01",
+  "C12-AOD-02",
+  "C12-AOD-03",
+  "C12-AOD-04",
+  "C12-AOD-05",
+  "C12-AOD-06",
+  "C12-INT-01",
+  "C12-INT-02",
+  "C12-INT-03",
+  "C12-INT-04",
+  "C12-INT-05",
+  "C12-INT-06",
+  "C12-INT-07",
+  "C12-INT-08",
+  "C12-INT-09",
+  "C12-INT-10",
+  "C12-INT-11",
+  "C12-INT-12",
+  "C12-INT-13",
+  "C12-INT-14",
+  "C12-INT-15",
+  "C12-AOI-01",
+  "C12-AOI-02",
+  "C12-DE-01",
+  "C12-DE-02",
+  "C12-DE-03",
+  "C12-DE-04",
+  "C12-DE-05",
+  "C12-VEC-01",
+  "C12-VEC-02",
+  "C12-VEC-03",
+  "C12-VEC-04",
+  "C12-VEC-05",
+  "C12-VEC-06",
+  "C12-VEC-07",
+  "C12-VEC-08",
+  "C12-VEC-09",
+  "C12-3DG-01",
+  "C12-3DG-02",
+  "C12-3DG-03",
+  "C12-3DG-04",
+  "C12-3DG-05",
+  "C12-LP-01",
+  "C12-LP-02",
+  "C12-LP-03",
+  "C12-PRB-01",
+  "C12-PRB-02",
+  "C12-PRB-03",
+  "C12-PRB-04",
+  "C12-PRB-05",
+  "C12-PRB-06"
+ ],
+ "briefNamedPairs": [
+  {
+   "pair": "Class 11 composition vs Class 12 composition recall",
+   "edges": [
+    {
+     "from": "C11-RF-FO2",
+     "to": "C12-REL-05",
+     "current": "HELPFUL"
+    }
+   ]
+  },
+  {
+   "pair": "Class 11 chain rule vs Class 12 chain rule",
+   "edges": [
+    {
+     "from": "C12-REL-05",
+     "to": "C12-CTY-04",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C11-LIM-06",
+     "to": "C12-CTY-04",
+     "current": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "pair": "injectivity/surjectivity before inverse functions",
+   "edges": [
+    {
+     "from": "C12-REL-04",
+     "to": "C12-REL-06",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-REL-06",
+     "to": "C12-ITF-01",
+     "current": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "pair": "continuity vs differentiability",
+   "edges": [
+    {
+     "from": "C12-CTY-01",
+     "to": "C12-CTY-03",
+     "current": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "pair": "antiderivatives vs definite integration",
+   "edges": [
+    {
+     "from": "C12-INT-02",
+     "to": "C12-INT-12",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-INT-01",
+     "to": "C12-INT-13",
+     "current": "ABSENT"
+    }
+   ]
+  },
+  {
+   "pair": "determinant minors/cofactors vs order-3 expansion",
+   "edges": [
+    {
+     "from": "C12-DET-02",
+     "to": "C12-DET-04",
+     "current": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "pair": "area methods and integral prerequisites",
+   "edges": [
+    {
+     "from": "C12-INT-12",
+     "to": "C12-AOI-01",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-INT-13",
+     "to": "C12-AOI-01",
+     "current": "HELPFUL"
+    },
+    {
+     "from": "C12-AOI-01",
+     "to": "C12-AOI-02",
+     "current": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "pair": "optimisation and endpoint analysis",
+   "edges": [
+    {
+     "from": "C12-AOD-05",
+     "to": "C12-AOD-06",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-AOD-04",
+     "to": "C12-AOD-06",
+     "current": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "pair": "homogeneous and linear differential equations",
+   "edges": [
+    {
+     "from": "C12-DE-03",
+     "to": "C12-DE-04",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-DE-02",
+     "to": "C12-DE-05",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-INT-02",
+     "to": "C12-DE-05",
+     "current": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "pair": "vectors and 3-D lines",
+   "edges": [
+    {
+     "from": "C12-VEC-05",
+     "to": "C12-3DG-02",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-VEC-09",
+     "to": "C12-3DG-04",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-3DG-02",
+     "to": "C12-3DG-05",
+     "current": "REQUIRED"
+    }
+   ]
+  },
+  {
+   "pair": "conditional probability → independence → total probability → Bayes",
+   "edges": [
+    {
+     "from": "C12-PRB-01",
+     "to": "C12-PRB-03",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-PRB-03",
+     "to": "C12-PRB-04",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-PRB-03",
+     "to": "C12-PRB-05",
+     "current": "REQUIRED"
+    },
+    {
+     "from": "C12-PRB-05",
+     "to": "C12-PRB-06",
+     "current": "REQUIRED"
+    }
+   ]
+  }
+ ]
+}

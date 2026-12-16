@@ -1,0 +1,304 @@
+{
+ "checkpoint": "125",
+ "version": "0.84.0-c12.17-pilot-hardening",
+ "verdict": "CLASS_12_AUTHORIZED_AUTHORING_PILOT_HARDENED — AWAITING_NEXT_AUTHORING_AUTHORIZATION",
+ "qualification": [
+  "six-unit pilot only: C12-REL-05, C12-MAT-01..04, C12-VEC-01 (7 artifacts)",
+  "AI instructional review, not human review",
+  "remaining 80 units not authorized",
+  "nothing published",
+  "nothing deployed"
+ ],
+ "base": {
+  "archive": "pragati-c12_16-authoring-pilot-FIRST-GREEN.zip",
+  "sha256": "71a21317b69cb94ed441387261afa1f3f352b8c64fea32b203b90c4114ae8656",
+  "bytes": 131444649,
+  "preservedUnchanged": true
+ },
+ "stageArchivesPreserved": {
+  "A": {
+   "name": "pragati-c12_16-pilot-stageA-FIRST-GREEN.zip",
+   "bytes": 131377410,
+   "sha256": "266f2b32ce8609895529e09f1c5a794d2acd24efde30d591f5ad896039ffcf29"
+  },
+  "B": {
+   "name": "pragati-c12_16-pilot-stageB-FIRST-GREEN.zip",
+   "bytes": 131408614,
+   "sha256": "f09da3adf1f84864aacdffcd6a9ec10aa1937b8f69e6e4862f32313b0c849488"
+  },
+  "stageBHistory": "Stage C was temporarily removed before accumulated Stage B verification and packaging (disclosed in c12.16). CHECKPOINT_124_STAGE_A/B.json, CHECKPOINT_124_MANIFEST.json, the c12.16 report and the stage A/B/C inspection files are byte-identical to the first-green archive (12 files compared, 0 differ)."
+ },
+ "wipArchives": {
+  "1": {
+   "name": "pragati-c12_17-WIP-NOT-FIRST-GREEN-1.zip",
+   "bytes": 131465731,
+   "sha256": "98a52a80c68e6d0b6910541c296a86414285ba03f17431a9d424922d3627bf1d"
+  },
+  "2": {
+   "name": "pragati-c12_17-WIP-NOT-FIRST-GREEN-2.zip",
+   "bytes": 131508207,
+   "sha256": "2dce4ea361745bbb4086e285fb147afbfd66552313729e1b8ce4812bc66ffcb2"
+  },
+  "3": {
+   "name": "pragati-c12_17-WIP-NOT-FIRST-GREEN-3.zip",
+   "bytes": 131559588,
+   "sha256": "cf5d3fb84119f00c96e2e90da56f74729bf70c84c1416739688a7381075f4739"
+  }
+ },
+ "publicBundle": {
+  "rootCause": "The preview flag gated runtime catalogue visibility only. Every lesson payload was statically imported (authoredSections.ts and five modules that bypassed it), so vite build put all 266 draft sections of every grade into main/index chunks of the public build. No lazy chunks, no source maps and no static assets were involved.",
+  "rootCauseEvidence": "qa-results/c12_17-public-bundle/ROOT_CAUSE_c12_16_public_build_scan.json (c12.16 public build: 266/266 drafts, 1234 marker hits, 72 files, 6,800,778 bytes)",
+  "fix": "tools/build/authoredDraftExclusion.mjs (Vite plugin, all grades): in vite build with the flag not exactly 'true', the two payload modules are replaced by generated published-only modules, source maps are forced off, and closeBundle scans every output file and fails the build on any draft marker",
+  "finalPublic": {
+   "files": 72,
+   "bytes": 4325880,
+   "draftsFound": 0,
+   "violations": 0,
+   "permittedIdentityReferences": 2,
+   "sourceMaps": 0,
+   "evidence": "qa-results/c12_17-public-bundle/PUBLIC_build_exclusion.json"
+  },
+  "finalPreviewPositiveControl": {
+   "files": 72,
+   "bytes": 6813124,
+   "draftsFound": 266,
+   "evidence": "qa-results/c12_17-public-bundle/PREVIEW_build_positive_control.json"
+  },
+  "browserPublic": {
+   "grades": [
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "viewports": [
+    "390x844",
+    "1440x900"
+   ],
+   "problems": 0,
+   "checks": "catalogue, direct navigation via seeded progress, lookup in DOM and every downloaded script, admin previews",
+   "engine": "headless Chrome (Puppeteer)"
+  },
+  "browserPreviewNegativeControl": {
+   "problems": 0,
+   "meaning": "the same checks find the drafts in a preview build"
+  },
+  "adversarial": ".env.local with the flag 'true': a plain vite build is a preview build and fails the absent scan (as designed); npm run build:public / buildVerified public sets the flag explicitly and passes",
+  "deployed": false
+ },
+ "aiReview": {
+  "artifacts": 7,
+  "objectives": 24,
+  "statusBefore": {
+   "MAJOR": 3,
+   "MINOR": 3,
+   "ACCEPTABLE": 1
+  },
+  "statusAfter": {
+   "ACCEPTABLE": 7
+  },
+  "findings": {
+   "total": 14,
+   "major": 3,
+   "minor": 10,
+   "observation": 1,
+   "corrected": 13,
+   "open": 1
+  },
+  "openFinding": "AIR-VEC01-4 (observation: shared fraction typography in tuples)",
+  "notHumanReview": true
+ },
+ "granularity": {
+  "decisions": 4,
+  "confirmed": 4,
+  "productValidated": "one unit to several artifacts only (MAT-04)",
+  "notProductValidated": "several units to one artifact",
+  "C12-Q4": "OPEN"
+ },
+ "coverage": {
+  "canonicalUnits": 86,
+  "core": 84,
+  "prerequisite": 2,
+  "authoredDraftUnits": 6,
+  "artifacts": 7,
+  "uncovered": 80,
+  "queue": {
+   "AUTHORED_DRAFT": 6,
+   "NOT_STARTED": 80
+  },
+  "openObligations": 4,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0
+ },
+ "class11": {
+  "units": 93,
+  "artifacts": 90,
+  "coverage": "93/93",
+  "queue": 0,
+  "sent": 0,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0,
+  "packets": 25,
+  "status": "AWAITING_HUMAN_REVIEW",
+  "frozenDigest": "f3d2f242b5752487cee74e1c19d7acfde44b5df15f990484485c18f531b9b4aa"
+ },
+ "srcPinMinusFootprints": {
+  "files": 371,
+  "sha256": "bd8922c798b00e2b36b4763f6e698008f7588c1a4280344f4f1882dd19b5e138",
+  "computedFrom": "pragati-c12_15-decomposition-HARDENED.zip",
+  "excludes": "PILOT_SOURCE_FOOTPRINT and C12_17_HARDENING_FOOTPRINT"
+ },
+ "qa": {
+  "fullSuite": {
+   "filesDiscovered": 168,
+   "filesExecuted": 168,
+   "tests": 3488,
+   "passed": 3488,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0,
+   "batching": "single run"
+  },
+  "tsc": {
+   "exit": 0
+  },
+  "newTestFiles": {
+   "v0840C1217PublicBundle.test.ts": 9,
+   "v0840C1217PilotMath.test.tsx": 14,
+   "v0840C1217RenderGuard.test.tsx": 6,
+   "v0840C1217Hardening.test.ts": 7
+  },
+  "mutationHarness": {
+   "cases": 21,
+   "passed": 21,
+   "realEvidenceUnchanged": true
+  },
+  "regenerateFixedPoint": true,
+  "browserWalks": {
+   "chrome": {
+    "file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.c12_17.json",
+    "engine": "headless Google Chrome (Linux) via Puppeteer",
+    "runs": 35,
+    "problems": 0
+   },
+   "firefox": {
+    "file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.c12_17.firefox.json",
+    "engine": "Playwright 1.63.0 Firefox 155.0 (Linux build)",
+    "runs": 35,
+    "problems": 0
+   },
+   "webkit": {
+    "file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.c12_17.webkit.json",
+    "engine": "Playwright 1.63.0 WebKit 26.6 (Linux build; not Safari)",
+    "runs": 35,
+    "problems": 0
+   },
+   "viewports": [
+    "320x700",
+    "390x844",
+    "768x1024",
+    "1024x768",
+    "1440x900"
+   ],
+   "checks": "stages, required figure kinds visible, page overflow, clipping, matrix frames with no hidden columns, SVG label collisions, label-line crossings, vector-arrow placement, missing glyphs, raw-value leaks, console errors",
+   "notTested": "real devices, Safari on macOS/iOS, Android browsers, screen readers",
+   "screenshots": "qa-results/c12_17-browser/screenshots (210 PNG: 7 artifacts x 5 widths x 2 stages x 3 engines)"
+  },
+  "matrixOverflowNegativeControl": "qa-results/c12_17-browser/MATRIX_OVERFLOW_NEGATIVE_CONTROL_before_fix.json (5 failures at 320 px on the build before the fix)",
+  "glyphDetectorControl": "qa-results/c12_17-browser/GLYPH_DETECTOR_CONTROL.json (U+20D7 and private-use code points detected as missing)",
+  "allFamilyPresence": {
+   "file": "class12-source/inspection/CLASS12_PILOT_ALL_FAMILY_PRESENCE.c12_17.txt",
+   "familiesWithNoFigure": 0
+  }
+ },
+ "dependencies": {
+  "lockfileVersion": 3,
+  "lockEntriesWithIntegrity": "403 of 403",
+  "npmCiEmptyCache": {
+   "exit": 0,
+   "added": 357,
+   "tarballsFetched": 353
+  },
+  "log": "qa-results/c12_17-deps/NPM_CI_CLEAN_INSTALL.log",
+  "puppeteerBrowserDownload": "skipped (PUPPETEER_SKIP_DOWNLOAD=1); browser QA used the system Chrome",
+  "node_modulesPackaged": false
+ },
+ "reproduce": "npm ci; bash tools/class12/regenerate.sh; python3 -I tools/class12/checkpoint125Manifest.py --verify; npm run build:public; npm run build:preview",
+ "checksums": {
+  "trees": {
+   "src": {
+    "files": 575,
+    "sha256": "daeeb6c19a2e8a20c017197ae189840704450efaf771679d81459ba44d59b69c"
+   },
+   "class12-source": {
+    "files": 237,
+    "sha256": "985e7549067fa42a13512712c8f9ce12a578fefd61d220661ffed983c0936b67"
+   },
+   "tools": {
+    "files": 114,
+    "sha256": "1137ac3e748e3c463131d2714c00ac9af3133e254081ba0f595c09345d1f025f"
+   },
+   "class11-source": {
+    "files": 43,
+    "sha256": "275edc86c8b1a1bc491df7cfca77be89982acb94ca84c8da1d5dc24e1a867768"
+   },
+   "class11-review": {
+    "files": 37,
+    "sha256": "c8b1f403f7799eac04c8cf5a25654f2ae3f2695fc319e9ab9ed21fa8edc829cc"
+   },
+   "docs": {
+    "files": 27,
+    "sha256": "daa32b059e8794622dd167c73f9a0e936024d878667093eb9d9e83b486813bb0"
+   },
+   "qa-results/c12_17-public-bundle": {
+    "files": 8,
+    "sha256": "4bc28aec5f6a117baa6a1df6fe6f8baea209e2adecfba215200a29bdbb9dd3ae"
+   },
+   "qa-results/c12_17-browser": {
+    "files": 213,
+    "sha256": "d7c3ea5b3d0aaf7a767be956433c800db4ac20e36bbda26224ecce84c542df53"
+   },
+   "qa-results/c12_17-deps": {
+    "files": 1,
+    "sha256": "a40634771e4d2fe491ebcf02317f307daeba8b272225b3ee4a8722a9ab5689e4"
+   }
+  },
+  "files": {
+   "package.json": "65f8bfd60f116bb081a02e1dbc00983f6be26b4282458707d7de66e85d7e47ff",
+   "package-lock.json": "b7c9b29f77db92554e4f14979309b0699b9968182a173520e411e9eff89f8326",
+   "vite.config.ts": "1105e9df0751c5608ba6bf70da65e35e39ae685bebc4934b3887aa7fe12ebad1",
+   "V0.84.0_C12_17_CHECKPOINT_REPORT.md": "236916dc19804af4caf15c3a141fc449df214d34e5804cb0790140d70b96548e",
+   "CHECKPOINT_124_MANIFEST.json": "6101dc4a9735eee66f915afd9ccfb58ffbce34c56818b225b2be3fbab677bd5a",
+   "CHECKPOINT_124_STAGE_A.json": "c0d1f1edad72df52889c81d291b2a06d3bea5fe180342b57c6be32e55efda6f8",
+   "CHECKPOINT_124_STAGE_B.json": "9142d46c9702dfaa94452fde08acb61542148c7629505764f151565e39a7751e",
+   "tools/build/authoredDraftExclusion.mjs": "c2a14d5b4654c2fb8f9132d31cd060899bd7035f3109464224fdccdd03513508",
+   "tools/build/authoredRegistrySnapshot.mjs": "baad6fa8c658385d74759d0b8ab73192c4afd229386ba0fef5aa209ba5824cdf",
+   "tools/build/scanBundleForDrafts.mjs": "f56e6d0ebb468aa915dfb839e1c514ae6d803273aad600d3258a10812588cd80",
+   "tools/build/buildVerified.mjs": "bd08507a72474e78ea3dbea0476f6bbde1ade25af55688946fc81f427b1a9971",
+   "src/curriculum/authoredSectionPayloads.ts": "92b24f085774a14e90b1f1f890d32b3ac91ad3f08b2de190891b41329b796b9d",
+   "src/curriculum/demonstrationSectionPayload.ts": "d7cb06954e9fb7c049023b6b213c22a32958a9e792e478ade4634375690086d1",
+   "src/curriculum/authoredSections.ts": "1efd4b46ac25d46872c189467f818e04845a05d865f693b1df55a8f3fdd4da19",
+   "src/features/admin/DraftsNotInThisBuild.tsx": "330672cbedd2ff30c834d4973c6c4176a972d2316f3b713fb02711936e7285e8",
+   "src/curriculum/matrix.ts": "12de14e161995c5c2675ff525101b8c39b3a46e3b8d5b0230b0078a398cf1adb",
+   "src/curriculum/relationsFunctions.ts": "7124e34b0830e3b34697de69fa60c96d3f0c7d6fdadd66818658d75941704688",
+   "src/curriculum/class12Pilot.ts": "aff8248ba5706ac38e02211bb7d4257cba16b6d581e16b4ec8ec8e81b27c423c",
+   "src/curriculum/class12PilotSections.ts": "d7a603786b774b987473fc05858529852feaf34043cf1b43c1eb564a237dc92b",
+   "src/features/learn/CompositionDiagram.tsx": "2aacf1e689681a1ed8509915ea00ae67e17e3bbca1cd4142cab597a2daf578e7",
+   "src/features/learn/MatrixArrayFigure.tsx": "bf8baeec162ad92b4f6a5ef9ea87fe4b530521f76974d8afbb814a1939af1158",
+   "src/features/learn/PositionVectorFigure.tsx": "12087b1b52fea5c5ea72522b146695986499a871db7af77748bfd799094740fb",
+   "src/features/learn/labelPlacement.ts": "4caaeaddeb05130ad7e8b436dbfc2a075437a72519e3d1699105d5690f0274f7",
+   "class12-source/CLASS12_PILOT_ARTIFACT_LEDGER.json": "ae26ba6bf7b3ee117e2434fe4f9c9ac29ce5cbb4ad57df57fef51b7c968ad64f",
+   "class12-source/CLASS12_PILOT_GRANULARITY_LEDGER.json": "8e25d265301a809fae0544c6ebc420920b12bedebdf1846283358bb6040a47da",
+   "class12-source/CLASS12_PILOT_AI_REVIEW.json": "c1380e17eeb0a169068262038222cce9838adc73e212c864b95602319b6bf66f",
+   "class12-source/CLASS12_PILOT_GRANULARITY_CHALLENGE.json": "5073949d85abfd068dcec7babb4e8187d45f92aef77823b8cdd9aafe47d2d02c",
+   "class12-source/CLASS12_PILOT_ARCHITECTURE_AUDIT.json": "9aa0cefa9033f9200a6ada9723c53af8a97c5b9069cafe7dbfb54b9b950fcd3a",
+   "class12-source/CLASS12_LEARN_COVERAGE.json": "a45a9bafdf456a56743e94e17bdb9caffc87b0fa165e67ce729f41eaaaaa1b0b",
+   "class12-source/CLASS12_AUTHORING_QUEUE.json": "8f26343b8550eb0e71bc899245bc84d8d2cb787aca68a4f03b485cc8bdec067c",
+   "class12-source/CLASS12_DECOMPOSITION.json": "a89cbf753ee87cab65cb5619ccdd7285a22539812f12c118cb5d4fa5b0fcc6d8",
+   "class12-source/CLASS12_POLICY_REGISTER.json": "b2ad87d897d67013910c0c1815fb43e0dd64ca8730a19053240f654357d9d534"
+  }
+ }
+}

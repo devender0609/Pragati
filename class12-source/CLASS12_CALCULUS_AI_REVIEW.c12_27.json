@@ -1,0 +1,146 @@
+{
+  "generatedBy": "v0840C1227ContinuityLessons R2 (checkpoint 135, c12.27)",
+  "notHumanReview": true,
+  "review": "structured AI instructional review after the c12.27 model hardening; every value re-derived by hand and by the hardened exact model; trigonometric claims by hand only; NOT human review; no HUMAN_REVIEWED, ADJUDICATED or PUBLISHED transition",
+  "previous": {
+    "file": "class12-source/CLASS12_CALCULUS_AI_REVIEW.c12_26.json",
+    "unchanged": true,
+    "superseded": [
+      "AIR26-CTY02-2"
+    ],
+    "note": "c12.26 findings are not counted again"
+  },
+  "criteria": [
+    "mathematicalAccuracy",
+    "sourceAlignment",
+    "conceptualExplanation",
+    "proceduralReasoning",
+    "workedExamples",
+    "studentChecks",
+    "answerFeedback",
+    "misconceptions",
+    "representations",
+    "prerequisiteUse",
+    "summary",
+    "scopeBoundaries"
+  ],
+  "counts": {
+    "findings": 5,
+    "MAJOR": 3,
+    "MINOR": 2,
+    "corrected": 5
+  },
+  "reviews": [
+    {
+      "contentArtifactId": "ncert_lemh1_s5_2_continuity_point_lesson",
+      "units": [
+        "C12-CTY-01"
+      ],
+      "rederived": "by hand and by the hardened model: x² on [0, 2] at 0 → right-hand limit 0 = f(0), continuous (left side not in the domain); −1 not in the domain; jump 1/2 at 0 with f(0) = 1; isolated limit 1, f(0) = 2; (x² − 1)/(x − 1) limit 2 at 1, no value; 1/x ∓∞ at 0",
+      "criteria": {
+        "mathematicalAccuracy": "end-point continuity re-derived with the hardened continuityAt (basis RIGHT_SIDE_AT_LEFT_END, left side null); every c12.26 value re-computed with BigInt intermediates and strict domain propagation, unchanged",
+        "sourceAlignment": "NCERT Definition 1 judges continuity at points of the domain; the end-point clause matches Definition 2’s convention; the hole/removable-singularity note is explicitly marked as outside-course vocabulary",
+        "conceptualExplanation": "the two-sided checklist is scoped to points with domain on both sides; \"a side with no points of the domain is not a jump\" closes the end-point gap (AIR27-CTY01-1)",
+        "proceduralReasoning": "the procedure now branches: interior point → both one-sided limits; end point → the inside limit only; outside the domain → not asked",
+        "workedExamples": "unchanged four examples; the end-point case is carried in explanation 1 with the model-computed value rather than a new example (no scope growth)",
+        "studentChecks": "unchanged; the summary and teacher phrase restate the end-point rule so the existing checks are answered with it",
+        "answerFeedback": "feedback re-derived; no answer depends on the corrected checklist wording in a contradictory way",
+        "misconceptions": "the hole note prevents the outside-course word \"removable singularity\" being read as \"a discontinuity\" (AIR27-CTY01-2)",
+        "representations": "five figures re-verified mathematically (verifyContinuityGraph) and in the rendered DOM; Fig 5.1/5.2 relationships exact",
+        "prerequisiteUse": "Class 11 one-sided limits; no new prerequisite introduced by the end-point clause",
+        "summary": "summary gains one clause on end points; no other content",
+        "scopeBoundaries": "Definition 2 (continuity on a domain) remains CTY-02 content; only its end-point consequence is previewed"
+      }
+    },
+    {
+      "contentArtifactId": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+      "units": [
+        "C12-CTY-02"
+      ],
+      "rederived": "by hand and by the hardened model: 5 ∘ (1/x) undefined at 0 (not in domain), 5 at 1, continuous at 1/2; tan = sin/cos continuous where cos x ≠ 0 (hand proof from the addition formulae and the Class 11 limits sin h → 0, cos h → 1); sin(x² + 1) continuous everywhere by Theorem 2 (hand); |cos x| continuous everywhere (hand)",
+      "criteria": {
+        "mathematicalAccuracy": "the composite example now exercises the D135-01 fix (compose keeps the inner domain via given()); trigonometric claims are verified by hand, since the exact model has no trigonometric nodes — an implementation limit, said as such",
+        "sourceAlignment": "III.1#01.d/e practice evidence is NCERT §5.2.1 Examples 17 and 19 (trigonometric): the lesson now teaches what those examples need with its own wording and functions, citing rather than reproducing them",
+        "conceptualExplanation": "\"the composite keeps the inner function’s domain\" is shown with a constant outer function, where the error is most tempting (AIR27-CTY02-1)",
+        "proceduralReasoning": "for a composite: the inner value must exist before continuity of the outer one is used; for tan: find the domain (cos x ≠ 0) before applying Theorem 1",
+        "workedExamples": "adds cty02.we6 (tan and sin(x² + 1)); existing five unchanged",
+        "studentChecks": "adds cty02.g4 (constant composite) and cty02.g5 (tan at π/2); objective III.1#01.e now has checks g4 and i4",
+        "answerFeedback": "g4 feedback quotes the model verdict at 0; g5 feedback states the domain reason, not a \"discontinuity\"",
+        "misconceptions": "adds cty02.m5 (dropping the inner domain) and cty02.m6 (tan \"discontinuous at π/2\")",
+        "representations": "Fig 5.6 and Fig 5.8 relationships re-verified against the model; no trigonometric graph is drawn (the model cannot verify one)",
+        "prerequisiteUse": "Class 11 trigonometric limits (sin h → 0, cos h → 1) used and named in the original argument",
+        "summary": "unchanged content order; the composite domain caution is in the explanation and misconception list",
+        "scopeBoundaries": "no derivative of a trigonometric function (CTY-05 onwards); the c12.26 deferral AIR26-CTY02-2 is superseded, not deleted"
+      }
+    },
+    {
+      "contentArtifactId": "ncert_lemh1_s5_3_differentiability_lesson",
+      "units": [
+        "C12-CTY-03"
+      ],
+      "rederived": "by hand and by the hardened model: |x| at 0 → −1/1, not differentiable though continuous; isolated point → NOT_DIFFERENTIABLE (ISOLATED_POINT); x² on [0, 2] right 0 at 0, left 4 at 2; equal-slope jump: left 2, right unbounded with the actual f(1)",
+      "criteria": {
+        "mathematicalAccuracy": "one-sided derivatives re-computed with strict evaluation; the isolated-point case (D135 fix) is now NOT_DIFFERENTIABLE instead of vacuously one-sided",
+        "sourceAlignment": "§5.3 unchanged; ERR-21 correction preserved",
+        "conceptualExplanation": "the corner figure is now explicitly an illustration: \"a curve that merely looks smooth is never evidence that a derivative exists\" (AIR27-CTY03-1)",
+        "proceduralReasoning": "continuity first, then both one-sided quotients with f(c); the graph is consulted after, not instead",
+        "workedExamples": "unchanged five (x² at 2, |x| corner, equal-slope jump, end points, x|x|); every value re-derived with the hardened model, identical",
+        "studentChecks": "unchanged three guided and three independent; each answer re-derived with strict evaluation, none changed by the hardening",
+        "answerFeedback": "unchanged; each answer still gives both one-sided derivatives and the verdict, re-derived from differentiabilityAt",
+        "misconceptions": "unchanged four; the graph-as-proof error is addressed in the explanation where the figure appears",
+        "representations": "the |x| corner and equal-slope jump re-verified including slope rays (verifyContinuityGraph checks each ray against the one-sided derivative)",
+        "prerequisiteUse": "Class 11 first principles (difference quotient) and CTY-01 continuity, both named and checked in the prior-knowledge check",
+        "summary": "unchanged: the definition, the end-point convention and differentiable ⇒ continuous with its false converse",
+        "scopeBoundaries": "no technique of CTY-04 to CTY-10 (guarded by H6 and the c12.26 D5)"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "AIR27-CTY01-1",
+      "artifact": "ncert_lemh1_s5_2_continuity_point_lesson",
+      "severity": "MAJOR",
+      "criterion": "proceduralReasoning",
+      "finding": "The checklist “left limit = right limit = f(c)” was stated for every point of the domain; at an end point one side has no domain points, so a literal reading calls x² on [0, 2] discontinuous at 0.",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "These two checks are for a point c with domain points on BOTH sides"
+    },
+    {
+      "id": "AIR27-CTY01-2",
+      "artifact": "ncert_lemh1_s5_2_continuity_point_lesson",
+      "severity": "MINOR",
+      "criterion": "misconceptions",
+      "finding": "Learners meeting “hole” or “removable discontinuity” elsewhere could read an excluded point as a discontinuity, contrary to NCERT’s convention.",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "hole or a removable singularity"
+    },
+    {
+      "id": "AIR27-CTY02-1",
+      "artifact": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+      "severity": "MAJOR",
+      "criterion": "conceptualExplanation",
+      "finding": "Theorem 2 was taught without showing why the inner function must be defined; the model itself had this defect (D135-01: 5 ∘ (1/x) evaluated to 5 at 0).",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "inner function must be defined for the composite to be"
+    },
+    {
+      "id": "AIR27-CTY02-2",
+      "artifact": "ncert_lemh1_s5_2_1_continuous_functions_lesson",
+      "severity": "MAJOR",
+      "criterion": "sourceAlignment",
+      "finding": "Trigonometric continuity was a documented deferral, but the practice evidence for III.1#01.d/e (NCERT Examples 17, 19) is trigonometric: the objective was not actually taught. Supersedes AIR26-CTY02-2.",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "π/2 is not in the domain of tan, so tan is not “discontinuous at π/2”",
+      "supersedes": "AIR26-CTY02-2"
+    },
+    {
+      "id": "AIR27-CTY03-1",
+      "artifact": "ncert_lemh1_s5_3_differentiability_lesson",
+      "severity": "MINOR",
+      "criterion": "representations",
+      "finding": "The corner figure could be read as the proof of non-differentiability; the verdict must come from the one-sided derivatives.",
+      "disposition": "CORRECTED_IMPLEMENTATION",
+      "present": "a curve that merely looks smooth is never evidence that a derivative exists"
+    }
+  ]
+}

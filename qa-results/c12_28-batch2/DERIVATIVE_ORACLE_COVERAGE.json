@@ -1,0 +1,20 @@
+{
+  "checkpoint": "136",
+  "seed": 20261214,
+  "oracle": "test-local BigInt-fraction polynomial arithmetic (own quotient rule, own evaluation) and hand-derived fixtures; the checker is never used to produce expected values",
+  "coverage": {
+    "budgets": 2,
+    "domainRelations": 3,
+    "generatedChains": 200,
+    "generatedIdentities": 300,
+    "generatedParametricAvailable": 192,
+    "generatedParametricUnavailable": 8,
+    "generatedRefutations": 300,
+    "handFixtures": 29,
+    "malformedInputs": 11,
+    "ownership": 3,
+    "regressions": 2,
+    "scopeGuards": 1,
+    "unsupportedForms": 3
+  }
+}

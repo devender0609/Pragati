@@ -1,0 +1,175 @@
+{
+ "chapter": 2,
+ "file": "lemh102.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120",
+ "pages": {
+  "1": {
+   "meaning": "§2.1 introduction (inverse needs bijection; restrict trig domains); §2.2 opening: domains/ranges of the six trig functions.",
+   "decorative": [
+    "portrait: Aryabhata (476-550 A.D.)"
+   ],
+   "notation": {
+    "INV": "f⁻¹ superscript −1 = inverse function"
+   }
+  },
+  "2": {
+   "meaning": "Inverse of a bijection recalled; sin restricted to [−π/2, π/2] etc.; branches; principal value branch of sin⁻¹; sin(sin⁻¹x) = x on [−1, 1], sin⁻¹(sin x) = x on [−π/2, π/2]; Remark (i); other branches listed, including one whose interval is rendered '[−3π/2, π/2]' where the branch requires [−3π/2, −π/2] (ERR-56).",
+   "notation": {
+    "INV": "sin⁻¹, f⁻¹, g⁻¹, (f⁻¹)⁻¹ all superscript −1 (inverse, not reciprocal); branch intervals of sin⁻¹: principal [−π/2, π/2], and [−3π/2, −π/2], [π/2, 3π/2] — the first of the non-principal intervals is rendered '[−3π/2, π/2]': its second minus is an undefined code (0x13) in a non-embedded font (ERR-56)",
+    "COMP": "composition printed '(f⁻¹ o f)(x)', '(f o f⁻¹)(y)' with letter o (printing convention, see ch01)"
+   },
+   "findings": [
+    "ERR-56: §2.2, folio 19 — a branch of sin⁻¹ is rendered on the interval '[−3π/2, π/2]'; sin is not one-one on that interval (length 2π); the branch is [−3π/2, −π/2]. The missing minus is an undefined code 0x13 in a non-embedded font (physical print status undeterminable). Source-file encoding defect, found c121 (the c120 reading missed it)"
+   ],
+   "correctionC1213": {
+    "superseded": {
+     "meaning": "Inverse of a bijection recalled; sin restricted to [−π/2, π/2] etc.; branches; principal value branch of sin⁻¹; sin(sin⁻¹x) = x on [−1, 1], sin⁻¹(sin x) = x on [−π/2, π/2]; Remark (i).",
+     "notation.INV": "sin⁻¹, f⁻¹, g⁻¹, (f⁻¹)⁻¹ all superscript −1 (inverse)"
+    },
+    "reason": "c121 provenance audit: the c120 reading did not record the rendered false interval"
+   }
+  },
+  "3": {
+   "meaning": "Remarks (i)-(ii): graph of inverse by interchanging axes / reflection in y = x; cos restricted to [0, π].",
+   "figures": {
+    "Fig 2.1": {
+     "labels": "(i) y = sin x on X′OX with ticks ±π/2, ±π, ±3π/2, ±2π, ±5π/2 and values ±1; (ii) y = sin⁻¹x drawn along the Y-axis with ticks ±π/2 … ±5π/2 and x-ticks ±1, dark (principal) part between −π/2 and π/2; (iii) y = sin x and y = sin⁻¹x on common axes with the line y = x",
+     "relationship": "inverse graph = reflection in y = x; principal branch is the dark portion"
+    }
+   },
+   "notation": {
+    "INV": "y = sin⁻¹x superscript −1"
+   }
+  },
+  "4": {
+   "meaning": "cos⁻¹ branches; principal branch [0, π]; cosec domain/range and restriction to [−π/2, π/2] − {0}.",
+   "figures": {
+    "Fig 2.2": {
+     "labels": "(i) y = cos x with ticks ±π/2 … ±5π/2, values 1 and −1; (ii) y = cos⁻¹x along Y-axis, ticks ±π/2 … ±5π/2, x-ticks ±1",
+     "relationship": "principal branch range [0, π]"
+    }
+   },
+   "notation": {
+    "INV": "cos⁻¹, cosec⁻¹, sec⁻¹ superscript −1"
+   }
+  },
+  "5": {
+   "meaning": "cosec⁻¹: branches; principal branch cosec⁻¹ : R − (−1, 1) → [−π/2, π/2] − {0}; sec domain/range.",
+   "figures": {
+    "Fig 2.3": {
+     "labels": "(i) y = cosec x with vertical dotted asymptotes at −π, 0(axis), π, 2π; x-ticks −π, −π/2, π/2, π, 3π/2, 2π; y-ticks ±1, ±2; (ii) y = cosec⁻¹x with horizontal dotted asymptotes at −π, 0, π, 2π; y-ticks −π, −π/2, π/2, π, 3π/2, 2π; x-ticks ±1, ±2",
+     "relationship": "graph defined only for |x| ≥ 1; principal branch between −π/2 and π/2 excluding 0"
+    }
+   },
+   "notation": {
+    "INV": "cosec⁻¹ superscript −1"
+   }
+  },
+  "6": {
+   "meaning": "sec⁻¹: branches; principal branch sec⁻¹ : R − (−1, 1) → [0, π] − {π/2}; tan domain/range.",
+   "figures": {
+    "Fig 2.4": {
+     "labels": "(i) y = sec x, vertical dotted asymptotes at ±π/2, 3π/2; x-ticks −π, −π/2, π/2, π, 3π/2, 2π; y-ticks ±1, ±2; (ii) y = sec⁻¹x, horizontal dotted lines at −π/2, π/2, 3π/2; y-ticks −π, −π/2, π/2, π, 3π/2, 2π; principal pieces emphasised",
+     "relationship": "principal range [0, π] − {π/2}"
+    }
+   },
+   "notation": {
+    "INV": "sec⁻¹ superscript −1"
+   },
+   "findings": [
+    "ERR-11: folio 23 prints the range of a restricted secant as 'R – {–1, 1}'; the same sentence and the table give R − (−1, 1) (an interval removed, not two points)"
+   ]
+  },
+  "7": {
+   "meaning": "tan⁻¹ branches; principal branch tan⁻¹ : R → (−π/2, π/2); cot domain/range.",
+   "figures": {
+    "Fig 2.5": {
+     "labels": "(i) y = tan x, dotted asymptotes at ±π/2, 3π/2; x-ticks −π, −π/2, π/2, π, 3π/2, 2π; y-ticks ±1, ±2; (ii) y = tan⁻¹x, dotted horizontal asymptotes at ±π/2, 3π/2; y-ticks −π, −π/2, π/2, π, 3π/2, 2π; x-ticks ±1, ±2; principal branch bold",
+     "relationship": "principal range open interval (−π/2, π/2)"
+    }
+   },
+   "notation": {
+    "INV": "tan⁻¹ superscript −1"
+   }
+  },
+  "8": {
+   "meaning": "cot⁻¹ principal branch (0, π); table of principal value branches.",
+   "figures": {
+    "Fig 2.6": {
+     "labels": "(i) y = cot x, dotted asymptotes at −π, π, 2π (and the y-axis); ticks −π, −π/2, π/2, π, 3π/2, 2π and ±1, ±2; (ii) y = cot⁻¹x (read on a 220 dpi crop): dotted horizontal asymptotes at y = −π, π, 2π; y-ticks −π, −π/2, π/2, π, 3π/2, 2π; x-ticks ±1, ±2; principal branch bold, decreasing from π (as x → −∞) through π/2 at x = 0 to 0 (as x → ∞)",
+     "relationship": "principal range (0, π)"
+    }
+   },
+   "layouts": {
+    "L-2.TABLE": "rows: sin⁻¹ : [−1, 1] → [−π/2, π/2]; cos⁻¹ : [−1, 1] → [0, π]; cosec⁻¹ : R − (−1,1) → [−π/2, π/2] − {0}; sec⁻¹ : R − (−1, 1) → [0, π] − {π/2}; tan⁻¹ : R → (−π/2, π/2); cot⁻¹ : R → (0, π)"
+   },
+   "notation": {
+    "INV": "all six names with superscript −1"
+   }
+  },
+  "9": {
+   "meaning": "Note (sin⁻¹x ≠ (sin x)⁻¹ = 1/sin x; principal value convention); Examples 1-2 (sin⁻¹(1/√2) = π/4; cot⁻¹(−1/√3) = 2π/3); Exercise 2.1 Q1-6.",
+   "notation": {
+    "INV": "Note 1 contrasts sin⁻¹x with (sin x)⁻¹ = 1/sin x — the only reciprocal use, explicitly distinguished"
+   },
+   "otherNotation": "radicals printed: 1/√2, −1/√3, √3/2, (−√3)"
+  },
+  "10": {
+   "meaning": "Exercise 2.1 Q7-14; §2.3 introduction (properties valid on principal branches); sin(sin⁻¹x) = x, sin⁻¹(sin x) = x.",
+   "notation": {
+    "INV": "sec⁻¹(2/√3), cot⁻¹(√3), cosec⁻¹(−√2), tan⁻¹√3 − sec⁻¹(−2)",
+    "PIECE": "FALSE POSITIVE: 'if x = sin y' is a conditional sentence; no brace or piecewise definition on the page"
+   },
+   "observations": [
+    "Q11-12 print cos⁻¹ and sin⁻¹ of −1/2 and 1/2 with the fraction as argument and no parentheses; unambiguous on the page"
+   ]
+  },
+  "11": {
+   "meaning": "Example 3 (sin⁻¹(2x√(1 − x²)) = 2 sin⁻¹x or 2 cos⁻¹x on stated intervals); Example 4 (tan⁻¹(cos x/(1 − sin x)) = π/4 + x/2).",
+   "notation": {
+    "INV": "sin⁻¹, cos⁻¹, tan⁻¹ superscript −1"
+   },
+   "otherNotation": "radical √(1 − x²) extends over 1 − x² only; cos²(x/2), sin²(x/2) powers",
+   "auditAddendumC1213": "conditions printed on folio 28 (added by the c12.13 provenance audit): Example 3 (i) −1/√2 ≤ x ≤ 1/√2, (ii) 1/√2 ≤ x ≤ 1; Example 4 −3π/2 < x < π/2"
+  },
+  "12": {
+   "meaning": "Example 5 (cot⁻¹(1/√(x² − 1)) = sec⁻¹x, x > 1); Exercise 2.2 Q1-9.",
+   "notation": {
+    "INV": "cot⁻¹, sec⁻¹, sin⁻¹, cos⁻¹, tan⁻¹ superscript −1"
+   },
+   "otherNotation": "radicals √(x² − 1), √(1 + x²) − 1 (radical over 1 + x² only), √((1 − cos x)/(1 + cos x)), √(a² − x²)"
+  },
+  "13": {
+   "meaning": "Exercise 2.2 Q10-15; Miscellaneous Example 6 (sin⁻¹(sin 3π/5) = 2π/5).",
+   "notation": {
+    "INV": "sin⁻¹(sin 2π/3), tan⁻¹(tan 3π/4), cos⁻¹(cos 7π/6), cot⁻¹(−√3)"
+   },
+   "findings": [
+    "ERR-12: folio 30 says 'Find the values of each of the expressions in Exercises 16 to 18' but the items are numbered 10–15 (stale numbering after rationalisation)"
+   ]
+  },
+  "14": {
+   "meaning": "Miscellaneous Exercise on Chapter 2, Q1-14.",
+   "notation": {
+    "INV": "cos⁻¹(cos 13π/6), tan⁻¹(tan 7π/6), sums of inverse functions of fractions"
+   },
+   "otherNotation": "radicals √x, √(1 ± sin x), √(1 ± x), √(1 − x²), √(1 + x²) with full radicand extents"
+  },
+  "15": {
+   "meaning": "Summary: principal-branch table; sin⁻¹x vs (sin x)⁻¹; inverse identities.",
+   "notation": {
+    "INV": "table and bullets, superscript −1 throughout"
+   }
+  },
+  "16": {
+   "meaning": "Historical Note (non-instructional).",
+   "nonInstructional": "HISTORICAL_NOTE",
+   "notation": {
+    "INV": "sin⁻¹x, cos⁻¹x named as historical notation"
+   }
+  }
+ },
+ "uncaptionedVisuals": [],
+ "chapterFindings": []
+}

@@ -1,0 +1,236 @@
+[p3:22] 13.2.1 Properties of conditional probability
+[p3:23] Let E and F be events of a sample space S of an experiment, then we have
+[p3:24] Property 1 P (S|F) = P(F|F) = 1
+[p3:25] We know that
+[p3:26]                                           P (S ∩ F) P(F)
+[p3:27]                                P(S|F) =            =       =1
+[p3:28]                                             P (F)    P (F)
+[p3:29]                                           P (F ∩ F) P(F)
+[p3:30] Also                           P(F|F) =            =      =1
+[p3:31]                                             P (F)    P(F)
+[p3:32] Thus                         P(S|F) = P(F|F) = 1
+[p3:33] Property 2 If A and B are any two events of a sample space S and F is an event
+[p3:34] of S such that P(F) ≠ 0, then
+[p3:35]                      P((A ∪ B)|F) = P(A|F) + P(B|F) – P((A ∩ B)|F)
+[p4:0] In particular, if A and B are disjoint events, then
+[p4:1]                        P((A∪B)|F) = P(A|F) + P(B|F)
+[p4:2] We have
+[p4:3]                                          P[(A ∪ B) ∩ F]
+[p4:4]                        P((A ∪ B)|F) =
+[p4:5]                                              P (F)
+[p4:6]                                          P[(A ∩ F) ∪ (B ∩ F)]
+[p4:7]                                      =
+[p4:8]                                                  P (F)
+[p4:9]                                (by distributive law of union of sets over intersection)
+[p4:10]                                          P (A ∩ F) + P(B ∩ F) – P(A ∩ B ∩ F)
+[p4:11]                                      =
+[p4:12]                                                           P (F)
+[p4:13]                                          P (A ∩ F) P (B ∩ F) P[(A ∩ B) ∩ F]
+[p4:14]                                      =            +         −
+[p4:15]                                             P(F)      P(F)        P(F)
+[p4:16]                                      = P (A|F) + P (B|F) – P ((A ∩ B)|F)
+[p4:17] When A and B are disjoint events, then
+[p4:18]                      P ((A ∩ B)|F) = 0
+[p4:19] ⇒                    P ((A ∪ B)|F) = P (A|F) + P(B|F)
+[p4:20] Property 3 P (E′|F) = 1 − P (E|F)
+[p4:21] From Property 1, we know that P(S|F) = 1
+[p4:22] ⇒                      P (E ∪ E′|F) = 1             since S = E ∪ E′
+[p4:23] ⇒                 P(E|F) + P (E′|F) = 1             since E and E′ are disjoint events
+[p4:24] Thus,                       P (E′|F) = 1 − P (E|F)
+[p4:25] Let us now take up some examples.
+[p4:26]                         7           9                  4
+[p4:27] Example 1 If P (A) =      , P(B) =    and P (A ∩ B) =    , evaluate P (A|B).
+[p4:28]                        13          13                 13
+[p4:29]                                       4
+[p4:30]                           P (A ∩ B) 13 4
+[p4:31] Solution We have P(A|B) =          =    =
+[p4:32]                             P ( B)    9 9
+[p4:33]                                      13
+[p4:34] Example 2 A family has two children. What is the probability that both the children are
+[p4:35] boys given that at least one of them is a boy ?
+[p5:0] Solution Let b stand for boy and g for girl. The sample space of the experiment is
+[p5:1]                                       S = {(b, b), (g, b), (b, g), (g, g)}
+[p5:2] Let E and F denote the following events :
+[p5:3] E : ‘both the children are boys’
+[p5:4] F : ‘at least one of the child is a boy’
+[p5:5] Then                                  E = {(b,b)} and F = {(b,b), (g,b), (b,g)}
+[p5:6] Now                               E ∩ F = {(b,b)}
+[p5:7]                                            3                 1
+[p5:8] Thus                             P (F) =     and P (E ∩ F )=
+[p5:9]                                            4                 4
+[p5:10]                                                    1
+[p5:11]                                          P (E ∩ F) 4 1
+[p5:12] Therefore                      P (E|F) =          = =
+[p5:13]                                            P ( F)  3 3
+[p5:14]                                                    4
+[p5:15] Example 3 Ten cards numbered 1 to 10 are placed in a box, mixed up thoroughly and
+[p5:16] then one card is drawn randomly. If it is known that the number on the drawn card is
+[p5:17] more than 3, what is the probability that it is an even number?
+[p5:18] Solution Let A be the event ‘the number on the card drawn is even’ and B be the
+[p5:19] event ‘the number on the card drawn is greater than 3’. We have to find P(A|B).
+[p5:20] Now, the sample space of the experiment is S = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+[p5:21] Then                             A = {2, 4, 6, 8, 10}, B = {4, 5, 6, 7, 8, 9, 10}
+[p5:22] and                          A ∩ B = {4, 6, 8, 10}
+[p5:23]                                             5            7                4
+[p5:24] Also                             P(A) =       , P ( B) = and P (A ∩ B) =
+[p5:25]                                            10           10               10
+[p5:26]                                                     4
+[p5:27]                                         P (A ∩ B) 10 4
+[p5:28] Then                           P(A|B) =          =    =
+[p5:29]                                           P ( B)    7 7
+[p5:30]                                                    10
+[p5:31] Example 4 In a school, there are 1000 students, out of which 430 are girls. It is known
+[p5:32] that out of 430, 10% of the girls study in class XII. What is the probability that a student
+[p5:33] chosen randomly studies in Class XII given that the chosen student is a girl?
+[p5:34] Solution Let E denote the event that a student chosen randomly studies in Class XII
+[p5:35] and F be the event that the randomly chosen student is a girl. We have to find P (E|F).
+[p6:0]                             430                         43
+[p6:1] Now               P(F) =        = 0.43 and P( E ∩ F) =      = 0.043 (Why?)
+[p6:2]                            1000                        1000
+[p6:3]                            P (E ∩ F) 0.043
+[p6:4] Then           P(E|F) =             =      = 0.1
+[p6:5]                              P( F)    0.43
+[p6:6] Example 5 A die is thrown three times. Events A and B are defined as below:
+[p6:7]    A : 4 on the third throw
+[p6:8]    B : 6 on the first and 5 on the second throw
+[p6:9]    Find the probability of A given that B has already occurred.
+[p6:10] Solution The sample space has 216 outcomes.
+[p6:11]                          (1,1,4) (1,2,4) ... (1,6,4) (2,1,4) (2,2,4) ... (2,6,4) 
+[p6:12]                                                                                  
+[p6:13] Now                  A = (3,1,4) (3,2,4) ... (3,6,4) (4,1,4) (4,2,4) ...(4,6,4) 
+[p6:14]                          (5,1,4) (5,2,4) ... (5,6,4) (6,1,4) (6,2,4) ...(6,6,4) 
+[p6:15]                                                                                  
+[p6:16]                    B = {(6,5,1), (6,5,2), (6,5,3), (6,5,4), (6,5,5), (6,5,6)}
+[p6:17] and            A ∩ B = {(6,5,4)}.
+[p6:18]                             6                   1
+[p6:19] Now              P(B) =        and P (A ∩ B) =
+[p6:20]                            216                 216
+[p6:21]                                    1
+[p6:22]                        P (A ∩ B) 216 1
+[p6:23] Then          P(A|B) =          =     =
+[p6:24]                           P(B)     6    6
+[p6:25]                                   216
+[p6:26] Example 6 A die is thrown twice and the sum of the numbers appearing is observed
+[p6:27] to be 6. What is the conditional probability that the number 4 has appeared at least
+[p6:28] once?
+[p6:29] Solution Let E be the event that ‘number 4 appears at least once’ and F be the event
+[p6:30] that ‘the sum of the numbers appearing is 6’.
+[p6:31] Then,              E = {(4,1), (4,2), (4,3), (4,4), (4,5), (4,6), (1,4), (2,4), (3,4), (5,4), (6,4)}
+[p6:32] and                F = {(1,5), (2,4), (3,3), (4,2), (5,1)}
+[p6:33]                            11              5
+[p6:34] We have          P(E) =       and P (F) =
+[p6:35]                            36             36
+[p6:36] Also            E ∩ F = {(2,4), (4,2)}
+[p7:0]                                           2
+[p7:1] Therefore                P(E ∩ F) =
+[p7:2]                                          36
+[p7:3] Hence, the required probability
+[p7:4]                                                  2
+[p7:5]                                      P (E ∩ F) 36 2
+[p7:6]                            P (E|F) =          =    =
+[p7:7]                                         P (F)    5 5
+[p7:8]                                                 36
+[p7:9]      For the conditional probability discussed above, we have considered the elemen-
+[p7:10] tary events of the experiment to be equally likely and the corresponding definition of
+[p7:11] the probability of an event was used. However, the same definition can also be used in
+[p7:12] the general case where the elementary events of the sample space are not equally
+[p7:13] likely, the probabilities P (E ∩ F) and P (F) being calculated accordingly. Let us take up
+[p7:14] the following example.
+[p7:15] Example 7 Consider the experiment of tossing a coin. If the coin shows head, toss it
+[p7:16] again but if it shows tail, then throw a die. Find the
+[p7:17] conditional probability of the event that ‘the die shows
+[p7:18] a number greater than 4’ given that ‘there is at least
+[p7:19] one tail’.
+[p7:20] Solution The outcomes of the experiment can be
+[p7:21] represented in following diagrammatic manner called
+[p7:22] the ‘tree diagram’.
+[p7:23]     The sample space of the experiment may be
+[p7:24]                                                                           Fig 13.1
+[p7:25] described as
+[p7:26]                    S = {(H,H), (H,T), (T,1), (T,2), (T,3), (T,4), (T,5), (T,6)}
+[p7:27] where (H, H) denotes that both the tosses result into
+[p7:28] head and (T, i) denote the first toss result into a tail and
+[p7:29] the number i appeared on the die for i = 1,2,3,4,5,6.
+[p7:30] Thus, the probabilities assigned to the 8 elementary
+[p7:31] events
+[p7:32]       (H, H), (H, T), (T, 1), (T, 2), (T, 3) (T, 4), (T, 5), (T, 6)
+[p7:33]     1 1 1 1 1 1 1 1
+[p7:34] are   , , , , , , ,       respectively which is
+[p7:35]     4 4 12 12 12 12 12 12
+[p7:36] clear from the Fig 13.2.                                                   Fig 13.2
+[p8:0]     Let F be the event that ‘there is at least one tail’ and E be the event ‘the die shows
+[p8:1] a number greater than 4’. Then
+[p8:2]                    F = {(H,T), (T,1), (T,2), (T,3), (T,4), (T,5), (T,6)}
+[p8:3]                    E = {(T,5), (T,6)} and E ∩ F = {(T,5), (T,6)}
+[p8:4] Now            P (F) = P({(H,T)}) + P ({(T,1)}) + P ({(T,2)}) + P ({(T,3)})
+[p8:5]                        + P ({(T,4)}) + P({(T,5)}) + P({(T,6)})
+[p8:6]                          1 1 1 1 1 1 1 3
+[p8:7]                      =    + + + + + + =
+[p8:8]                          4 12 12 12 12 12 12 4
+[p8:9]                                                             1 1 1
+[p8:10] and       P (E ∩ F) = P ({(T,5)}) + P ({(T,6)}) =            + =
+[p8:11]                                                            12 12 6
+[p8:12]                                 1
+[p8:13]                       P (E ∩ F) 6 2
+[p8:14] Hence        P(E|F) =          = =
+[p8:15]                          P (F)  3 9
+[p8:16]                                 4
+[p8:17]                                    EXERCISE 13.1
+[p8:18]   1. Given that E and F are events such that P(E) = 0.6, P(F) = 0.3 and
+[p8:19]      P(E ∩ F) = 0.2, find P (E|F) and P (F|E)
+[p8:20]   2. Compute P(A|B), if P(B) = 0.5 and P (A ∩ B) = 0.32
+[p8:21]   3. If P (A) = 0.8, P (B) = 0.5 and P (B|A) = 0.4, find
+[p8:22]         (i) P (A ∩ B)           (ii) P(A|B)              (iii) P(A ∪ B)
+[p8:23]                                                      5              2
+[p8:24]   4. Evaluate P(A ∪ B), if 2P(A) = P(B) =              and P(A|B) =
+[p8:25]                                                     13              5
+[p8:26]                  6            5                7
+[p8:27]   5. If P(A) =      , P(B) =    and P(A ∪ B) = , find
+[p8:28]                  11          11               11
+[p8:29]         (i) P(A∩B)             (ii) P(A|B)                     (iii) P(B|A)
+[p8:30]       Determine P(E|F) in Exercises 6 to 9.
+[p8:31]   6. A coin is tossed three times, where
+[p8:32]          (i) E : head on third toss ,        F : heads on first two tosses
+[p8:33]          (ii) E : at least two heads ,      F : at most two heads
+[p8:34]         (iii) E : at most two tails ,       F : at least one tail
+[p9:0]   7.  Two coins are tossed once, where
+[p9:1]   (i) E : tail appears on one coin,             F : one coin shows head
+[p9:2]  (ii) E : no tail appears,                      F : no head appears
+[p9:3]   8.  A die is thrown three times,
+[p9:4]       E : 4 appears on the third toss,          F : 6 and 5 appears respectively
+[p9:5]                                                      on first two tosses
+[p9:6]   9. Mother, father and son line up at random for a family picture
+[p9:7]       E : son on one end,                       F : father in middle
+[p9:8]  10. A black and a red dice are rolled.
+[p9:9]       (a) Find the conditional probability of obtaining a sum greater than 9, given
+[p9:10]             that the black die resulted in a 5.
+[p9:11]       (b) Find the conditional probability of obtaining the sum 8, given that the red die
+[p9:12]             resulted in a number less than 4.
+[p9:13]  11. A fair die is rolled. Consider events E = {1,3,5}, F = {2,3} and G = {2,3,4,5}
+[p9:14]       Find
+[p9:15]           (i) P (E|F) and P (F|E)               (ii) P (E|G) and P (G|E)
+[p9:16]         (iii) P ((E ∪ F)|G) and P ((E ∩ F)|G)
+[p9:17]  12. Assume that each born child is equally likely to be a boy or a girl. If a family has
+[p9:18]       two children, what is the conditional probability that both are girls given that
+[p9:19]       (i) the youngest is a girl, (ii) at least one is a girl?
+[p9:20]  13. An instructor has a question bank consisting of 300 easy True / False questions,
+[p9:21]       200 difficult True / False questions, 500 easy multiple choice questions and 400
+[p9:22]       difficult multiple choice questions. If a question is selected at random from the
+[p9:23]       question bank, what is the probability that it will be an easy question given that it
+[p9:24]       is a multiple choice question?
+[p9:25]  14. Given that the two numbers appearing on throwing two dice are different. Find
+[p9:26]       the probability of the event ‘the sum of numbers on the dice is 4’.
+[p9:27]  15. Consider the experiment of throwing a die, if a multiple of 3 comes up, throw the
+[p9:28]       die again and if any other number comes, toss a coin. Find the conditional probability
+[p9:29]       of the event ‘the coin shows a tail’, given that ‘at least one die shows a 3’.
+[p9:30] In each of the Exercises 16 and 17 choose the correct answer:
+[p9:31]                    1
+[p9:32] 16. If P (A) =       , P (B) = 0, then P (A|B) is
+[p9:33]                    2
+[p9:34]                                                     1
+[p9:35]         (A) 0                                   (B)
+[p9:36]                                                      2
+[p9:37]         (C) not defined                         (D) 1
+[p10:0] 17. If A and B are events such that P(A|B) = P(B|A), then
+[p10:1]     (A) A ⊂ B but A ≠ B                  (B) A = B
+[p10:2]     (C) A ∩ B = φ                        (D) P(A) = P(B)

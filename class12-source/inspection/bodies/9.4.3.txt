@@ -1,0 +1,504 @@
+[p23:5] 9.4.3 Linear differential equations
+[p23:6] A differential equation of the from
+[p23:7]                             dy
+[p23:8]                                + Py = Q
+[p23:9]                             dx
+[p23:10] where, P and Q are constants or functions of x only, is known as a first order linear
+[p23:11] differential equation. Some examples of the first order linear differential equation are
+[p23:12]                                 dy
+[p23:13]                                    + y = sin x
+[p23:14]                                 dx
+[p23:15]                            dy  1 
+[p23:16]                              +   y = ex
+[p23:17]                            dx  x 
+[p23:18]                         dy  y          1
+[p23:19]                           +          =
+[p23:20]                         dx  x log x    x
+[p23:21] Another form of first order linear differential equation is
+[p23:22]                            dx
+[p23:23]                               + P1 x = Q 1
+[p23:24]                            dy
+[p23:25] where, P1 and Q1 are constants or functions of y only. Some examples of this type of
+[p23:26] differential equation are
+[p23:27]                                  dx
+[p23:28]                                     + x = cos y
+[p23:29]                                  dy
+[p23:30]                              dx −2 x
+[p23:31]                                 +       = y2 e – y
+[p23:32]                              dy     y
+[p23:33] To solve the first order linear differential equation of the type
+[p23:34]                             dy
+[p23:35]                                 + Py = Q                                          ... (1)
+[p23:36]                              dx
+[p23:37] Multiply both sides of the equation by a function of x say g (x) to get
+[p23:38]                       dy
+[p23:39]               g (x)      + P. (g (x)) y = Q . g (x)                               ... (2)
+[p23:40]                       dx
+[p24:0] Choose g (x) in such a way that R.H.S. becomes a derivative of y . g (x).
+[p24:1]                           dy                d
+[p24:2] i.e.              g (x)      + P. g (x) y =    [y . g (x)]
+[p24:3]                           dx                dx
+[p24:4]                           dy                      dy
+[p24:5] or                g (x)      + P. g (x) y = g (x)    + y g′ (x)
+[p24:6]                           dx                      dx
+[p24:7] ⇒                                P. g (x) = g′ (x)
+[p24:8]                                          g ′ ( x)
+[p24:9] or                                      P=
+[p24:10]                                           g ( x)
+[p24:11] Integrating both sides with respect to x, we get
+[p24:12]                                                g ′ ( x)
+[p24:13]                                    ∫ Pdx = ∫ g ( x) dx
+[p24:14] or                                ∫ P ⋅ dx = log (g (x))
+[p24:15] or                                  g (x) = e ∫ P dx
+[p24:16]        On multiplying the equation (1) by g(x) = e ∫
+[p24:17]                                                             P dx
+[p24:18]                                                                      , the L.H.S. becomes the derivative
+[p24:19] of some function of x and y. This function g(x) = e∫
+[p24:20]                                                                        P dx
+[p24:21]                                                                               is called Integrating Factor
+[p24:22] (I.F.) of the given differential equation.
+[p24:23] Substituting the value of g (x) in equation (2), we get
+[p24:24]                                           =
+[p24:25]                             d  ∫ Pdx 
+[p24:26] or                               ye
+[p24:27]                             dx        =
+[p24:28] Integrating both sides with respect to x, we get
+[p24:29]                                                       ∫ P dx  dx
+[p24:30]                                           = ∫  Q.e           
+[p24:31]                                                −   ∫ P dx.  Q.e ∫ P dx  dx + C
+[p24:32] or                                      y= e              ∫            
+[p24:33] which is the general solution of the differential equation.
+[p25:0] Steps involved to solve first order linear differential equation:
+[p25:1]                                                                dy
+[p25:2]  (i) Write the given differential equation in the form            + Py = Q where P, Q are
+[p25:3]                                                                dx
+[p25:4]         constants or functions of x only.
+[p25:5]  (ii) Find the Integrating Factor (I.F) =             .
+[p25:6] (iii) Write the solution of the given differential equation as
+[p25:7]                                 y (I.F) =
+[p25:8]                                                                              dx
+[p25:9]       In case, the first order linear differential equation is in the form      + P1 x = Q1 ,
+[p25:10]                                                                              dy
+[p25:11] where, P1 and Q1 are constants or functions of y only. Then I.F = e P1 dy and the
+[p25:12] solution of the differential equation is given by
+[p25:13]                                x . (I.F) = ∫ ( Q1 × I.F ) dy + C
+[p25:14]                                                                         dy
+[p25:15] Example 14 Find the general solution of the differential equation          − y = cos x .
+[p25:16]                                                                         dx
+[p25:17] Solution Given differential equation is of the form
+[p25:18]                        dy
+[p25:19]                           + Py = Q , where P = –1 and Q = cos x
+[p25:20]                        dx
+[p25:21] Therefore                        I.F =
+[p25:22] Multiplying both sides of equation by I.F, we get
+[p25:23]                                         = e–x cos x
+[p25:24] or
+[p25:25]                           dy
+[p25:26]                              ( y e− x ) = e–x cos x
+[p25:27]                           dx
+[p25:28] On integrating both sides with respect to x, we get
+[p25:29]                                               −x
+[p25:30]                                    ye– x = ∫ e cos x dx + C                           ... (1)
+[p25:31]                                               −x
+[p25:32] Let                                    I = ∫ e cos x dx
+[p25:33]                                                  e− x                   −x
+[p25:34]                                                  −1  ∫
+[p25:35]                                         = cos x        − (− sin x ) ( −e ) dx
+[p26:0]                                                                 −x
+[p26:1]                                             = − cos x e              − ∫ sin x e − x dx
+[p26:2]                                             = − cos x e
+[p26:3]                                                                 −x
+[p26:4]                                                                      − sin x (– e − x ) − ∫ cos x (−e − x ) dx 
+[p26:5]                                                                                                                
+[p26:6]                                                                 −x
+[p26:7]                                             = − cos x e              + sin x e − x − ∫ cos x e − x dx
+[p26:8] or                                        I = – e–x cos x + sin x e–x – I
+[p26:9] or                                       2I = (sin x – cos x) e–x
+[p26:10]                                           (sin x − cos x) e − x
+[p26:11] or                                        I=
+[p26:12]                                                    2
+[p26:13] Substituting the value of I in equation (1), we get
+[p26:14]                                                 sin x − cos x  − x
+[p26:15]                                        ye– x =                e + C
+[p26:16]                                                       2       
+[p26:17]                                             sin x − cos x 
+[p26:18]                                                             + Ce
+[p26:19]                                                                   x
+[p26:20] or                                       y=
+[p26:21]                                                   2       
+[p26:22] which is the general solution of the given differential equation.
+[p26:23]                                                                                         dy
+[p26:24] Example 15 Find the general solution of the differential equation x                        + 2 y = x 2 ( x ≠ 0) .
+[p26:25]                                                                                         dx
+[p26:26] Solution The given differential equation is
+[p26:27]                             dy
+[p26:28]                                + 2y = x2
+[p26:29]                                x                                                                           ... (1)
+[p26:30]                             dx
+[p26:31] Dividing both sides of equation (1) by x, we get
+[p26:32]                                dy 2
+[p26:33]                                  + y =x
+[p26:34]                                dx x
+[p26:35]                                                                 dy                     2
+[p26:36] which is a linear differential equation of the type                + Py = Q , where P = and Q = x.
+[p26:37]                                                                 dx                     x
+[p26:38]                            2                     log x 2
+[p26:39] So               I.F = e ∫ x dx = e2 log x = e             = x 2 [ as elog f ( x ) = f ( x )]
+[p26:40] Therefore, solution of the given equation is given by
+[p26:41]               y . x2 = ∫ ( x) ( x ) dx + C = ∫ x dx + C
+[p26:42]                                    2                       3
+[p26:43]                                          x2
+[p26:44] or                                        y= + C x −2
+[p26:45]                                           4
+[p26:46] which is the general solution of the given differential equation.
+[p27:0] Example 16 Find the general solution of the differential equation y dx – (x + 2y2) dy = 0.
+[p27:1] Solution The given differential equation can be written as
+[p27:2]                                  dx x
+[p27:3]                                    − = 2y
+[p27:4]                                  dy y
+[p27:5]                                                                         dx                           1
+[p27:6]       This is a linear differential equation of the type                   + P1 x = Q1 , where P1 = − and
+[p27:7]                                                                         dy                           y
+[p27:8]                                  1
+[p27:9]                               ∫ − y dy                             −1    1
+[p27:10] Q1 = 2y. Therefore I.F = e               = e − log y = elog ( y ) =
+[p27:11]                                                                          y
+[p27:12] Hence, the solution of the given differential equation is
+[p27:13]                                              1            1
+[p27:14]                                          x     = ∫ (2 y )   dy + C
+[p27:15]                                              y             y
+[p27:16]                                              x
+[p27:17] or                                             = ∫ (2dy ) + C
+[p27:18]                                              y
+[p27:19]                                              x
+[p27:20] or                                             = 2y + C
+[p27:21]                                              y
+[p27:22] or                                   x = 2y2 + Cy
+[p27:23] which is a general solution of the given differential equation.
+[p27:24] Example 17 Find the particular solution of the differential equation
+[p27:25]                             dy
+[p27:26]                                + y cot x = 2x + x2 cot x (x ≠ 0)
+[p27:27]                             dx
+[p27:28]                               π
+[p27:29] given that y = 0 when x =       .
+[p27:30]                               2
+[p27:31]                                                                                             dy
+[p27:32] Solution The given equation is a linear differential equation of the type                      + Py = Q ,
+[p27:33]                                                                                             dx
+[p27:34] where P = cot x and Q = 2x + x2 cot x. Therefore
+[p27:35]                                I.F = e ∫
+[p27:36]                                                cot x dx
+[p27:37]                                                           = e log sin x = sin x
+[p27:38] Hence, the solution of the differential equation is given by
+[p27:39]                   y . sin x = ∫ (2x + x2 cot x) sin x dx + C
+[p28:0] or                  y sin x = ∫ 2x sin x dx + ∫ x2 cos x dx + C
+[p28:1]                                      2 x2           2x2 
+[p28:2]                                      2  ∫
+[p28:3]                                              −              dx + ∫ x cos x dx + C
+[p28:4]                                                                      2
+[p28:5] or                  y sin x = sin x          cos x 
+[p28:6]                                                       2 
+[p28:7]                     y sin x = x sin x − ∫ x cos x dx + ∫ x cos x dx + C
+[p28:8]                                 2            2                   2
+[p28:9] or
+[p28:10] or                  y sin x = x2 sin x + C                                            ... (1)
+[p28:11]                              π
+[p28:12] Substituting y = 0 and x =     in equation (1), we get
+[p28:13]                              2
+[p28:14]                                     2
+[p28:15]                                π     π
+[p28:16]                           0 =   sin   + C
+[p28:17]                               2     2
+[p28:18]                               − π2
+[p28:19] or                       C=
+[p28:20]                                4
+[p28:21] Substituting the value of C in equation (1), we get
+[p28:22]                                            π2
+[p28:23]                     y sin x = x sin x −
+[p28:24]                                 2
+[p28:25]                                            4
+[p28:26]                                       π2
+[p28:27]                           y= x −            (sin x ≠ 0)
+[p28:28]                                 2
+[p28:29] or
+[p28:30]                                     4 sin x
+[p28:31] which is the particular solution of the given differential equation.
+[p28:32] Example 18 Find the equation of a curve passing through the point (0, 1). If the slope
+[p28:33] of the tangent to the curve at any point (x, y) is equal to the sum of the x coordinate
+[p28:34] (abscissa) and the product of the x coordinate and y coordinate (ordinate) of that point.
+[p28:35]                                                                         dy
+[p28:36] Solution We know that the slope of the tangent to the curve is             .
+[p28:37]                                                                         dx
+[p28:38]                                     dy
+[p28:39] Therefore,                             = x + xy
+[p28:40]                                     dx
+[p28:41]                               dy
+[p28:42] or                               − xy = x                                             ... (1)
+[p28:43]                               dx
+[p28:44]                                                      dy
+[p28:45] This is a linear differential equation of the type      + Py = Q , where P = – x and Q = x.
+[p28:46]                                                      dx
+[p28:47]                                                           − x2
+[p28:48]                                     I . F = e∫
+[p28:49]                                                − x dx
+[p28:50] Therefore,                                            =e 2
+[p29:0] Hence, the solution of equation is given by
+[p29:1]                                                    = ∫ ( x ) ( e ) dx + C
+[p29:2]                                            − x2                − x2
+[p29:3]                                        y ⋅e 2                   2                               ... (2)
+[p29:4]                                                                − x2
+[p29:5] Let                                               I= ∫   ( x) e 2 dx
+[p29:6]           − x2
+[p29:7] Let            = t , then – x dx = dt or x dx = – dt.
+[p29:8]            2
+[p29:9]                                                       − x2
+[p29:10]           Therefore,     I = − ∫ e dt = −e
+[p29:11]                                   t           t
+[p29:12]                                                   = –e 2
+[p29:13] Substituting the value of I in equation (2), we get
+[p29:14]                                          − x2             − x2
+[p29:15]                                        ye 2        = −   e 2 +C
+[p29:16]                                                               x2
+[p29:17] or                                  y=                −1 + C e 2                  ... (3)
+[p29:18]     Now (3) represents the equation of family of curves. But we are interested in
+[p29:19] finding a particular member of the family passing through (0, 1). Substituting x = 0 and
+[p29:20] y = 1 in equation (3) we get
+[p29:21]                               1 = – 1 + C . e0 or C = 2
+[p29:22] Substituting the value of C in equation (3), we get
+[p29:23]                                                                x2
+[p29:24]                                               y=      −1 + 2 e 2
+[p29:25] which is the equation of the required curve.
+[p29:26]                                             EXERCISE 9.5
+[p29:27] For each of the differential equations given in Exercises 1 to 12, find the general solution:
+[p29:28]             dy                             dy                               dy y
+[p29:29]      1.        + 2 y = sin x          2.      + 3 y = e −2 x           3.     + = x2
+[p29:30]             dx                             dx                               dx x
+[p29:31]             dy                             π                          dy                     π
+[p29:32]      4.        + (sec x) y = tan x  0 ≤ x <                    2
+[p29:33]                                                            5. cos x        + y = tan x  0 ≤ x < 
+[p29:34]             dx                             2                          dx                     2
+[p29:35]           dy                                           dy    2
+[p29:36]      6.     x+ 2 y = x 2 log x               7. x log x + y = log x
+[p29:37]           dx                                           dx    x
+[p29:38]      8. (1 + x ) dy + 2xy dx = cot x dx (x ≠ 0)
+[p29:39]               2
+[p30:0]            dy                                              dy
+[p30:1]   9.   x      + y − x + xy cot x = 0 ( x ≠ 0) 10. ( x + y ) = 1
+[p30:2]            dx                                              dx
+[p30:3]                                                          dy
+[p30:4]                                                 12. ( x + 3 y )
+[p30:5]                                                             = y ( y > 0) .
+[p30:6]                                                              2
+[p30:7] 11. y dx + (x – y2) dy = 0
+[p30:8]                                                          dx
+[p30:9] For each of the differential equations given in Exercises 13 to 15, find a particular
+[p30:10] solution satisfying the given condition:
+[p30:11]        dy                                     π
+[p30:12] 13.       + 2 y tan x = sin x; y = 0 when x =
+[p30:13]        dx                                     3
+[p30:14]                     dy             1
+[p30:15] 14. (1 + x )           + 2 xy =        ; y = 0 when x = 1
+[p30:16]           2
+[p30:17]                     dx          1 + x2
+[p30:18]         dy                                        π
+[p30:19] 15.        − 3 y cot x = sin 2 x; y = 2 when x =
+[p30:20]         dx                                        2
+[p30:21] 16.    Find the equation of a curve passing through the origin given that the slope of the
+[p30:22]        tangent to the curve at any point (x, y) is equal to the sum of the coordinates of
+[p30:23]        the point.
+[p30:24] 17.    Find the equation of a curve passing through the point (0, 2) given that the sum of
+[p30:25]        the coordinates of any point on the curve exceeds the magnitude of the slope of
+[p30:26]        the tangent to the curve at that point by 5.
+[p30:27]                                                                dy
+[p30:28]        The Integrating Factor of the differential equation x − y = 2 x is
+[p30:29]                                                                           2
+[p30:30] 18.
+[p30:31]                                                                dx
+[p30:32]                                                      1
+[p30:33]        (A) e –x              (B) e –y            (C)               (D) x
+[p30:34]                                                      x
+[p30:35] 19.    The Integrating Factor of the differential equation
+[p30:36]              dx
+[p30:37]                 + yx = ay ( −1 < y < 1) is
+[p30:38]        (1 − y 2 )
+[p30:39]              dy
+[p30:40]             1                    1                1                           1
+[p30:41]        (A) 2           (B)                 (C)                        (D)
+[p30:42]            y −1                y −1
+[p30:43]                                  2
+[p30:44]                                                1 − y2                       1 − y2
+[p30:45]                                   Miscellaneous Examples
+[p30:46] Example 19 Verify that the function y = c1 eax cos bx + c2 eax sin bx, where c1, c2 are
+[p30:47] arbitrary constants is a solution of the differential equation
+[p30:48]                                   d2y
+[p30:49]                                        − 2a + ( a 2 + b2 ) y = 0
+[p30:50]                                            dy
+[p30:51]                                      2
+[p30:52]                                   dx       dx
+[p31:0] Solution The given function is
+[p31:1]                 y = eax [c1 cosbx + c2 sinbx]                                                      ... (1)
+[p31:2] Differentiating both sides of equation (1) with respect to x, we get
+[p31:3]                dy
+[p31:4]                   = e ax [ – bc1 sin bx + b c2 cos bx ] + [ c1 cos bx + c2 sin bx ] e ax ⋅ a
+[p31:5]                dx
+[p31:6]               dy
+[p31:7] or                = e ax [(b c2 + a c1 ) cos bx + (a c2 − b c1 ) sin bx]                           ... (2)
+[p31:8]               dx
+[p31:9] Differentiating both sides of equation (2) with respect to x, we get
+[p31:10]              d2y
+[p31:11]                   = e ax [(b c2 + a c1 ) ( − b sin bx) + ( a c2 − b c1 ) (b cos bx )]
+[p31:12]              dx 2
+[p31:13]                       + [(b c2 + a c1 ) cos bx + ( a c2 − b c1 ) sin bx] e ax . a
+[p31:14]                     = e ax [( a 2 c2 − 2ab c1 − b 2 c2 ) sin bx + ( a 2 c1 + 2abc2 − b 2 c1 ) cos bx]
+[p31:15]                            d 2 y dy
+[p31:16] Substituting the values of      ,   and y in the given differential equation, we get
+[p31:17]                            dx2 dx
+[p31:18]           L.H.S. = e ax [ a 2 c2 − 2abc1 − b 2c2 ) sin bx + ( a 2 c1 + 2abc2 − b 2 c1 ) cos bx ]
+[p31:19]                        − 2ae ax [(bc2 + ac1 ) cos bx + (ac2 − bc1 )sin bx ]
+[p31:20]                        + ( a 2 + b 2 ) e ax [c1 cos bx + c2 sin bx]
+[p31:21]                       e ax
+[p31:22]                            
+[p31:23]                             (                                                           )
+[p31:24]                             a 2 c2 − 2abc1 − b 2c2 − 2a 2 c2 + 2abc1 + a 2 c2 + b 2c2 sin bx 
+[p31:25]                                                                                               
+[p31:26]                     =
+[p31:27]                             + (a 2c + 2abc − b 2 c − 2abc − 2a 2 c + a 2 c + b 2 c ) cos bx 
+[p31:28]                                    1       2       1         2       1        1      1       
+[p31:29]                     = e ax [0 × sin bx + 0cos bx ] = eax × 0 = 0 = R.H.S.
+[p31:30] Hence, the given function is a solution of the given differential equation.
+[p31:31]                                                                           dy 
+[p31:32] Example 20 Find the particular solution of the differential equation log   = 3x + 4 y
+[p31:33]                                                                           dx 
+[p31:34] given that y = 0 when x = 0.
+[p31:35] Solution The given differential equation can be written as
+[p31:36]                                 dy
+[p31:37]                                    = e(3x + 4y)
+[p31:38]                                 dx
+[p32:0]                            dy
+[p32:1] or                             = e3x . e4y                                             ... (1)
+[p32:2]                            dx
+[p32:3] Separating the variables, we get
+[p32:4]                                dy
+[p32:5]                                     = e3x dx
+[p32:6]                                e4 y
+[p32:7]                              −4 y
+[p32:8] Therefore               ∫e          dy = ∫ e3x dx
+[p32:9]                                        e− 4 y   e3 x
+[p32:10] or                                            =      +C
+[p32:11]                                         −4       3
+[p32:12] or              4 e3x + 3 e– 4y + 12 C = 0                                             ... (2)
+[p32:13] Substituting x = 0 and y = 0 in (2), we get
+[p32:14]                                                     −7
+[p32:15]                          4 + 3 + 12 C = 0 or C =
+[p32:16]                                                     12
+[p32:17] Substituting the value of C in equation (2), we get
+[p32:18]                      4 e3x + 3 e– 4y – 7 = 0,
+[p32:19] which is a particular solution of the given differential equation.
+[p32:20] Example 21 Solve the differential equation
+[p32:21]                                      y                       y
+[p32:22]                 (x dy – y dx) y sin   = (y dx + x dy) x cos   .
+[p32:23]                                      x                       x
+[p32:24] Solution The given differential equation can be written as
+[p32:25]                       y 2          y                y            y 
+[p32:26]               x y sin  x  − x cos  x   dy =  xy cos  x  + y sin  x   dx
+[p32:27]                                                                     2
+[p32:28]                                                                  
+[p32:29]                               y           y
+[p32:30]                       xy cos   + y 2 sin  
+[p32:31]                dy            x            x
+[p32:32] or                =
+[p32:33]                dx             y 2        y
+[p32:34]                       xy sin   − x cos  
+[p32:35]                               x          x
+[p32:36] Dividing numerator and denominator on RHS by x2, we get
+[p32:37]                            y  y 
+[p32:38]                                    2
+[p32:39]                     y                      y
+[p32:40]                       cos   +  2  sin  
+[p32:41]                dy   x     x x         x
+[p32:42]                   =                                                                    ... (1)
+[p32:43]                dx      y y            y
+[p32:44]                          sin   − cos  
+[p32:45]                        x     x       x
+[p33:0]                                                                              dy     y
+[p33:1] Clearly, equation (1) is a homogeneous differential equation of the form        = g .
+[p33:2]                                                                              dx     x
+[p33:3] To solve it, we make the substitution
+[p33:4]                                     y = vx                                          ... (2)
+[p33:5]                                         dy        dv
+[p33:6] or                                         = v+ x
+[p33:7]                                         dx        dx
+[p33:8]                                    dv   v cos v + v sin v   2
+[p33:9] or                             v+x    =                                (using (1) and (2))
+[p33:10]                                    dx    v sin v − cos v
+[p33:11]                                         dv      2v cos v
+[p33:12] or                                 x       =
+[p33:13]                                         dx   v sin v − cos v
+[p33:14]                     v sin v − cos v       2 dx
+[p33:15] or                                   dv =
+[p33:16]                         v cos v             x
+[p33:17]                     v sin v − cos v          1
+[p33:18] Therefore        ∫                  dv = 2 ∫ dx
+[p33:19]                          v cos v              x
+[p33:20]                                     1             1
+[p33:21] or                  ∫ tan v dv − ∫ v dv = 2 ∫ x dx
+[p33:22] or                  log sec v − log | v | = 2 log | x | + log | C1 |
+[p33:23]                                    sec v
+[p33:24] or                           log         = log | C1 |
+[p33:25]                                    v x2
+[p33:26]                                    secv
+[p33:27] or                                      = ± C1                                      ... (3)
+[p33:28]                                    v x2
+[p33:29]                   y
+[p33:30] Replacing v by      in equation (3), we get
+[p33:31]                   x
+[p33:32]                                     y
+[p33:33]                                sec  
+[p33:34]                                    x
+[p33:35]                                           = C where, C = ± C1
+[p33:36]                                y 2
+[p33:37]                                   ( x )
+[p33:38]                               x
+[p33:39]                                   y
+[p33:40] or                           sec   = C xy
+[p33:41]                                   x
+[p33:42] which is the general solution of the given differential equation.
+[p34:0] Example 22 Solve the differential equation
+[p34:1]                    (tan–1y – x) dy = (1 + y2) dx.
+[p34:2] Solution The given differential equation can be written as
+[p34:3]                                dx    x      tan −1 y
+[p34:4]                                   +       =                                                 ... (1)
+[p34:5]                                dy 1 + y 2   1 + y2
+[p34:6]                                                                      dx
+[p34:7] Now (1) is a linear differential equation of the form                   + P1 x = Q1,
+[p34:8]                                                                      dy
+[p34:9]                             1             tan −1y .
+[p34:10]       where,    P1 =           2 and Q1 =
+[p34:11]                           1+ y            1 + y2
+[p34:12]                                         1
+[p34:13]       Therefore,    I . F = ∫ 1+ y 2 dy       −1
+[p34:14]                             e           = etan y
+[p34:15] Thus, the solution of the given differential equation is
+[p34:16]                           tan−1 y  tan −1 y
+[p34:17]            x e tan y = ∫  1 + y 2 
+[p34:18]                 −1
+[p34:19]                                      e        dy + C                                        ... (2)
+[p34:20]                                   
+[p34:21]                           tan −1 y  tan −1 y
+[p34:22] Let                  I= ∫        2 
+[p34:23]                                       e        dy
+[p34:24]                           1+ y 
+[p34:25]                                   1 
+[p34:26] Substituting tan–1 y = t so that     2 
+[p34:27]                                           dy = dt , we get
+[p34:28]                                  1+ y 
+[p34:29]                      I = ∫ t e dt = t et – ∫1 . et dt = t et – et = et (t – 1)
+[p34:30]                                t
+[p34:31]                               −1
+[p34:32] or               I = etan y (tan–1y –1)
+[p34:33] Substituting the value of I in equation (2), we get
+[p34:34]                                    −1       −1
+[p34:35]                           x . e tan y = e tan y (tan −1 y − 1) + C
+[p34:36]                                                     −1
+[p34:37] or                   x = (tan −1y − 1) + C e− tan y
+[p34:38] which is the general solution of the given differential equation.

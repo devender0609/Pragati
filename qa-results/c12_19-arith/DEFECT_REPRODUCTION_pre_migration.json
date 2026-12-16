@@ -1,0 +1,98 @@
+{
+ "ranAgainst": "unmodified c12.18 source extracted from pragati-c12_18-relations-FIRST-GREEN.zip (sha256 93cd4323…)",
+ "sourceDigests": {
+  "src/curriculum/matrix.ts": "12de14e161995c5c2675ff525101b8c39b3a46e3b8d5b0230b0078a398cf1adb",
+  "src/curriculum/coordinateGeometry.ts": "0c4494ce636e7bb78733ccafe723d02c6bb03ca40b2acdc6022f21ed5535354b",
+  "src/curriculum/relationsFunctions.ts": "34f938f7bb7a771404b2e14913f3127c36e5d72632e6c4f66f1ac32dad248180"
+ },
+ "oracle": "BigInt product of numerators and denominators, reduced by BigInt Euclid (written in this script, independent of the code under test)",
+ "multiplication": [
+  {
+   "k": 3,
+   "a": {
+    "num": 1073741825,
+    "den": 1073741824
+   },
+   "b": {
+    "num": 1073741827,
+    "den": 1073741825
+   },
+   "exact": {
+    "num": "1073741827",
+    "den": "1073741824"
+   },
+   "existingResult": {
+    "num": 1073741828,
+    "den": 1073741825
+   },
+   "existingThrew": null,
+   "existingComponentsAreSafeIntegers": true,
+   "agreesWithOracle": false
+  },
+  {
+   "k": 5,
+   "a": {
+    "num": 1073741825,
+    "den": 1073741824
+   },
+   "b": {
+    "num": 1073741829,
+    "den": 1073741825
+   },
+   "exact": {
+    "num": "1073741829",
+    "den": "1073741824"
+   },
+   "existingResult": {
+    "num": 214748366,
+    "den": 214748365
+   },
+   "existingThrew": null,
+   "existingComponentsAreSafeIntegers": true,
+   "agreesWithOracle": false
+  },
+  {
+   "k": 11,
+   "a": {
+    "num": 1073741825,
+    "den": 1073741824
+   },
+   "b": {
+    "num": 1073741835,
+    "den": 1073741825
+   },
+   "exact": {
+    "num": "1073741835",
+    "den": "1073741824"
+   },
+   "existingResult": {
+    "num": 720575948432343,
+    "den": 720575941050368
+   },
+   "existingThrew": null,
+   "existingComponentsAreSafeIntegers": true,
+   "agreesWithOracle": false
+  }
+ ],
+ "equality": {
+  "x": {
+   "num": 1073741827,
+   "den": 1073741824
+  },
+  "y": {
+   "num": 1073741828,
+   "den": 1073741825
+  },
+  "exactlyEqual": false,
+  "coordinateGeometryRatEq": true,
+  "matrixCompareSaysEqual": true
+ },
+ "qAddSample": {
+  "num": 1,
+  "den": 2
+ },
+ "qDivSample": {
+  "num": 3,
+  "den": 2
+ }
+}

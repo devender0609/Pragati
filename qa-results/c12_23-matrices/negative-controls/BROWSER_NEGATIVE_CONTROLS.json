@@ -1,0 +1,499 @@
+{
+ "generatedBy": "tools/browser-qa/c1223NegativeControls.mjs (checkpoint 131, c12.23)",
+ "note": "Defects are injected into the served page only. The build, registry and tracked evidence are unchanged. These are not acceptance runs.",
+ "controls": [
+  {
+   "control": "c125 hidden matrix column (retained control)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "a 3-column matrix frame narrowed so columns are hidden",
+   "artifact": "ncert_lemh1_s3_2_matrix_order_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_array\"] .overflow-x-auto{max-width:72px}",
+   "servedBuild": {
+    "origin": "http://localhost:39687/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T15:51:08.806Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 10,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/columns hidden/",
+   "firstProblems": [
+    "stage \"See it\": matrix frame overflows (columns hidden) at 230px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 230px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 300px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 300px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_1.json"
+  },
+  {
+   "control": "c12.22 product figure: hidden column of the left matrix (retained control)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "column 3 of A not rendered in any panel",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+   "servedBuild": {
+    "origin": "http://localhost:41897/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T15:52:19.475Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/left cell 1,3 not fully visible/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 320px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 390px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 768px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_2.json"
+  },
+  {
+   "control": "clipped matrix column (left-matrix wrapper narrowed to 70 px with overflow hidden, at every width including 320 px)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "column 3 of A is cut off inside the figure (a 2 × 3 matrix would look 2 × 2)",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"]{max-width:70px !important;overflow:hidden !important}",
+   "servedBuild": {
+    "origin": "http://localhost:39623/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T15:53:28.041Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 8,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/left cell \\d,3 (clipped by its container|not fully visible)/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,1 clipped by its container; left cell 1,3 clipped by its container; left cell 2,1 clipped by its container at 320px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,1 clipped by its container; left cell 1,3 clipped by its container; left cell 2,1 clipped by its container at 390px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,1 clipped by its container; left cell 1,3 clipped by its container; left cell 2,1 clipped by its container at 768px",
+    "stage \"See it\": matrix product (1 panels): left cell 1,1 clipped by its container; left cell 1,2 clipped by its container; left cell 2,1 clipped by its container at 768px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_3.json"
+  },
+  {
+   "control": "missing bracket",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the bracket borders of B are not drawn",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"right\"] td{border-left-width:0 !important;border-right-width:0 !important}",
+   "servedBuild": {
+    "origin": "http://localhost:46269/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T15:54:36.253Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 10,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/right brackets not drawn/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): right brackets not drawn; right brackets not drawn; right brackets not drawn at 320px",
+    "stage \"See it\": matrix product (1 panels): right brackets not drawn at 320px",
+    "stage \"See it\": matrix product (4 panels): right brackets not drawn; right brackets not drawn; right brackets not drawn at 390px",
+    "stage \"See it\": matrix product (1 panels): right brackets not drawn at 390px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_4.json"
+  },
+  {
+   "control": "missing matrix entry",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "entry (1,3) of A rendered with no text in panel (1,1)",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedJs": "(() => { const F = () => { const c = document.querySelector('[data-visual-kind=\"matrix_product\"] [data-panel=\"1,1\"]')?.querySelector('[data-matrix-role=\"left\"] td[data-entry=\"1,3\"]'); if (c && c.textContent) c.textContent = ''; }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:40903/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T15:55:44.039Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/left entry 1,3 is empty/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): panel 1,1: written terms do not match the highlighted entries; left entry 1,3 is empty at 320px",
+    "stage \"See it\": matrix product (4 panels): panel 1,1: written terms do not match the highlighted entries; left entry 1,3 is empty at 390px",
+    "stage \"See it\": matrix product (4 panels): panel 1,1: written terms do not match the highlighted entries; left entry 1,3 is empty at 768px",
+    "stage \"See it\": matrix product (4 panels): panel 1,1: written terms do not match the highlighted entries; left entry 1,3 is empty at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_5.json"
+  },
+  {
+   "control": "incorrect highlighted row",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "panel (1,2) highlights row 2 of A",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('[data-visual-kind=\"matrix_product\"] [data-panel=\"1,2\"]'); if (!p) return;\n  const cells = [...p.querySelectorAll('[data-matrix-role=\"left\"] td')];\n  if (cells.some((c) => ((c) => c.getAttribute('data-entry').split(',')[0] === '2')(c) && c.getAttribute('data-active') === 'true')) return;\n  for (const c of cells) { if (((c) => c.getAttribute('data-entry').split(',')[0] === '1')(c)) c.removeAttribute('data-active'); if (((c) => c.getAttribute('data-entry').split(',')[0] === '2')(c)) c.setAttribute('data-active', 'true'); } }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:44609/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T15:56:51.683Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/panel 1,2: left highlight/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): panel 1,2: left highlight 2,1,2,2,2,3; panel 1,2: written terms do not match the highlighted entries at 320px",
+    "stage \"See it\": matrix product (4 panels): panel 1,2: left highlight 2,1,2,2,2,3; panel 1,2: written terms do not match the highlighted entries at 390px",
+    "stage \"See it\": matrix product (4 panels): panel 1,2: left highlight 2,1,2,2,2,3; panel 1,2: written terms do not match the highlighted entries at 768px",
+    "stage \"See it\": matrix product (4 panels): panel 1,2: left highlight 2,1,2,2,2,3; panel 1,2: written terms do not match the highlighted entries at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_6.json"
+  },
+  {
+   "control": "incorrect highlighted column",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "panel (2,1) highlights column 2 of B",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('[data-visual-kind=\"matrix_product\"] [data-panel=\"2,1\"]'); if (!p) return;\n  const cells = [...p.querySelectorAll('[data-matrix-role=\"right\"] td')];\n  if (cells.some((c) => ((c) => c.getAttribute('data-entry').split(',')[1] === '2')(c) && c.getAttribute('data-active') === 'true')) return;\n  for (const c of cells) { if (((c) => c.getAttribute('data-entry').split(',')[1] === '1')(c)) c.removeAttribute('data-active'); if (((c) => c.getAttribute('data-entry').split(',')[1] === '2')(c)) c.setAttribute('data-active', 'true'); } }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:33053/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T15:57:59.825Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/panel 2,1: right highlight/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): panel 2,1: right highlight 1,2,2,2,3,2; panel 2,1: written terms do not match the highlighted entries at 320px",
+    "stage \"See it\": matrix product (4 panels): panel 2,1: right highlight 1,2,2,2,3,2; panel 2,1: written terms do not match the highlighted entries at 390px",
+    "stage \"See it\": matrix product (4 panels): panel 2,1: right highlight 1,2,2,2,3,2; panel 2,1: written terms do not match the highlighted entries at 768px",
+    "stage \"See it\": matrix product (4 panels): panel 2,1: right highlight 1,2,2,2,3,2; panel 2,1: written terms do not match the highlighted entries at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_7.json"
+  },
+  {
+   "control": "wrong result-entry highlight",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "panel (1,1) highlights entry (2,2) of AB",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('[data-visual-kind=\"matrix_product\"] [data-panel=\"1,1\"]'); if (!p) return;\n  const cells = [...p.querySelectorAll('[data-matrix-role=\"product\"] td')];\n  if (cells.some((c) => ((c) => c.getAttribute('data-entry') === '2,2')(c) && c.getAttribute('data-active') === 'true')) return;\n  for (const c of cells) { if (((c) => c.getAttribute('data-entry') === '1,1')(c)) c.removeAttribute('data-active'); if (((c) => c.getAttribute('data-entry') === '2,2')(c)) c.setAttribute('data-active', 'true'); } }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:35401/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T15:59:06.645Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/panel 1,1: product highlight/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): panel 1,1: product highlight 2,2; panel 1,1: written value differs from the highlighted entry at 320px",
+    "stage \"See it\": matrix product (4 panels): panel 1,1: product highlight 2,2; panel 1,1: written value differs from the highlighted entry at 390px",
+    "stage \"See it\": matrix product (4 panels): panel 1,1: product highlight 2,2; panel 1,1: written value differs from the highlighted entry at 768px",
+    "stage \"See it\": matrix product (4 panels): panel 1,1: product highlight 2,2; panel 1,1: written value differs from the highlighted entry at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_8.json"
+  },
+  {
+   "control": "written arithmetic inconsistent with the model",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "panel (2,2) writes 155 for 154",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedJs": "(() => { const F = () => { const v = document.querySelector('[data-visual-kind=\"matrix_product\"] [data-panel=\"2,2\"]')?.querySelector('[data-value]'); if (v && v.textContent !== ' = 155') v.textContent = ' = 155'; }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:38611/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T16:00:13.507Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/panel 2,2: written value differs/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): panel 2,2: written value differs from the highlighted entry at 320px",
+    "stage \"See it\": matrix product (4 panels): panel 2,2: written value differs from the highlighted entry at 390px",
+    "stage \"See it\": matrix product (4 panels): panel 2,2: written value differs from the highlighted entry at 768px",
+    "stage \"See it\": matrix product (4 panels): panel 2,2: written value differs from the highlighted entry at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_9.json"
+  },
+  {
+   "control": "omitted required panel",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the panel for entry (2,1) is not rendered as a panel",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('[data-visual-kind=\"matrix_product\"] [data-panel=\"2,1\"]'); if (p) p.removeAttribute('data-panel'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:43053/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T16:01:21.792Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,2/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (3 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,2 at 320px",
+    "stage \"See it\": matrix product (3 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,2 at 390px",
+    "stage \"See it\": matrix product (3 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,2 at 768px",
+    "stage \"See it\": matrix product (3 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,2 at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_10.json"
+  },
+  {
+   "control": "duplicated panel",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "two panels claim entry (1,2)",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('[data-visual-kind=\"matrix_product\"] [data-panel=\"2,1\"]'); if (p) p.setAttribute('data-panel', '1,2'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:43535/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T16:02:27.697Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/duplicated panel/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 1,2 2,2; duplicated panel(s): 1,1 1,2 1,2 2,2; panel 1,2: left highlight 2,1,2,2,2,3 at 320px",
+    "stage \"See it\": matrix product (4 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 1,2 2,2; duplicated panel(s): 1,1 1,2 1,2 2,2; panel 1,2: left highlight 2,1,2,2,2,3 at 390px",
+    "stage \"See it\": matrix product (4 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 1,2 2,2; duplicated panel(s): 1,1 1,2 1,2 2,2; panel 1,2: left highlight 2,1,2,2,2,3 at 768px",
+    "stage \"See it\": matrix product (4 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 1,2 2,2; duplicated panel(s): 1,1 1,2 1,2 2,2; panel 1,2: left highlight 2,1,2,2,2,3 at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_11.json"
+  },
+  {
+   "control": "invalid panel coordinate",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "a panel claims entry (3,2) of a 2 × 2 product",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('[data-visual-kind=\"matrix_product\"] [data-panel=\"2,2\"]'); if (p) p.setAttribute('data-panel', '3,2'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:39529/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "f4535393cde0b32f638646c01e4ad7c010b7828659cca03aa4e329d52df84616",
+    "entryScripts": [
+     {
+      "path": "/assets/main-DyNSTma9.js",
+      "sha256": "9ed21d801b91158514701d8b51313ea9155fb1e442e43011c6775a654d5910fd"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-10T16:03:35.652Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/panel 3,2: outside the 2 × 2 product/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,1 3,2; panel 3,2: outside the 2 × 2 product; panel 3,2: left highlight 2,1,2,2,2,3 at 320px",
+    "stage \"See it\": matrix product (4 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,1 3,2; panel 3,2: outside the 2 × 2 product; panel 3,2: left highlight 2,1,2,2,2,3 at 390px",
+    "stage \"See it\": matrix product (4 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,1 3,2; panel 3,2: outside the 2 × 2 product; panel 3,2: left highlight 2,1,2,2,2,3 at 768px",
+    "stage \"See it\": matrix product (4 panels): required panels 1,1 1,2 2,1 2,2, rendered 1,1 1,2 2,1 3,2; panel 3,2: outside the 2 × 2 product; panel 3,2: left highlight 2,1,2,2,2,3 at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_23-matrices/negative-controls/nc1223_12.json"
+  }
+ ],
+ "allControlsFire": true
+}

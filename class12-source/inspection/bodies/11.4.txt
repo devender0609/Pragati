@@ -1,0 +1,93 @@
+[p7:10] 11.4 Angle between Two Lines
+[p7:11] Let L1 and L2 be two lines passing through the origin
+[p7:12] and with direction ratios a1, b1, c1 and a2, b2, c2,
+[p7:13] respectively. Let P be a point on L1 and Q be a point
+[p7:14] on L2. Consider the directed lines OP and OQ as
+[p7:15] given in Fig 11.6. Let θ be the acute angle between
+[p7:16] OP and OQ. Now recall that the directed line
+[p7:17] segments OP and OQ are vectors with components
+[p7:18] a1, b1, c1 and a2, b2, c2, respectively. Therefore, the
+[p7:19] angle θ between them is given by                                                    Fig 11.4
+[p7:20]                              a1a2 + b1b2 + c1c2
+[p7:21]            cos θ =                                                                             ... (1)
+[p7:22]                          a12 + b12 + c12 a22 + b22 + c22
+[p7:23] The angle between the lines in terms of sin θ is given by
+[p7:24]             sin θ =    1 − cos2 θ
+[p7:25]                                   ( a1a2 + b1b2 + c1c2 )2
+[p7:26]                   =     1−
+[p7:27]                              ( a12 + b12 + c12 )( a22 + b22 + c22 )
+[p7:28]                         ( a12 + b12 + c12 )( a22 + b22 + c22 ) − ( a1a2 + b1b2 + c1c2 )2
+[p7:29]                   =
+[p7:30]                                      ( a12 + b12 + c12 ) ( a22 + b22 + c22 )
+[p7:31]                          ( a1 b2 − a2 b1 ) 2 + (b1 c2 − b2 c1 ) 2 + (c1 a2 − c2 a1 ) 2
+[p7:32]                   =                                                                            ... (2)
+[p7:33]                                         a12 + b12 + c12               a22 + b22 + c22
+[p8:0]  ANote In case the lines L and L do not pass through the origin, we may take
+[p8:1]                                     1         2
+[p8:2]  lines L′1 and L′2 which are parallel to L1 and L2 respectively and pass through
+[p8:3]  the origin.
+[p8:4]      If instead of direction ratios for the lines L1 and L2, direction cosines, namely,
+[p8:5] l1, m1, n1 for L1 and l2, m2, n2 for L2 are given, then (1) and (2) takes the following form:
+[p8:6]            cos θ = | l1 l2 + m1m2 + n1n2 |        (as l12 + m12 + n12 =1 = l22 + m22 + n22 )   ... (3)
+[p8:7]                                         2
+[p8:8] and        sin θ =    ( l1 m2 − l2 m1 ) − (m1 n2 − m2 n1 )2 + (n1 l2 − n2 l1 )2                ... (4)
+[p8:9] Two lines with direction ratios a1, b1, c1 and a2, b2, c2 are
+[p8:10]   (i) perpendicular i.e. if θ = 90° by (1)
+[p8:11]                                     a1a2 + b1b2 + c1c2 = 0
+[p8:12]  (ii) parallel i.e. if θ = 0 by (2)
+[p8:13]                                     a1     b1 c1
+[p8:14]                                        =     =
+[p8:15]                                     a2     b2 c2
+[p8:16]     Now, we find the angle between two lines when their equations are given. If θ is
+[p8:17] acute the angle between the lines
+[p8:18]                                                          r      r
+[p8:19]                                        = a1 + λ b1 and = a2 + µ b2
+[p8:20]                                           r r
+[p8:21]                                           b1 ⋅ b 2
+[p8:22] then                             cos θ = r r
+[p8:23]                                           b1 b 2
+[p8:24] In Cartesian form, if θ is the angle between the lines
+[p8:25]                                    x − x1   y − y1 z − z1
+[p8:26]                                           =       =                                            ... (1)
+[p8:27]                                      a1       b1     c1
+[p8:28]                                      x − x2     y − y2 z − z 2
+[p8:29] and                                          =          =                                  ... (2)
+[p8:30]                                        a2         b2        c2
+[p8:31] where, a1, b1, c1 and a2, b2, c2 are the direction ratios of the lines (1) and (2), respectively,
+[p8:32] then
+[p8:33]                                                          a1a2 + b1b2 + c1c2
+[p8:34]                                     cos θ =
+[p8:35]                                                      a12 + b12 + c12   a22 + b22 + c22
+[p8:36] Example 7 Find the angle between the pair of lines given by
+[p8:37]              = 3 iˆ + 2 ˆj − 4 kˆ + λ(iˆ + 2 ˆj + 2 kˆ)
+[p9:0] and            = 5 iˆ − 2 ˆj + µ (3 iˆ + 2 ˆj + 6 kˆ )
+[p9:1]                r                            r
+[p9:2] Solution Here b1 = iˆ + 2 ˆj + 2 kˆ and b2 = 3 iˆ + 2 ˆj + 6 kˆ
+[p9:3] The angle θ between the two lines is given by
+[p9:4]                    r r
+[p9:5]                   b1 ⋅ b2        (iˆ + 2 ˆj + 2kˆ) ⋅ (3 iˆ + 2 ˆj + 6 kˆ)
+[p9:6]          cos θ = r r =
+[p9:7]                   b1 b2                 1 + 4 + 4 9 + 4 + 36
+[p9:8]                     3 + 4 + 12 19
+[p9:9]                    =            =
+[p9:10]                        3× 7        21
+[p9:11]                           19 
+[p9:12] Hence         θ = cos–1  
+[p9:13]                           21 
+[p9:14] Example 8 Find the angle between the pair of lines
+[p9:15]                                   x+3      y −1 z + 3
+[p9:16]                                         =        =
+[p9:17]                                     3        5       4
+[p9:18]                                    x +1    y−4 z −5
+[p9:19] and                                     =        =
+[p9:20]                                      1       1       2
+[p9:21] Solution The direction ratios of the first line are 3, 5, 4 and the direction ratios of the
+[p9:22] second line are 1, 1, 2. If θ is the angle between them, then
+[p9:23]                                 3.1 + 5.1 + 4.2                  16    16    8 3
+[p9:24]             cos θ =                                         =       =      =
+[p9:25]                            2
+[p9:26]                           3 +5 +42     2     2    2
+[p9:27]                                            1 +1 + 2     2       50 6 5 2 6    15
+[p9:28]                                     8 3 
+[p9:29] Hence, the required angle is cos–1      .
+[p9:30]                                      15 

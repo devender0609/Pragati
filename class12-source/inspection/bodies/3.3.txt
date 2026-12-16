@@ -1,0 +1,160 @@
+[p6:0] 3.3 Types of Matrices
+[p6:1] In this section, we shall discuss different types of matrices.
+[p6:2]  (i) Column matrix
+[p6:3]       A matrix is said to be a column matrix if it has only one column.
+[p6:4]                         0 
+[p6:5]                         
+[p6:6]                         3
+[p6:7]       For example, A =  −1  is a column matrix of order 4 × 1.
+[p6:8]                         
+[p6:9]                        1/ 2 
+[p6:10]       In general, A = [aij] m × 1 is a column matrix of order m × 1.
+[p6:11]  (ii) Row matrix
+[p6:12]       A matrix is said to be a row matrix if it has only one row.
+[p6:13]                         1
+[p6:14]       For example, B = −
+[p6:15]                                        
+[p6:16]                                   5 2 3 is a row matrix.
+[p6:17]                         2             1× 4
+[p6:18]       In general, B = [bij] 1 × n is a row matrix of order 1 × n.
+[p6:19] (iii) Square matrix
+[p6:20]       A matrix in which the number of rows are equal to the number of columns, is
+[p6:21]       said to be a square matrix. Thus an m × n matrix is said to be a square matrix if
+[p6:22]       m = n and is known as a square matrix of order ‘n’.
+[p6:23]                        3 −1          0
+[p6:24]                       3                 
+[p6:25]       For example A =    3 2         1  is a square matrix of order 3.
+[p6:26]                       2                 
+[p6:27]                       4   3          −1
+[p6:28]                       
+[p6:29]       In general, A = [aij] m × m is a square matrix of order m.
+[p6:30]  ANote If A = [a ] is a square matrix of order n, then elements (entries) a , a , ..., a
+[p6:31]                      ij                                                      11   22   nn
+[p6:32]                                                                     1 −3 1 
+[p6:33]                                                                             
+[p6:34]  are said to constitute the diagonal, of the matrix A. Thus, if A = 2 4 −1 .
+[p6:35]                                                                     3 5 6 
+[p6:36]  Then the elements of the diagonal of A are 1, 4, 6.
+[p7:0] (iv) Diagonal matrix
+[p7:1]      A square matrix B = [bij] m × m is said to be a diagonal matrix if all its non
+[p7:2]      diagonal elements are zero, that is a matrix B = [bij] m × m is said to be a diagonal
+[p7:3]      matrix if bij = 0, when i ≠ j.
+[p7:4]                                             −1.1 0 0
+[p7:5]                                 −1 0     
+[p7:6]      For example, A = [4], B =       , C= 0    2 0 , are diagonal matrices
+[p7:7]                                 0  2      0   0 3
+[p7:8]     of order 1, 2, 3, respectively.
+[p7:9] (v) Scalar matrix
+[p7:10]     A diagonal matrix is said to be a scalar matrix if its diagonal elements are equal,
+[p7:11]     that is, a square matrix B = [bij] n × n is said to be a scalar matrix if
+[p7:12]                               bij = 0, when i ≠ j
+[p7:13]                              bij = k, when i = j, for some constant k.
+[p7:14]     For example
+[p7:15]                                          3        0       0
+[p7:16]                      −1 0                                
+[p7:17]      A = [3],     B=      ,         C= 0            3   0
+[p7:18]                      0 −1                                
+[p7:19]                                         0         0       3
+[p7:20]      are scalar matrices of order 1, 2 and 3, respectively.
+[p7:21] (vi) Identity matrix
+[p7:22]      A square matrix in which elements in the diagonal are all 1 and rest are all zero
+[p7:23]      is called an identity matrix. In other words, the square matrix A = [aij] n × n is an
+[p7:24]                                1 if i = j
+[p7:25]      identity matrix, if aij =            .
+[p7:26]                                0 if i ≠ j
+[p7:27]      We denote the identity matrix of order n by In. When order is clear from the
+[p7:28]      context, we simply write it as I.
+[p7:29]                               1 0 0 
+[p7:30]                       1 0  0 1 0 
+[p7:31]      For example [1],     ,        are identity matrices of order 1, 2 and 3,
+[p7:32]                       0 1  0 0 1 
+[p7:33]                                     
+[p7:34]      respectively.
+[p7:35]      Observe that a scalar matrix is an identity matrix when k = 1. But every identity
+[p7:36]      matrix is clearly a scalar matrix.
+[p8:0] (vii) Zero matrix
+[p8:1]       A matrix is said to be zero matrix or null matrix if all its elements are zero.
+[p8:2]                         0 0  0 0 0 
+[p8:3]       For example, [0],       ,            , [0, 0] are all zero matrices. We denote
+[p8:4]                         0 0  0 0 0 
+[p8:5]       zero matrix by O. Its order will be clear from the context.
+[p8:6] 3.3.1 Equality of matrices
+[p8:7] Definition 2 Two matrices A = [aij] and B = [bij] are said to be equal if
+[p8:8]  (i) they are of the same order
+[p8:9]  (ii) each element of A is equal to the corresponding element of B, that is aij = bij for
+[p8:10]       all i and j.
+[p8:11]                    2 3      2 3                           3 2        2 3
+[p8:12]     For example,       and         are equal matrices but       and      are
+[p8:13]                    0 1     0 1                            0 1       0 1 
+[p8:14] not equal matrices. Symbolically, if two matrices A and B are equal, we write A = B.
+[p8:15]         x y   −1.5     0 
+[p8:16]                             
+[p8:17]     If  z a  =  2       6  , then x = – 1.5, y = 0, z = 2, a =   6 , b = 3, c = 2
+[p8:18]             
+[p8:19]        b c  3       2 
+[p8:20]               x + 3 z + 4 2 y − 7  0       6 3y − 2 
+[p8:21]               −6 a −1              
+[p8:22]                                0  = − 6    −3 2c + 2
+[p8:23] Example 4 If 
+[p8:24]              b − 3 − 21     0   2b + 4 − 21  0 
+[p8:25] Find the values of a, b, c, x, y and z.
+[p8:26] Solution As the given matrices are equal, therefore, their corresponding elements
+[p8:27] must be equal. Comparing the corresponding elements, we get
+[p8:28]            x + 3 = 0,           z + 4 = 6,               2y – 7 = 3y – 2
+[p8:29]            a – 1 = – 3,             0 = 2c + 2            b – 3 = 2b + 4,
+[p8:30] Simplifying, we get
+[p8:31]                     a = – 2, b = – 7, c = – 1, x = – 3, y = –5, z = 2
+[p8:32] Example 5 Find the values of a, b, c, and d from the following equation:
+[p8:33]                               2a + b a − 2b   4 −3
+[p8:34]                               5c − d 4c + 3d  = 11 24 
+[p8:35]                                                       
+[p9:0] Solution By equality of two matrices, equating the corresponding elements, we get
+[p9:1]                              2a + b = 4             5c – d = 11
+[p9:2]                              a – 2b = – 3          4c + 3d = 24
+[p9:3]     Solving these equations, we get
+[p9:4]                             a = 1, b = 2, c = 3 and d = 4
+[p9:5]                                       EXERCISE 3.1
+[p9:6]                        2   5 19 −7 
+[p9:7]                               5    
+[p9:8]   1. In the matrix A =  35 −2   12  , write:
+[p9:9]                               2    
+[p9:10]                                    
+[p9:11]                         3 1 −5 17 
+[p9:12]          (i) The order of the matrix,      (ii) The number of elements,
+[p9:13]        (iii) Write the elements a13, a21, a33, a24, a23.
+[p9:14]   2. If a matrix has 24 elements, what are the possible orders it can have? What, if it
+[p9:15]      has 13 elements?
+[p9:16]   3. If a matrix has 18 elements, what are the possible orders it can have? What, if it
+[p9:17]      has 5 elements?
+[p9:18]   4. Construct a 2 × 2 matrix, A = [aij], whose elements are given by:
+[p9:19]                     (i + j ) 2                    i                                    (i + 2 j )2
+[p9:20]         (i) aij =                    (ii) aij =                        (iii)   aij =
+[p9:21]                         2                         j                                        2
+[p9:22]   5. Construct a 3 × 4 matrix, whose elements are given by:
+[p9:23]                     1
+[p9:24]         (i) aij =     | −3i + j |    (ii) aij = 2i − j
+[p9:25]                     2
+[p9:26]   6. Find the values of x, y and z from the following equations:
+[p9:27]                                                                                 x + y + z  9 
+[p9:28]              4 3  y z                 x + y      2  6 2                 x + z  = 5
+[p9:29]         (i)     =                (ii)                 =          (iii)
+[p9:30]              x 5  1 5                 5 + z      xy   5 8                        
+[p9:31]                                                                                 y + z  7 
+[p9:32]   7. Find the value of a, b, c and d from the equation:
+[p9:33]                                   a − b 2a + c   −1 5 
+[p9:34]                                   2a − b 3c + d  =  0 13
+[p9:35]                                                         
+[p10:0]   8. A = [aij]m × n\ is a square matrix, if
+[p10:1]      (A) m < n              (B) m > n       (C) m = n        (D) None of these
+[p10:2]   9. Which of the given values of x and y make the following pair of matrices equal
+[p10:3]       3x + 7       5  0 y − 2 
+[p10:4]        y + 1 2 − 3 x  , 8      4 
+[p10:5]                          
+[p10:6]                 −1
+[p10:7]       (A) x =      , y =7                       (B) Not possible to find
+[p10:8]                 3
+[p10:9]                    −2                              −1        −2
+[p10:10]       (C) y = 7,    x=                   (D) x =       , y=
+[p10:11]                     3                               3         3
+[p10:12] 10. The number of all possible matrices of order 3 × 3 with each entry 0 or 1 is:
+[p10:13]     (A) 27            (B) 18              (C) 81             (D) 512

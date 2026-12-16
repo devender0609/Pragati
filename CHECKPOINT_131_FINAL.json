@@ -1,0 +1,125 @@
+{
+ "checkpoint": "131",
+ "version": "0.84.0-c12.23-matrices-hardened",
+ "verdict": "CLASS_12_MATRICES_HARDENED — AWAITING_NEXT_AUTHORING_AUTHORIZATION",
+ "qualification": [
+  "Chapter 3 core textbook Learn scope",
+  "nineteen authored draft units overall",
+  "broader arithmetic consolidation remains incomplete",
+  "AI instructional review only",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "remaining 67 units not authorized",
+  "SECURITY_SCAN_NOT_EXECUTED"
+ ],
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_MATRICES_HARDENING (C12-Q15; no units)",
+ "base": {
+  "archive": "pragati-c12_22-matrices-FIRST-GREEN.zip",
+  "sha256": "c5b46a5781d3ce4deb2ead2bc973651ce6701a4661c8591fabf9d773779e9c13",
+  "bytes": 257940346
+ },
+ "stageArchives": [
+  {
+   "stage": "A (matrix model)",
+   "archive": "pragati-c12_23-matrix-model-HARDENED.zip",
+   "sha256": "e3a41ff5af5d134c66c703777a244d0b0be781c4913bda875de6aa8def5cc267",
+   "bytes": 258078697,
+   "suite": [
+    185,
+    3751
+   ]
+  }
+ ],
+ "reproducedDefects": "qa-results/c12_23-matrices/REPRODUCTION_c12_22_RUNTIME.json (55 cases against unmodified c12.22)",
+ "modelHardening": [
+  "explicit-presence validation (MISSING_ENTRY) at every public boundary",
+  "typed errors instead of incidental TypeErrors",
+  "order validation and RESOURCE_LIMIT (64 per dimension, 4096 entries) before allocation",
+  "deep freezing of constructor-built and symbolic matrices; structural matrices validated, never treated as constructor-built",
+  "core toExact refuses marked approximate values (APPROXIMATE_INPUT / APPROXIMATE_ENTRY)",
+  "rSumOfProducts refuses holes and missing factors",
+  "one validation per operand per public call (internal validated path, unexported)"
+ ],
+ "provenanceLimitation": "field copies and JSON round trips lose the approximate record (stated, not solved)",
+ "aiReview": {
+  "file": "class12-source/CLASS12_MATRICES_AI_REVIEW.c12_23.json",
+  "new": 6,
+  "major": 1,
+  "minor": 3,
+  "observation": 2,
+  "corrected": 6,
+  "historicalPreserved": "13 c12.22 findings, not recounted",
+  "notHumanReview": true
+ },
+ "err14": "qa-results/c12_23-matrices/ERR14_SOURCE_REINSPECTION.json (5/2; Pragati correction, not an official NCERT erratum)",
+ "granularity": {
+  "file": "qa-results/c12_23-matrices/GRANULARITY_CHALLENGE.json",
+  "units": 9,
+  "artifacts": 10,
+  "merges": 0,
+  "splits": 0,
+  "c12Q4": "OPEN"
+ },
+ "representation": {
+  "layers": "qa-results/c12_23-matrices/NEGATIVE_CONTROLS.json",
+  "browserControls": "12/12 fire (5/5 widths each)"
+ },
+ "determinantsHandoff": {
+  "doc": "docs/DETERMINANTS_ARCHITECTURE_HANDOFF.md",
+  "fixturesVerified": "v0840C1223DeterminantsHandoff H1-H4 (Leibniz, Laplace, Bareiss oracles)",
+  "recommendation": "order <= 3: private single-BigInt-accumulation exact expansion",
+  "implemented": false
+ },
+ "det06": {
+  "satisfied": false,
+  "counterexample": "A = diag(1,0,0), B = (1,1,0)T",
+  "obligationsOpen": 4
+ },
+ "coverage": {
+  "units": 86,
+  "drafts": 19,
+  "notStarted": 67,
+  "artifacts": 21,
+  "chapters": {
+   "1": "6/6",
+   "2": "3/3",
+   "3": "9/9"
+  },
+  "obligationsOpen": 4,
+  "c12Q4": "OPEN",
+  "humanReviewed": 0,
+  "adjudicated": 0,
+  "published": 0
+ },
+ "browser": {
+  "servedIndexSha256Prefix": "f4535393cde0",
+  "chrome": [
+   105,
+   0
+  ],
+  "firefox": [
+   105,
+   0
+  ],
+  "webkit": [
+   105,
+   0
+  ],
+  "chapter3AllWidths": [
+   50,
+   0
+  ],
+  "allFamilyPresenceMissing": 0
+ },
+ "publicBuild": {
+  "adversarial": "9/9",
+  "defaultBuildProblems": 0,
+  "explicitPublicProblems": 0,
+  "class12PublicSafeProblems": 0,
+  "previewPositiveControl": "pass",
+  "draftDenominatorDerived": 280
+ },
+ "report": "docs/CHECKPOINT_131_REPORT.md",
+ "nextRecommended": "Chapter 4 Determinants, after separate owner authorization (not started)"
+}

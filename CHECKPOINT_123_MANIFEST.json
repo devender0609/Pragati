@@ -1,0 +1,285 @@
+{
+ "checkpoint": "123",
+ "canonicalVersion": "0.84.0-c12.15-decomposition-hardened",
+ "archiveClass": "HARDENED (canonical decomposition)",
+ "verdict": "CLASS_12_INSTRUCTIONAL_DECOMPOSITION_HARDENED — AWAITING_OWNER_AUTHORING_PILOT_AUTHORIZATION",
+ "verdictQualifications": [
+  "core textbook-based Learn scope only",
+  "no Class 12 Learn artifacts",
+  "no human review",
+  "Exemplar and Lab Manual deferred",
+  "no publication or deployment"
+ ],
+ "base": {
+  "archive": "pragati-c12_14-decomposition-FIRST-GREEN.zip",
+  "sha256": "9e43ebfe687daf95a677badfe99b1226da22d90a92ac4ee65c9043168271a68e",
+  "bytes": 131215683,
+  "preserved": true
+ },
+ "wipArchive": {
+  "archive": "pragati-c12_15-decomposition-WIP-NOT-FIRST-GREEN.zip",
+  "sha256": "78e32448d670472811f6a4971a26712d70c1e949935a4a0c3c7e09323849e8a4",
+  "bytes": 131304893
+ },
+ "ownerDecisions": {
+  "C12-Q4": "OPEN (pilot is the evidence plan)",
+  "C12-Q7": "OWNER_DECISION_RECORDED (preserved; per-child scope basis added)",
+  "C12-Q8": "OWNER_DECISION_RECORDED (exception: decomposition + verification only)",
+  "C12-Q9": "OWNER_DECISION_RECORDED"
+ },
+ "units": 86,
+ "unitMigrations": "none — 86 IDs stable; no split, merge, retirement or rename",
+ "distributions": {
+  "byChapter": {
+   "1": 6,
+   "2": 3,
+   "3": 9,
+   "4": 7,
+   "5": 10,
+   "6": 6,
+   "7": 15,
+   "8": 2,
+   "9": 5,
+   "10": 9,
+   "11": 5,
+   "12": 3,
+   "13": 6
+  },
+  "instructionalStatus": {
+   "REQUIRED_CORE": 84,
+   "REQUIRED_PREREQUISITE": 2
+  },
+  "assessmentStatus": {
+   "NOT_SUMMATIVE_SCOPE": 2,
+   "SUMMATIVE_CORE": 82,
+   "SUMMATIVE_SUPPORTING": 2
+  },
+  "mathematicalRisk": {
+   "HIGH": 21,
+   "LOW": 19,
+   "MEDIUM": 46
+  },
+  "implementationClass": {
+   "A": 1,
+   "B": 37,
+   "C": 48
+  },
+  "overallRisk": {
+   "HIGH": 21,
+   "LOW": 8,
+   "MEDIUM": 57
+  },
+  "authoringReadiness": {
+   "READY_FOR_AUTHORING": 37,
+   "READY_FOR_AUTHORING_WITH_SAFEGUARDS": 49
+  }
+ },
+ "decompositionDefects": [
+  "DD-01 C12-DET-06 MATHEMATICAL",
+  "DD-02 C12-AOD-06 ASSESSMENT_METADATA",
+  "DD-03 C12-VEC-06 SCOPE_GOVERNANCE",
+  "DD-04 C12-INT-15 EVIDENCE_LABEL",
+  "DD-05 C12-VEC-06 REPRESENTATION_LINKAGE",
+  "DD-06 C12-LP-03 REPRESENTATION_LINKAGE",
+  "DD-07 (graph) PREREQUISITE",
+  "DD-08 C12-DET-03 PREREQUISITE",
+  "DD-09 C12-REL-05 / C12-CTY-07 ARCHITECTURE",
+  "DD-10 (readiness) READINESS",
+  "DD-11 §13.5 SOURCE_ACCOUNTING",
+  "DD-12 (tests) TEST_QUALITY"
+ ],
+ "audit": {
+  "unitsAudited": 35,
+  "perChapter": {
+   "1": 3,
+   "2": 2,
+   "3": 4,
+   "4": 3,
+   "5": 2,
+   "6": 3,
+   "7": 5,
+   "8": 2,
+   "9": 2,
+   "10": 3,
+   "11": 2,
+   "12": 2,
+   "13": 2
+  },
+  "verdicts": {
+   "RETAIN": 25,
+   "CORRECTED": 10
+  },
+  "exhaustive": false
+ },
+ "mathematics": {
+  "DET-06": "counterexample diag(1,0,0), B=(1,1,0) verified (Python, validator, TS); objective corrected to four cases; ERR-57 TEACHING_GAP appended",
+  "VEC-06": "internal m,n>0; external m,n>0, m≠n verified",
+  "INT-15": "label P0–P6 → P0–P7 with history; P0–P7 checked"
+ },
+ "errata": {
+  "entries": 57,
+  "preservedC1214": 56,
+  "added": [
+   "ERR-57"
+  ],
+  "linked": 56,
+  "withoutUnit": {
+   "ERR-55": "Appendix 2 (OPTIONAL_ENRICHMENT); no canonical unit draws on it"
+  },
+  "unresolved": [
+   "ERR-10",
+   "ERR-16",
+   "ERR-17",
+   "ERR-19",
+   "ERR-36",
+   "ERR-37",
+   "ERR-43",
+   "ERR-56"
+  ]
+ },
+ "requirementCoverage": {
+  "children": 185,
+  "withPlannedUnit": 185,
+  "withOpenObligation": 4,
+  "parentsFullyAssigned": 83,
+  "scopeBasis": {
+   "EXPLICIT_CBSE": 184,
+   "OWNER_CONSERVATIVE_INTERPRETATION (C12-Q7)": 1
+  }
+ },
+ "sourceAccounting": {
+  "sections": {
+   "CANONICAL_UNITS": 59,
+   "CANONICAL_UNITS_VIA_FRAGMENTS": 2,
+   "INTRODUCTORY_CONTEXT": 4
+  },
+  "subsections": {
+   "CANONICAL_UNITS": 47
+  },
+  "unnumbered": {
+   "SYNTHESIS": 11,
+   "PRACTICE": 12,
+   "REVIEW": 13,
+   "NON_INSTRUCTIONAL": 13,
+   "OPTIONAL_ENRICHMENT": 3,
+   "REFERENCE_ONLY": 2
+  },
+  "subScopeNotes": [
+   "13.5"
+  ],
+  "silentOmissions": []
+ },
+ "graph": {
+  "nodes": {
+   "class12": 86,
+   "class11Referenced": 30
+  },
+  "strength": {
+   "REQUIRED": 132,
+   "HELPFUL": 25
+  },
+  "kinds": {
+   "PRIOR_GRADE": 40,
+   "WITHIN_SECTION": 32,
+   "WITHIN_CHAPTER": 52,
+   "CROSS_CHAPTER": 33
+  },
+  "audit": {
+   "CONFIRMED_ESSENTIAL_C1215": 120,
+   "HELPFUL_REVIEW_ONLY": 16,
+   "CHANGED_C1215": 21
+  },
+  "transitiveKept": 7,
+  "previous": {
+   "edges": 150,
+   "REQUIRED": 132,
+   "HELPFUL": 18,
+   "class11Referenced": 31
+  }
+ },
+ "queue": {
+  "entries": 86,
+  "readiness": {
+   "READY_FOR_AUTHORING_WITH_SAFEGUARDS": 49,
+   "READY_FOR_AUTHORING": 37
+  },
+  "mandatoryChecks": {
+   "ERRATUM": 65,
+   "DOMAIN_RESTRICTION": 62,
+   "ARCHITECTURE_DEPENDENCY": 85,
+   "UNRESOLVED_SOURCE_ELEMENT": 10,
+   "REQUIRED_REPRESENTATION": 47,
+   "PARTIAL_CBSE_REQUIREMENT": 4,
+   "MATHEMATICAL_FIXTURE": 3,
+   "OWNER_SCOPE_DECISION": 1
+  },
+  "rule": "topological order over REQUIRED Class 12 edges only, ties broken by source order; HELPFUL edges are documented preferences and never eligibility blockers; no entry has been started",
+  "consumed": false
+ },
+ "breakage": {
+  "cases": 18,
+  "passed": 18,
+  "control": {
+   "builderExit": 0,
+   "validatorExit": 0
+  },
+  "realEvidenceUnchanged": true
+ },
+ "pilot": {
+  "units": [
+   "C12-REL-05",
+   "C12-MAT-01",
+   "C12-MAT-02",
+   "C12-MAT-03",
+   "C12-MAT-04",
+   "C12-VEC-01"
+  ],
+  "authorized": false,
+  "authorizationNeeded": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT"
+ },
+ "class12LearnArtifacts": 0,
+ "humanReviewed": 0,
+ "class11": {
+  "units": 93,
+  "artifacts": 90,
+  "coverage": "93 / 93",
+  "queue": 0,
+  "sent": 0,
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0,
+  "packets": 25,
+  "gate": "AWAITING_HUMAN_REVIEW",
+  "frozenDigest": "f3d2f242b5752487cee74e1c19d7acfde44b5df15f990484485c18f531b9b4aa"
+ },
+ "nonTestSourceDigest": "625039de1727075a1a6b4eb6d738cc6e0075e6bc3f19d73ab11ac202960d50c7 (392 files; identical to c12.14; test-pinned)",
+ "tests": "161 files / 3412 tests / 3412 passed / 0 failures / 0 skipped, exit 0; 161 discovered = 161 run, each once (+1 file, +22 tests vs 160 / 3390); tsc exit 0",
+ "testAdjustments": [
+  "c12.14 test 13: denominator-inequality assertion removed; replaced by rationale and source-accounting checks",
+  "c12.14 test 15 and c12.13 item 1: errata count made append-aware (ERR-01…56 preserved, later IDs append)",
+  "c12.14 test 16: queue order checked against REQUIRED edges only",
+  "six c12.14 lifecycle assertions reviewed; backed by c12.15 test 20 (owner record + c121 history required)"
+ ],
+ "newTools": [
+  "tools/class12/decompositionAudit.py",
+  "tools/class12/decompositionMathFixtures.py",
+  "tools/class12/validateDecomposition.py",
+  "tools/class12/decompositionMutationHarness.py"
+ ],
+ "newRecords": [
+  "CLASS12_DECOMPOSITION_AUDIT_C1215.json",
+  "CLASS12_REPRESENTATION_LINKAGE.json",
+  "CLASS12_AUTHORING_PILOT_PROPOSAL.json",
+  "inspection/CLASS12_DECOMPOSITION_MATH_FIXTURES.json",
+  "inspection/CLASS12_DECOMPOSITION_BREAKAGE_REPORT.json"
+ ],
+ "notDone": [
+  "no source acquisition or re-inspection programme",
+  "no Learn authoring, practice, activities, CAT or Growth content",
+  "no semantic model or expression core implemented",
+  "queue not consumed",
+  "C12-Q4 not decided",
+  "no deployment"
+ ],
+ "next": "owner decision on OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT for the six named units"
+}

@@ -1,0 +1,47 @@
+// H05 differential: every public verdict over generated expressions that reach the sign-0 branch of side resolution.
+import { it } from 'vitest';
+import fs from 'node:fs';
+import { v, num, add, sub, mul, div, abs, floor, neg, pow, fn, compose } from '../calculusExpression';
+import { piecewise, below, above, at, oneSidedLimit, limitAt, continuityAt, oneSidedDerivative, differentiabilityAt, continuityOnDomain, type RealFn } from '../continuity';
+import { exact } from '../exactRational';
+import { checkDerivativeClaim, checkChainRule, checkParametricPoint } from '../derivativeChecker';
+const x = v('x');
+let seed = 13579; const rnd = (n: number) => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed % n; };
+const lin = (a: number) => sub(x, num(a));
+// zero-valued expressions with genuine restrictions (non-zero restriction polynomials)
+const zeros = () => {
+  const a = rnd(5) - 2, b = rnd(5) - 2;
+  const R = div(num(1 + rnd(3)), mul(lin(a), lin(b)));
+  return [sub(R, R), mul(num(0), R), sub(div(lin(a), lin(b)), div(lin(a), lin(b))), mul(sub(x, x), div(num(1), lin(a))), pow(sub(R, R), 1 + rnd(2))];
+};
+const contexts = (Z: ReturnType<typeof abs>) => {
+  const A = abs(Z); const g = add(x, num(rnd(3)));
+  return [A, add(A, g), mul(A, g), div(g, add(num(1), A)), div(num(1), add(A, lin(rnd(3) - 1))), abs(add(A, g)), floor(add(A, div(x, num(2)))),
+    div(sub(add(A, pow(x, 2)), num(0)), x), abs(sub(abs(Z), A)), add(abs(mul(A, x)), x)];
+};
+it('h05 differential', () => {
+  const out: string[] = [];
+  const S = (o: unknown) => JSON.stringify(o, (_k, val) => (typeof val === 'bigint' ? String(val) : val));
+  for (let rep = 0; rep < 12; rep++) for (const Z of zeros()) for (const E of contexts(Z)) {
+    const fs1: RealFn[] = [fn(E), piecewise([[below(0, true), E], [above(0, false), add(E, num(1))]]), compose(fn(abs(v('u')), 'u'), fn(E)), piecewise([[below(1, false), E], [at(1), num(0)], [above(1, false), E]])];
+    for (const f of fs1) {
+      try { out.push('D ' + S(continuityOnDomain(f))); } catch (e) { out.push('D! ' + (e as Error).message); }
+      for (const cn of [-1, 0, 1]) {
+        try { out.push('K ' + S(checkDerivativeClaim(f, { expr: num(0) }, [exact(cn, 1), exact(cn, 2)]))); } catch (e) { out.push('K! ' + (e as Error).message); }
+        if (f.kind === 'expression_function') {
+          try { out.push('C ' + S(checkChainRule(fn(mul(v('u'), v('u')), 'u'), f, exact(cn, 1)))); } catch (e) { out.push('C! ' + (e as Error).message); }
+          try { out.push('P ' + S(checkParametricPoint(fn(mul(x, x)), f, exact(cn, 1)))); } catch (e) { out.push('P! ' + (e as Error).message); }
+        }
+      }
+      for (const cn of [-2, -1, 0, 1, 2]) for (const cd of [1, 2]) {
+        const c = exact(cn, cd);
+        for (const fun of [(): unknown => oneSidedLimit(f, c, 'left'), () => oneSidedLimit(f, c, 'right'), () => limitAt(f, c), () => continuityAt(f, c),
+          () => oneSidedDerivative(f, c, 'left'), () => oneSidedDerivative(f, c, 'right'), () => differentiabilityAt(f, c)]) {
+          try { out.push(S(fun())); } catch (e) { out.push('! ' + (e as Error).message); }
+        }
+      }
+    }
+  }
+  fs.writeFileSync(process.env.H05_OUT!, out.join('\n'));
+  console.log('results', out.length, 'sign0', (globalThis as unknown as { __h05?: number }).__h05);
+});

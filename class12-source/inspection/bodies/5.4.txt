@@ -1,0 +1,177 @@
+[p22:31] 5.4 Exponential and Logarithmic Functions
+[p22:32] Till now we have learnt some aspects of different classes of functions like polynomial
+[p22:33] functions, rational functions and trigonometric functions. In this section, we shall
+[p22:34] learn about a new class of (related) functions called exponential functions and logarithmic
+[p22:35] functions. It needs to be emphasized that many statements made in this section are
+[p22:36] motivational and precise proofs of these are well beyond the scope of this text.
+[p22:37]     The Fig 5.9 gives a sketch of y = f1(x) = x, y = f2(x) = x2, y = f3(x) = x3 and y = f4(x)
+[p22:38]    4
+[p22:39] = x . Observe that the curves get steeper as the power of x increases. Steeper the
+[p22:40] curve, faster is the rate of growth. What this means is that for a fixed increment in the
+[p22:41] value of x (> 1), the increment in the value of y = fn (x) increases as n increases for n
+[p22:42] = 1, 2, 3, 4. It is conceivable that such a statement is true for all positive values of n,
+[p23:0] where fn (x) = xn. Essentially, this means
+[p23:1] that the graph of y = fn (x) leans more
+[p23:2] towards the y-axis as n increases. For
+[p23:3] example, consider f10(x) = x10 and f15(x)
+[p23:4] = x 15 . If x increases from 1 to 2, f 10
+[p23:5] increases from 1 to 2 10 whereas f 15
+[p23:6] increases from 1 to 215. Thus, for the same
+[p23:7] increment in x, f15 grow faster than f10.
+[p23:8]      Upshot of the above discussion is that
+[p23:9] the growth of polynomial functions is
+[p23:10] dependent on the degree of the polynomial
+[p23:11] function – higher the degree, greater is
+[p23:12] the growth. The next natural question is:                  Fig 5.9
+[p23:13] Is there a function which grows faster than any polynomial function. The answer is in
+[p23:14] affirmative and an example of such a function is
+[p23:15]                                       y = f (x) = 10x.
+[p23:16]     Our claim is that this function f grows faster than fn (x) = xn for any positive integer n.
+[p23:17] For example, we can prove that 10x grows faster than f100 (x) = x100. For large values
+[p23:18]                                                                                     3
+[p23:19] of x like x = 103, note that f100 (x) = (103)100 = 10300 whereas f (103) = 1010 = 101000.
+[p23:20] Clearly f (x) is much greater than f100 (x). It is not difficult to prove that for all
+[p23:21] x > 103, f (x) > f100 (x). But we will not attempt to give a proof of this here. Similarly, by
+[p23:22] choosing large values of x, one can verify that f (x) grows faster than fn (x) for any
+[p23:23] positive integer n.
+[p23:24] Definition 3 The exponential function with positive base b > 1 is the function
+[p23:25]                                         y = f (x) = bx
+[p23:26] The graph of y = 10x is given in the Fig 5.9.
+[p23:27]     It is advised that the reader plots this graph for particular values of b like 2, 3 and 4.
+[p23:28] Following are some of the salient features of the exponential functions:
+[p23:29]  (1) Domain of the exponential function is R, the set of all real numbers.
+[p23:30]  (2) Range of the exponential function is the set of all positive real numbers.
+[p23:31]  (3) The point (0, 1) is always on the graph of the exponential function (this is a
+[p23:32]        restatement of the fact that b0 = 1 for any real b > 1).
+[p23:33]  (4) Exponential function is ever increasing; i.e., as we move from left to right, the
+[p23:34]        graph rises above.
+[p24:0]  (5) For very large negative values of x, the exponential function is very close to 0. In
+[p24:1]       other words, in the second quadrant, the graph approaches x-axis (but never
+[p24:2]       meets it).
+[p24:3]     Exponential function with base 10 is called the common exponential function. In
+[p24:4] the Appendix A.1.4 of Class XI, it was observed that the sum of the series
+[p24:5]                                           1 1
+[p24:6]                                      1+      + + ...
+[p24:7]                                           1! 2!
+[p24:8] is a number between 2 and 3 and is denoted by e. Using this e as the base we obtain an
+[p24:9] extremely important exponential function y = ex.
+[p24:10]      This is called natural exponential function.
+[p24:11]      It would be interesting to know if the inverse of the exponential function exists and
+[p24:12] has nice interpretation. This search motivates the following definition.
+[p24:13] Definition 4 Let b > 1 be a real number. Then we say logarithm of a to base b is x if
+[p24:14] bx = a.
+[p24:15]      Logarithm of a to base b is denoted by logb a. Thus logb a = x if bx = a. Let us
+[p24:16] work with a few explicit examples to get a feel for this. We know 23 = 8. In terms of
+[p24:17] logarithms, we may rewrite this as log2 8 = 3. Similarly, 104 = 10000 is equivalent to
+[p24:18] saying log10 10000 = 4. Also, 625 = 54 = 252 is equivalent to saying log5 625 = 4 or
+[p24:19] log25 625 = 2.
+[p24:20]      On a slightly more mature note, fixing a base b > 1, we may look at logarithm as
+[p24:21] a function from positive real numbers to all real numbers. This function, called the
+[p24:22] logarithmic function, is defined by
+[p24:23]                   logb : R+ → R
+[p24:24]                           x → logb x = y if by = x
+[p24:25]      As before if the base b = 10, we say it
+[p24:26] is common logarithms and if b = e, then
+[p24:27] we say it is natural logarithms. Often
+[p24:28] natural logarithm is denoted by ln. In this
+[p24:29] chapter, log x denotes the logarithm
+[p24:30] function to base e, i.e., ln x will be written
+[p24:31] as simply log x. The Fig 5.10 gives the plots
+[p24:32] of logarithm function to base 2, e and 10.
+[p24:33]     Some of the important observations
+[p24:34] about the logarithm function to any base
+[p24:35] b > 1 are listed below:
+[p24:36]                                                                 Fig 5.10
+[p25:0]  (1) We cannot make a meaningful definition of logarithm of non-positive numbers
+[p25:1]      and hence the domain of log function is R+.
+[p25:2]  (2) The range of log function is the set of all real numbers.
+[p25:3]  (3) The point (1, 0) is always on the graph of the log function.
+[p25:4]  (4) The log function is ever increasing,
+[p25:5]      i.e., as we move from left to right
+[p25:6]      the graph rises above.
+[p25:7]  (5) For x very near to zero, the value
+[p25:8]      of log x can be made lesser than
+[p25:9]      any given real number. In other
+[p25:10]      words in the fourth quadrant the
+[p25:11]      graph approaches y-axis (but
+[p25:12]      never meets it).
+[p25:13]  (6) Fig 5.11 gives the plot of y = ex and
+[p25:14]      y = ln x. It is of interest to observe
+[p25:15]      that the two curves are the mirror                    Fig 5.11
+[p25:16]      images of each other reflected in the line y = x.
+[p25:17] Two properties of ‘log’ functions are proved below:
+[p25:18]  (1) There is a standard change of base rule to obtain loga p in terms of logb p. Let
+[p25:19]      loga p = α, logb p = β and logb a = γ. This means aα = p, bβ = p and bγ = a.
+[p25:20]       Substituting the third equation in the first one, we have
+[p25:21]                                 (bγ)α = bγα = p
+[p25:22]       Using this in the second equation, we get
+[p25:23]                                    bβ = p = bγα
+[p25:24]                                            β
+[p25:25]       which implies      β = αγ or α =       . But then
+[p25:26]                                            γ
+[p25:27]                                             logb p
+[p25:28]                                loga p =
+[p25:29]                                             logb a
+[p25:30]  (2) Another interesting property of the log function is its effect on products. Let
+[p25:31]      logb pq = α. Then bα = pq. If logb p = β and logb q = γ, then bβ = p and bγ = q.
+[p25:32]      But then bα = pq = bβbγ = bβ + γ
+[p25:33]       which implies α = β + γ, i.e.,
+[p25:34]                               logb pq = logb p + logb q
+[p26:0]       A particularly interesting and important consequence of this is when p = q. In
+[p26:1]       this case the above may be rewritten as
+[p26:2]                                 logb p2 = logb p + logb p = 2 log p
+[p26:3]       An easy generalisation of this (left as an exercise!) is
+[p26:4]                                 logb pn = n log p
+[p26:5]       for any positive integer n. In fact this is true for any real number n, but we will
+[p26:6]       not attempt to prove this. On the similar lines the reader is invited to verify
+[p26:7]                                         x
+[p26:8]                                 log b     = logb x – logb y
+[p26:9]                                         y
+[p26:10] Example 25 Is it true that x = elog x for all real x?
+[p26:11] Solution First, observe that the domain of log function is set of all positive real numbers.
+[p26:12] So the above equation is not true for non-positive real numbers. Now, let y = elog x. If
+[p26:13] y > 0, we may take logarithm which gives us log y = log (elog x) = log x . log e = log x. Thus
+[p26:14] y = x. Hence x = elog x is true only for positive values of x.
+[p26:15]      One of the striking properties of the natural exponential function in differential
+[p26:16] calculus is that it doesn’t change during the process of differentiation. This is captured
+[p26:17] in the following theorem whose proof we skip.
+[p26:18] Theorem 5*
+[p26:19]                                                    d x
+[p26:20]  (1) The derivative of ex w.r.t., x is ex; i.e.,      (e ) = ex.
+[p26:21]                                                    dx
+[p26:22]                                               1         d           1
+[p26:23]  (2) The derivative of log x w.r.t., x is       ; i.e.,    (log x) = .
+[p26:24]                                               x         dx          x
+[p26:25] Example 26 Differentiate the following w.r.t. x:
+[p26:26]  (i) e –x     (ii) sin (log x), x > 0     (iii) cos–1 (ex)               (iv)   ecos x
+[p26:27] Solution
+[p26:28]  (i) Let y = e – x. Using chain rule, we have
+[p26:29]                              dy     −x d
+[p26:30]                                  = e ⋅       (– x) = – e– x
+[p26:31]                               dx        dx
+[p26:32]  (ii) Let y = sin (log x). Using chain rule, we have
+[p26:33]                                dy                d          cos (log x)
+[p26:34]                                   = cos (log x) ⋅ (log x) =
+[p26:35]                                dx                dx              x
+[p26:36] * Please see supplementary material on Page 222.
+[p27:0] (iii) Let y = cos–1 (ex). Using chain rule, we have
+[p27:1]                                 dy                 −1             d x        −e x
+[p27:2]                                    =                          ⋅      (e ) =
+[p27:3]                                 dx             1 − (e x ) 2       dx        1 − e2 x
+[p27:4] (iv) Let y = ecos x. Using chain rule, we have
+[p27:5]                                 dy
+[p27:6]                                    = ecos x ⋅ (− sin x) = − (sin x) ecos x
+[p27:7]                                 dx
+[p27:8]                                        EXERCISE 5.4
+[p27:9] Differentiate the following w.r.t. x:
+[p27:10]         ex                                −1                                     3
+[p27:11]   1.                            2. esin        x
+[p27:12]                                                                         3. e x
+[p27:13]        sin x
+[p27:14]                                                                                      2         5
+[p27:15]                                                                         6. e + e + ... + e
+[p27:16]                                                                             x   x          x
+[p27:17]   4. sin (tan–1 e–x)            5. log (cos ex)
+[p27:18]                                                                            cos x
+[p27:19]   7.    e x, x>0                8. log (log x), x > 1                   9. log x , x > 0
+[p27:20] 10. cos (log x + ex), x > 0

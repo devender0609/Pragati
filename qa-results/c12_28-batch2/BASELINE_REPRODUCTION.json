@@ -1,0 +1,55 @@
+{
+ "checkpoint": "136",
+ "baseline": {
+  "archive": "pragati-c12_27-calculus-pilot-HARDENED.zip",
+  "bytes": 51696326,
+  "sha256": "7a0e906203972874b1789970bb8a941b9c818a25521c70cea2ed6f707e8de355",
+  "sha256Matches": true,
+  "sizeMatches": true
+ },
+ "evidence": {
+  "archive": "pragati-c12_27-calculus-pilot-EVIDENCE.zip",
+  "bytes": 55635675,
+  "sha256": "135f9118a31d6389280f1e6e2dfba813e18efa1d398b3e588360b14cbfac2a62",
+  "sha256Matches": true
+ },
+ "deliveryRecord": "pragati-c12_27-calculus-pilot-DELIVERY.json present in the outputs folder",
+ "workspace": "fresh extraction into /home/claude/w136",
+ "commands": [
+  "python3 -I tools/class12/checkpoint135Manifest.py --verify",
+  "npm ci",
+  "bash tools/class12/regenerate.sh",
+  "PRAGATI_EMIT_DOCS=1 npx vitest run src/curriculum/__tests__/v078StateDocs.test.ts",
+  "npx tsc --noEmit -p .",
+  "npx vitest run",
+  "npm run build"
+ ],
+ "results": [
+  "npm_ci=0",
+  "manifest_before=0",
+  "regen=0",
+  "docs=0",
+  "manifest_after_regen=0 Sha256\": \"ea54dcc6679f7d11716c2961ba8793091ea0ea22f9dd751b400adf29c07c1fcf\", \"changed\": [], \"removed\": [], \"added\": []}",
+  "tsc=0",
+  "suite=0",
+  " Test Files  196 passed (196)",
+  "      Tests  4015 passed (4015)",
+  "public_build=0 prose of 0/291 draft sections found",
+  "manifest_after_all=0 Sha256\": \"ea54dcc6679f7d11716c2961ba8793091ea0ea22f9dd751b400adf29c07c1fcf\", \"changed\": [], \"removed\": [], \"added\": []}"
+ ],
+ "suite": {
+  "testFiles": 196,
+  "tests": 4015,
+  "failed": 0,
+  "skipped": 0
+ },
+ "counts": {
+  "canonicalUnits": 86,
+  "materiallyAuthoredUnits": 29,
+  "distinctArtifacts": 32,
+  "remainingUncoveredUnits": 57,
+  "source": "class12-source/CLASS12_LEARN_COVERAGE.json, CLASS12_DECOMPOSITION.json"
+ },
+ "publicBuildDrafts": "0/291 draft sections found",
+ "discrepancies": []
+}

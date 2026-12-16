@@ -1,0 +1,126 @@
+{
+ "checkpoint": "130",
+ "version": "0.84.0-c12.22-matrices",
+ "verdict": "CLASS_12_MATRICES_AUTHORING_FIRST_GREEN",
+ "qualification": [
+  "Chapter 3 core textbook Learn scope (C12-MAT-05 to C12-MAT-09)",
+  "nineteen authored draft units overall",
+  "AI instructional review only",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "broader arithmetic consolidation remains incomplete",
+  "remaining 67 units not authorized",
+  "SECURITY_SCAN_NOT_EXECUTED"
+ ],
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_MATRICES_COMPLETION (C12-Q14; exactly C12-MAT-05..09)",
+ "base": {
+  "archive": "pragati-c12_21-inverse-trigonometry-HARDENED.zip",
+  "sha256": "4e499d6bebfc369803b2b37e109278460a6acdb5fee6c7ed724f05edee180913",
+  "bytes": 232361750
+ },
+ "stageArchives": [
+  {
+   "stage": "A (infrastructure)",
+   "archive": "pragati-c12_22-matrix-infrastructure-FIRST-GREEN.zip",
+   "sha256": "6caa2dd08c641a8d562aed89964e3210c032a4530708bf7fd109f8154e9caa71",
+   "bytes": 232490187,
+   "suite": [
+    183,
+    3710
+   ]
+  },
+  {
+   "stage": "B (MAT-05/06)",
+   "archive": "pragati-c12_22-matrix-operations-FIRST-GREEN.zip",
+   "sha256": "2d1a5fd07fd955d333f8e23ac7d86dd2760cbdd37a7ac3b296f782ee0648842a",
+   "bytes": 232522542,
+   "suite": [
+    184,
+    3717
+   ]
+  }
+ ],
+ "infrastructure": [
+  "matrix multiplication with exact single-conversion accumulation (rSumOfProducts)",
+  "transpose (numeric and symbolic)",
+  "symmetric/skew-symmetric classification and verified decomposition",
+  "verification of a supplied inverse in both orders (no inverse computation)",
+  "run-time matrix validation (assertNumericMatrix)",
+  "approximate provenance shared via exactProvenance.ts and refused at the matrix boundary (field copies not detected: stated boundary)",
+  "matrix:row-by-column visual family (L-3.ROWBYCOL)"
+ ],
+ "defectsFoundAndCorrected": [
+  "symmetric part refused a representable (M + M - 2)/2 through an intermediate sum (oracle E5)",
+  "mutation harness used MAT-05 as the unauthorized unit",
+  "13 AI-review findings (1 MAJOR, 12 MINOR), all corrected"
+ ],
+ "coverage": {
+  "units": 86,
+  "drafts": 19,
+  "notStarted": 67,
+  "artifacts": 21,
+  "chapters": {
+   "1": "6/6",
+   "2": "3/3",
+   "3": "9/9"
+  },
+  "obligationsOpen": 4,
+  "det06Satisfied": false,
+  "c12Q4": "OPEN",
+  "humanReviewed": 0,
+  "published": 0
+ },
+ "report": "docs/CHECKPOINT_130_REPORT.md",
+ "determinantsHandoff": "docs/DETERMINANTS_ARCHITECTURE_HANDOFF.md",
+ "browser": {
+  "servedIndexSha256Prefix": "d2be6c9f5b95",
+  "chrome": [
+   105,
+   0
+  ],
+  "firefox": [
+   105,
+   0
+  ],
+  "webkit": [
+   105,
+   0
+  ],
+  "chapter3AllWidths": [
+   25,
+   0
+  ],
+  "allFamilyPresenceMissing": 0,
+  "negativeControlsFire": "2/2 (5/5 runs each)"
+ },
+ "build": {
+  "adversarialCases": "9/9",
+  "draftDenominator": 280,
+  "publicSafe": "pass",
+  "class12PublicSafe": "pass",
+  "previewPositiveControl": "pass",
+  "rawValueGuard": "pass",
+  "deployed": false
+ },
+ "qa": {
+  "fullSuite": {
+   "filesDiscovered": 184,
+   "filesExecuted": 184,
+   "tests": 3728,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "mutationHarness": "21/21",
+  "oracleSuite": 38,
+  "lessonSuite": 18
+ },
+ "class11": {
+  "frozenDigestPrefix": "f3d2f242",
+  "state": "AWAITING_HUMAN_REVIEW",
+  "packets": 25
+ },
+ "security": "SECURITY_SCAN_NOT_EXECUTED (no HawkScan credentials requested, invented or exposed)",
+ "recommendedNext": "Chapter 3 hardening, before any Chapter 4 authorization"
+}

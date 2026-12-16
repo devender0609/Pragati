@@ -1,0 +1,103 @@
+[p14:0]                           Miscellaneous Exercise on Chapter 2
+[p14:1] Find the value of the following:
+[p14:2]         –1    13π                                                7π 
+[p14:3]   1. cos  cos                                    2.   tan –1  tan 
+[p14:4]                6                                                  6 
+[p14:5] Prove that
+[p14:6]                  3          24                                    8         3         77
+[p14:7]   3. 2sin
+[p14:8]           –1
+[p14:9]                    = tan –1                        4. sin
+[p14:10]                                                           –1
+[p14:11]                                                                     + sin –1 = tan –1
+[p14:12]                  5          7                                    17         5         36
+[p14:13]          –1 4         12        33                               12         3         56
+[p14:14]   5. cos      + cos –1 = cos –1                    6. cos
+[p14:15]                                                           –1
+[p14:16]                                                                     + sin –1 = sin –1
+[p14:17]             5         13        65                               13         5         65
+[p14:18]                 63          5        3
+[p14:19]   7.   tan –1      = sin –1 + cos –1
+[p14:20]                 16         13        5
+[p14:21] Prove that
+[p14:22]                  1       1− x
+[p14:23]   8.   tan –1 x = cos –1      , x ∈ [0, 1]
+[p14:24]                  2       1+ x
+[p14:25]              1 + sin x + 1 − sin x  x          π
+[p14:26]   9. cot –1                         = , x ∈  0, 
+[p14:27]               1 + sin x − 1 − sin x  2         4
+[p14:28]                 1+ x − 1− x  π 1            1
+[p14:29]        tan –1               = − cos x , −    ≤ x ≤ 1 [Hint: Put x = cos 2θ]
+[p14:30]                                        –1
+[p14:31] 10.
+[p14:32]                 1+ x + 1− x  4 2             2
+[p14:33] Solve the following equations:
+[p14:34]                                                                  1 − x 1 –1
+[p14:35] 11. 2tan–1 (cos x) = tan–1 (2 cosec x) 12.              tan –1        = tan x,( x > 0)
+[p14:36]                                                                  1+ x 2
+[p14:37] 13. sin (tan–1 x), | x | < 1 is equal to
+[p14:38]                   x                    1                     1                   x
+[p14:39]        (A)                   (B)                 (C)                  (D)
+[p14:40]                  1 − x2               1 − x2             1 + x2                 1 + x2
+[p14:41]                                    π
+[p14:42] 14. sin–1 (1 – x) – 2 sin–1 x =      , then x is equal to
+[p14:43]                                    2
+[p14:44]                   1                    1                                    1
+[p14:45]        (A) 0,                (B) 1,              (C) 0                (D)
+[p14:46]                   2                    2                                    2
+[p15:0]                                         Summary
+[p15:1]      ® The domains and ranges (principal value branches) of inverse trigonometric
+[p15:2]         functions are given in the following table:
+[p15:3]           Functions                Domain                          Range
+[p15:4]                                                         (Principal Value Branches)
+[p15:5]                                                                  −π π 
+[p15:6]           y = sin–1 x               [–1, 1]                      2 , 2 
+[p15:7]           y = cos–1 x               [–1, 1]                     [0, π]
+[p15:8]                                                                  −π π 
+[p15:9]           y = cosec–1 x             R – (–1,1)                   2 , 2  – {0}
+[p15:10]                                                                        
+[p15:11]                                                                           π
+[p15:12]           y = sec–1 x               R – (–1, 1)                 [0, π] – { }
+[p15:13]                                                                           2
+[p15:14]                                                                  π π
+[p15:15]           y = tan–1 x               R                           − , 
+[p15:16]                                                                  2 2
+[p15:17]           y = cot–1 x               R                           (0, π)
+[p15:18]                                                                               1
+[p15:19]      ® sin–1x should not be confused with (sin x)–1. In fact (sin x)–1 = sin x and
+[p15:20]          similarly for other trigonometric functions.
+[p15:21]      ® The value of an inverse trigonometric functions which lies in its principal
+[p15:22]          value branch is called the principal value of that inverse trigonometric
+[p15:23]          functions.
+[p15:24]      For suitable values of domain, we have
+[p15:25]      ® y = sin–1 x ⇒ x = sin y                      ® x = sin y ⇒ y = sin–1 x
+[p15:26]      ® sin (sin–1 x) = x                            ® sin–1 (sin x) = x
+[p16:0]                                   Historical Note
+[p16:1]      The study of trigonometry was first started in India. The ancient Indian
+[p16:2] Mathematicians, Aryabhata (476A.D.), Brahmagupta (598 A.D.), Bhaskara I
+[p16:3] (600 A.D.) and Bhaskara II (1114 A.D.) got important results of trigonometry. All
+[p16:4] this knowledge went from India to Arabia and then from there to Europe. The
+[p16:5] Greeks had also started the study of trigonometry but their approach was so
+[p16:6] clumsy that when the Indian approach became known, it was immediately adopted
+[p16:7] throughout the world.
+[p16:8]       In India, the predecessor of the modern trigonometric functions, known as
+[p16:9] the sine of an angle, and the introduction of the sine function represents one of
+[p16:10] the main contribution of the siddhantas (Sanskrit astronomical works) to
+[p16:11] mathematics.
+[p16:12]       Bhaskara I (about 600 A.D.) gave formulae to find the values of sine functions
+[p16:13] for angles more than 90°. A sixteenth century Malayalam work Yuktibhasa
+[p16:14] contains a proof for the expansion of sin (A + B). Exact expression for sines or
+[p16:15] cosines of 18°, 36°, 54°, 72°, etc., were given by Bhaskara II.
+[p16:16]       The symbols sin–1 x, cos–1 x, etc., for arc sin x, arc cos x, etc., were suggested
+[p16:17] by the astronomer Sir John F.W. Hersehel (1813) The name of Thales
+[p16:18] (about 600 B.C.) is invariably associated with height and distance problems. He
+[p16:19] is credited with the determination of the height of a great pyramid in Egypt by
+[p16:20] measuring shadows of the pyramid and an auxiliary staff (or gnomon) of known
+[p16:21] height, and comparing the ratios:
+[p16:22]                             H h
+[p16:23]                              = = tan (sun’s altitude)
+[p16:24]                             S s
+[p16:25]       Thales is also said to have calculated the distance of a ship at sea through
+[p16:26] the proportionality of sides of similar triangles. Problems on height and distance
+[p16:27] using the similarity property are also found in ancient Indian works.
+[p16:28]                                       —v —

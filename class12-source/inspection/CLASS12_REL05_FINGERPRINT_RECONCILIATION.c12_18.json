@@ -1,0 +1,23 @@
+{
+ "checkpoint": 126,
+ "version": "c12.18",
+ "artifact": "ncert_lemh1_s1_4_f1_composition_lesson",
+ "unit": "C12-REL-05",
+ "artifactIdUnchanged": true,
+ "method": "contentDigest = sha256 of the key-sorted JSON of the AuthoredSection (helpers/class12PilotLedger.contentDigest). Computed on the c12.17 archive (pragati-c12_17-authoring-pilot-HARDENED.zip, extracted unchanged) and on the c12.18 tree; then recomputed with every U+00A0 replaced by U+0020.",
+ "c12_17": {
+  "contentDigest": "5529bb8db0e44c96f367399f822a1922b406a11fe6bc4e183e685920dcdda6c2",
+  "digestWithNoBreakSpacesAsSpaces": "c0f350592ba6051e6a68662aaca08c4ba7ce4b7a8264ac73cd4f22b531db0dfb"
+ },
+ "c12_18": {
+  "contentDigest": "a5c3d348f3ad463d350664d60f11c6f58ea07891ff44c208479da90714da7228",
+  "digestWithNoBreakSpacesAsSpaces": "c0f350592ba6051e6a68662aaca08c4ba7ce4b7a8264ac73cd4f22b531db0dfb"
+ },
+ "differingFields": [
+  "visuals[rel05_fig_fail].caption"
+ ],
+ "difference": "keepMathTogether puts no-break spaces inside the set at the end of the caption, so it does not wrap mid-set on a narrow screen. No word, number or symbol changed.",
+ "figureChange": "The stacked narrow layout (brief section 4) is a renderer change in CompositionDiagram.tsx; the figure specification (sets, pairs, failing element) is unchanged, so it does not enter the content digest.",
+ "reconciled": true,
+ "note": "c12.17's ledger did not record contentDigest; c12.18 adds it for every artifact, so later checkpoints can compare directly."
+}

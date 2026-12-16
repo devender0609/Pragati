@@ -1,0 +1,97 @@
+[p14:39]                         Miscellaneous Exercise on Chapter 11
+[p14:40]  1. Find the angle between the lines whose direction ratios are a, b, c and
+[p14:41]     b – c, c – a, a – b.
+[p14:42]  2. Find the equation of a line parallel to x-axis and passing through the origin.
+[p15:0]               x −1       y − 2 z −3             x −1 y − 1 z − 6
+[p15:1] 3. If the lines      =         =         and        =       =        are perpendicular,
+[p15:2]                −3         2k        2            3k    1       −5
+[p15:3]    find the value of k.
+[p15:4]                                                 r
+[p15:5] 4. Find the shortest distance between lines r = 6 iˆ + 2 ˆj + 2 kˆ + λ (iˆ − 2 ˆj + 2 kˆ)
+[p15:6]    and rr = − 4 iˆ − kˆ + µ (3 iˆ − 2 ˆj − 2 kˆ) .
+[p15:7] 5. Find the vector equation of the line passing through the point (1, 2, – 4) and
+[p15:8]    perpendicular to the two lines:
+[p15:9]             x − 8 y + 19 z −10     x − 15   y − 29 z − 5 .
+[p15:10]                  =      =      and        =       =
+[p15:11]               3    − 16    7         3         8     −5
+[p15:12]                                        Summary
+[p15:13] ® Direction cosines of a line are the cosines of the angles made by the line
+[p15:14]   with the positive directions of the coordinate axes.
+[p15:15] ® If l, m, n are the direction cosines of a line, then l2 + m2 + n2 = 1.
+[p15:16] ® Direction cosines of a line joining two points P(x1, y1, z1) and Q(x2, y2, z2) are
+[p15:17]      x2 − x1 y2 − y1 z2 − z1
+[p15:18]             ,       ,
+[p15:19]        PQ      PQ      PQ
+[p15:20]                        ( x2 − x1 ) 2 + ( y 2 − y1 ) 2 + (z 2 − z1 )
+[p15:21]                                                                   2
+[p15:22]      where PQ =
+[p15:23] ® Direction ratios of a line are the numbers which are proportional to the
+[p15:24]   direction cosines of a line.
+[p15:25] ® If l, m, n are the direction cosines and a, b, c are the direction ratios of a line
+[p15:26]   then
+[p15:27]                        a                          b                    c
+[p15:28]            l=      2       2   2
+[p15:29]                                    ;m=       2        2   2
+[p15:30]                                                               ;n=
+[p15:31]                 a +b +c                 a +b +c               a 2 + b2 + c2
+[p15:32] ® Skew lines are lines in space which are neither parallel nor intersecting.
+[p15:33]   They lie in different planes.
+[p15:34] ® Angle between skew lines is the angle between two intersecting lines
+[p15:35]   drawn from any point (preferably through the origin) parallel to each of the
+[p15:36]   skew lines.
+[p15:37] ® If l1, m1, n1 and l2, m2, n2 are the direction cosines of two lines; and θ is the
+[p15:38]   acute angle between the two lines; then
+[p15:39]                              cosθ = | l1l2 + m1m2 + n1n2 |
+[p16:0]   ® If a1, b1, c1 and a2, b2, c2 are the direction ratios of two lines and θ is the
+[p16:1]       acute angle between the two lines; then
+[p16:2]                                             a1 a2 + b1 b2 + c1 c2
+[p16:3]                          cosθ =
+[p16:4]                                      a12 + b12 + c12         a22 + b22 + c22
+[p16:5]   ® Vector equation of a line that passes through the given point
+[p16:6]                                                               r
+[p16:7]                                                                   whose position
+[p16:8]       vector is     and parallel to a given vector           is rr = ar + λ b .
+[p16:9]   ® Equation of a line through a point (x1, y1, z1) and having direction cosines l, m, n is
+[p16:10]     x − x1 y − y1 z − z1
+[p16:11]           =         =
+[p16:12]        l       m         n
+[p16:13]   ® The vector equation of a line which passes through two points whose position
+[p16:14]                                             r r
+[p16:15]                                  r r
+[p16:16]       vectors are     and     is r = a + λ (b − a ) .
+[p16:17]                                                     r    r         r          r   r   r
+[p16:18]   ® If θ is the acute angle between r = a1 + λ b1 and r = a2 + λ b2 , then
+[p16:19]                  r r
+[p16:20]                  b1 ⋅ b2
+[p16:21]       cos θ = r        r
+[p16:22]               | b1 | | b2 |
+[p16:23]           x − x1   y − y1   z − z1     x − x2   y − y2   z − z2
+[p16:24]   ® If           =        =        and        =        =
+[p16:25]             l1       m1       n1         l2       m2       n2
+[p16:26]       are the equations of two lines, then the acute angle between the two lines is
+[p16:27]       given by cos θ = |l1 l2 + m1 m2 + n1 n2 |.
+[p16:28]   ® Shortest distance between two skew lines is the line segment perpendicular
+[p16:29]       to both the lines.
+[p16:30]                                      r      r       r         r    r      r
+[p16:31]   ® Shortest distance between r = a1 + λ b1 and r = a2 + µ b2 is
+[p16:32]                                           r r          r    r
+[p16:33]                                          (b1 × b2 ) ⋅ (a2 – a1 )
+[p16:34]                                                 r r
+[p16:35]                                               | b1 × b2 |
+[p16:36]                                                    x − x1   y − y1   z − z1
+[p16:37]   ® Shortest distance between the lines:                  =        =        and
+[p16:38]                                                      a1       b1      c1
+[p16:39]        x − x2 y − y2   z − z2
+[p16:40]              =       =        is
+[p16:41]          a2     b2       c2
+[p17:0]                               x2 − x1       y2 − y1       z2 − z1
+[p17:1]                                  a1            b1            c1
+[p17:2]                                 a2            b2            c2
+[p17:3]                    (b1c2 − b2c1 ) 2 + (c1a2 − c2 a1 ) 2 + (a1b2 − a2b1 ) 2
+[p17:4]                                         r    r        r       r     r        r
+[p17:5] ® Distance between parallel lines r = a1 + λ b and r = a2 + µ b is
+[p17:6]                                    r r       r
+[p17:7]                                    b × (a2 − a1 )
+[p17:8]                                          r
+[p17:9]                                         |b |
+[p17:10]                                      —v —

@@ -1,0 +1,214 @@
+{
+ "checkpoint": "136",
+ "mode": "public",
+ "servedBuild": {
+  "origin": "http://localhost:36979/",
+  "dir": "dist",
+  "mode": "public",
+  "indexSha256": "ff8ccc59ae7e6fa412570fe599f30bea9d74c09b46ffb12ddf8d8213f39c0c1f",
+  "entryScripts": [
+   {
+    "path": "/assets/main-DrkCfg1U.js",
+    "sha256": "651464739a0753364e609c32c88cc41ac33e5887a78d87d061b4e7cc21993bfd"
+   }
+  ],
+  "evidence": {
+   "file": "dist.build-evidence.json",
+   "mode": "public",
+   "scanOk": true,
+   "draftSections": 293
+  },
+  "verifiedAt": "2026-12-15T01:27:10.049Z"
+ },
+ "artifacts": [
+  "ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+  "ncert_lemh1_s5_6_parametric_derivatives_lesson"
+ ],
+ "markers": 24,
+ "checks": {
+  "files": {
+   "dir": "dist",
+   "files": 72,
+   "bytes": 4389784,
+   "types": [
+    ".css",
+    ".html",
+    ".js",
+    ".ttf",
+    ".woff",
+    ".woff2"
+   ],
+   "hits": 0,
+   "hitsByKind": {},
+   "sample": []
+  },
+  "metadata": [
+   {
+    "url": "/",
+    "status": 200,
+    "contentType": "text/html",
+    "title": "Pragati — Mathematics Learning",
+    "description": "Pragati is a mathematics learning and practice platform aligned to current CBSE/NCERT Mathematics courses.",
+    "isSpaFallback": false,
+    "hits": []
+   },
+   {
+    "url": "/index.html",
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "title": "Pragati — Mathematics Learning",
+    "description": "Pragati is a mathematics learning and practice platform aligned to current CBSE/NCERT Mathematics courses.",
+    "isSpaFallback": false,
+    "hits": []
+   },
+   {
+    "url": "/concepts.html",
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "title": "Pragati — v0.77 visual exploration",
+    "description": null,
+    "isSpaFallback": false,
+    "hits": []
+   },
+   {
+    "url": "/robots.txt",
+    "status": 200,
+    "contentType": "text/html",
+    "title": "Pragati — Mathematics Learning",
+    "description": "Pragati is a mathematics learning and practice platform aligned to current CBSE/NCERT Mathematics courses.",
+    "isSpaFallback": true,
+    "hits": []
+   },
+   {
+    "url": "/sitemap.xml",
+    "status": 200,
+    "contentType": "text/html",
+    "title": "Pragati — Mathematics Learning",
+    "description": "Pragati is a mathematics learning and practice platform aligned to current CBSE/NCERT Mathematics courses.",
+    "isSpaFallback": true,
+    "hits": []
+   },
+   {
+    "url": "/manifest.webmanifest",
+    "status": 200,
+    "contentType": "text/html",
+    "title": "Pragati — Mathematics Learning",
+    "description": "Pragati is a mathematics learning and practice platform aligned to current CBSE/NCERT Mathematics courses.",
+    "isSpaFallback": true,
+    "hits": []
+   },
+   {
+    "url": "/site.webmanifest",
+    "status": 200,
+    "contentType": "text/html",
+    "title": "Pragati — Mathematics Learning",
+    "description": "Pragati is a mathematics learning and practice platform aligned to current CBSE/NCERT Mathematics courses.",
+    "isSpaFallback": true,
+    "hits": []
+   }
+  ],
+  "directRoutes": [
+   {
+    "url": "/?lesson=ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/?section=ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/#ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/#/learn/ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+    "status": 304,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/learn/ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/concepts.html?lesson=ncert_lemh1_s5_3_1_composite_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/?lesson=ncert_lemh1_s5_6_parametric_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/?section=ncert_lemh1_s5_6_parametric_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/#ncert_lemh1_s5_6_parametric_derivatives_lesson",
+    "status": 304,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/#/learn/ncert_lemh1_s5_6_parametric_derivatives_lesson",
+    "status": 304,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/learn/ncert_lemh1_s5_6_parametric_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/ncert_lemh1_s5_6_parametric_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   },
+   {
+    "url": "/concepts.html?lesson=ncert_lemh1_s5_6_parametric_derivatives_lesson",
+    "status": 200,
+    "domHits": [],
+    "lessonRoutes": [],
+    "pageErrors": []
+   }
+  ]
+ },
+ "problems": [],
+ "limit": "draft-isolation evidence for these payloads, not a security assessment; SECURITY_SCAN_NOT_EXECUTED",
+ "pass": true
+}

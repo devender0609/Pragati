@@ -1,0 +1,189 @@
+[p1:22] 8.2 Area under Simple Curves
+[p1:23] In the previous chapter, we have studied
+[p1:24] definite integral as the limit of a sum and
+[p1:25] how to evaluate definite integral using
+[p1:26] Fundamental Theorem of Calculus. Now,
+[p1:27] we consider the easy and intuitive way of
+[p1:28] finding the area bounded by the curve
+[p1:29] y = f (x), x-axis and the ordinates x = a and
+[p1:30] x = b. From Fig 8.1, we can think of area
+[p1:31] under the curve as composed of large
+[p1:32] number of very thin vertical strips. Consider
+[p1:33] an arbitrary strip of height y and width dx,
+[p1:34] then dA (area of the elementary strip) = ydx,
+[p1:35] where, y = f (x).                                                  Fig 8.1
+[p2:0]      This area is called the elementary area which is located at an arbitrary position
+[p2:1] within the region which is specified by some value of x between a and b. We can think
+[p2:2] of the total area A of the region between x-axis, ordinates x = a, x = b and the curve
+[p2:3] y = f (x) as the result of adding up the elementary areas of thin strips across the region
+[p2:4] PQRSP. Symbolically, we express
+[p2:5]            b         b         b
+[p2:6]     A = ∫ a dA = ∫ a ydx = ∫ a f ( x ) dx
+[p2:7]     The area A of the region bounded by
+[p2:8] the curve x = g (y), y-axis and the lines y = c,
+[p2:9] y = d is given by
+[p2:10]                d         d
+[p2:11]       A = ∫ c xdy = ∫ c g ( y) dy
+[p2:12] Here, we consider horizontal strips as shown in
+[p2:13] the Fig 8.2                                                          Fig 8.2
+[p2:14] Remark If the position of the curve under consideration is below the x-axis, then since
+[p2:15] f (x) < 0 from x = a to x = b, as shown in Fig 8.3, the area bounded by the curve, x-axis
+[p2:16] and the ordinates x = a, x = b come out to be negative. But, it is only the numerical
+[p2:17] value of the area which is taken into consideration. Thus, if the area is negative, we
+[p2:18]                                     b
+[p2:19] take its absolute value, i.e., ∫ f ( x ) dx .
+[p2:20]                                    a
+[p2:21]                                              Fig 8.3
+[p2:22] Generally, it may happen that some portion of the curve is above x-axis and some is
+[p2:23] below the x-axis as shown in the Fig 8.4. Here, A1 < 0 and A2 > 0. Therefore, the area
+[p2:24] A bounded by the curve y = f (x), x-axis and the ordinates x = a and x = b is given
+[p2:25] by A = | A1 | + A2.
+[p3:0]                                        Fig 8.4
+[p3:1] Example 1 Find the area enclosed by the circle x2 + y2 = a2.
+[p3:2] Solution From Fig 8.5, the whole area enclosed
+[p3:3] by the given circle
+[p3:4]      = 4 (area of the region AOBA bounded by
+[p3:5] the curve, x-axis and the ordinates x = 0 and
+[p3:6] x = a) [as the circle is symmetrical about both
+[p3:7] x-axis and y-axis]
+[p3:8]              a
+[p3:9]       = 4 ∫ 0 ydx (taking vertical strips)
+[p3:10]              a
+[p3:11]       = 4∫       a 2 − x 2 dx
+[p3:12]              0
+[p3:13] Since x2 + y2 = a2 gives        y = ± a2 − x2                   Fig 8.5
+[p3:14] As the region AOBA lies in the first quadrant, y is taken as positive. Integrating, we get
+[p3:15] the whole area enclosed by the given circle
+[p3:16]                                                   a
+[p3:17]                       x 2         a2       x
+[p3:18]                     4
+[p3:19]                    =    a − x 2
+[p3:20]                                  +    sin –1 
+[p3:21]                       2           2        a 0
+[p3:22]                                                       a2   π 
+[p3:23]                                                              = πa
+[p3:24]                                                                      2
+[p3:25]                    =                              = 4
+[p3:26]                                                       2   2
+[p4:0] Alternatively, considering horizontal strips as shown in Fig 8.6, the whole area of the
+[p4:1] region enclosed by circle
+[p4:2]            a               a
+[p4:3]     = 4 ∫ xdy = 4 ∫            a 2 − y 2 dy            (Why?)
+[p4:4]            0              0
+[p4:5]                                           a
+[p4:6]        y 2        a2       y
+[p4:7]     = 4  a − y2 +    sin −1 
+[p4:8]        2          2        a 0
+[p4:9]     =
+[p4:10]           a2 π
+[p4:11]     = 4        = πa 2
+[p4:12]           2 2
+[p4:13]                                                                              Fig 8.6
+[p4:14]                                                  x2  y2
+[p4:15] Example 2 Find the area enclosed by the ellipse 2 + 2 = 1
+[p4:16]                                                 a    b
+[p4:17] Solution From Fig 8.7, the area of the region ABA′B′A bounded by the ellipse
+[p4:18]            area of the region AOBA in the first quadrant bounded 
+[p4:19]     = 4                                                          
+[p4:20]            by the curve, x − axis and the ordinates x = 0, x = a 
+[p4:21]            (as the ellipse is symmetrical about both x-axis and y-axis)
+[p4:22]            a
+[p4:23]     = 4 ∫ 0 ydx (taking verticalstrips)
+[p4:24]           x2 y 2                    b 2
+[p4:25]     Now     2
+[p4:26]               + 2 = 1 gives y = ±       a − x 2 , but as the region AOBA lies in the first
+[p4:27]           a b                       a
+[p4:28] quadrant, y is taken as positive. So, the required area is
+[p4:29]            ab
+[p4:30]     = 4∫ 0         a 2 − x 2 dx
+[p4:31]                a
+[p4:32]                                               a
+[p4:33]      4b  x 2 2 a 2 –1 x 
+[p4:34]     =  a − x + sin  (Why?)
+[p4:35]      a 2       2      a 0
+[p4:36]         4b  a    a2  −1 
+[p4:37]                                
+[p4:38]     =       × 0 + sin 1 − 0 
+[p4:39]         a  2    2       
+[p4:40]      4b a 2 π
+[p4:41]    =          = π ab
+[p4:42]      a 2 2                                                                   Fig 8.7
+[p5:0] Alternatively, considering horizontal strips as
+[p5:1] shown in the Fig 8.8, the area of the ellipse is
+[p5:2]                            b
+[p5:3]                         a
+[p5:4]       = 4 ∫ xdy = 4
+[p5:5]              b
+[p5:6]                         b ∫0
+[p5:7]                              b2 − y 2 dy (Why?)
+[p5:8]             0
+[p5:9]       =
+[p5:10]         4 a  b       b2                                          Fig 8.8
+[p5:11]       = b  2   × 0 +    sin –1 1 − 0 
+[p5:12]                     2           
+[p5:13]           4a b 2 π
+[p5:14]       =            = πab
+[p5:15]            b 2 2
+[p5:16]                                          EXERCISE 8.1
+[p5:17]                                                                   x2 y2
+[p5:18]   1. Find the area of the region bounded by the ellipse             + =1 .
+[p5:19]                                                                   16 9
+[p5:20]                                                         x2 y2
+[p5:21]   2. Find the area of the region bounded by the ellipse   + =1 .
+[p5:22]                                                         4  9
+[p5:23] Choose the correct answer in the following Exercises 3 and 4.
+[p5:24]   3. Area lying in the first quadrant and bounded by the circle x2 + y2 = 4 and the lines
+[p5:25]      x = 0 and x = 2 is
+[p5:26]                             π                   π                 π
+[p5:27]       (A) π                    (B)        (C)                (D)
+[p5:28]                             2                   3                 4
+[p5:29]                                               2
+[p5:30]   4. Area of the region bounded by the curve y = 4x, y-axis and the line y = 3 is
+[p5:31]                                      9                        9                9
+[p5:32]       (A) 2                    (B)                   (C)              (D)
+[p5:33]                                      4                        3                2
+[p5:34]                                  Miscellaneous Examples
+[p5:35] Example 3 Find the area of the region bounded by the line y = 3x + 2, the x-axis and
+[p5:36] the ordinates x = –1 and x = 1.
+[p6:0] Solution As shown in the Fig 8.9, the line
+[p6:1]                                              −2
+[p6:2] y = 3x + 2 meets x-axis at x =                  and its graph
+[p6:3]                                               3
+[p6:4] lies below x-axis for                                  and above
+[p6:5] x-axis for                     .
+[p6:6] The required area = Area of the region ACBA +
+[p6:7] Area of the region ADEA
+[p6:8]                        −2
+[p6:9]                                               1
+[p6:10]               =   ∫   −1
+[p6:11]                         3 (3 x + 2)dx +
+[p6:12]                                             ∫ −2 (3 x + 2)dx                      Fig 8.9
+[p6:13]                                               3
+[p6:14]                                    −2
+[p6:15]                                                              1
+[p6:16]                  3x 2      3  3x 2         1 25 13
+[p6:17]               =       + 2x +       + 2x = +    =
+[p6:18]                  2         −1  2        −2 6 6   3
+[p6:19]                                                              3
+[p6:20] Example 4 Find the area bounded by
+[p6:21] the curve y = cos x between x = 0 and
+[p6:22] x = 2π.
+[p6:23] Solution From the Fig 8.10, the required
+[p6:24] area = area of the region OABO + area
+[p6:25] of the region BCDB + area of the region
+[p6:26] DEFD.
+[p6:27]                                                                               Fig 8.10
+[p6:28] Thus, we have the required area
+[p6:29]           π                    3π
+[p6:30]                                                         2π
+[p6:31]     = ∫ cos x dx + ∫ π cos x dx + ∫ 3π cos x dx
+[p6:32]           2                     2
+[p6:33]           0
+[p6:34]                                2                        2
+[p6:35]                   π             3π
+[p6:36]                                                   2π
+[p6:37]     = [sin x ]0 + [            ]        + [sin x ] 3π
+[p6:38]                   2
+[p6:39]                           sin x π2
+[p6:40]                                 2                  2
+[p6:41]     =1+2+1=4

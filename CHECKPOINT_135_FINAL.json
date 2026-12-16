@@ -1,0 +1,132 @@
+{
+ "checkpoint": "135",
+ "version": "0.84.0-c12.27-calculus-pilot-hardening",
+ "verdict": "CLASS_12_CALCULUS_PILOT_HARDENED — AWAITING_NEXT_AUTHORING_AUTHORIZATION",
+ "qualifiers": [
+  "three-unit calculus pilot only",
+  "29 authored draft canonical units overall",
+  "Chapter 5 coverage 3/10",
+  "limited expression and reasoning architecture",
+  "general symbolic mathematics remains unsupported",
+  "broader arithmetic consolidation remains incomplete",
+  "AI instructional review only",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "remaining 57 units not authorized"
+ ],
+ "security": "SECURITY_SCAN_NOT_EXECUTED",
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_CALCULUS_PILOT_HARDENING (C12-Q19)",
+ "authoredUnits": [],
+ "defects": {
+  "reproduced": 9,
+  "corrected": 9,
+  "ids": [
+   "D135-01",
+   "D135-02",
+   "D135-03",
+   "D135-04",
+   "D135-05",
+   "D135-06",
+   "D135-07",
+   "D135-08",
+   "D135-09"
+  ]
+ },
+ "aiReview": {
+  "file": "class12-source/CLASS12_CALCULUS_AI_REVIEW.c12_27.json",
+  "findings": 5,
+  "MAJOR": 3,
+  "MINOR": 2,
+  "corrected": 5,
+  "supersedes": [
+   "AIR26-CTY02-2"
+  ],
+  "notHumanReview": true
+ },
+ "controls": {
+  "math": {
+   "total": 23,
+   "detected": 22,
+   "equivalentMutant": [
+    "H05"
+   ]
+  },
+  "graph": {
+   "total": 19,
+   "detected": 19
+  },
+  "renderer": {
+   "total": 7,
+   "detected": 7
+  }
+ },
+ "coverage": {
+  "canonicalUnits": 86,
+  "authoredDraft": 29,
+  "notStarted": 57,
+  "distinctArtifacts": 32,
+  "chapter5": "3/10",
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0
+ },
+ "granularity": "Granularity question C12-Q4 stays OPEN.",
+ "browser": {
+  "buildIndex": "37276f455396",
+  "chrome": [
+   160,
+   0
+  ],
+  "firefox": [
+   160,
+   0
+  ],
+  "webkit": [
+   160,
+   0
+  ],
+  "chapter5AllWidths": [
+   15,
+   0
+  ],
+  "screenshotsInspected": true,
+  "glyphMissingOnlyPositiveControls": true,
+  "familiesWithNoFigure": 0
+ },
+ "publicBuild": {
+  "index": "10c769305df7",
+  "drafts": 291,
+  "found": 0,
+  "adversarial": "9/9",
+  "previewControl": "291/291",
+  "calculusBundleScanProblems": 0
+ },
+ "evidence": {
+  "bundle": "pragati-c12_27-calculus-pilot-EVIDENCE.zip",
+  "bytes": 55635675,
+  "sha256": "135f9118a31d6389280f1e6e2dfba813e18efa1d398b3e588360b14cbfac2a62",
+  "files": 414,
+  "linkedC1227": 414,
+  "cumulative": 3360,
+  "previousBundlesReferenced": [
+   "pragati-c12_26-calculus-pilot-EVIDENCE-1.zip",
+   "pragati-c12_26-calculus-pilot-EVIDENCE-2.zip"
+  ]
+ },
+ "stageArchive": {
+  "file": "pragati-c12_27-calculus-model-HARDENED.zip",
+  "bytes": 51396460,
+  "sha256": "693c360a0e32bc58cd4e63d8f33cc7076ac9a97a07a4520c9135816f749962ef",
+  "note": "internal Stage A checkpoint; not delivered"
+ },
+ "next": "owner authorization naming units; recommended CTY-04 with CTY-09 (docs/CALCULUS_CHAPTER5_PROPOSAL.md); do not begin without it",
+ "finalGate": {
+  "testFiles": 196,
+  "tests": 4015,
+  "failures": 0,
+  "skipped": 0,
+  "suiteExit": 0,
+  "manifestVerifiedBeforeAndAfter": true
+ }
+}

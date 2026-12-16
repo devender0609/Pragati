@@ -1,0 +1,76 @@
+// Reproduction script, checkpoint 131 (c12.23). It was run once against the UNMODIFIED c12.22 tree (paths below point at that fresh
+// extraction); its output is qa-results/c12_23-matrices/REPRODUCTION_c12_22_RUNTIME.json. It is evidence, not part of the build or the test suite.
+/* eslint-disable */
+// Runs against the UNMODIFIED c12.22 matrix.ts / exactRational.ts (fresh extraction).
+import * as M from '/home/claude/w131/pragati/src/curriculum/matrix';
+import { rSumOfProducts, exact } from '/home/claude/w131/pragati/src/curriculum/exactRational';
+import { legacyApproximateRational } from '/home/claude/w131/pragati/src/curriculum/coordinateGeometry';
+type R = { case: string; outcome: string };
+const out: R[] = [];
+const run = (name: string, f: () => unknown) => {
+  try { const v = f(); out.push({ case: name, outcome: 'RETURNED ' + JSON.stringify(v, (_k, x) => (typeof x === 'bigint' ? `${x}n` : x === undefined ? '<undefined>' : x)).slice(0, 160) }); }
+  catch (e) { const er = e as { name?: string; code?: string; message?: string }; out.push({ case: name, outcome: `THREW ${er.name}${er.code ? ' ' + er.code : ''}: ${String(er.message).slice(0, 110)}` }); }
+};
+/* eslint-disable no-sparse-arrays */
+const holeRow = [[1, 2], , [5, 6]] as unknown as number[][];
+run('outer array with a missing row: matrix([[1,2], <hole>, [5,6]])', () => M.matrix(holeRow));
+run('inner row with a missing entry: matrix([[1, <hole>, 3]])', () => M.matrix([[1, , 3]] as unknown as number[][]));
+run('matrix([[1, <hole>, 3], [4, 5, 6]]) then entry(1,2)', () => { const A = M.matrix([[1, , 3], [4, 5, 6]] as unknown as number[][]); return M.entry(A, 1, 2); });
+run('matrix([null])', () => M.matrix([null] as unknown as number[][]));
+run('matrix([undefined])', () => M.matrix([undefined] as unknown as number[][]));
+run('non-array row: matrix([[1,2], "ab"])', () => M.matrix([[1, 2], 'ab'] as unknown as number[][]));
+run('non-array row object with length: matrix([[1,2], {length:2}])', () => M.matrix([[1, 2], { length: 2 }] as unknown as number[][]));
+run('empty row: matrix([[1],[]])', () => M.matrix([[1], []]));
+run('ragged rows: matrix([[1,2],[3]])', () => M.matrix([[1, 2], [3]]));
+run('matrixFromRule(2, 2, rule returning undefined)', () => M.matrixFromRule(2, 2, () => undefined as unknown as number));
+// hand-built structures given to OLDER operations (no validation before c12.23)
+const forgedSparse = { kind: 'matrix', rows: 2, cols: 2, entries: [[{ num: 1, den: 1 }, { num: 2, den: 1 }], [{ num: 3, den: 1 }]] } as unknown as M.Matrix;
+const forgedGood = M.matrix([[1, 2], [3, 4]]);
+run('add(forged ragged 2x2, valid 2x2)', () => M.add(forgedSparse, forgedGood));
+run('classify(forged ragged)', () => M.classify(forgedSparse));
+run('matricesEqual(forged ragged, valid)', () => M.matricesEqual(forgedSparse, forgedGood));
+const holeEntries = { kind: 'matrix', rows: 1, cols: 3, entries: [[{ num: 1, den: 1 }, , { num: 3, den: 1 }]] } as unknown as M.Matrix;
+run('multiply(forged sparse 1x3, valid 3x1)', () => M.multiply(holeEntries, M.matrix([[1], [1], [1]])));
+run('transpose(forged sparse 1x3)', () => M.transpose(holeEntries));
+run('scale(2, forged sparse 1x3)', () => M.scale(2, holeEntries));
+run('negate(forged ragged)', () => M.negate(forgedSparse));
+run('row(forged sparse 1x3, 1)', () => M.row(holeEntries, 1));
+const forgedLie = { kind: 'matrix', rows: 1, cols: 1, entries: [[{ num: 1, den: 1 }, { num: 9, den: 1 }]] } as unknown as M.Matrix;
+run('add(forged: claims 1x1, holds 1x2, valid 1x1)', () => M.add(forgedLie, M.matrix([[1]])));
+run('classify(forged unnormalized {2,4})', () => M.classify({ kind: 'matrix', rows: 1, cols: 1, entries: [[{ num: 2, den: 4 }]] } as unknown as M.Matrix));
+const sym = M.symbolicMatrix([[M.lin(0, { x: 1 }), 2], [3, 4]]) as unknown as M.Matrix;
+run('add(symbolic, numeric)', () => M.add(sym, forgedGood));
+run('classify(symbolic)', () => M.classify(sym));
+run('multiply(symbolic, numeric)', () => M.multiply(sym, forgedGood));
+// orders
+for (const [n, o] of [['zero', { rows: 0, cols: 2 }], ['negative', { rows: -1, cols: 2 }], ['fraction', { rows: 1.5, cols: 2 }], ['NaN', { rows: NaN, cols: 2 }], ['Infinity', { rows: Infinity, cols: 2 }], ['unsafe', { rows: 2 ** 60, cols: 2 }]] as const)
+  run(`productOrder(${n} order, {rows:2, cols:3})`, () => M.productOrder(o as M.Order, { rows: 2, cols: 3 }));
+run('productOrder(malformed order {}, {})', () => M.productOrder({} as M.Order, {} as M.Order));
+run('sameOrder(NaN order, NaN order)', () => M.sameOrder({ rows: NaN, cols: 1 }, { rows: NaN, cols: 1 }));
+run('sameOrder({rows:0,cols:0},{rows:0,cols:0})', () => M.sameOrder({ rows: 0, cols: 0 }, { rows: 0, cols: 0 }));
+// immutability
+run('mutate input after construction', () => { const raw = [[1, 2]]; const A = M.matrix(raw); raw[0][0] = 99; return M.bracketForm(A); });
+run('mutate input Rational after construction', () => { const r = { num: 1, den: 2 }; const A = M.matrix([[r]]); r.num = 7; return M.bracketForm(A); });
+run('mutate returned row array', () => { 'use strict'; const A = M.matrix([[1, 2]]); (A.entries[0] as unknown as number[]).push(3 as never); return M.bracketForm(A); });
+run('mutate returned entry', () => { const A = M.matrix([[1, 2]]); (A.entries[0][0] as { num: number }).num = 5; return M.bracketForm(A); });
+run('row() result mutable?', () => { const A = M.matrix([[1, 2]]); const r = M.row(A, 1); (r as unknown[]).push(0); return Object.isFrozen(r); });
+run('symbolicMatrix frozen?', () => { const S = M.symbolicMatrix([[1, 2]]); return [Object.isFrozen(S), Object.isFrozen(S.entries)]; });
+run('transposeSymbolic frozen?', () => { const S = M.transposeSymbolic(M.symbolicMatrix([[1, 2]])); return [Object.isFrozen(S), Object.isFrozen(S.entries)]; });
+// provenance through older wrappers
+const approx = legacyApproximateRational(2.6, 1);
+run('matrix([[approx]])', () => M.matrix([[approx]]));
+run('matrixFromRule(1,1,()=>approx)', () => M.matrixFromRule(1, 1, () => approx));
+run('scale(approx, I2)', () => M.scale(approx, M.identityMatrix(2)));
+run('qMul(approx, 1) (legacy wrapper)', () => M.qMul(approx, M.q(1)));
+run('qAdd(approx, 0) then matrix([[result]])', () => M.matrix([[M.qAdd(approx, M.q(0))]]));
+run('lin(approx) (symbolic constant)', () => M.lin(approx));
+const forgedApprox = { kind: 'matrix', rows: 1, cols: 1, entries: [[approx]] } as unknown as M.Matrix;
+run('add(forged approx, [[0]])', () => M.add(forgedApprox, M.matrix([[0]])));
+run('classify(forged approx)', () => M.classify(forgedApprox));
+run('matricesEqual(forged approx, itself)', () => M.matricesEqual(forgedApprox, forgedApprox));
+// rSumOfProducts
+run('rSumOfProducts sparse array [<hole>, [1,1]]', () => rSumOfProducts([, [exact(1), exact(1)]] as unknown as Array<[never, never]>));
+run('rSumOfProducts sparse pair [[1, <hole>]]', () => rSumOfProducts([[exact(1), ,]] as unknown as Array<[never, never]>));
+run('rSumOfProducts with approx factor', () => rSumOfProducts([[approx, exact(1)]]));
+run('rSumOfProducts with negative denominator {1,-2}', () => rSumOfProducts([[{ num: 1, den: -2 }, exact(2)]]));
+console.log(JSON.stringify(out, null, 1));

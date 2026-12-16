@@ -1,0 +1,25 @@
+{
+  "checkpoint": "135",
+  "file": "src/curriculum/__tests__/v0840C1227CalculusHardening.test.ts",
+  "seed": 20261214,
+  "families": {
+    "nestedQuotients": "random trees of depth 1–3 over (x − r), r ∈ [−4, 4], and constants 1–5, with + × ÷; exclusions checked against a test-local strict BigInt evaluator on a grid of quarters in [−5, 5]",
+    "intermediate": "400 random trees of depth 1–4 over x and constants including ±(2⁵³ − 1) and 2⁴⁰, evaluated at integers −3…3, against the test-local evaluator",
+    "floor": "600 rationals including ±(2⁵³ − 1)/1 and /2",
+    "zeroFactor": "60 products 0·k/(x − r)"
+  },
+  "counts": {
+    "compositionTransformations": 3,
+    "floorCases": 600,
+    "formattingCases": 19,
+    "frozenRecords": 10,
+    "intermediateExpressions": 400,
+    "limitDistinctions": 15,
+    "nestedQuotients": 248,
+    "nestedRefused": 2,
+    "piecewiseValidation": 14,
+    "validationCases": 99,
+    "zeroFactor": 60
+  },
+  "note": "Bounded generated families and hand-derived fixtures; not a proof over arbitrary real functions. c12.26 families (300 rational, 200 polynomial, 150 step, 120 piecewise-linear) remain in v0840C1226CalculusModel.test.ts."
+}

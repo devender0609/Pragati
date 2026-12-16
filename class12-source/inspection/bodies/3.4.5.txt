@@ -1,0 +1,130 @@
+[p17:9] 3.4.5 Multiplication of matrices
+[p17:10] Suppose Meera and Nadeem are two friends. Meera wants to buy 2 pens and 5 story
+[p17:11] books, while Nadeem needs 8 pens and 10 story books. They both go to a shop to
+[p17:12] enquire about the rates which are quoted as follows:
+[p17:13]                          Pen – ` 5 each, story book – ` 50 each.
+[p17:14]      How much money does each need to spend? Clearly, Meera needs ` (5 × 2 + 50 × 5)
+[p17:15] that is ` 260, while Nadeem needs (8 × 5 + 50 × 10) `, that is ` 540. In terms of matrix
+[p17:16] representation, we can write the above information as follows:
+[p17:17]   Requirements Prices per piece (in Rupees) Money needed (in Rupees)
+[p17:18]      2 5                          5                       5 × 2 + 5 × 50   260 
+[p17:19]       8 10                         50                     8 × 5 + 10 × 50 =  540 
+[p17:20]                                                                                  
+[p17:21]     Suppose that they enquire about the rates from another shop, quoted as follows:
+[p17:22]                         pen – ` 4 each, story book – ` 40 each.
+[p17:23]     Now, the money required by Meera and Nadeem to make purchases will be
+[p17:24] respectively ` (4 × 2 + 40 × 5) = ` 208 and ` (8 × 4 + 10 × 40) = ` 432
+[p18:0]   Again, the above information can be represented as follows:
+[p18:1]  Requirements Prices per piece (in Rupees) Money needed (in Rupees)
+[p18:2]       2 5                             4                         4 × 2 + 40 × 5   208
+[p18:3]        8 10                            40                       8 × 4 + 10 × 4 0 =  432 
+[p18:4]                                                                                         
+[p18:5]    Now, the information in both the cases can be combined and expressed in terms of
+[p18:6] matrices as follows:
+[p18:7]  Requirements Prices per piece (in Rupees) Money needed (in Rupees)
+[p18:8]       2 5                         5 4                     5 × 2 + 5 × 50 4 × 2 + 40 × 5 
+[p18:9]        8 10                       50 40                   8 × 5 + 10 × 5 0 8 × 4 + 10 × 4 0
+[p18:10]                                                                                            
+[p18:11]                                                                 260 208 
+[p18:12]                                                              =          
+[p18:13]                                                                 540 432 
+[p18:14]      The above is an example of multiplication of matrices. We observe that, for
+[p18:15] multiplication of two matrices A and B, the number of columns in A should be equal to
+[p18:16] the number of rows in B. Furthermore for getting the elements of the product matrix,
+[p18:17] we take rows of A and columns of B, multiply them element-wise and take the sum.
+[p18:18] Formally, we define multiplication of matrices as follows:
+[p18:19]      The product of two matrices A and B is defined if the number of columns of A is
+[p18:20] equal to the number of rows of B. Let A = [aij] be an m × n matrix and B = [bjk] be an
+[p18:21] n × p matrix. Then the product of the matrices A and B is the matrix C of order m × p.
+[p18:22] To get the (i, k)th element cik of the matrix C, we take the ith row of A and kth column
+[p18:23] of B, multiply them elementwise and take the sum of all these products. In other words,
+[p18:24] if A = [aij]m × n, B = [bjk]n × p, then the ith row of A is [ai1 ai2 ... ain] and the kth column of
+[p18:25]       b1k 
+[p18:26]      b                                                               n
+[p18:27]       .2 k 
+[p18:28] B is  .  , then cik = ai1 b1k + ai2 b2k + ai3 b3k + ... + ain bnk = ∑    aij b jk .
+[p18:29]                                                                       j =1
+[p18:30]       .
+[p18:31]      b 
+[p18:32]       nk 
+[p18:33]     The matrix C = [cik]m × p is the product of A and B.
+[p18:34]                                            2 7
+[p18:35]                         1 −1 2                  
+[p18:36]     For example, if C = 
+[p18:37]                           0 3 4  and D =  −1 1  , then the product CD is defined
+[p18:38]                                          5 − 4
+[p19:0]                                 2 7
+[p19:1]                      1 −1 2         
+[p19:2] and is given by CD =          −1 1  . This is a 2 × 2 matrix in which each
+[p19:3]                       0 3 4  
+[p19:4]                                 5 − 4
+[p19:5] entry is the sum of the products across some row of C with the corresponding entries
+[p19:6] down some column of D. These four computations are
+[p19:7]                13 −2 
+[p19:8]      Thus CD =       
+[p19:9]                17 −13
+[p19:10]                            6 9         2 6 0 
+[p19:11] Example 12 Find AB, if A =     and B =       .
+[p19:12]                            2 3         7 9 8 
+[p19:13] Solution The matrix A has 2 columns which is equal to the number of rows of B.
+[p19:14] Hence AB is defined. Now
+[p19:15]            6(2) + 9(7) 6(6) + 9(9) 6(0) + 9(8) 
+[p19:16]      AB =                                      
+[p19:17]            2(2) + 3(7) 2(6) + 3(9) 2(0) + 3(8) 
+[p19:18]          12 + 63 36 + 81 0 + 72     75 117 72 
+[p19:19]         =                        =            
+[p19:20]           4 + 21 12 + 27 0 + 24     25 39 24 
+[p20:0] Remark If AB is defined, then BA need not be defined. In the above example, AB is
+[p20:1] defined but BA is not defined because B has 3 column while A has only 2 (and not 3)
+[p20:2] rows. If A, B are, respectively m × n, k × l matrices, then both AB and BA are defined
+[p20:3] if and only if n = k and l = m. In particular, if both A and B are square matrices of the
+[p20:4] same order, then both AB and BA are defined.
+[p20:5] Non-commutativity of multiplication of matrices
+[p20:6] Now, we shall see by an example that even if AB and BA are both defined, it is not
+[p20:7] necessary that AB = BA.
+[p20:8]                                        2 3
+[p20:9]                    1 −2 3
+[p20:10] Example 13 If A =          and B =  4 5 , then find AB, BA. Show that
+[p20:11]                   − 4 2 5            2 1
+[p20:12] AB ≠ BA.
+[p20:13] Solution Since A is a 2 × 3 matrix and B is 3 × 2 matrix. Hence AB and BA are both
+[p20:14] defined and are matrices of order 2 × 2 and 3 × 3, respectively. Note that
+[p20:15]                              2 3
+[p20:16]                1 −2     3            2−8+6        3 − 10 + 3   0 − 4 
+[p20:17]          AB =                4 5    =                          =     3 
+[p20:18]               − 4 2     5            −8 + 8 + 10 −12 + 10 + 5 10
+[p20:19]                              2 1 
+[p20:20]                2 3                 2 − 12 − 4 + 6 6 + 15  −10 2 21
+[p20:21]                       1 −2 3                                          
+[p20:22] and      BA =  4 5            =  4 − 20 −8 + 10 12 + 25 = −16 2 37 
+[p20:23]                         −4 2 5 
+[p20:24]                2 1              2 − 4 − 4 + 2  6 + 5   −2 −2 11 
+[p20:25] Clearly AB ≠ BA
+[p20:26]     In the above example both AB and BA are of different order and so AB ≠ BA. But
+[p20:27] one may think that perhaps AB and BA could be the same if they were of the same
+[p20:28] order. But it is not so, here we give an example to show that even if AB and BA are of
+[p20:29] same order they may not be same.
+[p20:30]                   1 0           0 1               0 1
+[p20:31] Example 14 If A =       and B =      , then AB =       .
+[p20:32]                    0 −1         1 0               −1 0 
+[p20:33]                         0 −1
+[p20:34] and             BA =           . Clearly AB ≠ BA.
+[p20:35]                        1 0 
+[p20:36] Thus matrix multiplication is not commutative.
+[p21:0]  ANote This does not mean that AB ≠ BA for every pair of matrices A, B for
+[p21:1]  which AB and BA, are defined. For instance,
+[p21:2]         1 0         3 0                       3 0
+[p21:3]  If A =       , B=        , then AB = BA =         
+[p21:4]         0 2         0 4                       0 8 
+[p21:5]  Observe that multiplication of diagonal matrices of same order will be commutative.
+[p21:6] Zero matrix as the product of two non zero matrices
+[p21:7]     We know that, for real numbers a, b if ab = 0, then either a = 0 or b = 0. This need
+[p21:8] not be true for matrices, we will observe this through an example.
+[p21:9]                             0 −1         3 5 
+[p21:10] Example 15 Find AB, if A =       and B =     .
+[p21:11]                            0 2           0 0 
+[p21:12]                            0 −1   3 5   0 0 
+[p21:13] Solution We have AB =                  =       .
+[p21:14]                           0 2  0 0  0 0 
+[p21:15]     Thus, if the product of two matrices is a zero matrix, it is not necessary that one of
+[p21:16] the matrices is a zero matrix.

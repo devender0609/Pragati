@@ -1,0 +1,448 @@
+{
+ "chapter": 5,
+ "file": "lemh105.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120",
+ "pages": {
+  "1": {
+   "meaning": "§5.1 introduction; §5.2 continuity opens with the step function f(x) = 1 if x ≤ 0, 2 if x > 0.",
+   "decorative": [
+    "portrait: Sir Issac Newton (1642-1727) — caption spelling as printed"
+   ],
+   "figures": {
+    "Fig 5.1": {
+     "labels": "axes X′OX, Y′OY, origin O; label y = f(x); left ray at height 1 ending in a FILLED dot at (0,1); right ray at height 2 starting from an OPEN circle at (0,2)",
+     "relationship": "left limit 1 = f(0), right limit 2: jump discontinuity at 0"
+    }
+   },
+   "notation": {
+    "PIECE": "brace with two cases: 1, if x ≤ 0; 2, if x > 0"
+   }
+  },
+  "2": {
+   "meaning": "Second informal example f(x) = 1 if x ≠ 0, 2 if x = 0; Definition 1 (continuity at c: lim_{x→c} f(x) = f(c)); point of discontinuity.",
+   "figures": {
+    "Fig 5.2": {
+     "labels": "axes with O; horizontal line y = 1 with arrowheads both ends and an OPEN circle at (0,1); isolated FILLED dot labelled (0,2)",
+     "relationship": "both one-sided limits 1 but f(0) = 2: removable discontinuity"
+    }
+   },
+   "notation": {
+    "PIECE": "brace: 1, if x ≠ 0; 2, if x = 0",
+    "LIM": "lim with subscript x → c under 'lim'"
+   }
+  },
+  "3": {
+   "meaning": "Examples 1-4 (2x + 3 at 1; x² at 0; |x| at 0 via one-sided limits; x³ + 3 / 1 discontinuous at 0).",
+   "notation": {
+    "LIM": "subscripts x → 1, x → 0, x → 0⁻, x → 0⁺ (signs as superscripts on 0)",
+    "EXP": "x², 0², x³ genuine powers",
+    "PIECE": "|x| as −x if x < 0, x if x ≥ 0; Example 4 x³ + 3 if x ≠ 0, 1 if x = 0"
+   }
+  },
+  "4": {
+   "meaning": "Example 4 solution; Examples 5-6 (constant and identity continuous); Definition 2 (continuous function); endpoint continuity via one-sided limits; singleton domain remark.",
+   "notation": {
+    "LIM": "x → 0, x → c, x → a⁺, x → b⁻; remark that lim_{x→a⁻} and lim_{x→b⁺} make no sense",
+    "EXP": "(x³ + 3), 0³ + 3 = 3"
+   }
+  },
+  "5": {
+   "meaning": "Example 7 (|x| continuous everywhere); Example 8 (x³ + x² − 1); Example 9 (1/x continuous on its domain).",
+   "notation": {
+    "PIECE": "|x| brace −x if x < 0, x if x ≥ 0",
+    "LIM": "x → c throughout",
+    "EXP": "x³ + x² − 1, c³ + c² − 1"
+   }
+  },
+  "6": {
+   "meaning": "Infinity explained via 1/x near 0: Table 5.1 (right), Table 5.2 (left); lim_{x→0⁺} = +∞, lim_{x→0⁻} = −∞ (not real numbers); Fig 5.3.",
+   "layouts": {
+    "L-5.TABLES": "Table 5.1 x: 1, 0.3, 0.2, 0.1 = 10⁻¹, 0.01 = 10⁻², 0.001 = 10⁻³, 10⁻ⁿ; f(x): 1, 3.333…, 5, 10, 100 = 10², 1000 = 10³, 10ⁿ. Table 5.2 x: −1, −0.3, −0.2, −10⁻¹, −10⁻², −10⁻³, −10⁻ⁿ; f(x): −1, −3.333…, −5, −10, −10², −10³, −10ⁿ (read at 300 dpi)"
+   },
+   "figures": {
+    "Fig 5.3": {
+     "labels": "axes X′OX, Y′OY with O; positive y ticks 1, 2, 3; first-quadrant branch through (1/3,3), (1/2,2), (1,1), (2,1/2) with dotted drop lines; third-quadrant branch through (−2,−½), (−1,−1), (−½,−2) and a point labelled '(−1/3,3)'; negative y-axis tick labels read as 1, 2, 3 with a short horizontal stroke before 1 and 2 that is indistinguishable from the tick mark — whether a minus sign is printed cannot be decided from the page (c12.13 audit, 300 dpi)",
+     "relationship": "graph of the reciprocal function: unbounded above as x → 0⁺, below as x → 0⁻",
+     "auditC1213": "corrected: c12.12 stated the negative ticks were printed without minus signs; the 300 dpi crop shows the stroke/tick ambiguity, so that part is downgraded to an unresolved ambiguity"
+    }
+   },
+   "notation": {
+    "LIM": "x → 0⁺ and x → 0⁻ subscripts"
+   },
+   "findings": [
+    "ERR-19: Fig 5.3, folio 109 — the third-quadrant point is labelled (−1/3,3); it must be (−1/3,−3) (printed labelling error; the curve and the point are drawn below the axis). The negative y-axis tick labels (−1, −2, −3) are AMBIGUOUS on the page (minus sign vs tick stroke) and are not claimed as an error (c12.13 audit)"
+   ]
+  },
+  "7": {
+   "meaning": "Example 10 (x + 2 if x ≤ 1, x − 2 if x > 1: discontinuous only at 1); Example 11 (adds f(1) = 0: discontinuous only at 1).",
+   "figures": {
+    "Fig 5.4": {
+     "labels": "axes X′OX, Y′OY, O; x-ticks −3, −2, −1, 1, 2, 3; line y = x + 2 ending in a FILLED dot labelled (1, 3); line y = x − 2 starting from an OPEN circle labelled (1, −1)",
+     "relationship": "f(1) = 3 equals the left limit; right limit −1: jump at x = 1"
+    },
+    "Fig 5.5": {
+     "labels": "same axes and ticks; line y = x + 2 ending in an OPEN circle at (1, 3); line y = x − 2 starting from an OPEN circle at (1, −1); NO point is drawn for the value f(1) = 0 (read at 300 dpi)",
+     "relationship": "both one-sided limits differ from each other and from f(1)"
+    }
+   },
+   "notation": {
+    "PIECE": "Example 10 two-case brace; Example 11 three-case brace x + 2 if x < 1; 0 if x = 1; x − 2 if x > 1",
+    "LIM": "x → c, x → 1⁻, x → 1⁺"
+   },
+   "findings": [
+    "ERR-20: Fig 5.5, folio 110 — the graph omits the isolated point (1, 0) defined by f(1) = 0 in Example 11 (both endpoints drawn open, no filled dot on the axis); a figure omission, not a text error"
+   ]
+  },
+  "8": {
+   "meaning": "Example 12 (x + 2 for x < 0, −x + 2 for x > 0: continuous on its domain R − {0}); Example 13 (x if x ≥ 0, x² if x < 0) cases 1-2.",
+   "figures": {
+    "Fig 5.6": {
+     "labels": "axes with O; x-ticks −3, −2, −1, 1, 2, 3; two lines forming an inverted V meeting at an OPEN circle on the y-axis (at (0, 2))",
+     "relationship": "function undefined at 0; the pen lifts only where the function is not defined"
+    },
+    "Fig 5.7": {
+     "labels": "axes with O; parabola branch y = x² for x < 0 through (−1,1) and (−2,4) with dotted guides; line y = x for x ≥ 0 through (1,1) and (2,2) with dotted guides; both branches meet at O",
+     "relationship": "continuous at 0: both one-sided limits 0 = f(0)"
+    }
+   },
+   "notation": {
+    "PIECE": "Example 12 brace x + 2 if x < 0, −x + 2 if x > 0; Example 13 brace x if x ≥ 0, x² if x < 0",
+    "LIM": "x → c",
+    "EXP": "x² in Example 13 (genuine square)"
+   }
+  },
+  "9": {
+   "meaning": "Example 13 case 3 (continuous at 0); Example 14 (polynomials continuous); Example 15 (greatest integer function [x]) with Fig 5.8.",
+   "figures": {
+    "Fig 5.8": {
+     "labels": "axes X′OX, Y′OY, O; horizontal unit segments each with a FILLED left endpoint and OPEN right endpoint at heights −3 … 3; points labelled (0,3), (0,2), (0,1), (0,−1), (0,−2), (0,−3) on the y-axis and (−4,0), (−3,0), (−2,0), (−1,0), (1,0), (2,0), (3,0), (4,0), (5,0) on the x-axis",
+     "relationship": "step function [x]: jump of 1 at each integer"
+    }
+   },
+   "notation": {
+    "EXP": "x², 0², p(x) = a0 + a1x + … + anxⁿ (subscripts 0,1,n; superscript n)",
+    "GIF": "[x] = greatest integer ≤ x (brackets are the function)",
+    "LIM": "x → 0⁻, x → 0⁺, x → c"
+   }
+  },
+  "10": {
+   "meaning": "Example 15 cases (continuous at non-integers; discontinuous at every integer); §5.2.1 Theorem 1 (sum, difference, product, quotient of continuous functions) with proof of the sum case.",
+   "notation": {
+    "GIF": "lim_{x→c}[x] = [c]; [c − r] = c − 1, [c + r] = c",
+    "LIM": "x → c⁻, x → c⁺, x → c"
+   }
+  },
+  "11": {
+   "meaning": "Remarks (λ·g, λ/g continuous); Example 16 (rational functions continuous on their domain); Example 17 (sin continuous via lim_{h→0}).",
+   "notation": {
+    "LIM": "x → 0, x → c, h → 0 subscripts under lim",
+    "FRAC_OBSERVED": "λ/g, p(x)/q(x) stacked fractions"
+   }
+  },
+  "12": {
+   "meaning": "Remark (cosine); Example 18 (tan continuous where cos x ≠ 0, x ≠ (2n + 1)π/2); Theorem 2 (composition of continuous functions) stated without proof; Examples 19-20 (sin(x²), |1 − x + |x||).",
+   "notation": {
+    "COMP": "composition printed '(f o g)(x) = f(g(x))', 'g o h', '(h o g)(x)' with the letter o — printing convention",
+    "ABS_OBSERVED": "nested bars |1 − x + |x||: outer bar encloses 1 − x + |x|"
+   }
+  },
+  "13": {
+   "meaning": "Exercise 5.1 Q1-13 (continuity checks, piecewise functions).",
+   "notation": {
+    "PIECE": "Q5-13 braces with 2-3 cases (|x| + 3, −2x, 6x + 2 on x ≤ −3, −3 < x < 3, x ≥ 3; |x|/x and 0; x/|x| and −1; x + 1 and x² + 1; x³ − 3 and x² + 1; x¹⁰ − 1 and x²; x + 5 and x − 5)",
+    "EXP": "2x² − 1, (x² − 25)/(x + 5), xⁿ, x¹⁰ — genuine powers incl. exponent 10",
+    "GIF": "FALSE POSITIVE: no greatest-integer brackets on this page (|x| bars only)"
+   }
+  },
+  "14": {
+   "meaning": "Exercise 5.1 Q14-24 (piecewise continuity, parameters a, b, λ; [x]; trig continuity; x² sin(1/x)).",
+   "notation": {
+    "PIECE": "Q14-18, 23, 24 braces (3, 4, 5 on 0 ≤ x ≤ 1, 1 < x < 3, 3 ≤ x ≤ 10; λ(x² − 2x) / 4x + 1; sin x/x / x + 1; x² sin(1/x) / 0)",
+    "GIF": "Q19 g(x) = x − [x], [x] greatest integer",
+    "EXP": "Q18 λ(x² − 2x); Q20 x² − sin x + 5; Q24 x² sin(1/x) — genuine squares"
+   }
+  },
+  "15": {
+   "meaning": "Exercise 5.1 Q25-34 (k for continuity, a and b, cos(x²), |cos x|, sin|x|, |x| − |x + 1|); §5.3 recalls derivative as lim_{h→0}(f(c + h) − f(c))/h.",
+   "notation": {
+    "PIECE": "Q25-30 braces incl. k cos x/(π − 2x) if x ≠ π/2, 3 if x = π/2; 5 / ax + b / 21 on x ≤ 2, 2 < x < 10, x ≥ 10",
+    "LIM": "h → 0 under lim with stacked difference quotient"
+   }
+  },
+  "16": {
+   "meaning": "Derivative f′(c), f′(x) as limits; notations f′(x), d/dx(f(x)), dy/dx, y′; sum/product/quotient rules; Table 5.3; differentiability via one-sided limits; differentiability on [a, b] and (a, b).",
+   "layouts": {
+    "L-5.3": "Table 5.3 rows f(x): xⁿ, sin x, cos x, tan x; f′(x): nxⁿ⁻¹, cos x, −sin x, sec² x (read at 120 dpi)"
+   },
+   "notation": {
+    "LIM": "h → 0, h → 0⁻, h → 0⁺ under lim with stacked difference quotients",
+    "PRIME": "f′(c), f′(x), y′, (u ± v)′ = u′ ± v′, (uv)′ = u′v + uv′, (u/v)′ = (u′v − uv′)/v² — single primes = first derivative",
+    "FRAC": "d/dx(f(x))|_c, dy/dx stacked; (u′v − uv′)/v² numerator is the whole difference"
+   },
+   "findings": [
+    "ERR-21: folio 119 says that at the end points a and b 'we take the right hand limit and left hand limit, which are nothing but left hand derivative and right hand derivative of the function at a and b respectively' — at a the right-hand limit is the RIGHT-hand derivative and at b the LEFT-hand derivative (printed wording inverts the pairing)"
+   ]
+  },
+  "17": {
+   "meaning": "Theorem 3 (differentiable ⇒ continuous) with proof; Corollary 1; converse false (|x| at 0: left −1, right 1); §5.3.1 composite functions begins with (2x + 1)³.",
+   "notation": {
+    "LIM": "x → c, h → 0⁻, h → 0⁺, h → 0",
+    "PRIME": "f′(c)"
+   }
+  },
+  "18": {
+   "meaning": "(2x + 1)³ by expansion vs as h∘g; Theorem 4 chain rule df/dx = dv/dt · dt/dx (proof skipped); three-function extension; Example 21 (sin(x²)) begins.",
+   "notation": {
+    "COMP": "f = v o u, (h o g)(x), (w o u) o v — letter o for composition (printing convention)",
+    "EXP": "(2x + 1)³ = 8x³ + 12x² + 6x + 1, 24x² + 24x + 6 = 6(2x + 1)², (2x + 1)¹⁰⁰, t³, x², sin x² — genuine powers; 'sin x²' means sin(x²)",
+    "FRAC": "df/dx = dv/dt · dt/dx, df/dx = d(w o u)/dt · dt/dx = dw/ds · ds/dt · dt/dx — Leibniz quotients are first derivatives, each numerator d-variable over its own denominator"
+   }
+  },
+  "19": {
+   "meaning": "Example 21 result df/dx = 2x cos x²; Exercise 5.2 Q1-10; §5.3.2 implicit functions introduced (x − y − π = 0, x + sin xy − y = 0).",
+   "notation": {
+    "EXP": "Q1 sin(x² + 5), Q6 cos x³ · sin²(x⁵), Q7 2√(cot(x²)) — sin²(x⁵) is the square of sin of x⁵",
+    "GIF": "Q10 f(x) = [x], 0 < x < 3 (greatest integer)",
+    "FRAC": "dv/dt = cos t, dt/dx = 2x stacked",
+    "RAD_OBSERVED": "Q4 sec(tan(√x)), Q7 radical over cot(x²) only, Q8 cos(√x)"
+   }
+  },
+  "20": {
+   "meaning": "Implicit vs explicit; Example 22 (x − y = π: dy/dx = 1, also by direct differentiation); Example 23 (y + sin y = cos x: dy/dx = −sin x/(1 + cos y), y ≠ (2n + 1)π).",
+   "notation": {
+    "FRAC": "dy/dx, dπ/dx, d/dx(x − y), dx/dx = 1, −sin x/(1 + cos y) — denominator is the whole 1 + cos y"
+   }
+  },
+  "21": {
+   "meaning": "§5.3.3 Example 24 (d/dx sin⁻¹x = 1/√(1 − x²) on (−1, 1)) with domain reasoning; summary table of derivatives of sin⁻¹, cos⁻¹, tan⁻¹.",
+   "uncaptionedVisuals": [
+    "L-5.INVTRIG (folio 124): uncaptioned table — f(x): sin⁻¹x, cos⁻¹x, tan⁻¹x; derivative row 1/√(1 − x²), −1/√(1 − x²), 1/(1 + x²) (slashed fractions); 'Domain' row (−1, 1), (−1, 1), R (read at 250 dpi)"
+   ],
+   "notation": {
+    "INV": "sin⁻¹x, cos⁻¹x, tan⁻¹x superscript −1 = inverse functions; sin(sin⁻¹x) = x",
+    "FRAC": "dy/dx = 1/cos y = 1/cos(sin⁻¹x) = 1/√(1 − x²): radical spans 1 − x² entirely",
+    "RAD_OBSERVED": "√(1 − x²) with the radical over the whole 1 − x²"
+   },
+   "findings": [
+    "ERR-22: the uncaptioned derivative table on folio 124 labels its second row 'f¹(x)' (superscript 1, not a prime) and its third row 'Domain off' — intended f′(x) and 'Domain of f′'; printed notation/typographical error that a text-only reading would take as a power"
+   ]
+  },
+  "22": {
+   "meaning": "Exercise 5.3 Q1-15 (implicit differentiation; inverse-trig compositions with stated intervals); §5.4 introduction; Fig 5.9 discussion begins (y = x, x², x³, x⁴).",
+   "notation": {
+    "EXP": "ay², x² + xy + y² = 100, x³ + x²y + xy² + y³ = 81, sin²y, sin²x + cos²y = 1; f1(x) = x, f2(x) = x², f3(x) = x³, f4(x) = x⁴ (f with SUBSCRIPT index, powers on x)",
+    "INV": "y = sin⁻¹(2x/(1 + x²)), tan⁻¹((3x − x³)/(1 − 3x²)), cos⁻¹((1 − x²)/(1 + x²)), sin⁻¹(2x√(1 − x²)), sec⁻¹(1/(2x² − 1))",
+    "FRAC": "dy/dx; arguments as stacked fractions in parentheses; interval bounds ±1/√3, ±1/√2"
+   }
+  },
+  "23": {
+   "meaning": "Growth of xⁿ vs 10ˣ (f10, f15, f100; 10^(10³)); Definition 3 (exponential function bˣ, b > 1); features (1)-(4).",
+   "figures": {
+    "Fig 5.9": {
+     "labels": "axes X′OX, Y′OY, origin labelled 0; curves labelled y = 10ˣ, y = x⁴, y = x³, y = x², y = x; point (0,1) on y = 10ˣ with dotted horizontal guide to (1,1) where the power curves meet",
+     "relationship": "higher degree grows faster for x > 1; 10ˣ eventually outgrows every power"
+    }
+   },
+   "observations": [
+    "f(10³) = 10^(10³) = 10¹⁰⁰⁰ printed as a tower 10 with superscript 10³; f100(10³) = (10³)¹⁰⁰ = 10³⁰⁰"
+   ]
+  },
+  "24": {
+   "meaning": "Feature (5); common exponential; e as 1 + 1/1! + 1/2! + …; natural exponential eˣ; Definition 4 (log_b a = x iff bˣ = a); examples; logarithmic function log_b : R⁺ → R; ln x written log x in this chapter; Fig 5.10.",
+   "figures": {
+    "Fig 5.10": {
+     "labels": "axes X′OX, Y′OY, origin labelled 0; three curves labelled y = log₂x (top), y = logₑx, y = log₁₀x (bottom) for x > 1, all through (1,0)",
+     "relationship": "logarithms to bases 2, e, 10 share (1,0); larger base grows slower"
+    }
+   },
+   "observations": [
+    "log₂ 8 = 3, log₁₀ 10000 = 4, log₅ 625 = 4, log₂₅ 625 = 2: bases are subscripts; 2³, 10⁴, 5⁴, 25² superscripts"
+   ]
+  },
+  "25": {
+   "meaning": "Properties (1)-(6) of log functions; Fig 5.11 (eˣ and ln x reflections in y = x); proofs of change of base log_a p = log_b p / log_b a and log_b pq = log_b p + log_b q.",
+   "figures": {
+    "Fig 5.11": {
+     "labels": "axes with O; ticks; curve (y = eˣ) through (0,1); dotted line (y = x); curve (y = logₑx) through (1,0); axis ends printed X, X and Y, Y (no primes)",
+     "relationship": "eˣ and logₑx are mirror images in y = x"
+    }
+   },
+   "observations": [
+    "exponents (b^γ)^α = b^(γα), b^(β+γ) printed as superscripts; log bases as subscripts"
+   ]
+  },
+  "26": {
+   "meaning": "log_b p², log_b pⁿ = n log p, log_b(x/y); Example 25 (x = e^(log x) only for x > 0); Theorem 5* (d/dx eˣ = eˣ, d/dx log x = 1/x, proof skipped — footnote to supplementary material); Example 26 (e⁻ˣ, sin(log x), cos⁻¹(eˣ), e^(cos x)) parts (i)-(ii).",
+   "notation": {
+    "EXP": "e^(log x), log(e^(log x)), e⁻ˣ, e^(cos x) — exponents are whole expressions (log x, cos x); log_b p² is log of p²",
+    "INV": "cos⁻¹(eˣ) inverse cosine",
+    "FRAC": "d/dx(eˣ) = eˣ, d/dx(log x) = 1/x, dy/dx = cos(log x)/x — numerator cos(log x)"
+   },
+   "observations": [
+    "footnote '* Please see supplementary material on Page 222' confirmed on the rendered page (ERR-01: the material is on folio 223)",
+    "log_b p² = log_b p + log_b p = 2 log p drops the base on the right (notational shorthand)"
+   ]
+  },
+  "27": {
+   "meaning": "Example 26 (iii)-(iv); Exercise 5.4 Q1-10; §5.5 logarithmic differentiation of [u(x)]^(v(x)): dy/dx = y[(v/u)u′ + v′ log u].",
+   "notation": {
+    "INV": "cos⁻¹(eˣ) derivative −eˣ/√(1 − e²ˣ); Q2 e^(sin⁻¹x); Q4 sin(tan⁻¹ e⁻ˣ)",
+    "PRIME": "u′(x), v′(x) first derivatives",
+    "FRAC": "dy/dx = −1/√(1 − (eˣ)²) · d/dx(eˣ) = −eˣ/√(1 − e²ˣ): radical over 1 − e²ˣ; (1/y)·dy/dx = v(x)·(1/u(x))·u′(x) + v′(x)·log[u(x)]",
+    "EXP": "Q3 e^(x³), Q6 eˣ + e^(x²) + … + e^(x⁵), Q7 √(e^(√x)) — nested exponents; [u(x)]^(v(x))"
+   }
+  },
+  "28": {
+   "meaning": "Example 27 (√[(x − 3)(x² + 4)/(3x² + 4x + 5)] by logs); Example 28 (aˣ: derivative aˣ log a, also via e^(x log a)).",
+   "notation": {
+    "EXP": "x² + 4, 3x² + 4x + 5, aˣ, e^(x log a) — genuine powers",
+    "FRAC": "radical spans the whole fraction (x − 3)(x² + 4)/(3x² + 4x + 5); dy/dx = (y/2)[1/(x − 3) + 2x/(x² + 4) − (6x + 4)/(3x² + 4x + 5)]"
+   }
+  },
+  "29": {
+   "meaning": "Example 29 (x^(sin x)); Example 30 (yˣ + xʸ + xˣ = aᵇ) with u, v, w.",
+   "notation": {
+    "FRAC": "(1/y)dy/dx, du/dx + dv/dx + dw/dx = 0, du/dx = yˣ[(x/y)dy/dx + log y]",
+    "EXP_OBSERVED": "x^(sin x), x^(sin x − 1) — exponent 'sin x − 1' entirely in the superscript"
+   }
+  },
+  "30": {
+   "meaning": "Example 30 continued: dv/dx, dw/dx = xˣ(1 + log x); final dy/dx = −[yˣ log y + y·x^(y−1) + xˣ(1 + log x)] / (x·y^(x−1) + xʸ log x).",
+   "notation": {
+    "FRAC": "final quotient: numerator −[yˣ log y + y·x^(y−1) + xˣ(1 + log x)], denominator x·y^(x−1) + xʸ log x; exponents y−1 and x−1 fully in superscript"
+   }
+  },
+  "31": {
+   "meaning": "Exercise 5.5 Q1-18 (logarithmic differentiation; implicit forms; three methods for a product; d/dx(uvw)); §5.6 parametric forms introduced.",
+   "notation": {
+    "EXP": "(log x)^(cos x), xˣ − 2^(sin x), (x + 3)²(x + 4)³(x + 5)⁴, (x + 1/x)ˣ + x^(1 + 1/x), (log x)ˣ + x^(log x), x^(sin x) + (sin x)^(cos x), x^(x cos x), (x cos x)ˣ + (x sin x)^(1/x), (1 + x)(1 + x²)(1 + x⁴)(1 + x⁸), e^(x − y) — exponents are whole expressions as printed",
+    "INV": "Q8 sin⁻¹√x",
+    "PRIME": "Q16 f′(1)",
+    "FRAC": "Q2 √[(x − 1)(x − 2)/((x − 3)(x − 4)(x − 5))] radical over the whole fraction; Q10 (x² + 1)/(x² − 1); Q18 d/dx(u·v·w) = du/dx·v·w + u·dv/dx·w + u·v·dw/dx"
+   }
+  },
+  "32": {
+   "meaning": "Parametric form x = f(t), y = g(t); dy/dx = (dy/dt)/(dx/dt) = g′(t)/f′(t), f′(t) ≠ 0; Examples 31-32.",
+   "notation": {
+    "PIECE": "FALSE POSITIVE: 'whenever dx/dt ≠ 0' is a parenthetical condition, no brace",
+    "PRIME": "g′(t), f′(t) first derivatives",
+    "FRAC": "compound fraction (dy/dt)/(dx/dt) printed as a stacked fraction of fractions; −cot θ; 2a/(2at) = 1/t"
+   }
+  },
+  "33": {
+   "meaning": "Example 33 (cycloid-type: dy/dx = tan(θ/2)); Note; Example 34 (x^(2/3) + y^(2/3) = a^(2/3) via x = a cos³θ, y = a sin³θ: dy/dx = −tan θ = −∛(y/x)).",
+   "notation": {
+    "PIECE": "FALSE POSITIVE: the detector's 'if x' is the parametric condition of Examples 33–34 ('Find dy/dx, if x = a(θ + sin θ), y = a(1 − cos θ)'; 'if x^(2/3) + y^(2/3) = a^(2/3)'); no brace or piecewise definition is printed on folio 136",
+    "EXP": "fractional exponents 2/3 printed as stacked superscript fractions; cos³θ, sin³θ, cos²θ sin θ",
+    "FRAC": "(dy/dθ)/(dx/dθ) = a sin θ/(a(1 + cos θ)); 3a sin²θ cos θ/(−3a cos²θ sin θ)",
+    "RAD_OBSERVED": "cube root ∛(y/x) with index 3 over the whole fraction y/x"
+   },
+   "observations": [
+    "Example 34 line 'a^(2/3)(cos²θ + (sin²θ) = a^(2/3)' has an unbalanced parenthesis as printed (typographical, meaning clear)"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "PIECE": "FALSE POSITIVE: no brace on the page"
+    },
+    "reasons": [
+     "c121 evidence contract: the PIECE reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "34": {
+   "meaning": "Exercise 5.6 Q1-11 (parametric dy/dx); §5.7 second order derivative d²y/dx² = d/dx(dy/dx), f″(x), D²y, y″, y₂.",
+   "notation": {
+    "PRIME": "f′(x), f″(x), y″ — double prime = SECOND derivative",
+    "FRAC": "d²y/dx²: superscript 2 on d in the numerator and on x in the denominator (order 2, not a square of y or x); Q7 sin³t/√(cos 2t), cos³t/√(cos 2t); Q8 x = a(cos t + log tan(t/2)); Q11 x = √(a^(sin⁻¹t)), y = √(a^(cos⁻¹t)), dy/dx = −y/x"
+   },
+   "observations": [
+    "y₂ (subscript 2) and D²y are alternative notations for the second derivative"
+   ]
+  },
+  "35": {
+   "meaning": "Examples 35-37 (second derivatives of x³ + tan x; A sin x + B cos x satisfies y″ + y = 0; 3e²ˣ + 2e³ˣ satisfies y″ − 5y′ + 6y = 0).",
+   "notation": {
+    "EXP": "x³, 3x², sec²x, e²ˣ, e³ˣ (exponents 2x, 3x)",
+    "FRAC": "d²y/dx² second order; d²y/dx² − 5 dy/dx + 6y = 0"
+   }
+  },
+  "36": {
+   "meaning": "Example 38 (y = sin⁻¹x satisfies (1 − x²)y″ − xy′ = 0, two ways incl. y₁, y₂ notation); Exercise 5.7 Q1-11.",
+   "notation": {
+    "INV": "y = sin⁻¹x; Q8 tan⁻¹x",
+    "EXP": "Q2 x²⁰, Q5 x³ log x, Q6 eˣ sin 5x, Q7 e⁶ˣ cos 3x; (1 − x²)y₁² = 1 where y₁² is the SQUARE of the first derivative y₁ (subscript order, superscript power)",
+    "FRAC": "1/√(1 − x²) radical spans 1 − x²; 2x/(2√(1 − x²)); d²y/dx² second order"
+   }
+  },
+  "37": {
+   "meaning": "Exercise 5.7 Q12-17; Miscellaneous Example 39 ((3x + 2)^(1/2) + (2x² + 4)^(−1/2); log₇(log x)) part (i).",
+   "notation": {
+    "INV": "Q12 y = cos⁻¹x; Q17 y = (tan⁻¹x)²",
+    "EXP": "Q14 A e^(mx) + B e^(nx); Q15 500e⁷ˣ + 600e⁻⁷ˣ; Q16 eʸ(x + 1) = 1 and (dy/dx)² (a square of the first derivative, not a second derivative); fractional exponents 1/2, −1/2, −3/2 and (1/2 − 1)",
+    "FRAC": "d²y/dx² vs (dy/dx)² distinguished on the page; 3/(2√(3x + 2)) − 2x/(2x² + 4)^(3/2)"
+   }
+  },
+  "38": {
+   "meaning": "Example 39 (ii) log₇(log x) via change of base (x > 1); Example 40 (cos⁻¹(sin x), tan⁻¹(sin x/(1 + cos x)), sin⁻¹(2^(x+1)/(1 + 4ˣ))) parts (i)-(ii) start.",
+   "notation": {
+    "INV": "cos⁻¹(sin x) = cos⁻¹[cos(π/2 − x)] = π/2 − x; tan⁻¹(sin x/(1 + cos x)) = tan⁻¹[2 sin(x/2)cos(x/2)/(2cos²(x/2))]",
+    "PRIME": "f′(x) = −1"
+   },
+   "findings": [
+    "ERR-23: Miscellaneous Example 40(i), folio 141 — cos⁻¹(sin x) is rewritten as π/2 − x 'for all real numbers' and f′(x) = −1 concluded, but cos⁻¹(cos θ) = θ only for θ ∈ [0, π], i.e. x ∈ [−π/2, π/2]; elsewhere the derivative is +1 or undefined at x = π/2 + kπ. Likewise (ii) uses tan⁻¹(tan(x/2)) = x/2, valid only for x ∈ (−π, π). Printed mathematical gap (domain restriction omitted)"
+   ]
+  },
+  "39": {
+   "meaning": "Example 40 (ii) f′ = 1/2; (iii) domain argument (2^(x+1) ≤ 1 + 4ˣ ⇔ 2 ≤ 1/2ˣ + 2ˣ), substitution 2ˣ = tan θ, f′(x) = 2^(x+1) log 2/(1 + 4ˣ).",
+   "notation": {
+    "INV": "sin⁻¹[2 tan θ/(1 + tan²θ)] = sin⁻¹[sin 2θ] = 2θ = 2 tan⁻¹(2ˣ)",
+    "PRIME": "f′(x)",
+    "FRAC": "2^(x+1)/(1 + 4ˣ) with exponent x + 1 fully superscript; 2/(1 + (2ˣ)²)"
+   },
+   "observations": [
+    "(iii) sin⁻¹(sin 2θ) = 2θ needs 2θ ∈ [−π/2, π/2]; since θ = tan⁻¹(2ˣ) ∈ (0, π/2), 2θ ∈ (0, π) — valid only for 2ˣ ≤ 1 (x ≤ 0); for x > 0 the step is not justified (recorded under ERR-23 as the same omitted-restriction pattern)"
+   ]
+  },
+  "40": {
+   "meaning": "Example 41 ((sin x)^(sin x) on 0 < x < π by logs); Example 42 (y = a^(t + 1/t), x = (t + 1/t)^a parametric).",
+   "notation": {
+    "PRIME": "f′(x) first derivative",
+    "FRAC": "(1/y)dy/dx; dy/dt = a^(t + 1/t)(1 − 1/t²) log a; dx/dt = a[t + 1/t]^(a−1)(1 − 1/t²); dx/dt ≠ 0 only if t ≠ ±1",
+    "EXP_OBSERVED": "exponents t + 1/t (a stacked fraction inside the superscript) and a − 1"
+   },
+   "observations": [
+    "Example 41 says the function is 'defined for all positive real numbers'; the relevant requirement is sin x > 0, which holds on the stated 0 < x < π (wording imprecision, not a change of meaning)"
+   ]
+  },
+  "41": {
+   "meaning": "Example 42 result dy/dx = a^(t + 1/t) log a / (a(t + 1/t)^(a−1)); Example 43 (derivative of sin²x w.r.t. e^(cos x) = −2 cos x/e^(cos x)); Miscellaneous Exercise Q1-10.",
+   "notation": {
+    "INV": "Q4 sin⁻¹(x√x), Q5 cos⁻¹(x/2)/√(2x + 7), Q6 cot⁻¹[(√(1 + sin x) + √(1 − sin x))/(√(1 + sin x) − √(1 − sin x))]",
+    "FRAC": "du/dv = (du/dx)/(dv/dx) printed with slashes; compound fraction for dy/dx",
+    "EXP_OBSERVED": "(3x² − 9x + 5)⁹, sin³x + cos⁶x, (5x)^(3 cos 2x), (log x)^(log x), (sin x − cos x)^(sin x − cos x), xˣ + xᵃ + aˣ + aᵃ"
+   }
+  },
+  "42": {
+   "meaning": "Miscellaneous Exercise Q11-22 (powers, parametric, implicit, curvature-type constant, |x|³, sum formula for cosines, continuous-not-differentiable-at-two-points, determinant derivative, e^(a cos⁻¹x)).",
+   "notation": {
+    "INV": "Q13 sin⁻¹x + sin⁻¹√(1 − x²); Q22 y = e^(a cos⁻¹x)",
+    "PRIME": "Q18 f″(x) second derivative of |x|³; Q21 f′(x), g′(x), h′(x) in the first row of the derivative determinant",
+    "FRAC": "Q14 dy/dx = −1/(1 + x)²; Q15 [1 + (dy/dx)²]^(3/2) / (d²y/dx²) — square of the first derivative inside, second derivative in the denominator; Q16 cos²(a + y)/sin a; Q22 (1 − x²)d²y/dx² − x dy/dx − a²y = 0",
+    "EXP_OBSERVED": "Q11 x^(x² − 3) + (x − 3)^(x²): exponents x² − 3 and x² entirely superscript",
+    "MAT_OBSERVED": "Q21 3×3 determinant with function entries"
+   }
+  },
+  "43": {
+   "meaning": "Summary (continuity, algebra of continuous functions, chain rule, standard derivatives, logarithmic differentiation).",
+   "notation": {},
+   "observations": [
+    "standard derivatives d/dx(sin⁻¹x) = 1/√(1 − x²), d/dx(cos⁻¹x) = −1/√(1 − x²), d/dx(tan⁻¹x) = 1/(1 + x²), d/dx(eˣ) = eˣ, d/dx(log x) = 1/x; f = v o u (letter o composition)"
+   ]
+  }
+ },
+ "uncaptionedVisuals": [
+  "L-5.INVTRIG"
+ ],
+ "chapterFindings": []
+}

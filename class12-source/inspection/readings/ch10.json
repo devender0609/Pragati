@@ -1,0 +1,488 @@
+{
+ "chapter": 10,
+ "file": "lemh204.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120 (continuation)",
+ "pages": {
+  "1": {
+   "meaning": "§10.1 introduction: scalars (magnitude only) vs vectors (magnitude and direction) with examples; §10.2 a straight line l given a direction by arrowheads is a directed line (Fig 10.1 (i), (ii)).",
+   "decorative": [
+    "portrait: W.R. Hamilton (1805-1865)"
+   ],
+   "notation": {
+    "VEC": "no vector symbol yet on this page; 'vectors' appears only as a word (detector matched the word)"
+   }
+  },
+  "2": {
+   "meaning": "Fig 10.1; directed line segment AB; Definition 1 vector (magnitude and direction), denoted AB⃗ or a⃗; initial and terminal points; magnitude |AB⃗|, |a⃗| or a; Note: |a⃗| < 0 has no meaning; position vector OP⃗ of P(x, y, z): |OP⃗| = √(x² + y² + z²); position vectors a⃗, b⃗, c⃗ of A, B, C.",
+   "figures": {
+    "Fig 10.1": {
+     "labels": "(i) line l with an arrowhead pointing up along it; (ii) line l with an arrowhead pointing down; (iii) line l with points A (lower) and B (upper) marked and a small arrow labelled a⃗ beside the segment pointing from A towards B; dotted extensions beyond the drawn parts",
+     "relationship": "(i), (ii) directed lines; (iii) directed segment AB = vector a⃗"
+    }
+   },
+   "notation": {
+    "VEC": "over-arrows printed on AB⃗, OP⃗ (arrow spans both letters) and on single italic letters a⃗, b⃗, c⃗, r⃗; magnitude |AB⃗|, |a⃗| with bars outside the arrow; the plain italic a denotes the magnitude (scalar) — the arrow alone distinguishes vector from scalar (ERR-07 hazard confirmed)",
+    "EXP": "x² + y² + z² under the radical"
+   },
+   "otherNotation": "√(x² + y² + z²) radical over the whole sum"
+  },
+  "3": {
+   "meaning": "Fig 10.2 position vectors; direction cosines: direction angles α, β, γ of r⃗ = OP⃗ with the positive axes, l = cos α, m = cos β, n = cos γ (Fig 10.3); cos α = x/r (r stands for |r⃗|), cos β = y/r, cos γ = z/r; P = (lr, mr, nr); direction ratios lr, mr, nr denoted a, b, c.",
+   "figures": {
+    "Fig 10.2": {
+     "labels": "(i) axes X, Y, Z from O(0,0,0); vector r⃗ from O to P(x,y,z); (ii) axes from O; vectors a⃗, b⃗, c⃗ from O to points A, B, C",
+     "relationship": "position vector r⃗ = OP⃗ of P; position vectors of several points from one origin"
+    },
+    "Fig 10.3": {
+     "labels": "axes X, Y, Z from O; box with P(x, y, z) at a corner; feet A on the x-axis (length x), B on the y-axis (y), C on the z-axis (z); vector r⃗ = OP⃗; angle arcs at O between r⃗ and each axis; right-angle marks at A, B, C; inset right triangle OAP with the 90° angle at A and the x-direction dashed",
+     "relationship": "triangles OAP, OBP, OCP right-angled: cos α = x/r, cos β = y/r, cos γ = z/r"
+    }
+   },
+   "notation": {
+    "VEC": "r⃗ (arrow on r) vs r = |r⃗| (no arrow) used in the same formula cos α = x/r — the scalar/vector distinction is carried only by the arrow; OP⃗ arrow over both letters; a⃗, b⃗, c⃗ in Fig 10.2(ii)"
+   },
+   "otherNotation": "OVERLOADED SYMBOLS: direction ratios are 'denoted as a, b and c' (plain italic) on the same page where a⃗, b⃗, c⃗ are position vectors"
+  },
+  "4": {
+   "meaning": "Note l² + m² + n² = 1 but a² + b² + c² ≠ 1 in general; §10.3 types: zero vector 0⃗ (AA⃗, BB⃗), unit vector â, coinitial, collinear, equal vectors a⃗ = b⃗, negative BA⃗ = −AB⃗; Remark: free vectors; Example 1 displacement of 40 km, 30° west of south (Fig 10.4); Example 2 statement (5 seconds, 1000 cm³, …).",
+   "figures": {
+    "Fig 10.4": {
+     "labels": "compass axes N (up), S (down), E (right), W (left) through O; vector OP⃗ of length marked 40 km (four tick divisions) drawn from O down-left to P; the angle 30° marked between OS and OP; scale bar 'Scale 10 km'",
+     "relationship": "OP⃗ represents 40 km at 30° west of south (Example 1)",
+     "correction": "c12.11's visual inventory described Fig 10.4's purpose as '30° east of north'; the page prints '30° west of south' and the figure agrees"
+    }
+   },
+   "notation": {
+    "VEC": "zero vector printed as 0⃗ (arrow over 0); unit vector â with a HAT (^) not an arrow; AA⃗, BB⃗, BA⃗ = −AB⃗ with arrows over both letters; a⃗ = b⃗",
+    "EXP": "l² + m² + n² = 1, a² + b² + c² ≠ 1; cm³"
+   }
+  },
+  "5": {
+   "meaning": "Example 2 (iii)–(vi) and solution (time, volume, density, speed scalar; force, velocity vector); Example 3 with Fig 10.5: collinear a⃗, c⃗, d⃗; equal a⃗, c⃗; coinitial b⃗, c⃗, d⃗; Exercise 10.1 Q1 represent 40 km, 30° east of north; Q2–3 classify; Q4 identify vectors in Fig 10.6 (a square); Q5 true/false on collinear/equal.",
+   "figures": {
+    "Fig 10.5": {
+     "labels": "read on a 220 dpi crop: scale bar '1 unit'; a⃗ from a dot up-left to an arrowhead (2 units, one tick); b⃗ from a second dot leftwards to the first dot (3 units); c⃗ from the second dot up-left to an arrowhead (2 units, parallel to a⃗); d⃗ from the second dot down-right (3 units, on the same line as c⃗)",
+     "relationship": "b⃗, c⃗, d⃗ share the initial point (coinitial); a⃗ ∥ c⃗ ∥ d⃗ (collinear); a⃗ = c⃗ (same length, same direction)"
+    },
+    "Fig 10.6": {
+     "labels": "read on a 220 dpi crop: square with a⃗ along the top pointing right (from the top-left corner), b⃗ along the right side pointing down, c⃗ along the bottom pointing left, d⃗ along the left side pointing down (from the top-left corner)",
+     "relationship": "needed to answer Exercise 10.1 Q4: a⃗ and d⃗ coinitial; b⃗ = d⃗ (equal); a⃗ and c⃗ collinear but not equal (opposite directions)"
+    }
+   },
+   "notation": {
+    "VEC": "arrows over a⃗, b⃗, c⃗, d⃗ in the solution and figure labels; Q5 a⃗ and −a⃗"
+   },
+   "otherNotation": "units g/cm³, m/s², 10⁻¹⁹ coulomb (negative exponent)"
+  },
+  "6": {
+   "meaning": "§10.4 addition: AB⃗ as displacement; girl A → B → C (Fig 10.7), AC⃗ = AB⃗ + BC⃗ (triangle law); Fig 10.8: shifting b⃗ to the terminal point of a⃗, a⃗ + b⃗ along AC; AB⃗ + BC⃗ + CA⃗ = AA⃗ = 0⃗ (sides taken in order).",
+   "figures": {
+    "Fig 10.7": {
+     "labels": "triangle with A (left), B (right), C (top); arrows A → B, B → C, and A → C",
+     "relationship": "net displacement AC⃗ = AB⃗ + BC⃗"
+    },
+    "Fig 10.8": {
+     "labels": "(i) free vectors a⃗ (horizontal, pointing right) and b⃗ (short, pointing up-left); (ii) triangle A, B, C with a⃗ = AB⃗, b⃗ = BC⃗ (dotted, shifted), a⃗ + b⃗ = AC⃗; (iii) triangle with a⃗ = AB⃗, b⃗ from B up to C, the resultant from C back to A, and −b⃗ from B down to C′ (dotted) with a⃗ − b⃗ = AC′⃗",
+     "relationship": "triangle law of addition; subtraction a⃗ − b⃗ = a⃗ + (−b⃗)"
+    }
+   },
+   "notation": {
+    "VEC": "arrows over two-letter vectors AB⃗, BC⃗, AC⃗, CA⃗, AA⃗ and single letters a⃗, b⃗; zero vector 0⃗ with arrow; AC⃗ = −CA⃗"
+   }
+  },
+  "7": {
+   "meaning": "Subtraction: BC′⃗ = −BC⃗, AC′⃗ = AB⃗ + BC′⃗ = AB⃗ + (−BC⃗) = a⃗ − b⃗ (difference of a⃗ and b⃗); boat-in-river motivation; parallelogram law (Fig 10.9): a⃗ + b⃗ is the diagonal through the common point; Note: OA⃗ + AC⃗ = OC⃗, i.e., OA⃗ + OB⃗ = OC⃗ (since AC⃗ = OB⃗) — the two laws are equivalent; Property 1 a⃗ + b⃗ = b⃗ + a⃗ (commutative).",
+   "figures": {
+    "Fig 10.9": {
+     "labels": "parallelogram O (bottom-left), A (bottom-right), C (top-right), B (top-left); a⃗ along OA (solid) and BC (dotted, top); b⃗ along OB (solid) and AC (dotted, right side); diagonal from O to C labelled a⃗ + b⃗",
+     "relationship": "parallelogram law: the diagonal through O represents a⃗ + b⃗"
+    }
+   },
+   "notation": {
+    "VEC": "primed two-letter vectors BC′⃗, AC′⃗ — the arrow spans the letters and the prime (prime is part of the point name C′); (−BC⃗) negation; a⃗ − b⃗"
+   }
+  },
+  "8": {
+   "meaning": "Proof of Property 1 via parallelogram ABCD (Fig 10.10): AB⃗ = a⃗, BC⃗ = b⃗, AC⃗ = a⃗ + b⃗; AD⃗ = BC⃗ = b⃗, DC⃗ = AB⃗ = a⃗; AC⃗ = AD⃗ + DC⃗ = b⃗ + a⃗; Property 2 associative (a⃗ + b⃗) + c⃗ = a⃗ + (b⃗ + c⃗) with Fig 10.11: PQ⃗, QR⃗, RS⃗; a⃗ + b⃗ = PR⃗, b⃗ + c⃗ = QS⃗, (a⃗ + b⃗) + c⃗ = PS⃗.",
+   "figures": {
+    "Fig 10.10": {
+     "labels": "parallelogram A (bottom-left), B (bottom-right), C (top-right), D (top-left); a⃗ on AB and DC, b⃗ on BC and AD; dotted diagonal A → C labelled a⃗ + b⃗ and b⃗ + a⃗",
+     "relationship": "both routes A→B→C and A→D→C give AC⃗: commutativity"
+    },
+    "Fig 10.11": {
+     "labels": "(i) quadrilateral P, Q, R, S with a⃗ = PQ⃗, b⃗ = QR⃗, c⃗ = RS⃗; triangle PQR shaded with PR⃗ = a⃗ + b⃗; PS⃗ labelled (a⃗ + b⃗) + c⃗; (ii) same points, triangle QRS shaded with QS⃗ = b⃗ + c⃗; PS⃗ labelled a⃗ + (b⃗ + c⃗)",
+     "relationship": "both groupings give PS⃗: associativity"
+    }
+   },
+   "notation": {
+    "VEC": "arrows on a⃗, b⃗, c⃗ and PQ⃗, QR⃗, RS⃗, PR⃗, QS⃗, PS⃗ in the proof"
+   },
+   "findings": [
+    "Notation slip, folio 345: Property 2 statement 'For any three vectors a, b and c' prints a, b, c WITHOUT arrows (plain italic), while the formula below has a⃗, b⃗, c⃗; observation only — a text-or-print reading would take them as scalars"
+   ]
+  },
+  "9": {
+   "meaning": "Associativity concluded (a⃗ + (b⃗ + c⃗) = PQ⃗ + QS⃗ = PS⃗); Remark: write a⃗ + b⃗ + c⃗ without brackets; additive identity a⃗ + 0⃗ = 0⃗ + a⃗ = a⃗; §10.5 scalar multiple λa⃗: collinear with a⃗, same/opposite direction as λ > 0 / < 0, |λa⃗| = |λ||a⃗| (Fig 10.12); λ = −1 gives −a⃗ (additive inverse), a⃗ + (−a⃗) = 0⃗; λ = 1/|a⃗| (a⃗ ≠ 0) gives |λa⃗| = 1.",
+   "figures": {
+    "Fig 10.12": {
+     "labels": "five parallel arrows from dots: a⃗ (2 ticks, pointing up-right), ½a⃗ (half length, same direction), 2a⃗ (double length, same direction), −½a⃗ (half length, pointing down-left), −2a⃗ (double length, pointing down-left)",
+     "relationship": "λa⃗ scales the length by |λ| and reverses direction when λ < 0"
+    }
+   },
+   "notation": {
+    "VEC": "λa⃗ — scalar λ (no arrow) times vector a⃗; |λa⃗| = |λ||a⃗| — the same bars mean absolute value of the scalar λ and magnitude of the vector; 0⃗ with arrow in the identity"
+   },
+   "findings": [
+    "Notation slips, folio 346: 'Note that for any vector a' prints a without an arrow; 'if λ = 1/|a|, provided a⃗ ≠ 0' prints |a| (no arrow) and 0 (no arrow, should be the zero vector 0⃗); the final line uses |a⃗|. Observations, meaning recoverable from context"
+   ]
+  },
+  "10": {
+   "meaning": "Unit vector â = (1/|a⃗|)a⃗; Note k0⃗ = 0⃗; §10.5.1 components: A(1, 0, 0), B(0, 1, 0), C(0, 0, 1); |OA⃗| = |OB⃗| = |OC⃗| = 1; unit vectors î, ĵ, k̂ along the axes (Fig 10.13); P(x, y, z) with P₁ the foot of the perpendicular on plane XOY (Fig 10.14); P₁P⃗ = OR⃗ = zk̂, QP₁⃗ = OS⃗ = yĵ, OQ⃗ = xî.",
+   "figures": {
+    "Fig 10.13": {
+     "labels": "axes X, Y, Z from O; A(1,0,0) on X with î, B(0,1,0) on Y with ĵ, C(0,0,1) on Z with k̂ — short arrows of unit length from O",
+     "relationship": "unit vectors along the coordinate axes"
+    },
+    "Fig 10.14": {
+     "labels": "box from O with P(x, y, z) at the far top corner; Q on the x-axis with xî, S on the y-axis with yĵ, R on the z-axis with zk̂; P₁ the foot of the perpendicular from P on the XOY plane (dotted OP₁); vector r⃗ = OP⃗",
+     "relationship": "OP⃗ = OQ⃗ + QP₁⃗ + P₁P⃗ = xî + yĵ + zk̂ (component form)"
+    }
+   },
+   "notation": {
+    "VEC": "unit vectors printed with HATS: â, î, ĵ, k̂ (î and ĵ are dotless i, j under the hat); vectors with arrows OA⃗, OB⃗, OC⃗ (arrows confirmed on a 250 dpi crop), P₁P⃗, QP₁⃗ (subscript inside the arrowed name); scalar coefficients x, y, z without arrows"
+   },
+   "otherNotation": "k0⃗ = 0⃗: scalar k times the zero vector"
+  },
+  "11": {
+   "meaning": "OP₁⃗ = OQ⃗ + QP₁⃗ = xî + yĵ; OP⃗ = OP₁⃗ + P₁P⃗ = xî + yĵ + zk̂ (component form); scalar components x, y, z vs vector components xî, yĵ, zk̂; |r⃗| = √(x² + y² + z²) via two right triangles OQP₁ and OP₁P; with a⃗ = a₁î + a₂ĵ + a₃k̂, b⃗ = b₁î + b₂ĵ + b₃k̂: (i) sum, (ii) difference, (iii) equality iff a₁ = b₁, a₂ = b₂, a₃ = b₃, (iv) λa⃗ = (λa₁)î + (λa₂)ĵ + (λa₃)k̂.",
+   "notation": {
+    "VEC": "hats on î, ĵ, k̂ in every component expression; arrows on a⃗, b⃗, r⃗, OP⃗, OP₁⃗, OQ⃗, QP₁⃗, P₁P⃗; subscripted scalar components a₁, a₂, a₃, b₁, b₂, b₃ (no arrows)",
+    "EXP": "|OQ⃗|², |QP₁⃗|², x² + y², (x² + y²) + z², x² + y² + z² — squares of magnitudes under radicals"
+   },
+   "otherNotation": "radicals √(|OQ⃗|² + |QP₁⃗|²), √(x² + y²), √((x² + y²) + z²), √(x² + y² + z²) — each over the whole sum",
+   "findings": [
+    "ERR-40: folio 348 — the second Pythagoras line prints 'OP⃗ = √(|OP₁⃗|² + |P₁P⃗|²)' — the left side lacks magnitude bars (a vector equated to a scalar); intended |OP⃗|. Printed notation error (vector equated to a scalar, same class as ERR-39); meaning clear from the preceding line |OP₁⃗| = …"
+   ]
+  },
+  "12": {
+   "meaning": "Distributive laws (i) ka⃗ + ma⃗ = (k + m)a⃗, (ii) k(ma⃗) = (km)a⃗, (iii) k(a⃗ + b⃗) = ka⃗ + kb⃗; Remarks: (i) λa⃗ collinear with a⃗; a⃗, b⃗ collinear iff b⃗ = λa⃗ for a nonzero scalar λ ⇔ b₁/a₁ = b₂/a₂ = b₃/a₃ = λ; (ii) a₁, a₂, a₃ also called direction ratios of a⃗; (iii) lî + mĵ + nk̂ = (cos α)î + (cos β)ĵ + (cos γ)k̂ is the unit vector; Example 4 a⃗ = xî + 2ĵ + zk̂ = b⃗ = 2î + yĵ + k̂ iff x = 2, y = 2, z = 1.",
+   "notation": {
+    "VEC": "scalars k, m, λ without arrows multiplying arrowed vectors; hats î, ĵ, k̂; the component-ratio form b₁/a₁ = b₂/a₂ = b₃/a₃ is a SCALAR statement derived from the vector equation",
+    "EXP": "DETECTOR FALSE POSITIVE (verified on the page): b1 = λa1, b2 = λa2, b3 = λa3 are SUBSCRIPTS b₁, a₁ … flattened by extraction; no exponent on the page"
+   },
+   "otherNotation": "the ratio form b₁/a₁ = b₂/a₂ = b₃/a₃ tacitly needs a₁, a₂, a₃ ≠ 0 (not stated); this page is the parallel/collinear criterion the atomic audit IV.1#03 records as taught only via collinearity"
+  },
+  "13": {
+   "meaning": "Example 5 a⃗ = î + 2ĵ, b⃗ = 2î + ĵ: |a⃗| = |b⃗| = √5 but a⃗ ≠ b⃗; Example 6 unit vector of 2î + 3ĵ + k̂ = (2/√14)î + (3/√14)ĵ + (1/√14)k̂; Example 7 vector of magnitude 7 along î − 2ĵ: (7/√5)î − (14/√5)ĵ; Example 8 a⃗ = 2î + 2ĵ − 5k̂, b⃗ = 2î + ĵ + 3k̂, c⃗ = a⃗ + b⃗ = 4î + 3ĵ − 2k̂, |c⃗| = √29.",
+   "notation": {
+    "VEC": "hats on î, ĵ, k̂ and on the unit vectors â, ĉ (hat replaces the arrow on the same letter); arrows on a⃗, b⃗, c⃗; magnitudes |a⃗|, |b⃗| (one instance prints |b| with upright b and an arrow — same meaning); 7â scalar multiple of a unit vector"
+   },
+   "otherNotation": "radicals √(1² + 2²) = √5, √(2² + 1²), √(2² + 3² + 1²) = √14, √(4² + 3² + (−2)²) = √29 — each over the whole sum; denominators √14, √5"
+  },
+  "14": {
+   "meaning": "Example 8 completed: ĉ = (4/√29)î + (3/√29)ĵ − (2/√29)k̂; Example 9 direction ratios of î + ĵ − 2k̂: a = 1, b = 1, c = −2, direction cosines (1/√6, 1/√6, −2/√6); §10.5.2 vector joining P₁(x₁, y₁, z₁) and P₂(x₂, y₂, z₂) (Fig 10.15): OP₁⃗ + P₁P₂⃗ = OP₂⃗, P₁P₂⃗ = (x₂ − x₁)î + (y₂ − y₁)ĵ + (z₂ − z₁)k̂, |P₁P₂⃗| = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²).",
+   "figures": {
+    "Fig 10.15": {
+     "labels": "axes X, Y, Z from O with unit vectors î, ĵ, k̂ marked; points P₁(x₁, y₁, z₁) and P₂(x₂, y₂, z₂); dotted OP₁, dashed OP₂, solid arrow P₁ → P₂",
+     "relationship": "triangle OP₁P₂: P₁P₂⃗ = OP₂⃗ − OP₁⃗"
+    }
+   },
+   "notation": {
+    "VEC": "two-point vector names with subscripts under the arrow: P₁P₂⃗, OP₁⃗, OP₂⃗; hats on î, ĵ, k̂; Example 9 uses r⃗ and |r⃗| for the vector the statement calls a⃗ (notational switch)"
+   },
+   "otherNotation": "radical √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²) over the whole sum of squares; 'direction ratio's' apostrophe as printed",
+   "findings": [
+    "ERR-35: Example 9, folio 351 — the first direction cosine is printed '1 = a/|r⃗| = 1/√6' with an upright digit 1 (read on a 300 dpi crop; m and n beside it are italic letters); intended the direction cosine l = a/|r⃗| = 1/√6. A literal reading gives the false equation 1 = 1/√6. Printed notation error. The same example also switches from the stated vector a⃗ to r⃗"
+   ]
+  },
+  "15": {
+   "meaning": "Example 10 PQ⃗ from P(2, 3, 0) to Q(−1, −2, −4) = −3î − 5ĵ − 4k̂; §10.5.3 section formula: R divides PQ internally (Fig 10.16) if mRQ⃗ = nPR⃗ (m, n positive): RQ⃗ = b⃗ − r⃗, PR⃗ = r⃗ − a⃗, m(b⃗ − r⃗) = n(r⃗ − a⃗) (Why?), r⃗ = (mb⃗ + na⃗)/(m + n) = OR⃗.",
+   "figures": {
+    "Fig 10.16": {
+     "labels": "O on the left; a⃗ = OP⃗ to P (bottom-right), b⃗ = OQ⃗ to Q (top), r⃗ = OR⃗ to R on segment QP; segment QR labelled n, RP labelled m",
+     "relationship": "internal division: R divides PQ in m : n with QR : RP = n : m as printed, giving OR⃗ = (mb⃗ + na⃗)/(m + n)"
+    }
+   },
+   "notation": {
+    "VEC": "arrows on OP⃗, OQ⃗, OR⃗, PQ⃗, RQ⃗, PR⃗, a⃗, b⃗, r⃗; scalars m, n without arrows; the stacked fraction (mb⃗ + na⃗)/(m + n) has a vector numerator and scalar denominator"
+   },
+   "otherNotation": "hats on î, ĵ, k̂ in Example 10"
+  },
+  "16": {
+   "meaning": "Case II external division (Fig 10.17): 'We leave it to the reader as an exercise to verify' OR⃗ = (mb⃗ − na⃗)/(m − n) for PR/QR = m/n (ERR-08 teaching gap confirmed); Remark midpoint OR⃗ = (a⃗ + b⃗)/2; Example 11 OP⃗ = 3a⃗ − 2b⃗, OQ⃗ = a⃗ + b⃗: 2:1 internally 5a⃗/3, externally 4b⃗ − a⃗ (checked); Example 12 A(2î − ĵ + k̂), B(î − 3ĵ − 5k̂), C(3î − 4j − 4k̂) right-angled: AB⃗ = −î − 2ĵ − 6k̂, BC⃗ = 2î − ĵ + k̂, CA⃗ = −î + 3ĵ + 5k̂.",
+   "figures": {
+    "Fig 10.17": {
+     "labels": "O on the left; a⃗ = OP⃗ to P (bottom-right), b⃗ = OQ⃗ to Q; R beyond Q on line PQ extended (dotted from O to R); QR labelled n, PR labelled m (long arrow from P up to R)",
+     "relationship": "external division: R on PQ produced with PR : QR = m : n"
+    }
+   },
+   "notation": {
+    "VEC": "OR⃗ = (mb⃗ − na⃗)/(m − n); (a⃗ + b⃗)/2; hats on î, ĵ, k̂"
+   },
+   "findings": [
+    "Notation slip, folio 353, Example 12 (read on a 300 dpi crop): point C is printed C(3î − 4j − 4k̂) — the j has no hat; the solution uses ĵ (BC⃗ = (3 − 1)î + (−4 + 3)ĵ + …). Observation"
+   ]
+  },
+  "17": {
+   "meaning": "Example 12 concluded: |AB⃗|² = 41 = 6 + 35 = |BC⃗|² + |CA⃗|² — right-angled; Exercise 10.2 Q1–15 (magnitudes; same magnitude/direction; equality; scalar and vector components from (2, 1) to (−5, 7); sums; unit vectors; PQ⃗ for (1, 2, 3), (4, 5, 6); magnitude-8 vector along 5î − ĵ + 2k̂; collinearity of 2î − 3ĵ + 4k̂ and −4î + 6ĵ − 8k̂; direction cosines; equally inclined î + ĵ + k̂; section 2:1 internally/externally).",
+   "notation": {
+    "VEC": "hats on î, ĵ, k̂ throughout; arrows on a⃗, b⃗, c⃗, PQ⃗; |AB⃗|², |BC⃗|², |CA⃗|² squares of magnitudes",
+    "EXP": "|AB⃗|² = 41, |BC⃗|² + |CA⃗|²"
+   },
+   "otherNotation": "Q1 c⃗ = (1/√3)î + (1/√3)ĵ − (1/√3)k̂ (radical over 3); Q1 a⃗ = î + ĵ + k printed with k WITHOUT a hat (read on a 300 dpi crop) — observation, intended k̂"
+  },
+  "18": {
+   "meaning": "Exercise 10.2 Q16 midpoint of P(2, 3, 4), Q(4, 1, −2); Q17 right triangle with a⃗ = 3î − 4ĵ − 4k̂, b⃗ = 2î − ĵ + k̂, c⃗ = î − 3ĵ − 5k̂; Q18 'In triangle ABC (Fig 10.18), which of the following is not true' with options (A)–(D); Q19 collinear vectors — which are incorrect; §10.6 product of two vectors (dot and cross) introduced; §10.6.1 Definition 2 scalar product a⃗·b⃗ of two nonzero vectors begins.",
+   "figures": {
+    "Fig 10.18": {
+     "labels": "triangle with A (left), B (bottom-right), C (top-right); arrows A → B, B → C and A → C",
+     "relationship": "needed for Exercise 10.2 Q18: the triangle law AB⃗ + BC⃗ = AC⃗"
+    }
+   },
+   "notation": {
+    "VEC": "Q18 options read on a 300 dpi crop: (A) AB⃗ + BC⃗ + CA⃗ = 0⃗, (B) AB⃗ + BC⃗ − AC⃗ = 0⃗, (C) AB⃗ + BC⃗ − AC⃗ = 0⃗, (D) AB⃗ − CB⃗ + CA⃗ = 0⃗; Q19 b⃗ = λa⃗, a⃗ = ±b⃗; dot product written a⃗·b⃗ with a centred dot"
+   },
+   "findings": [
+    "ERR-36: Exercise 10.2 Q18, folio 355 (300 dpi crop) — stem 'which of the following is not true'; options (B) and (C) are printed IDENTICALLY as AB⃗ + BC⃗ − AC⃗ = 0⃗. Every printed option is true ((A) triangle law; (B), (C) AB⃗ + BC⃗ = AC⃗; (D) AB⃗ − CB⃗ + CA⃗ = AB⃗ + BC⃗ + CA⃗ = 0⃗), so the item has no correct answer as printed. NCERT's intended option is unknown; a Pragati-authored replacement could set (C) to AB⃗ + BC⃗ − CA⃗ = 0⃗ (false: it equals 2AC⃗). Printed mathematical error in an assessment item"
+   ],
+   "correctionC1213": {
+    "supersededFindings": [
+     "ERR-36: Exercise 10.2 Q18, folio 355 (read on a 300 dpi crop) — options (B) and (C) are printed IDENTICALLY as AB⃗ + BC⃗ − AC⃗ = 0⃗. With Fig 10.18 every printed option is true ((D) AB⃗ − CB⃗ + CA⃗ = AB⃗ + BC⃗ + CA⃗ = 0⃗), so the question 'which is not true' has no correct answer as printed; a non-true option such as AB⃗ + BC⃗ − CA⃗ = 0⃗ is evidently intended for (C). Printed mathematical error in an assessment item"
+    ],
+    "reasons": [
+     "c121: removed the claim of NCERT intent; replacement marked Pragati-authored"
+    ]
+   }
+  },
+  "19": {
+   "meaning": "Definition 2: a⃗·b⃗ = |a⃗||b⃗| cos θ, 0 ≤ θ ≤ π (Fig 10.19); a⃗·b⃗ = 0 defined when either is zero; Observations 1–7: real number; a⃗·b⃗ = 0 ⇔ a⃗ ⊥ b⃗; θ = 0 gives |a⃗||b⃗|, a⃗·a⃗ = |a⃗|²; θ = π gives −|a⃗||b⃗|; î·î = ĵ·ĵ = k̂·k̂ = 1, î·ĵ = ĵ·k̂ = k̂·î = 0; cos θ = a⃗·b⃗/(|a⃗||b⃗|), θ = cos⁻¹(…); commutative; Property 1 distributive a⃗·(b⃗ + c⃗) = a⃗·b⃗ + a⃗·c⃗.",
+   "figures": {
+    "Fig 10.19": {
+     "labels": "two rays from a common point: a⃗ horizontal (pointing right), b⃗ inclined upwards (pointing up-right); angle θ marked between them",
+     "relationship": "θ is the angle between a⃗ and b⃗ in a⃗·b⃗ = |a⃗||b⃗| cos θ"
+    }
+   },
+   "notation": {
+    "VEC": "centred dot a⃗·b⃗ for the scalar product; î·î etc. with hats; a⃗ ⊥ b⃗; in Observation 6 the inverse form prints 'a⃗.b⃗' with a baseline period (same meaning); 'If either a⃗ = 0 or b⃗ = 0' prints scalar 0 for the zero vector"
+   },
+   "otherNotation": "cos⁻¹ inverse cosine of the stacked quotient a⃗·b⃗/(|a⃗||b⃗|)",
+   "findings": [
+    "ERR-37: Observation 4, folio 356 (read on a 300 dpi crop) — 'If θ = π, then a⃗·b⃗ = −|a⃗||b⃗|. In particular, a⃗·b⃗ = −|a⃗||b⃗|, as θ in this case is π' — the 'particular case' repeats the general statement; by analogy with Observation 3 (a⃗·a⃗ = |a⃗|²) the intended particular case is a⃗·(−a⃗) = −|a⃗|². Printed mathematical error (degenerate statement)"
+   ]
+  },
+  "20": {
+   "meaning": "Property 2 (λa⃗)·b⃗ = (λa⃗)·b⃗ = λ(a⃗·b⃗) = a⃗·(λb⃗); component formula a⃗·b⃗ = a₁b₁ + a₂b₂ + a₃b₃ derived by expanding nine products and Observation 5; §10.6.2 projection of AB⃗ on a directed line l at anticlockwise angle θ: vector p⃗ with magnitude |AB⃗||cos θ|, same or opposite direction as cos θ > 0 or < 0 (Fig 10.20).",
+   "figures": {
+    "Fig 10.20": {
+     "labels": "four panels with directed line l (arrow to the right): (i) 0° < θ < 90°: a⃗ = AB⃗ up-right from A, foot C to the right of A, p⃗ from A to C pointing right; (ii) 90° < θ < 180°: a⃗ from A up-left to B, foot C left of A, p⃗ pointing left; (iii) 180° < θ < 270°: a⃗ from A down-left to B, C left of A, p⃗ pointing left; (iv) 270° < θ < 360°: a⃗ from A down-right to B, C right of A, p⃗ pointing right; θ arcs at A; dotted perpendiculars B–C",
+     "relationship": "projection vector p⃗ along l has the direction of l when cos θ > 0 (i, iv) and opposite when cos θ < 0 (ii, iii)"
+    }
+   },
+   "notation": {
+    "VEC": "hats î, ĵ, k̂ in the expansion; a₁b₁(î·î) + a₁b₂(î·ĵ) + …; projection vector p⃗; magnitude |AB⃗| |cos θ| with separate bars"
+   },
+   "otherNotation": "degree superscripts 0° printed as small raised 0 in the panel captions",
+   "findings": [
+    "ERR-38: Property 2, folio 357 (read on a 300 dpi crop) — 'and l be any scalar' prints the letter l (resembling 1) where the formula uses λ: (λa⃗)·b⃗ = λ(a⃗·b⃗). Printed notation error (scalar named inconsistently). Also the formula's first two members '(λa⃗)·b⃗ = (λa⃗)·b⃗' are identical (one is evidently meant to be a⃗·(λb⃗) or λ(a⃗·b⃗) already present) — recorded with ERR-38"
+   ]
+  },
+  "21": {
+   "meaning": "Projection vector and projection |p⃗|; in Fig 10.20 the projection vector of AB⃗ on l is AC⃗; Observations: projection of a⃗ on l = a⃗·p̂ (p̂ unit along l); on b⃗: a⃗·b̂ = a⃗·(b⃗/|b⃗|) = (1/|b⃗|)(a⃗·b⃗); θ = 0 gives AB⃗, θ = π gives BA⃗; θ = π/2 or 3π/2 gives the zero vector; Remark cos α = a⃗·î/(|a⃗||î|) = a₁/|a⃗| etc.; a⃗ = cos α î + cos β ĵ + cos γ k̂ for a unit vector; Example 13 |a⃗| = 1, |b⃗| = 2, a⃗·b⃗ = 1: θ = cos⁻¹(1/2) = π/3.",
+   "notation": {
+    "VEC": "p̂ and b̂ hatted unit vectors vs p⃗ arrowed; a⃗·p̂; magnitudes |p⃗|, |b⃗|, |a⃗||î|; scalar components a₁, a₂, a₃",
+    "INV": "θ = cos⁻¹(a⃗·b⃗/(|a⃗||b⃗|)) = cos⁻¹(1/2) = π/3 — not flagged by the detector (chapter 10 excluded from the INV pattern list for vectors)"
+   }
+  },
+  "22": {
+   "meaning": "Example 14 a⃗ = î + ĵ − k̂, b⃗ = î − ĵ + k̂: a⃗·b⃗ = 1 − 1 − 1 = −1, cos θ = −1/3, θ = cos⁻¹(−1/3) (|a⃗| = |b⃗| = √3 implicit); Example 15 a⃗ + b⃗ = 6î + 2ĵ − 8k̂, a⃗ − b⃗ = 4î − 4ĵ + 2k̂, dot product 24 − 8 − 16 = 0 (checked); Example 16 projection of 2î + 3ĵ + 2k̂ on î + 2ĵ + k̂ = 10/√6 = (5/3)√6 (checked); Example 17 |a⃗| = 2, |b⃗| = 3, a⃗·b⃗ = 4: |a⃗ − b⃗|² = (a⃗ − b⃗)·(a⃗ − b⃗) expanded.",
+   "notation": {
+    "VEC": "hats on î, ĵ, k̂; dot products with centred dots; (a⃗ + b⃗)·(a⃗ − b⃗); in Example 17 a⃗.a⃗ printed with a baseline period",
+    "INV": "θ = cos⁻¹(−1/3)"
+   },
+   "otherNotation": "radical √((1)² + (2)² + (1)²) over the whole sum; (5/3)√6 radical over 6 only; the step |a⃗||b⃗| = √3·√3 = 3 is not printed — the page goes from cos θ = a⃗·b⃗/(|a⃗||b⃗|) directly to −1/3"
+  },
+  "23": {
+   "meaning": "Example 17 completed: |a⃗ − b⃗|² = |a⃗|² − 2(a⃗·b⃗) + |b⃗|² = 4 − 8 + 9, |a⃗ − b⃗| = √5 (checked); Example 18 a⃗ unit, (x⃗ − a⃗)·(x⃗ + a⃗) = 8 ⇒ |x⃗|² = 9, |x⃗| = 3; Example 19 Cauchy–Schwarz |a⃗·b⃗| ≤ |a⃗||b⃗| via |cos θ| ≤ 1; Example 20 triangle inequality |a⃗ + b⃗| ≤ |a⃗| + |b⃗| (Fig 10.21) by expanding |a⃗ + b⃗|² and using x ≤ |x| and Example 19.",
+   "figures": {
+    "Fig 10.21": {
+     "labels": "triangle A (left), B (bottom-right), C (top-right); a⃗ from A to B, b⃗ from B to C, a⃗ + b⃗ from A to C",
+     "relationship": "|AC⃗| ≤ |AB⃗| + |BC⃗|: the triangle inequality"
+    }
+   },
+   "notation": {
+    "VEC": "x⃗ arrowed unknown vector; |x⃗|² magnitudes squared; absolute value of a scalar |a⃗·b⃗| vs magnitude |a⃗| — same bars, different objects; |cos θ|",
+    "EXP": "|a⃗|², |b⃗|², (2)², (3)², |a⃗ + b⃗|², (a⃗ + b⃗)² (printed as a vector 'square' meaning (a⃗ + b⃗)·(a⃗ + b⃗)), (|a⃗| + |b⃗|)²"
+   },
+   "otherNotation": "Example 20 prints 'let |a⃗| ≠ 0⃗ ≠ |b⃗|' — magnitudes compared with the zero VECTOR (Example 19 on the same page uses scalar 0); observation; (a⃗ + b⃗)² notation for a dot product of a vector with itself"
+  },
+  "24": {
+   "meaning": "Triangle inequality concluded; Remark: equality |a⃗ + b⃗| = |a⃗| + |b⃗| means |AC⃗| = |AB⃗| + |BC⃗| — A, B, C collinear; Example 21 A(−2î + 3ĵ + 5k̂), B(î + 2ĵ + 3k̂), C(7î − k̂): AB⃗ = 3î − ĵ − 2k̂, BC⃗ = 6î − 2ĵ − 4k̂, AC⃗ = 9î − 3ĵ − 6k̂; |AB⃗| = √14, |BC⃗| = 2√14, |AC⃗| = 3√14 (checked) so collinear; Note AB⃗ + BC⃗ + CA⃗ = 0⃗ but no triangle; Exercise 10.3 Q1–5.",
+   "notation": {
+    "VEC": "hats î, ĵ, k̂; arrows on AB⃗, BC⃗, AC⃗, CA⃗; 0⃗; magnitudes with bars"
+   },
+   "otherNotation": "radicals √14, 2√14, 3√14, √3, √6 over the numbers only; Q5 (1/7)(2î + 3ĵ + 6k̂) etc. — scalar 1/7 multiplying a bracketed vector"
+  },
+  "25": {
+   "meaning": "Exercise 10.3 Q6–18 (magnitudes from (a⃗ + b⃗)·(a⃗ − b⃗) = 8 and |a⃗| = 8|b⃗|; (3a⃗ − 5b⃗)·(2a⃗ + 7b⃗); equal magnitudes at 60° with product 1/2; |x⃗| for a unit a⃗ with (x⃗ − a⃗)·(x⃗ + a⃗) = 12; λ with a⃗ + λb⃗ ⊥ c⃗; |a⃗|b⃗ + |b⃗|a⃗ ⊥ |a⃗|b⃗ − |b⃗|a⃗; a⃗·a⃗ = 0 and a⃗·b⃗ = 0; unit vectors with a⃗ + b⃗ + c⃗ = 0⃗; converse of the zero product; ∠ABC for (1, 2, 3), (−1, 0, 0), (0, 1, 2) as the angle between BA⃗ and BC⃗; collinear A(1, 2, 7), B(2, 6, 3), C(3, 10, −1); right triangle; MCQ λa⃗ unit iff …); §10.6.3 vector product begins (right-handed system).",
+   "notation": {
+    "VEC": "arrows and hats throughout; ∠ABC defined as the angle between BA⃗ and BC⃗; Q18 a = magnitude (plain a) of a⃗ with options λ = 1, λ = −1, a = |λ|, a = 1/|λ|; Q14 prints 'a⃗ = 0' with a scalar 0 beside 'b⃗ = 0⃗'"
+   },
+   "otherNotation": "60° degree sign; 1/2 stacked"
+  },
+  "26": {
+   "meaning": "Right-handed screw and right-hand rule (Fig 10.22); Definition 3 a⃗ × b⃗ = |a⃗||b⃗| sin θ n̂, 0 ≤ θ ≤ π, n̂ unit vector ⊥ to both with a⃗, b⃗, n̂ right-handed (Fig 10.23); zero factors define a⃗ × b⃗ = 0; Observations: a⃗ × b⃗ is a vector; for nonzero vectors a⃗ × b⃗ = 0⃗ ⇔ a⃗ ∥ b⃗ (parallel or collinear).",
+   "figures": {
+    "Fig 10.22": {
+     "labels": "(i) axes X, Y, Z from O with a screw along the z-axis and a curved arrow around it at O from X towards Y; (ii) axes X, Y, Z from O with a right hand, fingers curled from X towards Y (curved arrow) and thumb along Z",
+     "relationship": "right-handed coordinate system: x → y rotation advances along +z"
+    },
+    "Fig 10.23": {
+     "labels": "vectors a⃗ (down-right) and b⃗ (up-right) from a common point with angle θ between them; n̂ perpendicular, pointing up; −n̂ dotted, pointing down",
+     "relationship": "n̂ is the right-handed normal for a⃗ × b⃗; −n̂ for b⃗ × a⃗"
+    }
+   },
+   "notation": {
+    "VEC": "× for the vector product; n̂ hatted unit normal; a⃗ ∥ b⃗ parallel sign; the zero-factor case prints 'we define a⃗ × b⃗ = 0' with a scalar 0 for what is a vector (0⃗ is used in Observation 2) — observation"
+   },
+   "otherNotation": "0 ≤ θ ≤ π"
+  },
+  "27": {
+   "meaning": "Observations continued: a⃗ × a⃗ = 0⃗, a⃗ × (−a⃗) = 0⃗; θ = π/2 case; unit vectors (Fig 10.24) î × î = ĵ × ĵ = k̂ × k̂ = 0⃗, î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ; sin θ = |a⃗ × b⃗|/(|a⃗||b⃗|); non-commutativity a⃗ × b⃗ = −b⃗ × a⃗ with Fig 10.25: n̂ above the paper, n̂₁ below, n̂₁ = −n̂.",
+   "figures": {
+    "Fig 10.24": {
+     "labels": "circle with k̂ (top), ĵ (bottom-right), î (bottom-left); arrows on the circle running clockwise as drawn: from k̂ towards ĵ, from ĵ towards î, from î towards k̂",
+     "relationship": "cyclic order for cross products of the unit vectors (î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ)"
+    },
+    "Fig 10.25": {
+     "labels": "(i) a⃗ (down-left) and b⃗ (down-right) from a common point, angle θ traversed from a⃗ to b⃗ (curved arrow), n̂ pointing up; (ii) same vectors, θ traversed from b⃗ to a⃗, n̂₁ dotted pointing down",
+     "relationship": "a⃗ × b⃗ uses n̂, b⃗ × a⃗ uses n̂₁ = −n̂: anticommutativity"
+    }
+   },
+   "notation": {
+    "VEC": "0⃗ results; hats on î, ĵ, k̂, n̂, n̂₁ (subscript under the hat); |a⃗ × b⃗| magnitude of a cross product in sin θ"
+   },
+   "findings": [
+    "ERR-39: Observation 3, folio 364 — printed 'If θ = π/2 then a⃗ × b⃗ = |a⃗||b⃗|' equates a vector with a scalar; intended |a⃗ × b⃗| = |a⃗||b⃗| (or a⃗ × b⃗ = |a⃗||b⃗| n̂). Printed mathematical/notation error"
+   ]
+  },
+  "28": {
+   "meaning": "Hence a⃗ × b⃗ = |a⃗||b⃗| sin θ n̂ = −|a⃗||b⃗| sin θ n̂₁ = −b⃗ × a⃗; Observation 7 ĵ × î = −k̂, k̂ × ĵ = −î, î × k̂ = −ĵ; Observation 8 triangle area ½|a⃗ × b⃗| (Fig 10.26: ½ AB·CD, AB = |b⃗|, CD = |a⃗| sin θ); Observation 9 parallelogram area |a⃗ × b⃗| (Fig 10.27: AB·DE, DE = |a⃗| sin θ); Property 3 distributivity a⃗ × (b⃗ + c⃗) = a⃗ × b⃗ + a⃗ × c⃗ and λ(a⃗ × b⃗) = (λa⃗) × b⃗ = a⃗ × (λb⃗).",
+   "figures": {
+    "Fig 10.26": {
+     "labels": "triangle A (left), B (right), C (top); a⃗ along AC (from A), b⃗ along AB; angle θ at A; D the foot of the perpendicular from C on AB (dotted CD, right-angle mark)",
+     "relationship": "area ABC = ½ AB·CD = ½|b⃗||a⃗| sin θ = ½|a⃗ × b⃗|"
+    },
+    "Fig 10.27": {
+     "labels": "parallelogram A (bottom-left), B (bottom-right), C (top-right), D (top-left); a⃗ along AD, b⃗ along AB; θ at A; E the foot of the perpendicular from D on AB (dotted DE, right-angle mark)",
+     "relationship": "area ABCD = AB·DE = |b⃗||a⃗| sin θ = |a⃗ × b⃗|"
+    }
+   },
+   "notation": {
+    "VEC": "hats î, ĵ, k̂, n̂, n̂₁; × cross; magnitudes |a⃗ × b⃗|; scalar λ"
+   },
+   "otherNotation": "AB·CD and AB.DE here are products of LENGTHS (scalars), printed with a centred/baseline dot — not dot products"
+  },
+  "29": {
+   "meaning": "Component form a⃗ × b⃗ = |î ĵ k̂; a₁ a₂ a₃; b₁ b₂ b₃| (determinant); Explanation by expanding nine products and the unit-vector table to (a₂b₃ − a₃b₂)î − (a₁b₃ − a₃b₁)ĵ + (a₁b₂ − a₂b₁)k̂; Example 22 a⃗ = 2î + ĵ + 3k̂, b⃗ = 3î + 5ĵ − 2k̂: a⃗ × b⃗ = −17î + 13ĵ + 7k̂, |a⃗ × b⃗| = √507 (checked).",
+   "notation": {
+    "VEC": "3 × 3 determinant whose FIRST ROW is the unit vectors î, ĵ, k̂ (a symbolic determinant mixing vectors and scalars, read on the page); hats; × between unit vectors",
+    "EXP": "(−17)², (13)², (7)² under the radical"
+   },
+   "otherNotation": "determinant bars (single vertical lines) around the 3 × 3 arrays; radical √((−17)² + (13)² + (7)²) = √507; the Explanation's '(as î × î = ĵ × ĵ = k̂ × k̂ = 0 …)' uses scalar 0 for 0⃗",
+   "findings": [
+    "ERR-41: folio 366, Explanation of the component formula — the nine-term expansion is justified '(by Property 1)'; in §10.6 Property 1 is the distributivity of the SCALAR product (folio 356); the step uses distributivity of the vector product, Property 3 (folio 365). Printed reference error"
+   ]
+  },
+  "30": {
+   "meaning": "Example 23 a⃗ = î + ĵ + k̂, b⃗ = î + 2ĵ + 3k̂: a⃗ + b⃗ = 2î + 3ĵ + 4k̂, a⃗ − b⃗ = −ĵ − 2k̂, (a⃗ + b⃗) × (a⃗ − b⃗) = −2î + 4ĵ − 2k̂ = c⃗, |c⃗| = √24 = 2√6, unit vector (−1/√6)î + (2/√6)ĵ − (1/√6)k̂ (checked); Note: the opposite unit normal from (a⃗ − b⃗) × (a⃗ + b⃗); Example 24 triangle A(1, 1, 1), B(1, 2, 3), C(2, 3, 1): AB⃗ = ĵ + 2k̂, AC⃗ = î + 2ĵ, AB⃗ × AC⃗ = −4î + 2ĵ − k̂, area ½√21 (checked).",
+   "notation": {
+    "VEC": "determinants with first row î, ĵ, k̂; arrows on c⃗, AB⃗, AC⃗; c⃗/|c⃗| unit vector; ½|AB⃗ × AC⃗|"
+   },
+   "otherNotation": "radicals √(4 + 16 + 4) = √24 = 2√6, √(16 + 4 + 1) = √21; 1/√6 coefficients"
+  },
+  "31": {
+   "meaning": "Example 25 parallelogram with a⃗ = 3î + ĵ + 4k̂, b⃗ = î − ĵ + k̂: a⃗ × b⃗ = 5î + ĵ − 4k̂, area √42 (checked); Exercise 10.4 Q1–9 (|a⃗ × b⃗|; unit vector ⊥ a⃗ + b⃗ and a⃗ − b⃗; unit a⃗ at π/3 with î, π/4 with ĵ, acute θ with k̂; (a⃗ − b⃗) × (a⃗ + b⃗) = 2(a⃗ × b⃗); λ, μ with (2î + 6ĵ + 27k̂) × (î + λĵ + μk̂) = 0⃗; a⃗·b⃗ = 0 and a⃗ × b⃗ = 0⃗; distributivity in components; converse of the zero cross product; triangle A(1, 1, 2), B(2, 3, 5), C(1, 5, 5)).",
+   "notation": {
+    "VEC": "determinant with first row î, ĵ, k̂; hats; × and ·; 0⃗; scalars λ, μ inside component vectors"
+   },
+   "otherNotation": "radical √(25 + 1 + 16) = √42; angles π/3, π/4"
+  },
+  "32": {
+   "meaning": "Exercise 10.4 Q10 parallelogram î − ĵ + 3k̂, 2î − 7ĵ + k̂; MCQ Q11 |a⃗| = 3, |b⃗| = √2/3, a⃗ × b⃗ unit (π/6, π/4, π/3, π/2); Q12 rectangle area with position vectors −î + ½ĵ + 4k̂, î + ½ĵ + 4k̂, î − ½ĵ + 4k̂, −î − ½ĵ + 4k̂ (½, 1, 2, 4); Miscellaneous Example 26: unit vectors in the XY-plane r⃗ = cos θ î + sin θ ĵ, |r⃗| = √(cos²θ + sin²θ) = 1 (Fig 10.28); as θ goes 0 to 2π, P traces x² + y² = 1 counterclockwise.",
+   "figures": {
+    "Fig 10.28": {
+     "labels": "unit circle centred O with axes X′OX, Y′OY; point P(cos θ, sin θ) on the circle; vector r⃗ from O to P with |r⃗| = 1 marked along it; angle θ at O; P′ the foot of the perpendicular from P on the x-axis; x along OP′, y along P′P (dotted, arrow up); side labels OP′⃗ = cos θ î and P′P⃗ = sin θ ĵ",
+     "relationship": "every unit vector in the XY-plane is cos θ î + sin θ ĵ"
+    }
+   },
+   "notation": {
+    "VEC": "hats î, ĵ, k̂; r⃗ (= OP⃗); OP′⃗ and P′P⃗ with the prime inside the arrowed name",
+    "EXP": "cos²θ + sin²θ = 1 under the radical; x² + y² = 1"
+   },
+   "otherNotation": "Q11 |b⃗| = √2/3 — the radical covers 2 only, divided by 3; Q12 coefficients ½ stacked"
+  },
+  "33": {
+   "meaning": "Example 27 A(î + ĵ + k̂), B(2î + 5ĵ), C(3î + 2ĵ − 3k̂), D(î − 6ĵ − k̂): AB⃗ = î + 4ĵ − k̂, |AB⃗| = 3√2; CD⃗ = −2î − 8ĵ + 2k̂, |CD⃗| = 6√2; cos θ = −36/36 = −1, θ = π — AB⃗ and CD⃗ collinear; alternatively AB⃗ = −½CD⃗ (checked); Example 28 |a⃗| = 3, |b⃗| = 4, |c⃗| = 5, each ⊥ to the sum of the other two: |a⃗ + b⃗ + c⃗|² = 9 + 16 + 25 = 50, |a⃗ + b⃗ + c⃗| = 5√2.",
+   "notation": {
+    "VEC": "position vectors with hats; arrows on AB⃗, CD⃗; dot products; (a⃗ + b⃗ + c⃗)² printed for (a⃗ + b⃗ + c⃗)·(a⃗ + b⃗ + c⃗); c⃗.c⃗ with baseline period",
+    "EXP": "(1)² + (4)² + (−1)² under the radical; |a⃗|², |b⃗|², |c⃗|²"
+   },
+   "otherNotation": "radicals 3√2, 6√2, √50 = 5√2; the first DIGIT in '1(−2) + 4(−8) + (−1)(2)' is the component 1"
+  },
+  "34": {
+   "meaning": "Example 29 a⃗ + b⃗ + c⃗ = 0⃗, |a⃗| = 3, |b⃗| = 4, |c⃗| = 2: dotting with a⃗, b⃗, c⃗ gives a⃗·b⃗ + a⃗·c⃗ = −9 (1), a⃗·b⃗ + b⃗·c⃗ = −16 (2), a⃗·c⃗ + b⃗·c⃗ = −4 (3); 2μ = −29, μ = −29/2 (checked); Example 30 α⃗ = 3î − ĵ, β⃗ = 2î + ĵ − 3k̂: β⃗ = β⃗₁ + β⃗₂ with β⃗₁ = λα⃗ ∥ α⃗ and β⃗₂ ⊥ α⃗: λ = ½, β⃗₁ = (3/2)î − ½ĵ, β⃗₂ = ½î + (3/2)ĵ − 3k̂ (checked).",
+   "notation": {
+    "VEC": "Greek letters carrying arrows α⃗, β⃗, β⃗₁, β⃗₂ (vectors), while λ, μ are scalars without arrows — the arrow alone types the Greek symbol; α⃗·β⃗₂ = 0 perpendicularity",
+    "EXP": "−|a⃗|² = −9, −|b⃗|² = −16"
+   },
+   "findings": [
+    "ERR-42: Example 29, folio 371 (read on a 300 dpi crop) — the first step is printed 'a⃗ + b⃗ + c⃗ = 0⃗ = 0' followed by 'a⃗·a⃗ + a⃗·b⃗ + a⃗·c⃗ = 0'; the intended step is a⃗·(a⃗ + b⃗ + c⃗) = 0 (the next step for b⃗ is printed correctly as b⃗·(a⃗ + b⃗ + c⃗) = 0). As printed the line equates the zero vector with the scalar 0. Printed mathematical error"
+   ]
+  },
+  "35": {
+   "meaning": "Miscellaneous Exercise on Chapter 10 Q1–14 (unit vector at 30°; components from P(x₁, y₁, z₁) to Q(x₂, y₂, z₂); girl 4 km west then 3 km at 30° east of north; |a⃗| = |b⃗| + |c⃗| if a⃗ = b⃗ + c⃗?; x(î + ĵ + k̂) unit; magnitude 5 along the resultant; unit vector along 2a⃗ − b⃗ + 3c⃗; collinear A(1, −2, −8), B(5, 0, −2), C(11, 3, 7) and ratio; external 1:2 with (2a⃗ + b⃗), (a⃗ − 3b⃗); parallelogram diagonal and area; equally inclined ±(1/√3, 1/√3, 1/√3); d⃗ ⊥ a⃗, b⃗ with c⃗·d⃗ = 15; λ from a scalar product; Q14).",
+   "notation": {
+    "VEC": "hats î, ĵ, k̂; arrows a⃗, b⃗, c⃗, d⃗; subscripted coordinates x₁, y₁, z₁"
+   },
+   "otherNotation": "Q11 ±(1/√3, 1/√3, 1/√3) radicals over 3",
+   "findings": [
+    "ERR-43: Miscellaneous Exercise 10, Q14, folio 372 (read on a 300 dpi crop) — 'show that the vector c⃗·d⃗ = 15 is equally inclined to a⃗, b⃗ and c⃗' — the text of Q12's condition c⃗·d⃗ = 15 has been pasted in place of the vector a⃗ + b⃗ + c⃗ (the standard problem: a⃗ + b⃗ + c⃗ is equally inclined to mutually perpendicular a⃗, b⃗, c⃗ of equal magnitude). As printed the item is meaningless (a scalar equation called a vector). The statement's c⃗ is also printed with a dotted-c glyph. Printed error in an assessment item"
+   ]
+  },
+  "36": {
+   "meaning": "Miscellaneous Exercise 10 Q15 (a⃗ + b⃗)·(a⃗ + b⃗) = |a⃗|² + |b⃗|² iff a⃗ ⊥ b⃗ (a⃗, b⃗ ≠ 0⃗); MCQ Q16 a⃗·b⃗ ≥ 0 only when (0 < θ < π/2, 0 ≤ θ ≤ π/2, 0 < θ < π, 0 ≤ θ ≤ π); Q17 unit a⃗, b⃗ with a⃗ + b⃗ unit if θ = (π/4, π/3, π/2, 2π/3); Q18 î·(ĵ × k̂) + ĵ·(î × k̂) + k̂·(î × ĵ) = (0, −1, 1, 3); Q19 |a⃗·b⃗| = |a⃗ × b⃗| when θ = (0, π/4, π/2, π); Summary begins: OP⃗ = r⃗ = xî + yĵ + zk̂, magnitude √(x² + y² + z²); scalar components = direction ratios; l = a/r, m = b/r, n = c/r.",
+   "notation": {
+    "VEC": "hats; î·(ĵ × k̂) mixed products (scalar triple product terms); |a⃗·b⃗| absolute value of a scalar vs |a⃗ × b⃗| magnitude of a vector; Q18 prints 'î.(ĵ × k̂)' with a baseline period for the first dot",
+    "EXP": "|a⃗|² + |b⃗|²; x² + y² + z² under the radical"
+   },
+   "otherNotation": "Summary: r (no arrow) for the magnitude, a, b, c for direction ratios — the same letters as the vectors elsewhere in the chapter, distinguished only by the missing arrow"
+  },
+  "37": {
+   "meaning": "Summary continued: sides of a triangle in order sum to 0⃗; parallelogram sum; λa⃗ scales by |λ|; â = a⃗/|a⃗|; section formula (i) internal (na⃗ + mb⃗)/(m + n), (ii) external (mb⃗ − na⃗)/(m − n) for P, Q with position vectors a⃗, b⃗; a⃗·b⃗ = |a⃗||b⃗| cos θ, cos θ = a⃗·b⃗/(|a⃗||b⃗|); a⃗ × b⃗ = |a⃗||b⃗| sin θ n̂ with a⃗, b⃗, n̂ right-handed; component forms begin.",
+   "notation": {
+    "VEC": "0⃗; â = a⃗/|a⃗| (hatted result, arrowed numerator); n̂; arrows and hats; |λ| absolute value of a scalar"
+   },
+   "otherNotation": "internal-division numerator printed na⃗ + mb⃗ (same vector as mb⃗ + na⃗ in the text, terms reordered)"
+  },
+  "38": {
+   "meaning": "Summary component forms: a⃗ + b⃗ = (a₁ + b₁)î + (a₂ + b₂)ĵ + (a₃ + b₃)k̂; λa⃗ = (λa₁)î + (λa₂)ĵ + (λa₃)k̂; a⃗·b⃗ = a₁b₁ + a₂b₂ + a₃b₃; a⃗ × b⃗ as a determinant; Historical Note (vectus, Wessel, Argand, Hamilton's quaternions a + bî + cĵ + dk̂, Aristotle, Stevin-Simon 1586, Gibbs and Heaviside).",
+   "notation": {
+    "VEC": "hats î, ĵ, k̂; quaternion a + bî + cĵ + dk̂ in the Historical Note (unit symbols reused)",
+    "EXP": "DETECTOR FALSE POSITIVE (verified on the page): a1 + b1, a1b1 + a2b2 + a3b3 are subscripted components a₁, b₁ … flattened by extraction; no exponent on the page"
+   },
+   "findings": [
+    "ERR-44: Chapter 10 Summary, folio 375 (read on a 300 dpi crop) — the cross product is printed a⃗ × b⃗ = |î ĵ k̂; a₁ b₁ c₁; a₂ b₂ c₂|. With a⃗ = a₁î + a₂ĵ + a₃k̂ and b⃗ = b₁î + b₂ĵ + b₃k̂ (stated two lines earlier) the rows must be a₁ a₂ a₃ and b₁ b₂ b₃ (as on folio 366). The printed rows use letters c₁, c₂ that are not defined and place components column-wise. Printed mathematical error"
+   ]
+  },
+  "39": {
+   "meaning": "Historical Note concluded (Gibbs 1881, 1884 'Element of Vector Analysis'; Heaviside; P.G. Tait). Non-instructional narrative; no mathematical expressions.",
+   "notation": {
+    "VEC": "no vector notation on the page — 'vector' occurs only as a word (detector matched the word)"
+   },
+   "otherNotation": "'the D. Heaviside' — non-mathematical typo (Oliver Heaviside named earlier)"
+  }
+ },
+ "uncaptionedVisuals": [],
+ "chapterFindings": []
+}

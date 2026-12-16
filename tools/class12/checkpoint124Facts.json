@@ -1,0 +1,37 @@
+{
+ "checkpoint": "124",
+ "version": "0.84.0-c12.16-authoring-pilot",
+ "verdict": "CLASS_12_AUTHORIZED_AUTHORING_PILOT_FIRST_GREEN",
+ "qualification": ["six-unit pilot only: C12-REL-05, C12-MAT-01..04, C12-VEC-01 (7 artifacts)", "core textbook scope", "no human review", "nothing published or deployed", "80 units outside the authorization, not authored"],
+ "base": {"archive": "pragati-c12_15-decomposition-HARDENED.zip", "sha256": "426448cd2c655ada0ffdcc0766e895ff767c91742398938dcbe6ddf9d35fa89a", "bytes": 131317572},
+ "authorization": {"record": "OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT", "units": ["C12-REL-05", "C12-MAT-01", "C12-MAT-02", "C12-MAT-03", "C12-MAT-04", "C12-VEC-01"], "history": ["c123 NOT_AUTHORIZED", "c124 AUTHORIZED"]},
+ "artifacts": {
+  "C12-REL-05": ["ncert_lemh1_s1_4_f1_composition_lesson"],
+  "C12-MAT-01": ["ncert_lemh1_s3_2_matrix_order_lesson"],
+  "C12-MAT-02": ["ncert_lemh1_s3_3_types_lesson"],
+  "C12-MAT-03": ["ncert_lemh1_s3_3_1_equality_lesson"],
+  "C12-MAT-04": ["ncert_lemh1_s3_4_1_addition_lesson", "ncert_lemh1_s3_4_2_scalar_multiple_lesson"],
+  "C12-VEC-01": ["ncert_lemh2_s10_2_vectors_lesson"]
+ },
+ "coverage": {"canonicalUnits": 86, "authored": 6, "remaining": 80, "artifacts": 7, "queue": {"AUTHORED_DRAFT": 6, "NOT_STARTED": 80}},
+ "preserved": {"units": 86, "core": 84, "prerequisite": 2, "children": 185, "edgesRequired": 132, "edgesHelpful": 25, "ready": 37, "readyWithSafeguards": 49, "findings": 57, "openObligations": 4},
+ "class11": {"units": 93, "artifacts": 90, "coverage": "93/93", "queue": 0, "sent": 0, "reviewed": 0, "adjudicated": 0, "published": 0, "packets": 25, "status": "AWAITING_HUMAN_REVIEW", "frozenDigest": "f3d2f242b5752487cee74e1c19d7acfde44b5df15f990484485c18f531b9b4aa"},
+ "srcPinMinusFootprint": {"files": 381, "sha256": "fb18cbd21de3b42bcb9cb2af36970f171620d4dc929bec8200dab5a319b37368", "computedFrom": "pragati-c12_15-decomposition-HARDENED.zip"},
+ "qa": {
+  "fullSuite": {"filesDiscovered": 164, "filesExecuted": 164, "tests": 3452, "passed": 3452, "failed": 0, "skipped": 0, "exit": 0},
+  "tsc": {"exit": 0},
+  "newTestFiles": {"v0840C1216Class12Pilot.test.tsx": 13, "v0840C1216Class12Matrix.test.tsx": 15, "v0840C1216Class12Vector.test.tsx": 12},
+  "mutationHarness": {"cases": 21, "passed": 21, "realEvidenceUnchanged": true},
+  "browserWalk": {"file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.stageC.json", "runs": 35, "problems": 0, "viewports": ["320x700", "390x844", "768x1024", "1024x768", "1440x900"]},
+  "allFamilyPresence": {"file": "class12-source/inspection/CLASS12_PILOT_ALL_FAMILY_PRESENCE.stageC.txt", "familiesWithNoFigure": 0},
+  "publicSafe": {"file": "class12-source/inspection/CLASS12_PILOT_PUBLIC_SAFE.json", "problems": 0, "negativeControl": "CLASS12_PILOT_PUBLIC_SAFE.negative-control.json (preview build, 4 problems: detector works)", "envLocal": "absent", "buildFlag": "VITE_ENABLE_AUTHORED_LEARN_PREVIEW unset", "deployed": false},
+  "environment": "headless Google Chrome (Linux) via Puppeteer; no Safari/Firefox/real devices"
+ },
+ "stageArchives": {
+  "A": {"name": "pragati-c12_16-pilot-stageA-FIRST-GREEN.zip", "bytes": 131377410, "sha256": "266f2b32ce8609895529e09f1c5a794d2acd24efde30d591f5ad896039ffcf29"},
+  "B": {"name": "pragati-c12_16-pilot-stageB-FIRST-GREEN.zip", "bytes": 131408614, "sha256": "f09da3adf1f84864aacdffcd6a9ec10aa1937b8f69e6e4862f32313b0c849488"},
+  "final": {"name": "pragati-c12_16-authoring-pilot-FIRST-GREEN.zip", "sizeAndSha": "sidecar .sha256 file and delivery note (cannot be stored inside the archive)"}
+ },
+ "lifecycleEditsToHistoricalTests": ["v0840Decomposition", "v083MasterMap", "v0840C1164Class11Immutability", "v0840C1211/C1212/C1213 (class12 filenames = authorizedModules)", "v0840C1214 tests 16-18 (queue, learnArtifacts, implemented + pin)", "v0840C1215 tests 12, 16, 19"],
+ "reproduce": "bash tools/class12/regenerate.sh; python3 -I tools/class12/checkpoint124Manifest.py --verify"
+}

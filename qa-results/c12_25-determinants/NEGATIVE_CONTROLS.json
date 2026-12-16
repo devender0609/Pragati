@@ -1,0 +1,202 @@
+{
+ "generatedBy": "tools/class12/c1225NegativeControlLayers.py (checkpoint 133, c12.25)",
+ "rule": "A layer is credited only when exercised: model rules on isolated in-memory copies; browser defects injected into the served page only. No production evidence is mutated.",
+ "retainedC1224Controls": [
+  "c125 hidden matrix column (retained control)",
+  "c12.22 product figure: hidden column of the left matrix (retained control)",
+  "c12.23 clipped matrix column (retained control)",
+  "missing determinant entry",
+  "missing determinant bar",
+  "determinant bars drawn as matrix brackets",
+  "wrong deleted row or column",
+  "wrong pivot highlight",
+  "minor array differs from the surviving entries",
+  "wrong cofactor sign",
+  "written total inconsistent with the terms",
+  "omitted term panel",
+  "clipped determinant column (320 px and every width)",
+  "wrong area",
+  "collinear points drawn as a triangle",
+  "missing equation"
+ ],
+ "defects": [
+  {
+   "defect": "wrong matrix identity in a caption (letter dropped)",
+   "modelControl": {
+    "control": "caption omits the matrix identity",
+    "detected": true,
+    "layer": "model test C3/N1"
+   },
+   "browserWalkthrough": null,
+   "detected": true
+  },
+  {
+   "defect": "wrong matrix identity in a caption (letter kept, wrong matrix)",
+   "modelControl": {
+    "control": "wrong matrix identity in a caption that keeps the letter",
+    "detected": false,
+    "layer": "not detected automatically — needs instructional review or screenshot reading"
+   },
+   "browserWalkthrough": null,
+   "detected": false
+  },
+  {
+   "defect": "a determinant displayed with matrix brackets",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "c12.25 determinant displayed with matrix brackets (corner serifs on a minor)",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_17.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "a matrix displayed with determinant bars",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "c12.25 matrix displayed with determinant bars (corner serifs removed)",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_18.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "a matrix drawn as a closed box (c12.24 rendering)",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "c12.25 matrix drawn as a closed box (the c12.24 rendering)",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_19.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "wrong selected expansion row",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "c12.25 wrong selected expansion row",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_20.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "wrong deleted column",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "c12.25 wrong deleted column",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_21.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "incorrect cofactor sign",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "wrong cofactor sign",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_10.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "incorrect surviving submatrix",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "minor array differs from the surviving entries",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_9.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "omitted expansion term",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "omitted term panel",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_12.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "inconsistent displayed sum",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "written total inconsistent with the terms",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_11.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "clipped fractional entry",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "c12.25 clipped fractional entry",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_22.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "incorrect inverse name",
+   "modelControl": {
+    "control": "incorrect inverse name (P for P⁻¹)",
+    "detected": true,
+    "layer": "model test N2 (and C1224 B8)"
+   },
+   "browserWalkthrough": null,
+   "detected": true
+  },
+  {
+   "defect": "wrong triangle coordinates",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "c12.25 wrong triangle coordinates",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_23.json"
+   },
+   "detected": true
+  },
+  {
+   "defect": "visually plausible but mathematically incorrect matrix equation",
+   "modelControl": null,
+   "browserWalkthrough": {
+    "control": "c12.25 plausible but wrong matrix equation",
+    "runsWithExpectedProblem": 5,
+    "runs": 5,
+    "fires": true,
+    "file": "qa-results/c12_25-determinants/negative-controls/nc1225_24.json"
+   },
+   "detected": true
+  }
+ ],
+ "allBrowserControlsFire": true,
+ "notDetectedAutomatically": [
+  "wrong matrix identity in a caption (letter kept, wrong matrix)"
+ ]
+}

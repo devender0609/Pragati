@@ -1,0 +1,383 @@
+[p13:13] 9.4.2 Homogeneous differential equations
+[p13:14] Consider the following functions in x and y
+[p13:15]       F1 (x, y) = y2 + 2xy,         F2 (x, y) = 2x – 3y,
+[p13:16]                        y
+[p13:17]       F3 (x, y) = cos   ,         F4 (x, y) = sin x + cos y
+[p13:18]                       x
+[p13:19] If we replace x and y by λx and λy respectively in the above functions, for any nonzero
+[p13:20] constant λ, we get
+[p13:21]       F1 (λx, λy) = λ2 (y2 + 2xy) = λ2 F1 (x, y)
+[p13:22]       F2 (λx, λy) = λ (2x – 3y) = λ F2 (x, y)
+[p13:23]                          λy      y
+[p13:24]       F3 (λx, λy) = cos   = cos   = λ0 F3 (x, y)
+[p13:25]                          λx      x
+[p13:26]       F4 (λx, λy) = sin λx + cos λy ≠ λn F4 (x, y), for any n ∈ N
+[p13:27]     Here, we observe that the functions F1, F 2, F 3 can be written in the form
+[p13:28] F(λx, λy) = λn F (x, y) but F4 can not be written in this form. This leads to the following
+[p13:29] definition:
+[p13:30]       A function F(x, y) is said to be homogeneous function of degree n if
+[p13:31]       F(λx, λy) = λn F(x, y) for any nonzero constant λ.
+[p13:32]     We note that in the above examples, F1, F2, F3 are homogeneous functions of
+[p13:33] degree 2, 1, 0 respectively but F4 is not a homogeneous function.
+[p14:0] We also observe that
+[p14:1]                                                y2 2 y     2  y
+[p14:2]                                F1(x, y) = x 2  2 +     = x h1  
+[p14:3]                                               x    x          x
+[p14:4]                                            2     2x           x
+[p14:5] or                             F1(x, y) = y  1 +     = y 2 h2  
+[p14:6]                                                   y            y
+[p14:7]                                                  3y        y
+[p14:8]                                F2(x, y) = x1  2 −  = x1h3  
+[p14:9]                                                   x       x
+[p14:10]                                            1 x             x
+[p14:11]                                F2(x, y) = y  2 − 3  = y h4  
+[p14:12]                                                          1
+[p14:13] or
+[p14:14]                                              y             y
+[p14:15]                                                  y        y
+[p14:16]                                F3(x, y) = x cos   = x h5  
+[p14:17]                                            0           0
+[p14:18]                                                 x        x
+[p14:19]                                            n   y
+[p14:20]                               F4(x, y) ≠ x h6   , for any n ∈ N
+[p14:21]                                               x
+[p14:22]                                            n   x
+[p14:23] or                            F4 (x, y) ≠ y h7   , for any n ∈ N
+[p14:24]                                                 y
+[p14:25] Therefore, a function F (x, y) is a homogeneous function of degree n if
+[p14:26]                                            n  y               x
+[p14:27]                                F (x, y) = x g         or   ynh 
+[p14:28]                                               x                y
+[p14:29]                                          dy
+[p14:30]      A differential equation of the form    = F (x, y) is said to be homogenous if
+[p14:31]                                          dx
+[p14:32] F(x, y) is a homogenous function of degree zero.
+[p14:33] To solve a homogeneous differential equation of the type
+[p14:34]                        dy                    y
+[p14:35]                            = F ( x, y ) = g                                    ... (1)
+[p14:36]                        dx                   x
+[p14:37] We make the substitution                       y = v.x                           ... (2)
+[p14:38] Differentiating equation (2) with respect to x, we get
+[p14:39]                                    dy       dv
+[p14:40]                                       = v+x                                      ... (3)
+[p14:41]                                    dx       dx
+[p14:42]                             dy
+[p14:43] Substituting the value of      from equation (3) in equation (1), we get
+[p14:44]                             dx
+[p15:0]                                       dv
+[p15:1]                                v+x       = g (v)
+[p15:2]                                       dx
+[p15:3]                                   dv
+[p15:4] or                                x   = g (v) – v                                       ... (4)
+[p15:5]                                   dx
+[p15:6] Separating the variables in equation (4), we get
+[p15:7]                                  dv        dx
+[p15:8]                                          =                                              ... (5)
+[p15:9]                               g (v ) − v    x
+[p15:10] Integrating both sides of equation (5), we get
+[p15:11]                                  dv           1
+[p15:12]                             ∫ g (v) − v = ∫ x dx + C                                    ... (6)
+[p15:13]       Equation (6) gives general solution (primitive) of the differential equation (1) when
+[p15:14]                     y
+[p15:15] we replace v by       .
+[p15:16]                     x
+[p15:17]                                                                                 dx
+[p15:18]  ANote If the homogeneous differential equation is in the form dy = F( x , y)
+[p15:19]  where, F (x, y) is homogenous function of degree zero, then we make substitution
+[p15:20]   x
+[p15:21]     = v i.e., x = vy and we proceed further to find the general solution as discussed
+[p15:22]   y
+[p15:23]                      dx                 x
+[p15:24]  above by writing       = F( x, y ) = h   .
+[p15:25]                      dy                  y
+[p15:26]                                                                   dy
+[p15:27] Example 10 Show that the differential equation (x – y)               = x + 2y is homogeneous
+[p15:28]                                                                   dx
+[p15:29] and solve it.
+[p15:30] Solution The given differential equation can be expressed as
+[p15:31]                                       dy   x + 2y
+[p15:32]                                          =                                              ... (1)
+[p15:33]                                       dx    x− y
+[p15:34]                                              x+ 2y
+[p15:35] Let                             F (x, y) =
+[p15:36]                                              x−y
+[p15:37]                                              λ ( x + 2 y)
+[p15:38] Now                          F (λx, λy) =                 = λ 0 ⋅ f ( x, y )
+[p15:39]                                               λ ( x − y)
+[p16:0]    Therefore, F(x, y) is a homogenous function of degree zero. So, the given differential
+[p16:1] equation is a homogenous differential equation.
+[p16:2] Alternatively,
+[p16:3]                            2y 
+[p16:4]                             1+
+[p16:5]                        dy     x  g y 
+[p16:6]                          =       =                                             ... (2)
+[p16:7]                        dx     y     x
+[p16:8]                              1− 
+[p16:9]                               x 
+[p16:10]                                                            y
+[p16:11]      R.H.S. of differential equation (2) is of the form g   and so it is a homogeneous
+[p16:12]                                                            x
+[p16:13] function of degree zero. Therefore, equation (1) is a homogeneous differential equation.
+[p16:14] To solve it we make the substitution
+[p16:15]                                        y = vx                                      ... (3)
+[p16:16] Differentiating equation (3) with respect to, x we get
+[p16:17]                                       dy       dv
+[p16:18]                                          = v+x                                     ... (4)
+[p16:19]                                       dx       dx
+[p16:20]                                   dy
+[p16:21] Substituting the value of y and      in equation (1) we get
+[p16:22]                                   dx
+[p16:23]                                       dv 1 + 2v
+[p16:24]                               v+x        =
+[p16:25]                                       dx   1− v
+[p16:26]                                       dv 1 + 2v
+[p16:27] or                                x      =      −v
+[p16:28]                                       dx   1− v
+[p16:29]                                       dv   v2 + v + 1
+[p16:30] or                                x      =
+[p16:31]                                       dx     1− v
+[p16:32]                            v −1          − dx
+[p16:33] or                                dv =
+[p16:34]                         v + v +1
+[p16:35]                           2
+[p16:36]                                           x
+[p16:37] Integrating both sides of equation (5), we get
+[p16:38]                                          =
+[p16:39] or                                       = – log | x | + C1
+[p17:0] or
+[p17:1] or
+[p17:2] or
+[p17:3] or                                                                       (Why?)
+[p17:4]                   y
+[p17:5] Replacing v by      , we get
+[p17:6]                   x
+[p17:7] or
+[p17:8]                   1      y2 y                    2y + x 
+[p17:9] or                  log  2 + + 1 x 2 = 3 tan −1          + C1
+[p17:10]                   2     x   x                    3x 
+[p17:11]                                                        2y + x 
+[p17:12] or                log ( y 2 + xy + x 2 ) = 2 3 tan −1          + 2C1
+[p17:13]                                                        3x 
+[p17:14]                                                       x + 2y 
+[p17:15] or               log ( x 2 + xy + y 2 ) = 2 3 tan −1          +C
+[p17:16]                                                       3x 
+[p17:17] which is the general solution of the differential equation (1)
+[p17:18]                                                       y  dy     y
+[p17:19] Example 11 Show that the differential equation x cos   = y cos   + x is
+[p17:20]                                                       x  dx    x
+[p17:21] homogeneous and solve it.
+[p17:22] Solution The given differential equation can be written as
+[p17:23]                                                 y
+[p17:24]                                          y cos   + x
+[p17:25]                                     dy         x
+[p17:26]                                        =                                     ... (1)
+[p17:27]                                     dx            y
+[p17:28]                                            x cos  
+[p17:29]                                                   x
+[p18:0]                                             dy
+[p18:1] It is a differential equation of the form      = F( x, y ) .
+[p18:2]                                             dx
+[p18:3]                                                 y
+[p18:4]                                           y cos   + x
+[p18:5]                                                 x
+[p18:6] Here                           F (x, y) =
+[p18:7]                                                    y
+[p18:8]                                             x cos  
+[p18:9]                                                   x
+[p18:10] Replacing x by λx and y by λy, we get
+[p18:11]                                                     y
+[p18:12]                                          λ [ y cos   + x]
+[p18:13]                                                    x      = λ 0 [F ( x, y )]
+[p18:14]                             F (λx, λy) =
+[p18:15]                                                      y
+[p18:16]                                             λ  x cos 
+[p18:17]                                                      x 
+[p18:18] Thus, F(x, y) is a homogeneous function of degree zero.
+[p18:19]     Therefore, the given differential equation is a homogeneous differential equation.
+[p18:20] To solve it we make the substitution
+[p18:21]                                     y = vx                                      ... (2)
+[p18:22] Differentiating equation (2) with respect to x, we get
+[p18:23]                                       dy       dv
+[p18:24]                                          = v+x                                     ... (3)
+[p18:25]                                       dx       dx
+[p18:26]                                   dy
+[p18:27] Substituting the value of y and      in equation (1), we get
+[p18:28]                                   dx
+[p18:29]                                       dv   v cos v + 1
+[p18:30]                               v+x        =
+[p18:31]                                       dx      cos v
+[p18:32]                                       dv   v cos v + 1
+[p18:33] or                                x      =             −v
+[p18:34]                                       dx      cos v
+[p18:35]                                       dv     1
+[p18:36] or                                x      =
+[p18:37]                                       dx   cos v
+[p18:38]                                             dx
+[p18:39] or                            cos v dv =
+[p18:40]                                              x
+[p18:41]                                              1
+[p18:42] Therefore                   ∫ cos v dv = ∫ x dx
+[p19:0] or                                  sin v = log | x | + log | C |
+[p19:1] or                                  sin v = log | Cx |
+[p19:2]                  y
+[p19:3] Replacing v by     , we get
+[p19:4]                  x
+[p19:5]                                  y
+[p19:6]                              sin   = log | Cx |
+[p19:7]                                  x
+[p19:8] which is the general solution of the differential equation (1).
+[p19:9]                                                                    x       x
+[p19:10]                                                                               
+[p19:11] Example 12 Show that the differential equation 2 y e dx +  y − 2 x e y  dy = 0 is
+[p19:12]                                                                    y
+[p19:13] homogeneous and find its particular solution, given that, x = 0 when y = 1.
+[p19:14] Solution The given differential equation can be written as
+[p19:15]                                                    x
+[p19:16]                                       dx   2x e − yy
+[p19:17]                                          =       x                              ... (1)
+[p19:18]                                       dy
+[p19:19]                                             2y e y
+[p19:20]                                                   x
+[p19:21]                                              2 xe − y
+[p19:22]                                                   y
+[p19:23] Let                              F(x, y) =             x
+[p19:24]                                                2 ye y
+[p19:25]                                                    x
+[p19:26]                                                           
+[p19:27]                                            λ  2 xe y − y 
+[p19:28]                                                          
+[p19:29]                                                           = λ 0 [F( x, y )]
+[p19:30] Then                          F (λx, λy) =
+[p19:31]                                                      x
+[p19:32]                                                         
+[p19:33]                                              λ  2 ye y 
+[p19:34]                                                        
+[p19:35]                                                        
+[p19:36]     Thus, F(x, y) is a homogeneous function of degree zero. Therefore, the given
+[p19:37] differential equation is a homogeneous differential equation.
+[p19:38] To solve it, we make the substitution
+[p19:39]                                     x = vy                                 ... (2)
+[p19:40] Differentiating equation (2) with respect to y, we get
+[p19:41]                                       dx        dv
+[p19:42]                                          = v+ y
+[p19:43]                                       dy        dy
+[p20:0]                                       dx
+[p20:1] Substituting the value of x and          in equation (1), we get
+[p20:2]                                       dy
+[p20:3]                                        dv   2v ev − 1
+[p20:4]                                v+ y       =
+[p20:5]                                        dy     2ev
+[p20:6]                                        dv   2v ev − 1
+[p20:7] or                                 y      =           −v
+[p20:8]                                        dy     2ev
+[p20:9]                                        dv     1
+[p20:10] or                                 y      = − v
+[p20:11]                                        dy    2e
+[p20:12]                                              − dy
+[p20:13] or                               2ev dv =
+[p20:14]                                                y
+[p20:15]                                                 dy
+[p20:16]                                ∫ 2e ⋅ dv = −∫ y
+[p20:17]                                   v
+[p20:18] or
+[p20:19] or                                    2 ev = – log |y| + C
+[p20:20]                    x
+[p20:21] and replacing v by y , we get
+[p20:22]                            x
+[p20:23]                            y
+[p20:24]                        2 e + log | y | = C                                              ... (3)
+[p20:25] Substituting x = 0 and y = 1 in equation (3), we get
+[p20:26]                         2 e0 + log | 1| = C ⇒ C = 2
+[p20:27] Substituting the value of C in equation (3), we get
+[p20:28]                            x
+[p20:29]                            y
+[p20:30]                         2 e + log | y | = 2
+[p20:31] which is the particular solution of the given differential equation.
+[p20:32] Example 13 Show that the family of curves for which the slope of the tangent at any
+[p20:33] point (x, y) on it is x + y , is given by x2 – y2 = cx.
+[p20:34]                        2     2
+[p20:35]                         2 xy
+[p20:36]                                                                                  dy
+[p20:37] Solution We know that the slope of the tangent at any point on a curve is           .
+[p20:38]                                                                                  dx
+[p20:39]                                        dy   x2 + y 2
+[p20:40]      Therefore,                           =
+[p20:41]                                        dx     2 xy
+[p21:0]                                                  y2
+[p21:1]                                              1+
+[p21:2]                                     dy           x2
+[p21:3] or                                     =                                        ... (1)
+[p21:4]                                     dx         2y
+[p21:5]                                                 x
+[p21:6] Clearly, (1) is a homogenous differential equation. To solve it we make substitution
+[p21:7]                                          y = vx
+[p21:8] Differentiating y = vx with respect to x, we get
+[p21:9]                                     dy       dv
+[p21:10]                                        = v+x
+[p21:11]                                     dx       dx
+[p21:12]                                     dv 1 + v 2
+[p21:13] or                            v+x      =
+[p21:14]                                     dx   2v
+[p21:15]                                         dv 1 − v 2
+[p21:16] or                                  x      =
+[p21:17]                                         dx   2v
+[p21:18]                                2v         dx
+[p21:19]                                      dv =
+[p21:20]                               1− v 2
+[p21:21]                                            x
+[p21:22]                                2v         dx
+[p21:23] or                                 dv = −
+[p21:24]                               v −1
+[p21:25]                                2
+[p21:26]                                            x
+[p21:27]                                2v                 1
+[p21:28] Therefore                  ∫ v2 − 1 dv = −∫ x dx
+[p21:29] or                        log | v2 – 1 | = – log | x | + log | C1 |
+[p21:30] or                  log | (v2 – 1) (x) | = log |C1|
+[p21:31] or                          (v2 – 1) x = ± C1
+[p21:32]                  y
+[p21:33] Replacing v by     , we get
+[p21:34]                  x
+[p21:35]                            y2   
+[p21:36]                            2 − 1 x = ± C1
+[p21:37]                           x     
+[p21:38] or                            (y2 – x2) = ± C1 x or x2 – y2 = Cx
+[p22:0]                                        EXERCISE 9.4
+[p22:1] In each of the Exercises 1 to 10, show that the given differential equation is homogeneous
+[p22:2] and solve each of them.
+[p22:3]                                                          x+ y
+[p22:4]   1. (x2 + xy) dy = (x2 + y2) dx                 2.     y′ =
+[p22:5]                                                            x
+[p22:6]                                                       2   2
+[p22:7]   3. (x – y) dy – (x + y) dx = 0                 4. (x – y ) dx + 2xy dy = 0
+[p22:8]             dy
+[p22:9]   5.   x2      = x 2 − 2 y 2 + xy                6. x dy – y dx =       x 2 + y 2 dx
+[p22:10]             dx
+[p22:11]               y          y                y         y 
+[p22:12]   7.    x cos   + y sin    y dx =  y sin   − x cos    x dy
+[p22:13]               x          x               x          x 
+[p22:14]            dy              y                                        y
+[p22:15]   8.   x      − y + x sin   = 0                9.     y dx + x log   dy − 2 x dy = 0
+[p22:16]            dx             x                                        x
+[p22:17] 10.
+[p22:18] For each of the differential equations in Exercises from 11 to 15, find the particular
+[p22:19] solution satisfying the given condition:
+[p22:20] 11. (x + y) dy + (x – y) dx = 0; y = 1 when x = 1
+[p22:21] 12. x2 dy + (xy + y2) dx = 0; y = 1 when x = 1
+[p22:22] 13.                                               when x = 1
+[p22:23]        dy y         y
+[p22:24] 14.      − + cosec   = 0 ; y = 0 when x = 1
+[p22:25]        dx x         x
+[p22:26]                             dy
+[p22:27] 15.    2 xy + y 2 − 2 x 2      = 0 ; y = 2 when x = 1
+[p22:28]                             dx
+[p22:29]                                                                 dx     x
+[p22:30] 16. A homogeneous differential equation of the from                = h   can be solved by
+[p22:31]                                                                 dy      y
+[p22:32]        making the substitution.
+[p22:33]        (A) y = vx              (B) v = yx         (C) x = vy            (D) x = v
+[p23:0] 17. Which of the following is a homogeneous differential equation?
+[p23:1]     (A) (4x + 6y + 5) dy – (3y + 2x + 4) dx = 0
+[p23:2]     (B) (xy) dx – (x3 + y3) dy = 0
+[p23:3]     (C) (x3 + 2y2) dx + 2xy dy = 0
+[p23:4]     (D) y2 dx + (x2 – xy – y2) dy = 0

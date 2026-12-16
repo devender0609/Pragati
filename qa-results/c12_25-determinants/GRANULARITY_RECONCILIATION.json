@@ -1,0 +1,15 @@
+{
+ "structure": {
+  "units": 7,
+  "artifacts": 8,
+  "det05": "SPLIT_INTO_COMPLEMENTARY_ARTIFACTS (preserved)"
+ },
+ "reviewed": [
+  "DET-01/DET-02: conceptual vs long procedure; kept separate",
+  "DET-02/DET-04: procedure vs naming its parts; DET-04 recalls DET-02 in one sentence",
+  "DET-06/DET-07: classify (elimination allowed) vs solve (inverse method only); kept separate",
+  "DET-05: two artifacts with disjoint II.2#04 children; shared Q gives continuity without re-teaching"
+ ],
+ "limitation": "Class 12 one-unit-to-multiple-artifact mapping is product-validated (MAT-04, DET-05); multiple-unit-to-one-artifact implementation has not been validated in the current authoring programme",
+ "c12Q4": "OPEN"
+}

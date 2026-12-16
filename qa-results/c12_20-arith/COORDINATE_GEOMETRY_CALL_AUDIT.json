@@ -1,0 +1,40 @@
+{
+ "checkpoint": 128,
+ "version": "c12.20",
+ "purpose": "Measure how coordinateGeometry's rational/ratEq are actually called before migrating them (brief §3).",
+ "method": "Temporary instrumentation of rational() and ratEq() in an otherwise unmodified c12.19 tree logged every call with a non-integer input, an unsafe-integer input, a −0 result (0 with a negative denominator) or a Number cross-product outside the safe range, across the complete test suite (175 files, 3,593 tests; 2 expected failures were the source-digest pins on the instrumented file). The instrumentation was then removed (file restored, digest 0c4494ce…).",
+ "calls": {
+  "negZero": 338,
+  "unsafeInput": 7,
+  "ratEqUnsafeProduct": 3,
+  "nonInteger": 251
+ },
+ "bySite": {
+  "negZero": {
+   "src/curriculum/straightLine.ts": 334,
+   "src/curriculum/__tests__/fixtures/legacyMatrixC1218.ts": 2,
+   "src/curriculum/__tests__/v0840C1219ExactRational.test.ts": 1,
+   "src/curriculum/__tests__/v0840C1218Relations.test.tsx": 1
+  },
+  "unsafeInput": {
+   "src/curriculum/__tests__/fixtures/legacyMatrixC1218.ts": 6,
+   "src/curriculum/__tests__/v0840C1014Coordinate.test.tsx": 1
+  },
+  "ratEqUnsafeProduct": {
+   "src/curriculum/__tests__/v0840C1219ExactRational.test.ts": 1,
+   "src/curriculum/__tests__/fixtures/legacyMatrixC1218.ts": 1,
+   "src/curriculum/__tests__/v0840C1014Coordinate.test.tsx": 1
+  },
+  "nonInteger": {
+   "src/curriculum/__tests__/fixtures/legacyMatrixC1218.ts": 3,
+   "src/curriculum/__tests__/v0840C1218Relations.test.tsx": 1,
+   "src/curriculum/coordinateSpace.ts": 246,
+   "src/curriculum/__tests__/v0840C1014Coordinate.test.tsx": 1
+  }
+ },
+ "findings": [
+  "nonInteger: the only production caller is coordinateSpace.p3, used by the 3D figure projection (CountingVisuals, PositionVectorFigure) with sampling coordinates such as 8.12 — an approximate numeric path. All other non-integer calls are tests and the c12.18 legacy fixture.",
+  "negZero: straightLine.rDiv produced 0 with a negative denominator (334 calls), giving {num: −0, den: 1}. JSON and formatted text are identical for −0 and 0.",
+  "unsafeInput and ratEqUnsafeProduct: only tests and the legacy fixture; no production caller."
+ ]
+}

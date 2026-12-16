@@ -1,0 +1,11 @@
+{
+ "checkpoint": "124",
+ "stage": "B",
+ "state": "FIRST_GREEN",
+ "scope": "Stage A (C12-REL-05) plus C12-MAT-01, C12-MAT-02, C12-MAT-03, C12-MAT-04 in five artifacts, under OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+ "tests": "163 files discovered = 163 executed; 3440 tests, 3440 passed, 0 failed, 0 skipped; vitest exit 0",
+ "typecheck": "tsc --noEmit exit 0",
+ "browser": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.stageB.json (6 artifacts x 5 viewports = 30 runs, 0 problems); all-family presence 0 missing including matrix_array (CLASS12_PILOT_ALL_FAMILY_PRESENCE.stageB.txt)",
+ "coverage": "5/86 materially authored; C12-VEC-01 not yet authored",
+ "notFinal": "Stage C follows; the final report and manifest are CHECKPOINT_124_MANIFEST.json and V0.84.0_C12_16_CHECKPOINT_REPORT.md"
+}

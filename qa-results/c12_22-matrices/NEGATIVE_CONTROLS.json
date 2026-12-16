@@ -1,0 +1,78 @@
+{
+ "generatedBy": "checkpoint 130 (c12.22): NEGATIVE CONTROLS of the Class 12 walker, run against the same served preview build as the acceptance walks. Each run plants a known rendering defect with C12_INJECT_CSS; the run MUST report problems. These files are evidence that the checks can fail; they are not acceptance runs.",
+ "controls": [
+  {
+   "control": "c125 hidden matrix column (retained control)",
+   "why": "the matrix frame is narrowed so that a 3-column matrix shows fewer columns; the c12.17 rule 'matrix frame overflows (columns hidden)' must fire",
+   "injectedCss": "[data-visual-kind=\"matrix_array\"] .overflow-x-auto{max-width:72px}",
+   "servedBuild": {
+    "origin": "http://localhost:38497/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "d2be6c9f5b95240092202228e467791dbe6f84cde008ad0de6adbf642b41c319",
+    "entryScripts": [
+     {
+      "path": "/assets/main-C22jO37T.js",
+      "sha256": "a319496e7d71debebbcd963940ac6818d787e0bd68d55b9276e2b9dc4444fa75"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-09T18:53:53.465Z"
+   },
+   "runs": 5,
+   "problems": 10,
+   "runsWithProblems": 5,
+   "firstProblems": [
+    "stage \"See it\": matrix frame overflows (columns hidden) at 230px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 300px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 638px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 638px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 638px"
+   ],
+   "expected": "every run reports at least one problem",
+   "pass": true
+  },
+  {
+   "control": "c12.22 product figure: a hidden column of the left matrix",
+   "why": "column 3 of A is hidden in every panel; the c12.22 product checks must report entries not fully visible",
+   "injectedCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+   "servedBuild": {
+    "origin": "http://localhost:39225/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "d2be6c9f5b95240092202228e467791dbe6f84cde008ad0de6adbf642b41c319",
+    "entryScripts": [
+     {
+      "path": "/assets/main-C22jO37T.js",
+      "sha256": "a319496e7d71debebbcd963940ac6818d787e0bd68d55b9276e2b9dc4444fa75"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 280
+    },
+    "verifiedAt": "2026-12-09T18:54:59.701Z"
+   },
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 320px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 390px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 768px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 1024px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 1440px"
+   ],
+   "expected": "every run reports at least one problem",
+   "pass": true
+  }
+ ],
+ "allControlsFire": true
+}

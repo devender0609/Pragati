@@ -1,0 +1,67 @@
+{
+ "checkpoint": "136",
+ "build": "dist",
+ "indexSha256": "ff8ccc59ae7e6fa412570fe599f30bea9d74c09b46ffb12ddf8d8213f39c0c1f",
+ "files": 72,
+ "hits": {
+  "artifact ids": {
+   "ncert_lemh1_s5_2_continuity_point_lesson": [],
+   "ncert_lemh1_s5_2_1_continuous_functions_lesson": [],
+   "ncert_lemh1_s5_3_differentiability_lesson": [],
+   "ncert_lemh1_s5_3_1_composite_derivatives_lesson": [],
+   "ncert_lemh1_s5_6_parametric_derivatives_lesson": []
+  },
+  "visual ids": {
+   "cty01_fig_jump": [],
+   "cty01_fig_recip": [],
+   "cty02_fig_gap": [],
+   "cty03_fig_abs": [],
+   "cty04_fig_abs_squared": [],
+   "cty04_fig_constant_composite": [],
+   "cty09_fig_cusp": [],
+   "cty09_fig_line": [],
+   "cty09_fig_node": []
+  },
+  "lesson prose": {
+   "Continuity at c is asked only when": [],
+   "matching formula slopes do not repair a jump": [],
+   "sufficient condition, not a necessary one": [],
+   "PRAGATI_PROPOSED correction": [],
+   "A rule obtained by simplifying is the same function only where": [],
+   "The hypotheses are sufficient, not necessary": [],
+   "the formula is unavailable here": [],
+   "The parametrization, not the curve, is singular": [],
+   "Does the chain rule apply to |x − 2|²": [],
+   "For x = t³, y = t⁵, the quotient is 0/0": []
+  },
+  "model records and error codes": {
+   "PIECEWISE_OVERLAP": [],
+   "NOT_IN_DOMAIN": [],
+   "NOT_DEFINED_NEAR": [],
+   "DIFFERENTIABLE_ONE_SIDED": [],
+   "REPRESENTATION_LIMIT": [],
+   "expression_function": [],
+   "piecewise_function": [],
+   "EXACT_ALGEBRAIC_IDENTITY_VERIFIED": [],
+   "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE": [],
+   "X_TURNS_BACK": [],
+   "UNAVAILABLE_BOTH_ZERO": [],
+   "TARGET_NOWHERE_DEFINED": []
+  },
+  "renderer family name (code, not content)": {
+   "continuity_graph": [
+    "assets/main-DrkCfg1U.js"
+   ],
+   "parametric_curve": [
+    "assets/main-DrkCfg1U.js"
+   ]
+  },
+  "renderer heading (code, not content)": {
+   "Mastery check": [
+    "assets/main-DrkCfg1U.js"
+   ]
+  }
+ },
+ "problems": [],
+ "limit": "string scan of shipped files: leak evidence for these payloads, not application security verification; SECURITY_SCAN_NOT_EXECUTED"
+}

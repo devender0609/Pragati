@@ -1,0 +1,64 @@
+{
+ "checkpoint": "133",
+ "against": "unmodified c12.24 (pragati-c12_24-determinants-FIRST-GREEN.zip, SHA c95291d8e13077ebfb590533fcb6d1e344e9ce95cd840283f57cdee126f1b68f)",
+ "harness": "/tmp probe run with vite-node; the same checks are now regression tests in v0840C1225DeterminantHardening.test.ts (I1, T1)",
+ "confirmedDefects": [
+  {
+   "id": "DET-HARD-01",
+   "area": "expansion() output boundary",
+   "severity": "MAJOR (evidence integrity)",
+   "observed": {
+    "before": "[[{\"num\":2,\"den\":1},{\"num\":4,\"den\":1},{\"num\":8,\"den\":1}],[{\"num\":1,\"den\":1},{\"num\":3,\"den\":1},{\"num\":-3,\"den\":1}]] {\"num\":5,\"den\":1}",
+    "after": "[[{\"num\":99,\"den\":1},{\"num\":4,\"den\":1},{\"num\":8,\"den\":1}],[{\"num\":1,\"den\":1},{\"num\":3,\"den\":1},{\"num\":-3,\"den\":1}]] {\"num\":5,\"den\":1}",
+    "entryShared": true,
+    "entryFrozen": false
+   },
+   "explanation": "terms[k].entry was the caller's own Rational object (entryShared true, not frozen). Changing the caller's entry from 2 to 99 after expansion() returned changed the recorded entry while the minor, term and determinant stayed as computed: the returned 'immutable' evidence became internally inconsistent.",
+   "correction": "entry is now copied out of the private exact arithmetic with out() (fresh, normalized, frozen); caller objects are not frozen as a side effect"
+  },
+  {
+   "id": "DET-HARD-02",
+   "area": "triangleArea() contract",
+   "severity": "MAJOR (classification depended on output format)",
+   "observed": "THROWS UNREPRESENTABLE_RESULT: the area is exact but does not fit the stored rational format (it is not rounded)",
+   "explanation": "P(0,0), Q(2^52,0), R(0,2^52): the area 2^103 cannot be stored, so triangleArea threw and the exact verdict 'not collinear' was lost with it.",
+   "correction": "new triangleFacts() returns signedDeterminant|null, orientation, area|null, collinear (exact) and distinctVertices; triangleArea keeps its audited contract (throws when the area cannot be stored) and delegates"
+  }
+ ],
+ "confirmedNotDefects": {
+  "validationSweep": "all 14 entry points refuse malformed, sparse, ragged, symbolic, approximate, non-square and out-of-scope inputs with typed MatrixError codes; no untyped exception was found (c12.24 probe: untyped = {})",
+  "selectorsAndIndices": {
+   "none": "INVALID_INDEX",
+   "str": "INVALID_INDEX",
+   "badKind": "INVALID_INDEX",
+   "idx0": "INVALID_INDEX",
+   "idx15": "INVALID_INDEX",
+   "idx3": "INVALID_INDEX",
+   "idxStr": "INVALID_INDEX",
+   "m00": "INVALID_INDEX",
+   "m31": "INVALID_INDEX",
+   "mNaN": "INVALID_INDEX",
+   "mStr": "INVALID_INDEX"
+  },
+  "malformedTriangles": {
+   "short": "MALFORMED_MATRIX",
+   "sparse": "MALFORMED_MATRIX",
+   "undef": "MISSING_ENTRY",
+   "float": "NON_EXACT_ENTRY",
+   "approx": "APPROXIMATE_ENTRY",
+   "str": "NON_EXACT_ENTRY",
+   "notArr": "MALFORMED_MATRIX",
+   "three": "MALFORMED_MATRIX",
+   "obj": "MALFORMED_MATRIX"
+  },
+  "fixtureBsolve": "solveByInverse(B, first column) already returned SOLVED, X = (1,0,0), inverse null",
+  "triangleAreaHalf": "Δ unstorable with storable area was already handled (signedDeterminant null)"
+ },
+ "hardeningWithoutDefect": [
+  "classifySystem now re-checks every returned witness against the original A and B in exact arithmetic before returning (previously the witnesses were correct by construction and checked only by tests)",
+  "classifySystem reports freeUnknowns, so one null direction is not mistaken for the whole solution set when two unknowns are free",
+  "witnessRepresentation ('STORED' | 'EXISTS_NOT_STORABLE') states in words that an unstorable witness is a representation limit; witnessStorable kept for callers",
+  "an internal assertion that |A| = 0 with (adj A)B ≠ O never reaches the consistent branch",
+  "cross() in the lessons now shows the two diagonal products computed with the shared exact rMul; its c12.24 comment promised them but the text skipped them"
+ ]
+}

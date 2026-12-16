@@ -1,0 +1,54 @@
+[p11:32] 3.4.2 Multiplication of a matrix by a scalar
+[p11:33] Now suppose that Fatima has doubled the production at a factory A in all categories
+[p11:34] (refer to 3.4.1).
+[p12:0]     Previously quantities (in standard units) produced by factory A were
+[p12:1]     Revised quantities produced by factory A are as given below:
+[p12:2]                                           Boys Girls
+[p12:3]                                       1  2 × 80 2 × 60 
+[p12:4]                                       2  2 × 75 2 × 65
+[p12:5]                                       3  2 × 90 2 × 85 
+[p12:6]                                                   160                 120 
+[p12:7]     This can be represented in the matrix form as 150                 130  . We observe that
+[p12:8]                                                   
+[p12:9]                                                   180                170 
+[p12:10] the new matrix is obtained by multiplying each element of the previous matrix by 2.
+[p12:11]     In general, we may define multiplication of a matrix by a scalar as follows: if
+[p12:12] A = [aij] m × n is a matrix and k is a scalar, then kA is another matrix which is obtained
+[p12:13] by multiplying each element of A by the scalar k.
+[p12:14]      In other words, kA = k [aij] m × n = [k (aij)] m × n, that is, (i, j)th element of kA is kaij
+[p12:15] for all possible values of i and j.
+[p12:16]                                 3 1 1.5
+[p12:17]                                        
+[p12:18]     For example, if        A =  5 7 −3  , then
+[p12:19]                                2 0 5
+[p12:20]                                        
+[p12:21]                                  3 1 1.5  9    3 4.5
+[p12:22]                                                      
+[p12:23]                          3A = 3  5 7 −3  = 3 5 21 −9 
+[p12:24]                                 2 0 5  6       0 15 
+[p12:25]                                          
+[p12:26]     Negative of a matrix The negative of a matrix is denoted by – A. We define
+[p12:27] – A = (– 1) A.
+[p13:0]                                          3 1
+[p13:1]      For example, let                A=        , then – A is given by
+[p13:2]                                          −5 x 
+[p13:3]                                                           3 1   −3 −1 
+[p13:4]                                     – A = (– 1) A = (−1)        =           
+[p13:5]                                                           −5 x   5 − x 
+[p13:6]      Difference of matrices If A = [aij], B = [bij] are two matrices of the same order,
+[p13:7] say m × n, then difference A – B is defined as a matrix D = [dij], where dij = aij – bij,
+[p13:8] for all value of i and j. In other words, D = A – B = A + (–1) B, that is sum of the matrix
+[p13:9] A and the matrix – B.
+[p13:10]                  1 2 3           3 −1 3 
+[p13:11] Example 7 If A =        and B =          , then find 2A – B.
+[p13:12]                   2 3 1          −1 0 2 
+[p13:13] Solution We have
+[p13:14]                              1 2 3  3 −1 3 
+[p13:15]                   2A – B = 2       −       
+[p13:16]                               2 3 1  −1 0 2
+[p13:17]                               2 4 6  −3 1 −3
+[p13:18]                            =       +        
+[p13:19]                               4 6 2  1 0 −2 
+[p13:20]                               2 − 3 4 + 1 6 − 3   −1 5 3 
+[p13:21]                            =                    =        
+[p13:22]                              4 + 1 6 + 0 2 − 2  5 6 0

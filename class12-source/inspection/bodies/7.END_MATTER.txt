@@ -1,0 +1,270 @@
+[p61:35]                                Miscellaneous Exercise on Chapter 7
+[p61:36] Integrate the functions in Exercises 1 to 23.
+[p61:37]          1                                       1                                    1                            a
+[p61:38]   1.                                2.                                  3.                        [Hint: Put x =     ]
+[p61:39]        x − x3                                x+a + x+b                        x ax − x        2                    t
+[p61:40]                1                              1                          1                    1
+[p61:41]   4.                  3             5.                     [Hint:                 =                      , put x = t6]
+[p61:42]                                             1    1                   1    1            1
+[p61:43]                                                                                            1
+[p61:44]                                                                                               
+[p61:45]        x 2 ( x 4 + 1) 4                    x2 + x3                  x2 + x3           x 1+ x6
+[p61:46]                                                                                        3
+[p61:47]                                                                                                     
+[p61:48]                                                                                                     
+[p61:49]                                                                                                     
+[p61:50]                5x                             sin x                               e5 log x − e4 log x
+[p61:51]   6.                                    7.                                   8.
+[p61:52]        ( x + 1) ( x 2 + 9)                 sin ( x − a )                          e3 log x − e 2 log x
+[p61:53]            cos x                           sin 8 − cos8 x                                    1
+[p61:54]   9.                                10.                                  11.
+[p61:55]          4 − sin x  2                   1 − 2sin 2 x cos 2 x                      cos ( x + a) cos ( x + b)
+[p61:56]           x3                                     ex                                       1
+[p61:57] 12.                                 13.                                  14.
+[p61:58]          1 − x8                         (1 + e x ) (2 + e x )                     ( x + 1) ( x 2 + 4)
+[p61:59]                                                                                       2
+[p61:60] 15. cos3 x elog sinx                16. e3 logx (x4 + 1)– 1              17.      f ′ (ax + b) [f (ax + b)]n
+[p62:0]                         1                      1− x                         2 + sin 2 x x
+[p62:1] 18.                                  19.                             20.                e
+[p62:2]           sin x sin ( x + α )
+[p62:3]               3
+[p62:4]                                                1+ x                         1 + cos 2 x
+[p62:5]            x2 + x + 1                        –1         1− x
+[p62:6] 21.                                  22. tan
+[p62:7]        ( x + 1) 2 ( x + 2)                              1+ x
+[p62:8]           x 2 + 1  log ( x 2 + 1) − 2 log x 
+[p62:9] 23.
+[p62:10]                                 x4
+[p62:11] Evaluate the definite integrals in Exercises 24 to 31.
+[p62:12]                                                 π                                π
+[p62:13]           πx  1 − sin x                       4 sin x cos x                         cos 2 x dx
+[p62:14] 24.   ∫ π e  1 − cos x  dx 25.         ∫   0 cos 4 x + sin 4 x
+[p62:15]                                                                    dx 26.   ∫    2
+[p62:16]                                                                                 0 cos 2 x + 4 sin 2 x
+[p62:17]         2
+[p62:18]           π                                                                      π
+[p62:19]           3 sin x + cos x                              dx                        4 sin x + cos x
+[p62:20]                                                1
+[p62:21] 27.   ∫   π
+[p62:22]                 sin 2 x
+[p62:23]                           dx         28.   ∫0       1+ x − x
+[p62:24]                                                                      29.    ∫   0 9 + 16 sin 2 x
+[p62:25]                                                                                                  dx
+[p62:26]           6
+[p62:27]            π
+[p62:28] 30.   ∫    2
+[p62:29]              sin 2 x tan −1 (sin x) dx
+[p62:30]           0
+[p62:31]           4
+[p62:32] 31.   ∫ 1 [| x −1| + | x − 2 | + | x − 3 |] dx
+[p62:33] Prove the following (Exercises 32 to 37)
+[p62:34]           3        dx           2    2                                          1
+[p62:35]       ∫ 1 x 2 ( x + 1) = 3 + log 3                                          ∫ 0 x e dx = 1
+[p62:36]                                                                                       x
+[p62:37] 32.                                                                  33.
+[p62:38]           1                                                                      π
+[p62:39]                                                                                                 2
+[p62:40]       ∫ −1 x cos x dx = 0
+[p62:41]               17            4
+[p62:42] 34.                                                                  35.    ∫   0
+[p62:43]                                                                                  2 sin 3 x dx =
+[p62:44]                                                                                                 3
+[p62:45]            π
+[p62:46]                                                                                 1     −1            π
+[p62:47] 36.   ∫   0
+[p62:48]            4
+[p62:49]              2 tan 3 x dx = 1 − log 2                                37.    ∫ 0 sin        x dx =
+[p62:50]                                                                                                     2
+[p62:51]                                                                                                       −1
+[p62:52] Choose the correct answers in Exercises 38 to 40
+[p62:53]               dx
+[p62:54] 38.   ∫ e x + e− x is equal to
+[p62:55]       (A) tan–1 (ex) + C                                    (B) tan–1 (e–x) + C
+[p62:56]       (C) log (ex – e–x) + C                                (D) log (ex + e–x) + C
+[p62:57]                   cos 2 x
+[p62:58] 39.   ∫ (sin x + cos x)2 dx is equal to
+[p63:0]                     –1
+[p63:1]      (A)                    +C                          (B) log |sin x + cos x | + C
+[p63:2]               sin x + cos x
+[p63:3]                                                                        1
+[p63:4]      (C) log |sin x − cos x | + C                       (D)
+[p63:5]                                                                (sin x + cos x) 2
+[p63:6]                                              b
+[p63:7] 40. If f (a + b – x) = f (x), then ∫ x f ( x) dx is equal to
+[p63:8]                                              a
+[p63:9]               a +b b                                           a +b b
+[p63:10]                 2 ∫a                                             2 ∫a
+[p63:11]      (A)             f (b − x) dx                       (B)           f (b + x ) dx
+[p63:12]               b−a b                                            a +b b
+[p63:13]                2 ∫a                                              2 ∫a
+[p63:14]      (C)            f ( x ) dx                          (D)           f ( x ) dx
+[p63:15]                                                  Summary
+[p63:16]   ® Integration is the inverse process of differentiation. In the differential calculus,
+[p63:17]     we are given a function and we have to find the derivative or differential of
+[p63:18]     this function, but in the integral calculus, we are to find a function whose
+[p63:19]     differential is given. Thus, integration is a process which is the inverse of
+[p63:20]     differentiation.
+[p63:21]           d
+[p63:22]     Let     F( x) = f ( x ) . Then we write ∫ f ( x ) dx = F ( x ) + C . These integrals
+[p63:23]          dx
+[p63:24]     are called indefinite integrals or general integrals, C is called constant of
+[p63:25]     integration. All these integrals differ by a constant.
+[p63:26]   ® Some properties of indefinite integrals are as follows:
+[p63:27]       1. ∫ [ f ( x) + g ( x )] dx = ∫ f ( x ) dx + ∫ g ( x ) dx
+[p63:28]       2. For any real number k, ∫ k f ( x ) dx = k ∫ f ( x) dx
+[p63:29]       More generally, if f1, f2, f3, ... , fn are functions and k1, k2, ... ,kn are real
+[p63:30]       numbers. Then
+[p63:31]       ∫ [k1 f1 ( x) + k2 f 2 ( x) + ... + kn f n ( x)] dx
+[p63:32]                                   = k1 ∫ f1 ( x ) dx + k 2 ∫ f 2 ( x ) dx + ... + kn ∫ f n ( x) dx
+[p63:33]   ® Some standard integrals
+[p63:34]                           x n +1
+[p63:35]         (i)    ∫ x dx =
+[p63:36]                   n
+[p63:37]                                  + C , n ≠ – 1. Particularly, ∫ dx = x + C
+[p63:38]                           n +1
+[p64:0]        (ii)   ∫ cos x dx = sin x + C                      (iii)   ∫ sin x dx = – cos x + C
+[p64:1]               ∫ sec x dx = tan x + C                              ∫ cosec x dx = – cot x + C
+[p64:2]                     2                                                        2
+[p64:3]        (iv)                                               (v)
+[p64:4]        (vi)   ∫ sec x tan x dx = sec x + C
+[p64:5]                                                                         dx            −1
+[p64:6]       (vii)   ∫ cosec x cot x dx = – cosec x + C (viii) ∫ 1 − x2 = sin                     x+C
+[p64:7]                     dx                −1                               dx
+[p64:8]        (ix)   ∫ 1 − x 2 = − cos x + C                     (x)     ∫ 1 + x2 = tan
+[p64:9]                                                                                      −1
+[p64:10]                                                                                           x+C
+[p64:11]                   dx             −1
+[p64:12]        (xi)   ∫ 1 + x2 = − cot        x+C                (xii)    ∫ e dx = e + C
+[p64:13]                                                                     x            x
+[p64:14]                             ax                                     1
+[p64:15]       (xiii) ∫ a dx =            +C                               ∫ x dx = log | x | + C
+[p64:16]                 x
+[p64:17]                                                         (xiv)
+[p64:18]                            log a
+[p64:19]   ® Integration by partial fractions
+[p64:20]                                                                              P( x )
+[p64:21]       Recall that a rational function is ratio of two polynomials of the form       ,
+[p64:22]                                                                              Q( x )
+[p64:23]       where P(x) and Q (x) are polynomials in x and Q (x) ≠ 0. If degree of the
+[p64:24]       polynomial P (x) is greater than the degree of the polynomial Q (x), then we
+[p64:25]                                                     P( x )           P ( x)
+[p64:26]       may divide P (x) by Q (x) so that                    = T ( x) + 1 , where T(x) is a
+[p64:27]                                                     Q( x )           Q( x )
+[p64:28]       polynomial in x and degree of P1 (x) is less than the degree of Q(x). T(x)
+[p64:29]                                                                   P1 ( x )
+[p64:30]       being polynomial can be easily integrated.                           can be integrated by
+[p64:31]                                                                   Q( x )
+[p64:32]                       P1 ( x)
+[p64:33]       expressing              as the sum of partial fractions of the following type:
+[p64:34]                       Q( x)
+[p64:35]                    px + q                        A
+[p64:36]                                                       +
+[p64:37]                                                           B
+[p64:38]       1.                                =                    ,a≠b
+[p64:39]               ( x − a) ( x − b)                x − a x −b
+[p64:40]                 px + q                              A       B
+[p64:41]       2.                                    =          +
+[p64:42]               ( x − a )2                          x − a ( x − a) 2
+[p65:0]                   px 2 + qx + r                      A     B    C
+[p65:1]    3.                                      =            +    +
+[p65:2]             ( x − a ) ( x − b ) ( x − c)           x − a x −b x −c
+[p65:3]                px 2 + qx + r                         A       B          C
+[p65:4]    4.                                      =            +           +
+[p65:5]             ( x − a ) 2 ( x − b)                   x − a ( x − a) 2
+[p65:6]                                                                       x −b
+[p65:7]                  px 2 + qx + r                       A      Bx + C
+[p65:8]    5.                                      =            +
+[p65:9]             ( x − a) ( x 2 + bx + c )              x − a x 2 + bx + c
+[p65:10]             where x2 + bx + c can not be factorised further.
+[p65:11] ® Integration by substitution
+[p65:12]    A change in the variable of integration often reduces an integral to one of the
+[p65:13]    fundamental integrals. The method in which we change the variable to some
+[p65:14]    other variable is called the method of substitution. When the integrand involves
+[p65:15]    some trigonometric functions, we use some well known identities to find the
+[p65:16]    integrals. Using substitution technique, we obtain the following standard
+[p65:17]    integrals.
+[p65:18]      (i)     ∫ tan x dx = log sec x + C                      (ii)   ∫ cot x dx = log sin x + C
+[p65:19]     (iii)    ∫ sec x dx = log sec x + tan x + C
+[p65:20]     (iv)     ∫ cosec x dx = log cosec x − cot x + C
+[p65:21] ® Integrals of some special functions
+[p65:22]                   dx         1          x−a
+[p65:23]      (i)     ∫ x2 − a 2 = 2a log x + a + C
+[p65:24]                   dx         1          a+ x                            dx       1        −1 x
+[p65:25]     (ii)     ∫ a 2 − x 2 = 2a log a − x + C               (iii)     ∫ x 2 + a 2 = a tan     a
+[p65:26]                                                                                                  +C
+[p65:27]                                                                          dx             −1 x
+[p65:28]     (iv)
+[p65:29]                    dx
+[p65:30]              ∫ x2 − a 2 = log x + x − a
+[p65:31]                                                2   2
+[p65:32]                                                        + C (v)      ∫ a2 − x2 = sin         a
+[p65:33]                                                                                                  +C
+[p65:34]                    dx
+[p65:35]              ∫ x2 + a 2 = log | x + x + a | + C
+[p65:36]                                                2   2
+[p65:37]     (vi)
+[p65:38] ® Integration by parts
+[p65:39]    For given functions f1 and f2, we have
+[p66:0]                                                                                 , i.e., the
+[p66:1]       integral of the product of two functions = first function × integral of the
+[p66:2]       second function – integral of {differential coefficient of the first function ×
+[p66:3]       integral of the second function}. Care must be taken in choosing the first
+[p66:4]       function and the second function. Obviously, we must take that function as
+[p66:5]       the second function whose integral is well known to us.
+[p66:6]   ® ∫ e x [ f ( x) + f ′( x)] dx = ∫ e x f ( x) dx + C
+[p66:7]   ® Some special types of integrals
+[p66:8]                                          x 2        a2
+[p66:9]          (i)    ∫       x 2 − a 2 dx =
+[p66:10]                                          2
+[p66:11]                                            x − a 2 − log x + x 2 − a 2 + C
+[p66:12]                                                     2
+[p66:13]                                          x 2        a2
+[p66:14]         (ii)    ∫       x 2 + a 2 dx =
+[p66:15]                                          2
+[p66:16]                                            x + a 2 + log x + x 2 + a 2 + C
+[p66:17]                                                     2
+[p66:18]                                          x 2        a2       x
+[p66:19]         (iii)   ∫       a 2 − x 2 dx =     a − x2 +    sin −1 + C
+[p66:20]                                          2          2        a
+[p66:21]                                                             dx             dx
+[p66:22]        (iv) Integrals of the types                  ∫ ax2 + bx + c or ∫ ax 2 + bx + c can be
+[p66:23]                 transformed into standard form by expressing
+[p66:24]                                 2 b       c             b   c b2 
+[p66:25]                                                                 2
+[p66:26]                     2        a
+[p66:27]                 ax + bx + c =   x +   x +      = a   x +     + −     
+[p66:28]                                     a     a           2a   a 4a 2  
+[p66:29]                                                         px + q dx       px + q dx
+[p66:30]         (v) Integrals of the types                  ∫ ax2 + bx + c or ∫ ax 2 + bx + c can be
+[p66:31]                 transformed into standard form by expressing
+[p66:32]                            d
+[p66:33]                 px + q = A    ( ax 2 + bx + c) + B = A (2ax + b) + B , where A and B are
+[p66:34]                            dx
+[p66:35]                 determined by comparing coefficients on both sides.
+[p66:36]                                     b
+[p66:37]   ® We have defined ∫ a f ( x) dx as the area of the region bounded by the curve
+[p66:38]       y = f (x), a ≤ x ≤ b, the x-axis and the ordinates x = a and x = b. Let x be a
+[p67:0]                                      x
+[p67:1]     given point in [a, b]. Then ∫ f ( x ) dx represents the Area function A (x).
+[p67:2]                                      a
+[p67:3]   This concept of area function leads to the Fundamental Theorems of Integral
+[p67:4]   Calculus.
+[p67:5] ® First fundamental theorem of integral calculus
+[p67:6]                                                          x
+[p67:7]     Let the area function be defined by A(x) = ∫ f ( x) dx for all x ≥ a, where
+[p67:8]                                                         a
+[p67:9]   the function f is assumed to be continuous on [a, b]. Then A′ (x) = f (x) for all
+[p67:10]   x ∈ [a, b].
+[p67:11] ® Second fundamental theorem of integral calculus
+[p67:12]   Let f be a continuous function of x defined on the closed interval [a, b] and
+[p67:13]                                              d
+[p67:14]     let F be another function such that         F( x ) = f ( x) for all x in the domain of
+[p67:15]                                              dx
+[p67:16]               b
+[p67:17]     f, then ∫ f ( x ) dx = [ F( x) + C]a = F (b) − F (a) .
+[p67:18]                                          b
+[p67:19]               a
+[p67:20]     This is called the definite integral of f over the range [a, b], where a and b
+[p67:21]     are called the limits of integration, a being the lower limit and b the
+[p67:22]     upper limit.
+[p67:23]                                          —v—

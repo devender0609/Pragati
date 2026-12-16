@@ -1,0 +1,435 @@
+[p18:15] 10.6 Product of Two Vectors
+[p18:16] So far we have studied about addition and subtraction of vectors. An other algebraic
+[p18:17] operation which we intend to discuss regarding vectors is their product. We may
+[p18:18] recall that product of two numbers is a number, product of two matrices is again a
+[p18:19] matrix. But in case of functions, we may multiply them in two ways, namely,
+[p18:20] multiplication of two functions pointwise and composition of two functions. Similarly,
+[p18:21] multiplication of two vectors is also defined in two ways, namely, scalar (or dot)
+[p18:22] product where the result is a scalar, and vector (or cross) product where the
+[p18:23] result is a vector. Based upon these two types of products for vectors, they have
+[p18:24] found various applications in geometry, mechanics and engineering. In this section,
+[p18:25] we will discuss these two types of products.
+[p18:26] 10.6.1 Scalar (or dot) product of two vectors
+[p18:27] Definition 2 The scalar product of two nonzero vectors                  , denoted by         , is
+[p19:0]       defined as                                =
+[p19:1] where, θ is the angle between                                      (Fig 10.19).
+[p19:2] If either                   then θ is not defined, and in this case, we                 Fig 10.19
+[p19:3] define
+[p19:4] Observations
+[p19:5]   1.         is a real number.
+[p19:6]   2. Let                 be two nonzero vectors, then                       if and only if          are
+[p19:7]         perpendicular to each other. i.e.
+[p19:8]   3. If θ = 0, then
+[p19:9]         In particular,           as θ in this case is 0.
+[p19:10]                     r   r       r r
+[p19:11]   4. If θ = π, then a ⋅ b = − | a | | b |
+[p19:12]         In particular,                    , as θ in this case is π.
+[p19:13]   5. In view of the Observations 2 and 3, for mutually perpendicular unit vectors
+[p19:14]          iˆ, ˆj and kˆ, we have
+[p19:15]                                 iˆ ⋅ iˆ = ˆj ⋅ ˆj = kˆ ⋅ kˆ = 1,
+[p19:16]                                 iˆ ⋅ ˆj = ˆj ⋅ kˆ = kˆ ⋅ iˆ = 0
+[p19:17]   6. The angle between two nonzero vectors                              is given by
+[p19:18]                                                or
+[p19:19]   7. The scalar product is commutative. i.e.
+[p19:20]                                                                    (Why?)
+[p19:21] Two important properties of scalar product
+[p19:22] Property 1 (Distributivity of scalar product over addition) Let                                     be
+[p19:23] any three vectors, then
+[p20:0]        Property 2 Let                        be any two vectors, and l be any scalar. Then
+[p20:1]     If two vectors                       are given in component form as a1iˆ + a2 ˆj + a3kˆ and
+[p20:2] b1iˆ + b2 ˆj + b3 kˆ , then their scalar product is given as
+[p20:3]              = (a1iˆ + a2 ˆj + a3kˆ ) ⋅ (b1iˆ + b2 ˆj + b3kˆ )
+[p20:4]              = a1iˆ ⋅ (b1iˆ + b2 ˆj + b3kˆ ) + a2 ˆj ⋅ (b1iˆ + b2 ˆj + b3 kˆ ) + a3kˆ ⋅ (b1iˆ + b2 ˆj + b3 kˆ)
+[p20:5]              = a1b1 (iˆ ⋅ iˆ) + a1b2 (iˆ ⋅ ˆj ) + a1b3 (iˆ ⋅ kˆ ) + a2b1 ( ˆj ⋅ iˆ) + a2b2 ( ˆj ⋅ ˆj ) + a2b3 ( ˆj ⋅ kˆ)
+[p20:6]                + a3b1 ( kˆ ⋅ iˆ) + a3b2 (kˆ ⋅ ˆj ) + a3b3 ( kˆ ⋅ kˆ ) (Using the above Properties 1 and 2)
+[p20:7]              = a1b1 + a2b2 + a3b3                                                  (Using Observation 5)
+[p20:8] Thus                      = a1b1 + a2b2 + a3b3
+[p20:9] 10.6.2 Projection of a vector on a line
+[p20:10] Suppose a vector           makes an angle θ with a given directed line l (say), in the
+[p20:11] anticlockwise direction (Fig 10.20). Then the projection of           on l is a vector
+[p20:12] (say) with magnitude                 , and the direction of being the same (or opposite)
+[p20:13] to that of the line l, depending upon whether cos θ is positive or negative. The vector
+[p20:14]                                                                                         B
+[p20:15]                           B
+[p20:16]                    a                                                                            a
+[p20:17]                                                                                                           θ
+[p20:18]                   θ                            l                                                                    l
+[p20:19]          A      p      C                                                                C             A
+[p20:20]                                                                                                p
+[p20:21]                (0 < θ < 900)
+[p20:22]                  0
+[p20:23]                                                                                             (900< θ < 1800)
+[p20:24]                     (i)                                                                         (ii)
+[p20:25]                            p         θ                                         θ         p
+[p20:26]                    C                           l                                               C                   l
+[p20:27]                                                                                A
+[p20:28]                                    A
+[p20:29]                        a                                                            a
+[p20:30]                  B                                                                           B
+[p20:31]           (1800< θ < 2700)                                                          (2700< θ < 3600)
+[p20:32]                   (iii)                                                                  (iv)
+[p20:33]                                                       Fig 10.20
+[p21:0] is called the projection vector, and its magnitude | | is simply called as the projection
+[p21:1] of the vector      on the directed line l.
+[p21:2]      For example, in each of the following figures (Fig 10.20 (i) to (iv)), projection vector
+[p21:3] of      along the line l is vector    .
+[p21:4] Observations
+[p21:5]   1. If p̂ is the unit vector along a line l, then the projection of a vector on the line
+[p21:6]       l is given by a ⋅ pˆ .
+[p21:7]                                             r
+[p21:8]   2. Projection of a vector on other vector b , is given by
+[p21:9]                                a ⋅ bˆ,   or
+[p21:10]   3. If θ = 0, then the projection vector of          will be   itself and if θ = π, then the
+[p21:11]       projection vector of         will be     .
+[p21:12]               π       3π
+[p21:13]   4. If θ =     or θ = , then the projection vector of           will be zero vector.
+[p21:14]               2        2
+[p21:15] Remark If α, β and γ are the direction angles of vector         = a1iˆ + a2 ˆj + a3 kˆ , then its
+[p21:16] direction cosines may be given as
+[p21:17]      Also, note that                                     are respectively the projections of
+[p21:18]   along OX, OY and OZ. i.e., the scalar components a1, a2 and a3 of the vector , are
+[p21:19] precisely the projections of along x-axis, y-axis and z-axis, respectively. Further, if
+[p21:20] is a unit vector, then it may be expressed in terms of its direction cosines as
+[p21:21]                                  = cos αiˆ + cos βˆj + cos γkˆ
+[p21:22] Example 13 Find the angle between two vectors                   with magnitudes 1 and 2
+[p21:23] respectively and when            =1.
+[p21:24] Solution Given                                     . We have
+[p22:0] Example 14 Find angle ‘θ’ between the vectors                                                            .
+[p22:1] Solution The angle θ between two vectors                            is given by
+[p22:2]                                           cosθ =
+[p22:3] Now                                             = (iˆ + ˆj − kˆ) ⋅ ( iˆ − ˆj + kˆ ) = 1 − 1 − 1 = −1 .
+[p22:4]                                                     −1
+[p22:5] Therefore, we have                        cosθ =
+[p22:6]                                                     3
+[p22:7] hence the required angle is                  θ=
+[p22:8] Example 15 If                                                        , then show that the vectors
+[p22:9]                        are perpendicular.
+[p22:10] Solution We know that two nonzero vectors are perpendicular if their scalar product
+[p22:11] is zero.
+[p22:12] Here            = (5iˆ − ˆj − 3kˆ ) + ( iˆ + 3 ˆj − 5kˆ) = 6iˆ + 2 ˆj − 8kˆ
+[p22:13] and                    = (5iˆ − ˆj − 3kˆ) − ( iˆ + 3 ˆj − 5kˆ ) = 4iˆ − 4 ˆj + 2kˆ
+[p22:14] So             (       ).(       ) = (6iˆ + 2 ˆj − 8kˆ) ⋅ (4iˆ − 4 ˆj + 2kˆ) = 24 − 8 − 16 = 0.
+[p22:15] Hence                                are perpendicular vectors.
+[p22:16] Example 16 Find the projection of the vector                          = 2 iˆ + 3 ˆj + 2 kˆ on the vector
+[p22:17]  = iˆ + 2 ˆj + kˆ .
+[p22:18]                                                             r
+[p22:19] Solution The projection of vector             on the vector b is given by
+[p22:20]                                           (2 × 1 + 3 × 2 + 2 × 1)       10       5
+[p22:21]                                       =                             =        =     6
+[p22:22]                                             (1) 2 + (2) 2 + (1)2         6       3
+[p22:23] Example 17 Find                   , if two vectors                    are such that
+[p22:24] and                .
+[p22:25] Solution We have
+[p22:26]                                                 =
+[p23:0]                                            =
+[p23:1]                                            = (2)2 − 2(4) + (3) 2
+[p23:2] Therefore                                  =     5
+[p23:3] Example 18 If       is a unit vector and                          , then find      .
+[p23:4] Solution Since is a unit vector,               . Also,
+[p23:5] or                                         =8
+[p23:6] or
+[p23:7] Therefore                                  = 3 (as magnitude of a vector is non negative).
+[p23:8] Example 19 For any two vectors                  , we always have                            (Cauchy-
+[p23:9] Schwartz inequality).
+[p23:10]                                                          r    r r
+[p23:11] Solution The inequality holds trivially when either ar = 0 or b = 0 . Actually, in such a
+[p23:12] situation we have                          . So, let us assume that                     .
+[p23:13] Then, we have
+[p23:14]                                            = | cos θ | ≤ 1
+[p23:15] Therefore
+[p23:16]                                                                                                   C
+[p23:17] Example 20 For any two vectors                  , we always                   a   + b
+[p23:18] have                      (triangle inequality).                                             b
+[p23:19]                                                                  A                      B
+[p23:20] Solution The inequality holds trivially in case either                    a
+[p23:21]                 (How?). So, let                      . Then,
+[p23:22]                                                                            Fig 10.21
+[p23:23]                     =
+[p23:24]                     =                                          (scalar product is commutative)
+[p23:25]                     ≤                                                   (since x ≤ | x | ∀ x ∈ R )
+[p23:26]                     ≤                                                         (from Example 19)
+[p23:27]                     =
+[p24:0] Hence
+[p24:1] Remark If the equality holds in triangle inequality (in the above Example 20), i.e.
+[p24:2]                                                 =            ,
+[p24:3] then                                 =
+[p24:4] showing that the points A, B and C are collinear.
+[p24:5] Example 21 Show that the points A ( −2iˆ + 3 ˆj + 5kˆ ), B( iˆ + 2 ˆj + 3kˆ) and C(7iˆ − kˆ)
+[p24:6] are collinear.
+[p24:7] Solution We have
+[p24:8]                                      = (1 + 2) iˆ + (2 − 3) ˆj + (3 − 5) kˆ = 3iˆ − ˆj − 2kˆ ,
+[p24:9]                                      = (7 − 1) iˆ + (0 − 2) ˆj + ( −1 − 3) kˆ = 6iˆ − 2 ˆj − 4kˆ ,
+[p24:10]                                      = (7 + 2) iˆ + (0 − 3) ˆj + ( −1 − 5)kˆ = 9iˆ − 3 ˆj − 6kˆ
+[p24:11]                                      =
+[p24:12] Therefore
+[p24:13] Hence the points A, B and C are collinear.
+[p24:14]  ANote In Example 21, one may note that although                                                 but the
+[p24:15]  points A, B and C do not form the vertices of a triangle.
+[p24:16]                                          EXERCISE 10.3
+[p24:17]   1. Find the angle between two vectors                           with magnitudes            3 and 2 ,
+[p24:18]       respectively having                   .
+[p24:19]                                                              and 33iˆiˆ−−22ˆjˆj++kˆkˆ
+[p24:20]   2. Find the angle between the vectors iˆiˆ−−22ˆjˆj++33kˆkˆ and
+[p24:21]                                                              and
+[p24:22]   3. Find the projection of the vector iˆ − ˆj on the vector iˆ + ˆj .
+[p24:23]   4. Find the projection of the vector iˆ + 3 ˆj + 7kˆ on the vector 7iˆ − ˆj + 8kˆ .
+[p24:24]   5. Show that each of the given three vectors is a unit vector:
+[p24:25]       1 ˆ                  1                     1
+[p24:26]         (2i + 3 ˆj + 6kˆ ), (3iˆ − 6 ˆj + 2kˆ ), (6iˆ + 2 ˆj − 3kˆ)
+[p24:27]       7                    7                     7
+[p24:28]       Also, show that they are mutually perpendicular to each other.
+[p25:0]   6. Find                      , if                                     .
+[p25:1]   7. Evaluate the product                               .
+[p25:2]   8. Find the magnitude of two vectors                  , having the same magnitude and such
+[p25:3]                                                                                  1
+[p25:4]       that the angle between them is 60o and their scalar product is               .
+[p25:5]                                                                                  2
+[p25:6]   9. Find       , if for a unit vector ,                         .
+[p25:7] 10. If                                                                are such that            is
+[p25:8]     perpendicular to , then find the value of λ.
+[p25:9] 11. Show that                         is perpendicular to                   , for any two nonzero
+[p25:10]       vectors          .
+[p25:11] 12. If                                , then what can be concluded about the vector ?
+[p25:12] 13. If           are unit vectors such that                              , find the value of
+[p25:13]                            .
+[p25:14] 14. If either vector                                         . But the converse need not be
+[p25:15]       true. Justify your answer with an example.
+[p25:16] 15. If the vertices A, B, C of a triangle ABC are (1, 2, 3), (–1, 0, 0), (0, 1, 2),
+[p25:17]     respectively, then find ∠ABC. [∠ABC is the angle between the vectors       and
+[p25:18]         ].
+[p25:19] 16. Show that the points A(1, 2, 7), B(2, 6, 3) and C(3, 10, –1) are collinear.
+[p25:20] 17. Show that the vectors 2iˆ − ˆj + kˆ, iˆ − 3 ˆj − 5kˆ and 3iˆ − 4 ˆj − 4kˆ form the vertices
+[p25:21]       of a right angled triangle.
+[p25:22] 18. If is a nonzero vector of magnitude ‘a’ and λ a nonzero scalar, then λ is unit
+[p25:23]     vector if
+[p25:24]       (A) λ = 1                  (B) λ = – 1     (C) a = | λ |       (D) a = 1/| λ |
+[p25:25] 10.6.3 Vector (or cross) product of two vectors
+[p25:26] In Section 10.2, we have discussed on the three dimensional right handed rectangular
+[p25:27] coordinate system. In this system, when the positive x-axis is rotated counterclockwise
+[p26:0] into the positive y-axis, a right handed (standard) screw would advance in the direction
+[p26:1] of the positive z-axis (Fig 10.22(i)).
+[p26:2]      In a right handed coordinate system, the thumb of the right hand points in the
+[p26:3] direction of the positive z-axis when the fingers are curled in the direction away from
+[p26:4] the positive x-axis toward the positive y-axis (Fig 10.22(ii)).
+[p26:5]                                          Fig 10.22 (i), (ii)
+[p26:6] Definition 3 The vector product of two nonzero vectors                     , is denoted by
+[p26:7] and defined as
+[p26:8]                                              =                 ,
+[p26:9] where, θ is the angle between                    , 0 ≤ θ ≤ π and n̂ is a
+[p26:10] unit vector perpendicular to both                            , such that
+[p26:11]             form a right handed system (Fig 10.23). i.e., the
+[p26:12] right handed system rotated from      moves in the direction
+[p26:13]                                                                                 Fig 10.23
+[p26:14] of n̂ .
+[p26:15]   If either                      , then θ is not defined and in this case, we define           .
+[p26:16] Observations
+[p26:17]   1.            is a vector.
+[p26:18]   2. Let                be two nonzero vectors. Then                if and only if           are
+[p26:19]           parallel (or collinear) to each other, i.e.,
+[p26:20]                                              =
+[p27:0]       In particular,        and            , since in the first situation, θ = 0 and
+[p27:1]       in the second one, θ = π, making the value of sin θ to be 0.
+[p27:2]              π
+[p27:3]  3. If θ =    then               .
+[p27:4]            2
+[p27:5]  4. In view of the Observations 2 and 3, for mutually perpendicular
+[p27:6]       unit vectors iˆ, ˆj and kˆ (Fig 10.24), we have
+[p27:7]                       iˆ × iˆ =
+[p27:8]                       iˆ × ˆj = kˆ, ˆj × kˆ = iˆ, kˆ × iˆ = ˆj                   Fig 10.24
+[p27:9]  5. In terms of vector product, the angle between two vectors                          may be
+[p27:10]     given as
+[p27:11]                                      sin θ =
+[p27:12]  6. It is always true that the vector product is not commutative, as               =         .
+[p27:13]       Indeed,                           , where                  form a right handed system,
+[p27:14]       i.e., θ is traversed from          , Fig 10.25 (i). While,                       , where
+[p27:15]                    form a right handed system i.e. θ is traversed from                       ,
+[p27:16]       Fig 10.25(ii).
+[p27:17]                                       Fig 10.25 (i), (ii)
+[p27:18]       Thus, if we assume                to lie in the plane of the paper, then nˆ and nˆ1 both
+[p27:19]       will be perpendicular to the plane of the paper. But, n̂ being directed above the
+[p27:20]       paper while n̂1 directed below the paper. i.e. nˆ1 = − nˆ .
+[p28:0]     Hence                                 =
+[p28:1]                                       =
+[p28:2] 7. In view of the Observations 4 and 6, we have
+[p28:3]                        ˆj × iˆ = − kˆ, kˆ × ˆj = − iˆ and iˆ × kˆ = − ˆj.
+[p28:4] 8. If           represent the adjacent sides of a triangle then its area is given as
+[p28:5]                 .
+[p28:6]     By definition of the area of a triangle, we have from
+[p28:7]     Fig 10.26,
+[p28:8]                                   1
+[p28:9]     Area of triangle ABC =          AB ⋅ CD.
+[p28:10]                                   2
+[p28:11]                                                                             Fig 10.26
+[p28:12]     But                (as given), and CD =         sin θ.
+[p28:13]     Thus, Area of triangle ABC =
+[p28:14] 9. If               represent the adjacent sides of a parallelogram, then its area is given
+[p28:15]     by          .
+[p28:16]     From Fig 10.27, we have
+[p28:17]     Area of parallelogram ABCD = AB. DE.
+[p28:18]     But                (as given), and
+[p28:19]                        .
+[p28:20]     Thus,                                                        Fig 10.27
+[p28:21]     Area of parallelogram ABCD =
+[p28:22]     We now state two important properties of vector product.
+[p28:23]     Property 3 (Distributivity of vector product over addition): If
+[p28:24]     are any three vectors and λ be a scalar, then
+[p28:25]     (i)
+[p28:26]     (ii)
+[p29:0]       Let              be two vectors given in component form as a1iˆ + a2 ˆj + a3kˆ and
+[p29:1] b1iˆ + b2 ˆj + b3 kˆ , respectively. Then their cross product may be given by
+[p29:2]                                                          iˆ   ˆj    kˆ
+[p29:3]                                                    = a1       a2    a3
+[p29:4]                                                      b1       b2    b3
+[p29:5] Explanation We have
+[p29:6]                         = (a1iˆ + a2 ˆj + a3kˆ ) × (b1iˆ + b2 ˆj + b3kˆ )
+[p29:7]                         = a1b1 (iˆ × iˆ) + a1b2 (iˆ × ˆj ) + a1b3 (iˆ × kˆ ) + a2b1 ( ˆj × iˆ)
+[p29:8]                           + a b ( ˆj × ˆj ) + a b ( ˆj × kˆ)
+[p29:9]                                    2 2             2 3
+[p29:10]                             + a3b1 ( kˆ × iˆ) + a3b2 (kˆ × ˆj ) + a3b3 ( kˆ × kˆ)                (by Property 1)
+[p29:11]                         = a1b2 (iˆ × ˆj ) − a1b3 (kˆ × iˆ) − a2b1 (iˆ × ˆj )
+[p29:12]                             + a2 b3 ( ˆj × kˆ ) + a3b1 (kˆ × iˆ) − a3b2 ( ˆj × kˆ)
+[p29:13]       (as iˆ × iˆ = ˆj × ˆj = kˆ × kˆ = 0 and iˆ × kˆ = −kˆ × iˆ, ˆj × iˆ = −iˆ × ˆj and kˆ × ˆj = − ˆj × kˆ)
+[p29:14]                         = a1b2 kˆ − a1b3 ˆj − a2b1kˆ + a2b3iˆ + a3b1 ˆj − a3b2iˆ
+[p29:15]                           (as iˆ × ˆj = kˆ, ˆj × kˆ = iˆ and kˆ × iˆ = ˆj )
+[p29:16]                         = (a2b3 − a3b2 )iˆ − (a1b3 − a3b1 ) ˆj + ( a1b2 − a2b1 ) kˆ
+[p29:17]                           iˆ  ˆj          kˆ
+[p29:18]                         = a1 a2           a3
+[p29:19]                           b1 b2           b3
+[p29:20] Example 22 Find
+[p29:21] Solution We have
+[p29:22]                              iˆ     ˆj   kˆ
+[p29:23]                         = 2 1 3
+[p29:24]                           3 5 −2
+[p29:25]                         = iˆ( −2 − 15) − (− 4 − 9) ˆj + (10 – 3)kˆ = −17iˆ + 13 ˆj + 7kˆ
+[p29:26] Hence                   =         ( −17) 2 + (13) 2 + (7)2 = 507
+[p30:0] Example 23 Find a unit vector perpendicular to each of the vectors                   and
+[p30:1]         where                                     .
+[p30:2] Solution We have
+[p30:3]                                              r          r
+[p30:4] A vector which is perpendicular to both ar + b and ar − b is given by
+[p30:5]                                        =
+[p30:6] Now                                    = 4 + 16 + 4 = 24 = 2 6
+[p30:7] Therefore, the required unit vector is
+[p30:8]                                    r
+[p30:9]                                    c     −1 ˆ 2 ˆ 1 ˆ
+[p30:10]                                    r =      i+     j−   k
+[p30:11]                                   |c |    6     6     6
+[p30:12]  ANote There are two perpendicular directions to any plane. Thus, another unit
+[p30:13]                                                          1 ˆ 2 ˆ 1 ˆ
+[p30:14]  vector perpendicular to                       will be      i−   j+   k . But that will
+[p30:15]                                                           6    6    6
+[p30:16]  be a consequence of                       .
+[p30:17] Example 24 Find the area of a triangle having the points A(1, 1, 1), B(1, 2, 3)
+[p30:18] and C(2, 3, 1) as its vertices.
+[p30:19] Solution We have                                         . The area of the given triangle
+[p30:20] is               .
+[p30:21]                                          iˆ ˆj kˆ
+[p30:22] Now,                                   = 0 1 2 = − 4iˆ + 2 ˆj − kˆ
+[p30:23]                                          1 2 0
+[p30:24] Therefore                              =       16 + 4 + 1 = 21
+[p30:25]                              1
+[p30:26] Thus, the required area is       21
+[p30:27]                              2
+[p31:0] Example 25 Find the area of a parallelogram whose adjacent sides are given
+[p31:1] by the vectors
+[p31:2] Solution The area of a parallelogram with                        as its adjacent sides is given
+[p31:3] by          .
+[p31:4]                                                 iˆ     ˆj   kˆ
+[p31:5] Now                                         = 3 1 4 = 5iˆ + ˆj − 4kˆ
+[p31:6]                                               1 −1 1
+[p31:7] Therefore                                   =        25 + 1 + 16 = 42
+[p31:8] and hence, the required area is      42 .
+[p31:9]                                      EXERCISE 10.4
+[p31:10]   1. Find                                                            .
+[p31:11]   2. Find a unit vector perpendicular to each of the vector                            , where
+[p31:12]                                         .
+[p31:13]                                       π        π
+[p31:14]   3. If a unit vector     makes angles with iˆ, with ˆj and an acute angle θ with
+[p31:15]                                       3        4
+[p31:16]      k̂ , then find θ and hence, the components of .
+[p31:17]   4. Show that
+[p31:18]   5. Find λ and µ if                                             .
+[p31:19]   6. Given that               and                . What can you conclude about the vectors
+[p31:20]                 ?
+[p31:21]   7. Let the vectors                     be given as a1iˆ + a2 ˆj + a3kˆ, b1iˆ + b2 ˆj + b3kˆ,
+[p31:22]       c1iˆ + c2 ˆj + c3 kˆ . Then show that                              .
+[p31:23]   8. If either                   then            . Is the converse true? Justify your
+[p31:24]      answer with an example.
+[p31:25]   9. Find the area of the triangle with vertices A(1, 1, 2), B(2, 3, 5) and C(1, 5, 5).
+[p32:0] 10. Find the area of the parallelogram whose adjacent sides are determined by the
+[p32:1]     vectors                and               .
+[p32:2] 11. Let the vectors            be such that                           , then        is a unit
+[p32:3]     vector, if the angle between               is
+[p32:4]     (A) π/6               (B) π/4             (C) π/3          (D) π/2
+[p32:5] 12. Area of a rectangle having vertices A, B, C and D with position vectors
+[p32:6]            1              1               1                   1
+[p32:7]      – iˆ + ˆj + 4kˆ, iˆ + ˆj + 4kˆ , iˆ − ˆj + 4kˆ and – iˆ − ˆj + 4kˆ , respectively is
+[p32:8]            2              2               2                   2
+[p32:9]            1
+[p32:10]     (A)                                       (B) 1
+[p32:11]            2
+[p32:12]     (C) 2                                    (D) 4
+[p32:13]                               Miscellaneous Examples
+[p32:14] Example 26 Write all the unit vectors in XY-plane.
+[p32:15] Solution Let                be a unit vector in XY-plane (Fig 10.28). Then, from the
+[p32:16] figure, we have x = cos θ and y = sin θ (since | | = 1). So, we may write the vector as
+[p32:17]                                        = cos θ iˆ + sin θ ˆj                       ... (1)
+[p32:18] Clearly,                            | |=    cos2 θ + sin 2 θ = 1
+[p32:19]                                         Fig 10.28
+[p32:20]      Also, as θ varies from 0 to 2π, the point P (Fig 10.28) traces the circle x2 + y2 = 1
+[p32:21] counterclockwise, and this covers all possible directions. So, (1) gives every unit vector
+[p32:22] in the XY-plane.
+[p33:0] Example 27 If iˆ + ˆj + kˆ, 2iˆ + 5 ˆj, 3iˆ + 2 ˆj − 3kˆ and iˆ − 6 ˆj − kˆ are the position
+[p33:1] vectors of points A, B, C and D respectively, then find the angle between                  and        .
+[p33:2] Deduce that      and      are collinear.
+[p33:3] Solution Note that if θ is the angle between AB and CD, then θ is also the angle
+[p33:4] between    and      .
+[p33:5] Now                                     = Position vector of B – Position vector of A
+[p33:6]                                         = (2iˆ + 5 ˆj ) − (iˆ + ˆj + kˆ) = iˆ + 4 ˆj − kˆ
+[p33:7] Therefore                          |   |=        (1) 2 + (4) 2 + ( −1) 2 = 3 2
+[p33:8]                                                                   uuur
+[p33:9] Similarly                               = − 2iˆ − 8 ˆj + 2kˆ and |CD |= 6 2
+[p33:10] Thus                              cos θ =
+[p33:11]                                              1(−2) + 4(−8) + ( −1)(2) −36
+[p33:12]                                          =                           =    = −1
+[p33:13]                                                   (3 2)(6 2)           36
+[p33:14] Since 0 ≤ θ ≤ π, it follows that θ = π. This shows that             and          are collinear.
+[p33:15] Alternatively,                  which implies that            and       are collinear vectors.
+[p33:16] Example 28 Let                   be three vectors such that                                       and
+[p33:17] each one of them being perpendicular to the sum of the other two, find                            .
+[p33:18] Solution Given
+[p33:19] Now
+[p33:20]                                          =
+[p33:21]                                              +
+[p33:22]                                          =
+[p33:23]                                          = 9 + 16 + 25 = 50
+[p33:24] Therefore                               =        50 = 5 2
+[p34:0] Example 29 Three vectors                       satisfy the condition                          . Evaluate
+[p34:1] the quantity                                                                    .
+[p34:2] Solution Since                , we have
+[p34:3]                                            =0
+[p34:4] or                                         =0
+[p34:5] Therefore                                                                                        ... (1)
+[p34:6] Again,                                     =0
+[p34:7] or                                                                                                ... (2)
+[p34:8] Similarly                                  = – 4.                                                 ... (3)
+[p34:9] Adding (1), (2) and (3), we have
+[p34:10]                                            = – 29
+[p34:11]                                                −29
+[p34:12] or                  2µ = – 29, i.e., µ =
+[p34:13]                                                 2
+[p34:14] Example 30 If with reference to the right handed system of mutually perpendicular
+[p34:15] unit vectors                                                  , then express            in the form
+[p34:16]                       is parallel to                 is perpendicular to
+[p34:17] Solution Let               is a scalar, i.e.,                   .
+[p34:18] Now                                        = (2 − 3λ)iˆ + (1 + λ ) ˆj − 3kˆ .
+[p34:19]                r                               r
+[p34:20] Now, since β 2 is to be perpendicular to α , we should have                         . i.e.,
+[p34:21]                    3(2 − 3λ ) − (1 + λ ) = 0
+[p34:22]                                                1
+[p34:23] or                                     λ=
+[p34:24]                                                2
+[p34:25]                                                3ˆ 1 ˆ
+[p34:26] Therefore                              1
+[p34:27]                                            =     i − j and
+[p34:28]                                                2    2

@@ -1,0 +1,630 @@
+{
+ "generatedBy": "tools/browser-qa/walkClass12Pilot.mjs (checkpoint 124)",
+ "stage": "svg_clip_negative_control_before_fix",
+ "build": "vite preview build with VITE_ENABLE_AUTHORED_LEARN_PREVIEW=true, served on :4173",
+ "browser": "headless Chrome via puppeteer",
+ "viewports": [
+  "320x700",
+  "390x844",
+  "768x1024",
+  "1024x768",
+  "1440x900"
+ ],
+ "lessons": [
+  {
+   "id": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "kinds": [
+    "function_mapping",
+    "composition_diagram"
+   ]
+  }
+ ],
+ "runs": 5,
+ "problems": 2,
+ "results": [
+  {
+   "viewport": "320x700",
+   "id": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "problems": [
+    "stage \"See it\": 1 SVG label(s) clipped by their figure in composition_diagram at 320px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": true,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 230,
+     "h": 320,
+     "alt": 162,
+     "minFont": 15,
+     "minSvgTextPx": 12.7,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 230,
+     "h": 340,
+     "alt": 179,
+     "minFont": 15,
+     "minSvgTextPx": 12.7,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 230,
+     "h": 300,
+     "alt": 217,
+     "minFont": 15,
+     "minSvgTextPx": 12.7,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "composition_diagram",
+     "w": 230,
+     "h": 403,
+     "alt": 364,
+     "minFont": 12,
+     "minSvgTextPx": 10.9,
+     "svgTextClipped": 1,
+     "localScroll": false
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 16,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     641,
+     700
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     472,
+     516
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "390x844",
+   "id": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "problems": [
+    "stage \"See it\": 1 SVG label(s) clipped by their figure in composition_diagram at 390px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": true,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 300,
+     "h": 355,
+     "alt": 162,
+     "minFont": 15,
+     "minSvgTextPx": 16.9,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 300,
+     "h": 355,
+     "alt": 179,
+     "minFont": 15,
+     "minSvgTextPx": 16.9,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 300,
+     "h": 335,
+     "alt": 217,
+     "minFont": 15,
+     "minSvgTextPx": 16.9,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "composition_diagram",
+     "w": 300,
+     "h": 445,
+     "alt": 364,
+     "minFont": 12,
+     "minSvgTextPx": 14.5,
+     "svgTextClipped": 1,
+     "localScroll": false
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 16,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     785,
+     844
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     616,
+     660
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "768x1024",
+   "id": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": true,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 353,
+     "alt": 162,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 353,
+     "alt": 179,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 333,
+     "alt": 217,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "composition_diagram",
+     "w": 638,
+     "h": 366,
+     "alt": 364,
+     "minFont": 12,
+     "minSvgTextPx": 14.8,
+     "svgTextClipped": 0,
+     "localScroll": false
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 16,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1024x768",
+   "id": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": true,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 353,
+     "alt": 162,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 353,
+     "alt": 179,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 333,
+     "alt": 217,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "composition_diagram",
+     "w": 638,
+     "h": 366,
+     "alt": 364,
+     "minFont": 12,
+     "minSvgTextPx": 14.8,
+     "svgTextClipped": 0,
+     "localScroll": false
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 16,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1440x900",
+   "id": "ncert_lemh1_s1_4_f2_invertible_lesson",
+   "problems": [],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": true,
+   "routeIdentity": true,
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 353,
+     "alt": 162,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 353,
+     "alt": 179,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "function_mapping",
+     "w": 638,
+     "h": 333,
+     "alt": 217,
+     "minFont": 15,
+     "minSvgTextPx": 19.2,
+     "svgTextClipped": 0,
+     "localScroll": false
+    },
+    {
+     "stage": "See it",
+     "kind": "composition_diagram",
+     "w": 638,
+     "h": 366,
+     "alt": 364,
+     "minFont": 12,
+     "minSvgTextPx": 14.8,
+     "svgTextClipped": 0,
+     "localScroll": false
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 16,
+   "answerBands": 4,
+   "workedExampleCards": 4,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "generatedBy": "checkpoint 132 (c12.24): inspection of the authored DET-06 artifact against obligation II.2#05 (brief §28). Authored by inspection, read by tools/class12/authoringObligations.py; the generator applies it only when the named artifact exists in the generated ledger, teaches the owning unit as a draft, and an objective of that artifact carries the partial child requirement.",
+ "rule": "SATISFIED_IN_DRAFT_AUTHORING means the missing instructional component now exists in DRAFT student-facing content. It is not human-reviewed mathematical alignment and not publication; both remain zero.",
+ "inspection": "AI instructional inspection (not human review)",
+ "dispositions": {
+  "II.2#05": {
+   "status": "SATISFIED_IN_DRAFT_AUTHORING",
+   "unitId": "C12-DET-06",
+   "child": "II.2#05.c",
+   "artifactId": "ncert_lemh1_s4_6_consistency_lesson",
+   "evidence": {
+    "singularInconsistent": ["det06.we2", "det06.we4", "det06.we5", "det06.g2", "det06.i4"],
+    "singularConsistentInfinitelyMany": ["det06.we3", "det06.we4", "det06.g3", "det06.i3"],
+    "numberOfSolutionsReasoning": ["explanation 0", "explanation 1", "explanation 2", "explanation 3", "det06.td1"],
+    "adjointTestInconclusiveCase": ["explanation 3", "explanation 4", "explanation 5", "det06.we4", "det06.we5", "det06.i1"],
+    "decisionProcedure": ["explanation 1 (Step 1)", "explanation 2 (Step 2)", "explanation 3 (Step 3)", "summary"],
+    "independentlyVerifiedExamples": "v0840C1224Lessons O-tests: every DET-06 classification against the independent rank oracle and the decomposition math fixtures",
+    "studentChecksWithFeedback": ["det06.g1", "det06.g2", "det06.g3", "det06.i1", "det06.i2", "det06.i3", "det06.i4"]
+   },
+   "humanReviewed": false,
+   "published": false
+  }
+ }
+}

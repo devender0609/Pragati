@@ -1,0 +1,67 @@
+{
+ "checkpoint": "129",
+ "version": "0.84.0-c12.21-inverse-trig-hardened",
+ "verdict": "CLASS_12_INVERSE_TRIGONOMETRY_HARDENED — AWAITING_NEXT_AUTHORING_AUTHORIZATION",
+ "qualification": [
+  "Chapter 2 core textbook Learn scope",
+  "fourteen authored draft units overall",
+  "broader arithmetic consolidation remains incomplete",
+  "AI instructional review only",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "remaining 72 units not authorized",
+  "SECURITY_SCAN_NOT_EXECUTED"
+ ],
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_INVERSE_TRIGONOMETRY_HARDENING (C12-Q13; authorizes no unit)",
+ "base": {
+  "archive": "pragati-c12_20-inverse-trigonometry-FIRST-GREEN.zip",
+  "sha256": "34f9cab8598799b58c003d67a3e031c9d2011bcf5ad9018c801da1d0c11fb330",
+  "bytes": 213041478
+ },
+ "infrastructureDefectsCorrected": [
+  "approximate values with integer-looking parts entered the exact path (coordinateGeometry): provenance record",
+  "periodic reduction overflowed on large representable coefficients: BigInt reduction",
+  "unbounded radicand normalization: refused above 2^31 or beyond the safe range",
+  "graph validator lacked direction, required-endpoint, required-asymptote and identity checks"
+ ],
+ "report": "docs/CHECKPOINT_129_REPORT.md",
+ "browser": {
+  "servedIndexSha256Prefix": "de2953810fbf",
+  "chrome": [
+   80,
+   0
+  ],
+  "firefox": [
+   80,
+   0
+  ],
+  "webkit": [
+   80,
+   0
+  ],
+  "allFamilyPresenceMissing": 0,
+  "chapter2AllWidths": [
+   15,
+   0
+  ]
+ },
+ "build": {
+  "adversarialCases": "9/9",
+  "draftDenominator": 275,
+  "publicSafe": "pass",
+  "previewPositiveControl": "pass"
+ },
+ "qa": {
+  "fullSuite": {
+   "filesDiscovered": 182,
+   "filesExecuted": 182,
+   "tests": 3672,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "mutationHarness": "21/21"
+ },
+ "wipArchive": "pragati-c12_21-hardening-stageAB-WIP-NOT-FIRST-GREEN.zip"
+}

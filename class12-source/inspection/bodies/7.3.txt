@@ -1,0 +1,329 @@
+[p11:29] 7.3 Methods of Integration
+[p11:30] In previous section, we discussed integrals of those functions which were readily
+[p11:31] obtainable from derivatives of some functions. It was based on inspection, i.e., on the
+[p11:32] search of a function F whose derivative is f which led us to the integral of f. However,
+[p11:33] this method, which depends on inspection, is not very suitable for many functions.
+[p11:34] Hence, we need to develop additional techniques or methods for finding the integrals
+[p11:35] by reducing them into standard forms. Prominent among them are methods based on:
+[p11:36]      1. Integration by Substitution
+[p11:37]      2. Integration using Partial Fractions
+[p11:38]      3. Integration by Parts
+[p11:39] 7.3.1 Integration by substitution
+[p11:40] In this section, we consider the method of integration by substitution.
+[p11:41]       The given integral ∫ f (x ) dx can be transformed into another form by changing
+[p11:42] the independent variable x to t by substituting x = g (t).
+[p12:0]       Consider                                       I = ∫ f (x ) dx
+[p12:1]                                  dx
+[p12:2]       Put x = g(t) so that          = g′(t).
+[p12:3]                                  dt
+[p12:4]       We write                             dx = g′(t) dt
+[p12:5]       Thus                                           I = ∫ f ( x) dx = ∫ f ( g (t )) g ′(t ) dt
+[p12:6]      This change of variable formula is one of the important tools available to us in the
+[p12:7] name of integration by substitution. It is often important to guess what will be the useful
+[p12:8] substitution. Usually, we make a substitution for a function whose derivative also occurs
+[p12:9] in the integrand as illustrated in the following examples.
+[p12:10] Example 5 Integrate the following functions w.r.t. x:
+[p12:11]  (i) sin mx                                 (ii) 2x sin (x2 + 1)
+[p12:12]         tan 4    x sec 2    x                         sin (tan – 1 x)
+[p12:13] (iii)                                       (iv)
+[p12:14]                    x                                     1 + x2
+[p12:15] Solution
+[p12:16]  (i) We know that derivative of mx is m. Thus, we make the substitution
+[p12:17]       mx = t so that mdx = dt.
+[p12:18]                                    1                1               1
+[p12:19]       Therefore,     ∫ sin mx dx = m ∫ sin t dt = – m cos t + C = – m cos mx + C
+[p12:20]  (ii) Derivative of x2 + 1 is 2x. Thus, we use the substitution x2 + 1 = t so that
+[p12:21]       2x dx = dt.
+[p12:22]                          ∫ 2 x sin (x + 1) dx = ∫ sin t dt = – cos t + C = – cos (x + 1) + C
+[p12:23]                                         2                                                          2
+[p12:24]         Therefore,
+[p12:25]                                              1
+[p12:26]                                     1 –2   1
+[p12:27] (iii) Derivative of          x is     x =     . Thus, we use the substitution
+[p12:28]                                     2     2 x
+[p12:29]                              1
+[p12:30]           x = t so that           dx = dt giving dx = 2t dt.
+[p12:31]                            2 x
+[p12:32]                          tan 4 x sec 2           x            2t tan 4t sec 2t dt
+[p12:33]                      ∫                               dx = ∫                       = 2 ∫ tan t sec t dt
+[p12:34]                                                                                            4     2
+[p12:35]         Thus,
+[p12:36]                                     x                                  t
+[p12:37]         Again, we make another substitution tan t = u so that                              sec2 t dt = du
+[p13:0]                                                                         u5
+[p13:1]         Therefore,              2 ∫ tan 4t sec 2t dt = 2 ∫ u 4 du = 2      +C
+[p13:2]                                                                         5
+[p13:3]                                                       2
+[p13:4]                                                      =  tan 5 t + C (since u = tan t)
+[p13:5]                                                       5
+[p13:6]                                                       2
+[p13:7]                                                      = tan x + C (since t = x )
+[p13:8]                                                            5
+[p13:9]                                                       5
+[p13:10]                             tan 4 x sec 2     x          2
+[p13:11]         Hence,          ∫            x
+[p13:12]                                                   dx =
+[p13:13]                                                          5
+[p13:14]                                                            tan 5   x +C
+[p13:15]         Alternatively, make the substitution tan x = t
+[p13:16]                                         1
+[p13:17] (iv) Derivative of tan – 1 x =              . Thus, we use the substitution
+[p13:18]                                      1 + x2
+[p13:19]                                                     dx
+[p13:20]                             tan–1 x = t so that          = dt.
+[p13:21]                                                   1 + x2
+[p13:22]                         sin (tan – 1 x)
+[p13:23]         Therefore ,    ∫ 1 + x2 dx = ∫ sin t dt = – cos t + C = – cos (tan–1x) + C
+[p13:24]     Now, we discuss some important integrals involving trigonometric functions and
+[p13:25] their standard integrals using substitution technique. These will be used later without
+[p13:26] reference.
+[p13:27]  (i)    ∫ tan x dx = log sec x + C
+[p13:28]         We have
+[p13:29]                                       sin x
+[p13:30]                      ∫ tan x dx = ∫ cos x dx
+[p13:31]         Put cos x = t so that sin x dx = – dt
+[p13:32]                                            dt
+[p13:33]         Then               ∫ tan x dx = – ∫ t = – log t + C = – log cos x + C
+[p13:34]         or                      ∫ tan x dx = log sec x + C
+[p13:35]  (ii)   ∫ cot x dx = log sin x + C
+[p13:36]                                      cos x
+[p13:37]         We have ∫ cot x dx = ∫             dx
+[p13:38]                                      sin x
+[p14:0]         Put sin x = t so that cos x dx = dt
+[p14:1]                                          dt
+[p14:2]         Then               ∫ cot x dx = ∫ t = log t + C = log sin x + C
+[p14:3] (iii)   ∫ sec x dx = log sec x + tan x + C
+[p14:4]         We have
+[p14:5]                                                       sec x (sec x + tan x)
+[p14:6]                                  ∫ sec x dx = ∫           sec x + tan x
+[p14:7]                                                                             dx
+[p14:8]         Put sec x + tan x = t so that sec x (tan x + sec x) dx = dt
+[p14:9]                                   dt
+[p14:10]         Therefore, ∫ sec x dx = ∫ = log t + C = log sec x + tan x + C
+[p14:11]                                    t
+[p14:12] (iv)    ∫ cosec x dx = log cosec x – cot x + C
+[p14:13]         We have
+[p14:14]                            cosec x (cosec x + cot x)
+[p14:15]         ∫ cosec x dx = ∫      (cosec x + cot x)
+[p14:16]                                                      dx
+[p14:17]         Put cosec x + cot x = t so that – cosec x (cosec x + cot x) dx = dt
+[p14:18]                                      dt
+[p14:19]         So        ∫ cosec x dx = – ∫ t = – log | t | = – log |cosec x + cot x | + C
+[p14:20]                                                   cosec 2 x − cot 2 x
+[p14:21]                                   = – log                             +C
+[p14:22]                                                    cosec x − cot x
+[p14:23]                                   = log cosec x – cot x + C
+[p14:24] Example 6 Find the following integrals:
+[p14:25]                                                     sin x                       1
+[p14:26]         ∫ sin x cos x dx                      ∫ sin (x + a) dx    (iii) ∫
+[p14:27]              3      2
+[p14:28]   (i)                              (ii)                                               dx
+[p14:29]                                                                             1 + tan x
+[p14:30] Solution
+[p14:31]  (i) We have
+[p14:32]         ∫ sin x cos x dx = ∫ sin x cos x (sin x) dx
+[p14:33]              3      2             2           2
+[p14:34]                             = ∫ (1 – cos x) cos x (sin x ) dx
+[p14:35]                                           2           2
+[p14:36]         Put t = cos x so that dt = – sin x dx
+[p15:0]                          ∫ sin x cos x (sin x) dx = − ∫ (1 – t ) t dt
+[p15:1]                              2        2                         2      2
+[p15:2]         Therefore,
+[p15:3]                                                                            t3 t 5 
+[p15:4]                                                     = – ∫ (t – t ) dt = –  –  + C
+[p15:5]                                                             2   4
+[p15:6]                                                                           3 5
+[p15:7]                                                         1          1
+[p15:8]                                                     = – cos x + cos x + C
+[p15:9]                                                               3          5
+[p15:10]                                                          3         5
+[p15:11] (ii) Put x + a = t. Then dx = dt. Therefore
+[p15:12]             sin x               sin (t – a)
+[p15:13]         ∫ sin (x + a) dx = ∫       sin t
+[p15:14]                                             dt
+[p15:15]                                  sin t cos a – cos t sin a
+[p15:16]                           = ∫              sin t
+[p15:17]                                                            dt
+[p15:18]                           = cos a ∫ dt – sin a ∫ cot t dt
+[p15:19]                           = (cos a ) t – (sin a) log sin t + C1 
+[p15:20]                           = (cos a) (x + a ) – (sin a) log sin (x + a ) + C1 
+[p15:21]                           = x cos a + a cos a – (sin a ) log sin (x + a) – C1 sin a
+[p15:22]                     sin x
+[p15:23]         Hence, ∫ sin (x + a) dx = x cos a – sin a log |sin (x + a)| + C,
+[p15:24]         where, C = – C1 sin a + a cos a, is another arbitrary constant.
+[p15:25]              dx             cos x dx
+[p15:26] (iii)   ∫ 1 + tan x = ∫ cos x + sin x
+[p15:27]                          1 (cos x + sin x + cos x – sin x) dx
+[p15:28]                      =
+[p15:29]                          2∫           cos x + sin x
+[p15:30]                        1        1 cos x – sin x
+[p15:31]                      = 2 ∫ dx + 2 ∫ cos x + sin x dx
+[p15:32]                          x C1 1 cos x – sin x
+[p15:33]                          2 2 2 ∫ cos x + sin x
+[p15:34]                      =    +  +                 dx                                        ... (1)
+[p16:0]                              cos x – sin x
+[p16:1]        Now, consider I = ∫                 dx
+[p16:2]                              cos x + sin x
+[p16:3]        Put cos x + sin x = t so that (cos x – sin x) dx = dt
+[p16:4]                              dt
+[p16:5]        Therefore              I=∫= log t + C2 = log cos x + sin x + C2
+[p16:6]                               t
+[p16:7]        Putting it in (1), we get
+[p16:8]                dx         x    C    1                           C
+[p16:9]        ∫ 1 + tan x = 2 + 21 + 2 log cos x + sin x + 22
+[p16:10]                           x 1                   C C
+[p16:11]                       =    + log cos x + sin x + 1 + 2
+[p16:12]                           2 2                    2   2
+[p16:13]                           x 1                           C C 
+[p16:14]                       =    + log cos x + sin x + C,  C = 1 + 2 
+[p16:15]                           2 2                            2   2 
+[p16:16]                                              EXERCISE 7.2
+[p16:17] Integrate the functions in Exercises 1 to 37:
+[p16:18]   1.
+[p16:19]          2x
+[p16:20]                                         2.
+[p16:21]                                              ( log x )2              3.
+[p16:22]                                                                                1
+[p16:23]        1 + x2                                    x                        x + x log x
+[p16:24]   4. sin x sin (cos x)                  5. sin (ax + b) cos (ax + b)
+[p16:25]   6.     ax + b                         7. x x + 2                   8. x 1 + 2 x 2
+[p16:26]                                   1                                          x
+[p16:27]   9. (4 x + 2) x 2 + x + 1 10. x – x                                11.         ,x>0
+[p16:28]                                                                             x+4
+[p16:29]           3
+[p16:30]                    1
+[p16:31]                                             x2                                 1
+[p16:32]  12. (x       – 1) 3 x5             13.                             14.                , x > 0, m ≠ 1
+[p16:33]                                         (2 + 3x 3 )3                      x (log x ) m
+[p16:34]           x                                                                x
+[p16:35]  15.                                16. e2 x + 3                    17.        2
+[p16:36]        9 – 4 x2                                                           ex
+[p16:37]               –1
+[p16:38]      etan x                                  e2x – 1                      e2 x – e – 2 x
+[p16:39]  18.                                19.                             20.
+[p16:40]      1 + x2                                  e2 x + 1                     e2 x + e – 2 x
+[p17:0]                                                                                 sin – 1 x
+[p17:1]  21. tan2 (2x – 3)                      22. sec2 (7 – 4x)                 23.
+[p17:2]                                                                                  1 – x2
+[p17:3]      2cos x – 3sin x                                   1                        cos x
+[p17:4]  24. 6cos x + 4sin x                    25.                               26.
+[p17:5]                                                cos x (1 – tan x) 2
+[p17:6]                                                    2
+[p17:7]                                                                                    x
+[p17:8]                                                  cos x
+[p17:9]  27.     sin 2x cos 2 x                 28.                               29. cot x log sin x
+[p17:10]                                                 1 + sin x
+[p17:11]           sin x                                    sin x                            1
+[p17:12]  30.                                    31.                               32.
+[p17:13]         1 + cos x                              (1 + cos x )       2
+[p17:14]                                                                                 1 + cot x
+[p17:15]  33.
+[p17:16]             1
+[p17:17]                                         34.
+[p17:18]                                                    tan x
+[p17:19]                                                                           35.
+[p17:20]                                                                                 (1 + log x)2
+[p17:21]         1 – tan x                              sin x cos x                            x
+[p17:22]  36.
+[p17:23]         (x + 1) ( x + log x )
+[p17:24]                                 2
+[p17:25]                                         37.
+[p17:26]                                                        (
+[p17:27]                                                x 3sin tan – 1 x 4     )
+[p17:28]                                                               8
+[p17:29]                     x                                  1+ x
+[p17:30] Choose the correct answer in Exercises 38 and 39.
+[p17:31]           10 x 9 + 10 x log e 10 dx
+[p17:32]  38.    ∫         x10 + 10 x
+[p17:33]                                     equals
+[p17:34]        (A) 10x – x10 + C                                      (B) 10x + x10 + C
+[p17:35]        (C) (10x – x10)–1 + C                                  (D) log (10x + x10) + C
+[p17:36]                 dx
+[p17:37]  39.    ∫ sin 2 x cos2 x equals
+[p17:38]        (A) tan x + cot x + C                                  (B) tan x – cot x + C
+[p17:39]        (C) tan x cot x + C                                    (D) tan x – cot 2x + C
+[p17:40] 7.3.2 Integration using trigonometric identities
+[p17:41] When the integrand involves some trigonometric functions, we use some known identities
+[p17:42] to find the integral as illustrated through the following example.
+[p17:43] Example 7 Find (i) ∫ cos x dx                 (ii) ∫ sin 2 x cos 3 x dx    (iii) ∫ sin x dx
+[p17:44]                                     2                                                 3
+[p18:0] Solution
+[p18:1]  (i) Recall the identity cos 2x = 2 cos2 x – 1, which gives
+[p18:2]                                         1 + cos 2 x
+[p18:3]                           cos2 x =
+[p18:4]                                              2
+[p18:5]                                         1                     1      1
+[p18:6]       Therefore,                    =
+[p18:7]                                         2 ∫ (1 + cos 2x ) dx = ∫ dx + ∫ cos 2 x dx
+[p18:8]                                                               2      2
+[p18:9]                                         x 1
+[p18:10]                                     =    + sin 2 x + C
+[p18:11]                                         2 4
+[p18:12]                                                 1
+[p18:13]  (ii) Recall the identity sin x cos y =           [sin (x + y) + sin (x – y)]    (Why?)
+[p18:14]                                                 2
+[p18:15]       Then                          =
+[p18:16]                                         1 1                 
+[p18:17]                                     =     – cos 5 x + cos x  + C
+[p18:18]                                         2 5                 
+[p18:19]                                       1            1
+[p18:20]                                     = –  cos 5 x + cos x + C
+[p18:21]                                      10            2
+[p18:22] (iii) From the identity sin 3x = 3 sin x – 4 sin3 x, we find that
+[p18:23]                                     3sin x – sin 3x
+[p18:24]                          sin3 x =
+[p18:25]                                            4
+[p18:26]                                         3                 1
+[p18:27]                      ∫ sin x dx = 4 ∫ sin x dx – 4 ∫ sin 3x dx
+[p18:28]                           3
+[p18:29]       Therefore,
+[p18:30]                                             3         1
+[p18:31]                                     = –       cos x + cos 3 x + C
+[p18:32]                                             4        12
+[p18:33]       Alternatively, ∫ sin x dx = ∫ sin x sin x dx = ∫ (1 – cos x ) sin x dx
+[p18:34]                            3                    2                        2
+[p18:35]       Put cos x = t so that – sin x dx = dt
+[p18:36]                                                                                 t3
+[p18:37]       Therefore,                           2
+[p18:38]                                             (       )
+[p18:39]                      ∫ sin x dx = − ∫ 1 – t dt = – ∫ dt + ∫ t dt = – t +
+[p18:40]                           3                                  2
+[p18:41]                                                                                 3
+[p18:42]                                                                                    +C
+[p18:43]                                           1
+[p18:44]                                = – cos x +  cos3 x + C
+[p18:45]                                           3
+[p18:46] Remark It can be shown using trigonometric identities that both answers are equivalent.
+[p19:0]                                         EXERCISE 7.3
+[p19:1] Find the integrals of the functions in Exercises 1 to 22:
+[p19:2]   1. sin2 (2x + 5)           2. sin 3x cos 4x          3. cos 2x cos 4x cos 6x
+[p19:3]          3                          3      3
+[p19:4]   4. sin (2x + 1)            5. sin x cos x            6. sin x sin 2x sin 3x
+[p19:5]                                        1 – cos x                     cos x
+[p19:6]   7. sin 4x sin 8x                8.                          9.
+[p19:7]                                        1 + cos x                   1 + cos x
+[p19:8]                                                                      sin 2 x
+[p19:9] 10. sin4 x                    11. cos4 2x                    12.
+[p19:10]                                                                    1 + cos x
+[p19:11]       cos 2 x – cos 2α                 cos x – sin x
+[p19:12] 13.                          14.                             15. tan3 2x sec 2x
+[p19:13]        cos x – cos α                    1 + sin 2 x
+[p19:14]          4
+[p19:15]                                  sin 3 x + cos3 x                  cos 2 x + 2sin 2 x
+[p19:16] 16. tan x                    17.                             18.
+[p19:17]                                   sin 2 x cos 2 x                       cos 2 x
+[p19:18]            1                                cos 2 x
+[p19:19] 19.                          20.                             21. sin – 1 (cos x)
+[p19:20]       sin x cos3 x                     ( cos x + sin x )2
+[p19:21]                 1
+[p19:22] 22.
+[p19:23]      cos (x – a ) cos (x – b)
+[p19:24] Choose the correct answer in Exercises 23 and 24.
+[p19:25]         sin 2 x − cos 2 x
+[p19:26] 23.    ∫ sin 2 x cos 2 x dx is equal to
+[p19:27]       (A) tan x + cot x + C                           (B) tan x + cosec x + C
+[p19:28]       (C) – tan x + cot x + C                         (D) tan x + sec x + C
+[p19:29]           e x (1 + x)
+[p19:30] 24.    ∫ cos2 (e x x) dx equals
+[p19:31]       (A) – cot (exx) + C                             (B) tan (xex) + C
+[p19:32]       (C) tan (ex) + C                                (D) cot (ex) + C

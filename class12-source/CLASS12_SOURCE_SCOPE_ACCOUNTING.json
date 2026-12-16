@@ -1,0 +1,2178 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16)",
+ "sections": 65,
+ "subsections": 47,
+ "sectionDispositions": {
+  "CANONICAL_UNITS": 59,
+  "CANONICAL_UNITS_VIA_FRAGMENTS": 2,
+  "INTRODUCTORY_CONTEXT": 4
+ },
+ "subsectionDispositions": {
+  "CANONICAL_UNITS": 47
+ },
+ "unnumberedDispositions": {
+  "SYNTHESIS": 11,
+  "PRACTICE": 12,
+  "REVIEW": 13,
+  "NON_INSTRUCTIONAL": 13,
+  "OPTIONAL_ENRICHMENT": 3,
+  "REFERENCE_ONLY": 2
+ },
+ "silentOmissions": [],
+ "subScopeNotes": {
+  "13.5": [
+   {
+    "what": "Remark defining random variables X, Y on a sample space (folio 431, lemh207 p26)",
+    "disposition": "NON_REQUIRED_REMARK",
+    "why": "CBSE 2026-27 Probability (VI.1) names no random variables; the chapter introduction's preview of random variables is stale (ERR-03). No unit; future authoring must not present it as required scope."
+   }
+  ]
+ },
+ "sectionRecords": [
+  {
+   "section": "1.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-REL-01",
+     "role": "INTRODUCTION_INSTRUCTIONAL_DEFINITION"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "1.2",
+   "title": "Types of Relations",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-REL-01",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-REL-02",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "1.3",
+   "title": "Types of Functions",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-REL-03",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-REL-04",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "1.4",
+   "title": "Composition of Functions and Invertible Function",
+   "cbseDisposition": "NCERT_ONLY_REQUIRED_PREREQUISITE",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS_VIA_FRAGMENTS",
+   "units": [],
+   "fragments": [
+    {
+     "fragment": "1.4/F1",
+     "instructionalStatus": "REQUIRED_PREREQUISITE",
+     "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+     "units": [
+      "C12-REL-05"
+     ],
+     "disposition": "CANONICAL_UNITS"
+    },
+    {
+     "fragment": "1.4/F2",
+     "instructionalStatus": "REQUIRED_PREREQUISITE",
+     "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+     "units": [
+      "C12-REL-06"
+     ],
+     "disposition": "CANONICAL_UNITS"
+    }
+   ],
+   "justification": "1.4/F1: REQUIRED_PREREQUISITE; 1.4/F2: REQUIRED_PREREQUISITE"
+  },
+  {
+   "section": "2.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-ITF-01",
+     "role": "INTRODUCTION_PREREQUISITE_RECALL"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "2.2",
+   "title": "Basic Concepts",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-ITF-01",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-ITF-02",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-ITF-03",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "2.3",
+   "title": "Properties of Inverse Trigonometric Functions",
+   "cbseDisposition": "NCERT_ENRICHMENT",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS_VIA_FRAGMENTS",
+   "units": [],
+   "fragments": [
+    {
+     "fragment": "2.3/F1",
+     "instructionalStatus": "REQUIRED_CORE_RECALL",
+     "assessmentStatus": "SUMMATIVE_VIA_I.2",
+     "units": [
+      "C12-ITF-02"
+     ],
+     "disposition": "CANONICAL_UNITS"
+    },
+    {
+     "fragment": "2.3/F2",
+     "instructionalStatus": "OPTIONAL_ENRICHMENT",
+     "assessmentStatus": "NOT_SUMMATIVE_SCOPE",
+     "units": [],
+     "disposition": "OPTIONAL_ENRICHMENT"
+    }
+   ],
+   "justification": "2.3/F1 recall is a source of C12-ITF-02; 2.3/F2 (properties and simplest-form technique, Exercise 2.2) is OPTIONAL_ENRICHMENT with a convenience-only practice dependency (Exercise 5.3 Q9–15 are solvable by the chain rule)"
+  },
+  {
+   "section": "3.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "disposition": "INTRODUCTORY_CONTEXT",
+   "units": [
+    {
+     "unitId": "C12-MAT-01",
+     "role": "CONTEXT"
+    }
+   ],
+   "fragments": [],
+   "justification": "chapter introduction classed MOTIVATIONAL_FRAMING in CLASS12_INTRODUCTION_DISPOSITIONS.json; cited as context by ['C12-MAT-01']"
+  },
+  {
+   "section": "3.2",
+   "title": "Matrix",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-01",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "3.3",
+   "title": "Types of Matrices",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-02",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-MAT-03",
+     "role": "CONTENT"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "3.4",
+   "title": "Operations on Matrices",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-04",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-MAT-05",
+     "role": "CONTENT"
+    },
+    {
+     "unitId": "C12-MAT-06",
+     "role": "CONTENT"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "3.5",
+   "title": "Transpose of a Matrix",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-07",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "3.6",
+   "title": "Symmetric and Skew Symmetric Matrices",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-08",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "3.7",
+   "title": "Invertible Matrices",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-09",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "4.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-01",
+     "role": "INTRODUCTION_INSTRUCTIONAL_DEFINITION"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "4.2",
+   "title": "Determinant",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-01",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-DET-02",
+     "role": "CONTENT"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "4.3",
+   "title": "Area of a Triangle",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-03",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "4.4",
+   "title": "Minors and Cofactors",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-04",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "4.5",
+   "title": "Adjoint and Inverse of a Matrix",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-05",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "4.6",
+   "title": "Applications of Determinants and Matrices",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-06",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-DET-07",
+     "role": "CONTENT"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "5.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-01",
+     "role": "INTRODUCTION_PREREQUISITE_RECALL"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "5.2",
+   "title": "Continuity",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-01",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-CTY-02",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "5.3",
+   "title": "Differentiability",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-03",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "5.4",
+   "title": "Exponential and Logarithmic Functions",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-07",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "5.5",
+   "title": "Logarithmic Differentiation",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-08",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "5.6",
+   "title": "Derivatives of Functions in Parametric Forms",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-09",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "5.7",
+   "title": "Second Order Derivative",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-10",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "6.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "disposition": "INTRODUCTORY_CONTEXT",
+   "units": [
+    {
+     "unitId": "C12-AOD-01",
+     "role": "CONTEXT"
+    }
+   ],
+   "fragments": [],
+   "justification": "chapter introduction classed MOTIVATIONAL_FRAMING in CLASS12_INTRODUCTION_DISPOSITIONS.json; cited as context by ['C12-AOD-01']"
+  },
+  {
+   "section": "6.2",
+   "title": "Rate of Change of Quantities",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-AOD-01",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "6.3",
+   "title": "Increasing and Decreasing Functions",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-AOD-02",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "6.4",
+   "title": "Maxima and Minima",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-AOD-03",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-AOD-04",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-AOD-05",
+     "role": "CONTENT"
+    },
+    {
+     "unitId": "C12-AOD-06",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-01",
+     "role": "INTRODUCTION_INSTRUCTIONAL_DEFINITION"
+    },
+    {
+     "unitId": "C12-INT-12",
+     "role": "INTRODUCTION_INSTRUCTIONAL_DEFINITION"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.2",
+   "title": "Integration as an Inverse Process of Differentiation",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-01",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-INT-02",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.3",
+   "title": "Methods of Integration",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-03",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.4",
+   "title": "Integrals of Some Particular Functions",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-05",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-INT-06",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-INT-07",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.5",
+   "title": "Integration by Partial Fractions",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-08",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.6",
+   "title": "Integration by Parts",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-09",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-INT-11",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.7",
+   "title": "Definite Integral",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-12",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.8",
+   "title": "Fundamental Theorem of Calculus",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-13",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.9",
+   "title": "Evaluation of Definite Integrals by Substitution",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-14",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "7.10",
+   "title": "Some Properties of Definite Integrals",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-15",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "8.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "disposition": "INTRODUCTORY_CONTEXT",
+   "units": [
+    {
+     "unitId": "C12-AOI-01",
+     "role": "CONTEXT"
+    },
+    {
+     "unitId": "C12-AOI-02",
+     "role": "CONTEXT"
+    }
+   ],
+   "fragments": [],
+   "justification": "chapter introduction classed MOTIVATIONAL_FRAMING in CLASS12_INTRODUCTION_DISPOSITIONS.json; cited as context by ['C12-AOI-01', 'C12-AOI-02']"
+  },
+  {
+   "section": "8.2",
+   "title": "Area under Simple Curves",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-AOI-01",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-AOI-02",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "9.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-01",
+     "role": "INTRODUCTION_INSTRUCTIONAL_DEFINITION"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "9.2",
+   "title": "Basic Concepts",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-01",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "9.3",
+   "title": "General and Particular Solutions of a Differential Equation",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-02",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "9.4",
+   "title": "Methods of Solving First Order, First Degree Differential Equations",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-03",
+     "role": "CONTENT"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "10.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-01",
+     "role": "INTRODUCTION_INSTRUCTIONAL_DEFINITION"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "10.2",
+   "title": "Some Basic Concepts",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-01",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-VEC-02",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "10.3",
+   "title": "Types of Vectors",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-03",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "10.4",
+   "title": "Addition of Vectors",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-04",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "10.5",
+   "title": "Multiplication of a Vector by a Scalar",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-05",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "10.6",
+   "title": "Product of Two Vectors",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-07",
+     "role": "CONTENT"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "11.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-01",
+     "role": "INTRODUCTION_PREREQUISITE_RECALL"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "11.2",
+   "title": "Direction Cosines and Direction Ratios of a Line",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-01",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "11.3",
+   "title": "Equation of a Line in Space",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-02",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "11.4",
+   "title": "Angle between Two Lines",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-03",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "11.5",
+   "title": "Shortest Distance between Two Lines",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-04",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "12.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "MOTIVATING_PROBLEM",
+   "disposition": "INTRODUCTORY_CONTEXT",
+   "units": [
+    {
+     "unitId": "C12-LP-01",
+     "role": "CONTEXT"
+    }
+   ],
+   "fragments": [],
+   "justification": "chapter introduction classed MOTIVATING_PROBLEM in CLASS12_INTRODUCTION_DISPOSITIONS.json; cited as context by ['C12-LP-01']"
+  },
+  {
+   "section": "12.2",
+   "title": "Linear Programming Problem and its Mathematical Formulation",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-LP-01",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "13.1",
+   "title": "Introduction",
+   "cbseDisposition": "INTRODUCTION",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-PRB-01",
+     "role": "INTRODUCTION_PREREQUISITE_RECALL"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "13.2",
+   "title": "Conditional Probability",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-PRB-01",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "13.3",
+   "title": "Multiplication Theorem on Probability",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-PRB-03",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "13.4",
+   "title": "Independent Events",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-PRB-04",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  },
+  {
+   "section": "13.5",
+   "title": "Bayes' Theorem",
+   "cbseDisposition": "CBSE_OWNED",
+   "introductionDisposition": null,
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-PRB-05",
+     "role": "CONTENT"
+    },
+    {
+     "unitId": "C12-PRB-06",
+     "role": "PRIMARY"
+    }
+   ],
+   "fragments": [],
+   "justification": null
+  }
+ ],
+ "subsectionRecords": [
+  {
+   "subsection": "3.2.1",
+   "title": "Order of a matrix",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-01",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "3.3.1",
+   "title": "Equality of matrices",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-03",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "3.4.1",
+   "title": "Addition of matrices",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-04",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "3.4.2",
+   "title": "Multiplication of a matrix by a scalar",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-04",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "3.4.3",
+   "title": "Properties of matrix addition",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-04",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "3.4.4",
+   "title": "Properties of scalar multiplication of a matrix",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-04",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "3.4.5",
+   "title": "Multiplication of matrices",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-05",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "3.4.6",
+   "title": "Properties of multiplication of matrices",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-06",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "3.5.1",
+   "title": "Properties of transpose of the matrices",
+   "role": "SUPPORTING",
+   "cbseDisposition": "IN_SCOPE_SUPPORTING",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-MAT-07",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "4.2.1",
+   "title": "Determinant of a matrix of order one",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-01",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "4.2.2",
+   "title": "Determinant of a matrix of order two",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-01",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "4.2.3",
+   "title": "Determinant of a matrix of order 3 × 3",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-02",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "4.5.1",
+   "title": "Adjoint of a matrix",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-05",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "4.6.1",
+   "title": "Solution of system of linear equations using inverse of a matrix",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DET-07",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "5.2.1",
+   "title": "Algebra of continuous functions",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-02",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "5.3.1",
+   "title": "Derivatives of composite functions",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-04",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "5.3.2",
+   "title": "Derivatives of implicit functions",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-05",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "5.3.3",
+   "title": "Derivatives of inverse trigonometric functions",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-CTY-06",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "6.4.1",
+   "title": "Maximum and Minimum Values of a Function in a Closed Interval",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-AOD-05",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "7.2.1",
+   "title": "Some properties of indefinite integral",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-02",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "7.3.1",
+   "title": "Integration by substitution",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-03",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "7.3.2",
+   "title": "Integration using trigonometric identities",
+   "role": "SUPPORTING",
+   "cbseDisposition": "IN_SCOPE_SUPPORTING",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-04",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "7.6.1",
+   "title": "Integral of the type ∫ eˣ [f(x) + f′(x)] dx",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-10",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "7.6.2",
+   "title": "Integrals of some more types",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-11",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "7.8.1",
+   "title": "Area function",
+   "role": "SUPPORTING",
+   "cbseDisposition": "IN_SCOPE_SUPPORTING",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-13",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "7.8.2",
+   "title": "First fundamental theorem of integral calculus",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-13",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "7.8.3",
+   "title": "Second fundamental theorem of integral calculus",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-INT-13",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "9.2.1",
+   "title": "Order of a differential equation",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-01",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "9.2.2",
+   "title": "Degree of a differential equation",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-01",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "9.4.1",
+   "title": "Differential equations with variables separable",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-03",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "9.4.2",
+   "title": "Homogeneous differential equations",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-04",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "9.4.3",
+   "title": "Linear differential equations",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-DE-05",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "10.5.1",
+   "title": "Components of a vector",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-05",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "10.5.2",
+   "title": "Vector joining two points",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-05",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "10.5.3",
+   "title": "Section formula",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-06",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "10.6.1",
+   "title": "Scalar (or dot) product of two vectors",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-07",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "10.6.2",
+   "title": "Projection of a vector on a line",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-08",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "10.6.3",
+   "title": "Vector (or cross) product of two vectors",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-VEC-09",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "11.2.1",
+   "title": "Direction cosines of a line passing through two points",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-01",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "11.3.1",
+   "title": "Equation of a line through a given point and parallel to given vector",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-02",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "11.5.1",
+   "title": "Distance between two skew lines",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-04",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "11.5.2",
+   "title": "Distance between parallel lines",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-3DG-05",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "12.2.1",
+   "title": "Mathematical formulation of the problem",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-LP-01",
+     "role": "CONTENT"
+    }
+   ]
+  },
+  {
+   "subsection": "12.2.2",
+   "title": "Graphical method of solving linear programming problems",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-LP-02",
+     "role": "PRIMARY"
+    },
+    {
+     "unitId": "C12-LP-03",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "13.2.1",
+   "title": "Properties of conditional probability",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-PRB-02",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "13.5.1",
+   "title": "Partition of a sample space",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-PRB-05",
+     "role": "PRIMARY"
+    }
+   ]
+  },
+  {
+   "subsection": "13.5.2",
+   "title": "Theorem of total probability",
+   "role": "NEW_CORE_CONTENT",
+   "cbseDisposition": "CBSE_OWNED",
+   "disposition": "CANONICAL_UNITS",
+   "units": [
+    {
+     "unitId": "C12-PRB-05",
+     "role": "CONTENT"
+    }
+   ]
+  }
+ ],
+ "unnumberedRecords": [
+  {
+   "segment": "1.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "2.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [
+    "C12-ITF-02"
+   ],
+   "note": "core reasoning inside this segment is assigned to the listed unit(s)"
+  },
+  {
+   "segment": "3.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "4.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "5.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "6.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [
+    "C12-AOD-06"
+   ],
+   "note": "core reasoning inside this segment is assigned to the listed unit(s)"
+  },
+  {
+   "segment": "7.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "8.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "9.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "10.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "13.MISC_EXAMPLES",
+   "kind": "MISC_EXAMPLES",
+   "sourceDisposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+   "disposition": "SYNTHESIS",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "1.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "SYNTHESIS",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "2.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "MIXED_CORE_AND_ENRICHMENT_PRACTICE",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "3.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "SYNTHESIS",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "4.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "PRACTICE",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "5.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "SYNTHESIS_WITH_NEW_REASONING",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "6.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "SYNTHESIS",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "7.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "PRACTICE",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "8.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "PRACTICE",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "9.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "SYNTHESIS",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "10.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "PRACTICE",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "11.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "PRACTICE",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "13.MISC_EXERCISE",
+   "kind": "MISC_EXERCISE",
+   "sourceDisposition": "SYNTHESIS_CROSS_CHAPTER",
+   "disposition": "PRACTICE",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "1.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "2.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "3.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "4.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "5.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "6.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "7.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "8.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "9.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "10.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "11.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "12.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "13.SUMMARY",
+   "kind": "SUMMARY",
+   "sourceDisposition": "REFERENCE_RECAP",
+   "disposition": "REVIEW",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "1.HISTORICAL_NOTE",
+   "kind": "HISTORICAL_NOTE",
+   "sourceDisposition": "NON_INSTRUCTIONAL_HISTORY",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "2.HISTORICAL_NOTE",
+   "kind": "HISTORICAL_NOTE",
+   "sourceDisposition": "NON_INSTRUCTIONAL_HISTORY",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "4.HISTORICAL_NOTE",
+   "kind": "HISTORICAL_NOTE",
+   "sourceDisposition": "NON_INSTRUCTIONAL_HISTORY",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "8.HISTORICAL_NOTE",
+   "kind": "HISTORICAL_NOTE",
+   "sourceDisposition": "NON_INSTRUCTIONAL_HISTORY",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "9.HISTORICAL_NOTE",
+   "kind": "HISTORICAL_NOTE",
+   "sourceDisposition": "NON_INSTRUCTIONAL_HISTORY",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "10.HISTORICAL_NOTE",
+   "kind": "HISTORICAL_NOTE",
+   "sourceDisposition": "NON_INSTRUCTIONAL_HISTORY",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "12.HISTORICAL_NOTE",
+   "kind": "HISTORICAL_NOTE",
+   "sourceDisposition": "NON_INSTRUCTIONAL_HISTORY",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "13.HISTORICAL_NOTE",
+   "kind": "HISTORICAL_NOTE",
+   "sourceDisposition": "NON_INSTRUCTIONAL_HISTORY",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "SUPPLEMENTARY_MATERIAL",
+   "kind": "SUPPLEMENTARY_MATERIAL",
+   "sourceDisposition": "OPTIONAL_ENRICHMENT",
+   "disposition": "OPTIONAL_ENRICHMENT",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "APPENDIX_1",
+   "kind": "APPENDICES",
+   "sourceDisposition": "OPTIONAL_ENRICHMENT",
+   "disposition": "OPTIONAL_ENRICHMENT",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "APPENDIX_2",
+   "kind": "APPENDICES",
+   "sourceDisposition": "OPTIONAL_ENRICHMENT",
+   "disposition": "OPTIONAL_ENRICHMENT",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "ANSWERS_PART_I",
+   "kind": "ANSWERS",
+   "sourceDisposition": "REFERENCE_ONLY",
+   "disposition": "REFERENCE_ONLY",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "ANSWERS_PART_II",
+   "kind": "ANSWERS",
+   "sourceDisposition": "REFERENCE_ONLY",
+   "disposition": "REFERENCE_ONLY",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "NOTES_224",
+   "kind": "NOTES_PAGES",
+   "sourceDisposition": "NON_INSTRUCTIONAL",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "NOTES_458",
+   "kind": "NOTES_PAGES",
+   "sourceDisposition": "NON_INSTRUCTIONAL",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "PRELIMS_PART_I",
+   "kind": "PRELIMS",
+   "sourceDisposition": "NON_INSTRUCTIONAL_FRONT_MATTER",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "PRELIMS_PART_II",
+   "kind": "PRELIMS",
+   "sourceDisposition": "NON_INSTRUCTIONAL_FRONT_MATTER",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  },
+  {
+   "segment": "PORTRAITS",
+   "kind": "PORTRAIT_CAPTIONS",
+   "sourceDisposition": "DECORATIVE",
+   "disposition": "NON_INSTRUCTIONAL",
+   "alsoSourceOf": [],
+   "note": null
+  }
+ ],
+ "rule": "every numbered scope has canonical units or a justified no-unit disposition; no official numbers are invented"
+}

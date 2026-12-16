@@ -1,0 +1,157 @@
+{
+ "checkpoint": "136",
+ "version": "0.84.0-c12.28-calculus-batch2",
+ "verdict": "CLASS_12_CALCULUS_BATCH_2_AUTHORED_AND_VERIFIED — AWAITING_NEXT_AUTHORING_AUTHORIZATION",
+ "qualifiers": [
+  "five authored draft units in the Chapter 5 calculus sequence (CTY-01, 02, 03, 04, 09)",
+  "31 authored draft canonical Class 12 units overall (verified)",
+  "Chapter 5 coverage 5/10",
+  "55 remaining unauthorized Class 12 units (verified)",
+  "limited mathematical expression and reasoning architecture",
+  "no general symbolic differentiation engine",
+  "AI analytical and instructional verification only",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "SECURITY_SCAN_NOT_EXECUTED",
+  "C12-Q4 remains OPEN"
+ ],
+ "security": "SECURITY_SCAN_NOT_EXECUTED",
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_CALCULUS_BATCH_2 (C12-Q20)",
+ "authoredUnits": [
+  "C12-CTY-04",
+  "C12-CTY-09"
+ ],
+ "h05": "EQUIVALENT_WITH_DOCUMENTED_SCOPE (qa-results/c12_28-batch2/H05_INVESTIGATION.json; scope guard test H1)",
+ "claims": {
+  "total": 75,
+  "EXACT_ALGEBRAIC_IDENTITY_VERIFIED": 28,
+  "EXACT_MODEL_POINTWISE_VERIFIED": 24,
+  "AI_ANALYTICAL_DERIVATION_VERIFIED": 23,
+  "PARTIALLY_VERIFIED": 0,
+  "UNSUPPORTED_BY_MODEL": 0,
+  "UNRESOLVED": 0
+ },
+ "aiReview": {
+  "file": "class12-source/CLASS12_CALCULUS_AI_REVIEW.c12_28.json",
+  "findings": 6,
+  "MAJOR": 2,
+  "MINOR": 3,
+  "OBSERVATION": 1,
+  "corrected": 5,
+  "unresolvedMajorOrCritical": 0,
+  "notHumanReview": true
+ },
+ "controls": {
+  "math": {
+   "total": 23,
+   "detected": 22,
+   "equivalentMutant": [
+    "H05"
+   ]
+  },
+  "checker": {
+   "total": 17,
+   "detected": 17
+  },
+  "renderer": {
+   "total": 22,
+   "retained": 7,
+   "new": 15,
+   "detected": 22
+  },
+  "all": {
+   "total": 62,
+   "detected": 61,
+   "raw": "98.4%",
+   "excludingEquivalent": "100%"
+  },
+  "graph": {
+   "continuityRetained": 19,
+   "parametricNew": 18,
+   "detected": 37
+  }
+ },
+ "correctionsDuringVerification": [
+  "public bundle carried the checker category table: /*#__PURE__*/ annotation",
+  "|x|² slope labels in the x-tick row: label above the ray (test G5)",
+  "node-figure arrow over the −1 tick: arrow moved (test G6)",
+  "Firefox label overlaps in parametric figures: engine-independent placement with 0.25 em clearance (test G7)"
+ ],
+ "coverage": {
+  "canonicalUnits": 86,
+  "authoredDraft": 31,
+  "notStarted": 55,
+  "distinctArtifacts": 34,
+  "chapter5": "5/10",
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0
+ },
+ "granularity": "Granularity question C12-Q4 stays OPEN.",
+ "browser": {
+  "buildIndex": "9ed67037ba13",
+  "chrome": [
+   170,
+   0
+  ],
+  "firefox": [
+   170,
+   0
+  ],
+  "webkit": [
+   170,
+   0
+  ],
+  "chapter5AllWidths": [
+   25,
+   0
+  ],
+  "screenshotsInspected": true,
+  "masteryCheckRevealed": "CTY-04 5/5, CTY-09 4/4 in every engine and width",
+  "consoleErrors": 0,
+  "familiesWithNoFigure": 0
+ },
+ "publicBuild": {
+  "index": "ff8ccc59ae7e",
+  "drafts": 293,
+  "found": 0,
+  "adversarial": "9/9",
+  "previewControl": "293/293",
+  "calculusBundleScanProblems": 0,
+  "batch2LeakControls": {
+   "filesScanned": 72,
+   "hits": 0,
+   "metadataHits": 0,
+   "directRoutes": "14/14 closed",
+   "negativeControlHits": 24
+  }
+ },
+ "evidence": {
+  "bundle": "pragati-c12_28-calculus-batch2-EVIDENCE.zip",
+  "bytes": 62216769,
+  "sha256": "1fcde85f3e5fa0fd00dbee04d42ad695c935e7cd8b45b2dbd51543b1b9ac5177",
+  "files": 458,
+  "cumulative": 3818,
+  "previousBundlesReferenced": [
+   "pragati-c12_26-calculus-pilot-EVIDENCE-1.zip",
+   "pragati-c12_26-calculus-pilot-EVIDENCE-2.zip",
+   "pragati-c12_27-calculus-pilot-EVIDENCE.zip"
+  ]
+ },
+ "lifecycleTestChanges": {
+  "changed": 13,
+  "allHunksCommented": true,
+  "previousVersionsKept": "qa-results/c12_28-batch2/superseded/tests/"
+ },
+ "finalGate": {
+  "testFiles": 198,
+  "tests": 4080,
+  "passed": 4080,
+  "failures": 0,
+  "skipped": 0,
+  "suiteExit": 0,
+  "manifestVerifiedBeforeAndAfter": true
+ },
+ "next": "proposed OWNER_AUTHORIZED_CLASS_12_CALCULUS_BATCH_3: C12-CTY-05 alone with a bounded bivariate polynomial extension of Option A (report section 21); not begun"
+}

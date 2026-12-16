@@ -1,0 +1,99 @@
+{
+  "checkpoint": "136",
+  "family": "parametric_curve",
+  "controls": [
+    {
+      "id": "GP01",
+      "defect": "a tangent requested at the cusp (t = 0), where none is established",
+      "detectedBy": "figure builder (parametricCurve refuses)"
+    },
+    {
+      "id": "GP02",
+      "defect": "a tangent drawn at the cusp anyway (spec edited)",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP03",
+      "defect": "a tangent with the wrong slope",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP04",
+      "defect": "the reversed slope (dx/dy) labelled on the tangent",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP05",
+      "defect": "a marker at the wrong coordinates",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP06",
+      "defect": "a marker label naming the wrong parameter value",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP07",
+      "defect": "one point claimed at a parameter value that does not give it",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP08",
+      "defect": "a sample off the curve",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP09",
+      "defect": "part of the curve left out",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP10",
+      "defect": "a segment across a skipped parameter range (samples glued)",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP11",
+      "defect": "an arrow off the curve / against the direction of t",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP12",
+      "defect": "the parametrization written wrongly",
+      "detectedBy": "parametric verifier (verifyParametricCurve, run inside parametricCurve)"
+    },
+    {
+      "id": "GP13",
+      "defect": "a tangent rendered with the wrong slope (renderer)",
+      "detectedBy": "rendered-DOM check (renderedParametricAgrees on ParametricCurveFigure)"
+    },
+    {
+      "id": "GP14",
+      "defect": "a marker rendered at the wrong place (renderer)",
+      "detectedBy": "rendered-DOM check (renderedParametricAgrees on ParametricCurveFigure)"
+    },
+    {
+      "id": "GP15",
+      "defect": "a direction arrow reversed (renderer)",
+      "detectedBy": "rendered-DOM check (renderedParametricAgrees on ParametricCurveFigure)"
+    },
+    {
+      "id": "GP16",
+      "defect": "a minus sign dropped from a tick (renderer)",
+      "detectedBy": "rendered-DOM check (renderedParametricAgrees on ParametricCurveFigure)"
+    },
+    {
+      "id": "GP17",
+      "defect": "a tangent drawn that the spec does not hold (renderer)",
+      "detectedBy": "rendered-DOM check (renderedParametricAgrees on ParametricCurveFigure)"
+    },
+    {
+      "id": "GP18",
+      "defect": "branches merged into one polyline (renderer)",
+      "detectedBy": "rendered-DOM check (renderedParametricAgrees on ParametricCurveFigure)"
+    }
+  ],
+  "previous": "the 19 continuity-graph controls (qa-results/c12_27-calculus/GRAPH_NEGATIVE_CONTROLS.json) are retained and re-run by v0840C1227ContinuityLessons",
+  "rendererMutations": "qa-results/c12_28-batch2/ADVERSARIAL_RENDERER_CONTROLS.json",
+  "result": "every control detected in this run"
+}

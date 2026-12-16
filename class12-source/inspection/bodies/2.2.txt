@@ -1,0 +1,258 @@
+[p1:21] 2.2 Basic Concepts
+[p1:22] In Class XI, we have studied trigonometric functions, which are defined as follows:
+[p1:23]     sine function, i.e., sine : R → [– 1, 1]
+[p1:24]     cosine function, i.e., cos : R → [– 1, 1]
+[p1:25]                                                           π
+[p1:26]      tangent function, i.e., tan : R – { x : x = (2n + 1)   , n ∈ Z} → R
+[p1:27]                                                           2
+[p1:28]      cotangent function, i.e., cot : R – { x : x = nπ, n ∈ Z} → R
+[p1:29]                                                         π
+[p1:30]      secant function, i.e., sec : R – { x : x = (2n + 1)  , n ∈ Z} → R – (– 1, 1)
+[p1:31]                                                         2
+[p1:32]      cosecant function, i.e., cosec : R – { x : x = nπ, n ∈ Z} → R – (– 1, 1)
+[p2:0]      We have also learnt in Chapter 1 that if f : X→Y such that f (x) = y is one-one and
+[p2:1] onto, then we can define a unique function g : Y→X such that g (y) = x, where x ∈ X
+[p2:2] and y = f (x), y ∈ Y. Here, the domain of g = range of f and the range of g = domain
+[p2:3] of f. The function g is called the inverse of f and is denoted by f –1. Further, g is also
+[p2:4] one-one and onto and inverse of g is f. Thus, g –1 = (f –1)–1 = f. We also have
+[p2:5]                   (f –1 o f ) (x) = f –1 (f (x)) = f –1(y) = x
+[p2:6] and               (f o f –1) (y) = f (f –1(y)) = f (x) = y
+[p2:7]      Since the domain of sine function is the set of all real numbers and range is the
+[p2:8]                                                       −π π
+[p2:9] closed interval [–1, 1]. If we restrict its domain to  ,  , then it becomes one-one
+[p2:10]                                                        2 2
+[p2:11] and onto with range [– 1, 1]. Actually, sine function restricted to any of the intervals
+[p2:12]   −3π π  ,  −π π  ,  π 3π  etc., is one-one and its range is [–1, 1]. We can,
+[p2:13]   2 , 2   2 , 2   2 , 2 
+[p2:14]                       
+[p2:15] therefore, define the inverse of sine function in each of these intervals. We denote the
+[p2:16] inverse of sine function by sin–1 (arc sine function). Thus, sin–1 is a function whose
+[p2:17]                                                             −3π −π   −π π 
+[p2:18] domain is [– 1, 1] and range could be any of the intervals     ,     ,    ,     or
+[p2:19]                                                             2    2   2 2 
+[p2:20]   π 3π 
+[p2:21]   2 , 2  , and so on. Corresponding to each such interval, we get a branch of the
+[p2:22]         
+[p2:23]                                            −π π 
+[p2:24] function sin–1. The branch with range  ,  is called the principal value branch,
+[p2:25]                                            2 2
+[p2:26] whereas other intervals as range give different branches of sin–1. When we refer
+[p2:27] to the function sin–1, we take it as the function whose domain is [–1, 1] and range is
+[p2:28]   −π π                                  −π π 
+[p2:29]   2 , 2  . We write sin : [–1, 1] →  2 , 2 
+[p2:30]                          –1
+[p2:31]                                              
+[p2:32]       From the definition of the inverse functions, it follows that sin (sin–1 x) = x
+[p2:33]                                          π     π
+[p2:34] if – 1 ≤ x ≤ 1 and sin–1 (sin x) = x if − ≤ x ≤ . In other words, if y = sin–1 x, then
+[p2:35]                                          2     2
+[p2:36] sin y = x.
+[p2:37] Remarks
+[p2:38]  (i) We know from Chapter 1, that if y = f (x) is an invertible function, then x = f –1 (y).
+[p2:39]      Thus, the graph of sin–1 function can be obtained from the graph of original
+[p2:40]      function by interchanging x and y axes, i.e., if (a, b) is a point on the graph of
+[p2:41]      sine function, then (b, a) becomes the corresponding point on the graph of inverse
+[p3:0]       of sine function. Thus, the graph of the function y = sin–1 x can be obtained from
+[p3:1]       the graph of y = sin x by interchanging x and y axes. The graphs of y = sin x and
+[p3:2]       y = sin–1 x are as given in Fig 2.1 (i), (ii), (iii). The dark portion of the graph of
+[p3:3]       y = sin–1 x represent the principal value branch.
+[p3:4]  (ii) It can be shown that the graph of an inverse function can be obtained from the
+[p3:5]       corresponding graph of original function as a mirror image (i.e., reflection) along
+[p3:6]       the line y = x. This can be visualised by looking the graphs of y = sin x and
+[p3:7]       y = sin–1 x as given in the same axes (Fig 2.1 (iii)).
+[p3:8]                                        Fig 2.1 (i)
+[p3:9]      Fig 2.1 (ii)                                       Fig 2.1 (iii)
+[p3:10]      Like sine function, the cosine function is a function whose domain is the set of all
+[p3:11] real numbers and range is the set [–1, 1]. If we restrict the domain of cosine function
+[p3:12] to [0, π], then it becomes one-one and onto with range [–1, 1]. Actually, cosine function
+[p4:0] restricted to any of the intervals [– π, 0], [0,π], [π, 2π] etc., is bijective with range as
+[p4:1] [–1, 1]. We can, therefore, define the inverse of cosine function in each of these
+[p4:2] intervals. We denote the inverse of the cosine function by cos–1 (arc cosine function).
+[p4:3] Thus, cos–1 is a function whose domain is [–1, 1] and range
+[p4:4] could be any of the intervals [–π, 0], [0, π], [π, 2π] etc.
+[p4:5] Corresponding to each such interval, we get a branch of the
+[p4:6] function cos–1. The branch with range [0, π] is called the principal
+[p4:7] value branch of the function cos–1. We write
+[p4:8]                       cos–1 : [–1, 1] → [0, π].
+[p4:9]      The graph of the function given by y = cos–1 x can be drawn
+[p4:10] in the same way as discussed about the graph of y = sin–1 x. The
+[p4:11] graphs of y = cos x and y = cos–1 x are given in Fig 2.2 (i) and (ii).
+[p4:12]                            Fig 2.2 (i)                                          Fig 2.2 (ii)
+[p4:13]     Let us now discuss cosec–1x and sec–1x as follows:
+[p4:14]                              1
+[p4:15]     Since, cosec x =            , the domain of the cosec function is the set {x : x ∈ R and
+[p4:16]                           sin x
+[p4:17] x ≠ nπ, n ∈ Z} and the range is the set {y : y ∈ R, y ≥ 1 or y ≤ –1} i.e., the set
+[p4:18] R – (–1, 1). It means that y = cosec x assumes all real values except –1 < y < 1 and is
+[p4:19] not defined for integral multiple of π. If we restrict the domain of cosec function to
+[p4:20]  π π
+[p4:21]  − 2 , 2  – {0}, then it is one to one and onto with its range as the set R – (– 1, 1). Actually,
+[p4:22]          
+[p4:23]                                                          −3π −π             −π π 
+[p4:24] cosec function restricted to any of the intervals            ,  − {−π} ,  ,  – {0},
+[p4:25]                                                          2 2                2 2
+[p4:26]  π 3π 
+[p4:27]  2 , 2  − {π} etc., is bijective and its range is the set of all real numbers R – (–1, 1).
+[p5:0] Thus cosec–1 can be defined as a function whose domain is R – (–1, 1) and range could
+[p5:1]                           −3π − π            −π π 
+[p5:2] be any of the intervals        ,  − {− π} ,  ,  − {0} ,  π , 3π  − {π} etc. The
+[p5:3]                           2 2                2 2           2 2 
+[p5:4]                                                                      
+[p5:5]                                       −π π 
+[p5:6] function corresponding to the range  ,  − {0} is called the principal value branch
+[p5:7]                                       2 2
+[p5:8] of cosec–1. We thus have principal branch as
+[p5:9]                                                  −π π 
+[p5:10]                        cosec–1 : R – (–1, 1) →  ,  − {0}
+[p5:11]                                                  2 2
+[p5:12]                                              –1
+[p5:13]      The graphs of y = cosec x and y = cosec x are given in Fig 2.3 (i), (ii).
+[p5:14]             Fig 2.3 (i)                                              Fig 2.3 (ii)
+[p5:15]                         1                                                             π
+[p5:16]      Also, since sec x =    , the domain of y = sec x is the set R – {x : x = (2n + 1) ,
+[p5:17]                       cos x                                                           2
+[p5:18] n ∈ Z} and range is the set R – (–1, 1). It means that sec (secant function) assumes
+[p5:19]                                                                                     π
+[p5:20] all real values except –1 < y < 1 and is not defined for odd multiples of             . If we
+[p5:21]                                                                                     2
+[p5:22]                                                         π
+[p5:23] restrict the domain of secant function to [0, π] – {      }, then it is one-one and onto with
+[p5:24]                                                         2
+[p6:0] its range as the set R – (–1, 1). Actually, secant function restricted to any of the
+[p6:1]                       −π             π               3π
+[p6:2] intervals [–π, 0] – {    }, [0, π] –   , [π, 2π] – {    } etc., is bijective and its range
+[p6:3]                        2
+[p6:4]                          –1
+[p6:5]                                      2                2
+[p6:6] is R – {–1, 1}. Thus sec can be defined as a function whose domain is R– (–1, 1) and
+[p6:7]                                                  −π                π               3π
+[p6:8] range could be any of the intervals [– π, 0] – {     }, [0, π] – { }, [π, 2π] – {      } etc.
+[p6:9]                                                   2                2                2
+[p6:10] Corresponding to each of these intervals, we get different branches of the function sec–1.
+[p6:11]                                       π
+[p6:12] The branch with range [0, π] – { } is called the principal value branch of the
+[p6:13]                                       2
+[p6:14] function sec–1. We thus have
+[p6:15]                                                              π
+[p6:16]                            sec–1 : R – (–1,1) → [0, π] – { }
+[p6:17]                                                              2
+[p6:18]      The graphs of the functions y = sec x and y = sec-1 x are given in Fig 2.4 (i), (ii).
+[p6:19]             Fig 2.4 (i)                                             Fig 2.4 (ii)
+[p6:20]      Finally, we now discuss tan–1 and cot–1
+[p6:21]      We know that the domain of the tan function (tangent function) is the set
+[p6:22]                              π
+[p6:23] {x : x ∈ R and x ≠ (2n +1) , n ∈ Z} and the range is R. It means that tan function
+[p6:24]                              2
+[p6:25]                                     π
+[p6:26] is not defined for odd multiples of   . If we restrict the domain of tangent function to
+[p6:27]                                     2
+[p7:0]  −π π 
+[p7:1]  ,  , then it is one-one and onto with its range as R. Actually, tangent function
+[p7:2]  2 2
+[p7:3]                                     −3π −π   −π π   π 3 π 
+[p7:4] restricted to any of the intervals       ,  ,  , ,  ,             etc., is bijective
+[p7:5]                                     2 2   2 2 2 2 
+[p7:6] and its range is R. Thus tan–1 can be defined as a function whose domain is R and
+[p7:7]                                        −3π −π   −π π   π 3π 
+[p7:8] range could be any of the intervals        ,  ,  ,  ,  ,  and so on. These
+[p7:9]                                        2 2   2 2 2 2 
+[p7:10]                                                                                  −π π 
+[p7:11] intervals give different branches of the function tan–1. The branch with range  , 
+[p7:12]                                                                                  2 2
+[p7:13] is called the principal value branch of the function tan–1.
+[p7:14]      We thus have
+[p7:15]                                                 −π π 
+[p7:16]                                  tan–1 : R →  , 
+[p7:17]                                                 2 2
+[p7:18]      The graphs of the function y = tan x and y = tan–1x are given in Fig 2.5 (i), (ii).
+[p7:19]             Fig 2.5 (i)                                              Fig 2.5 (ii)
+[p7:20]      We know that domain of the cot function (cotangent function) is the set
+[p7:21] {x : x ∈ R and x ≠ nπ, n ∈ Z} and range is R. It means that cotangent function is not
+[p7:22] defined for integral multiples of π. If we restrict the domain of cotangent function to
+[p7:23] (0, π), then it is bijective with and its range as R. In fact, cotangent function restricted
+[p7:24] to any of the intervals (–π, 0), (0, π), (π, 2π) etc., is bijective and its range is R. Thus
+[p7:25] cot –1 can be defined as a function whose domain is the R and range as any of the
+[p8:0] intervals (–π, 0), (0, π), (π, 2π) etc. These intervals give different branches of the
+[p8:1] function cot –1. The function with range (0, π) is called the principal value branch of
+[p8:2] the function cot –1. We thus have
+[p8:3]                                    cot–1 : R → (0, π)
+[p8:4]     The graphs of y = cot x and y = cot–1x are given in Fig 2.6 (i), (ii).
+[p8:5]            Fig 2.6 (i)                                                Fig 2.6 (ii)
+[p8:6]     The following table gives the inverse trigonometric function (principal value
+[p8:7] branches) along with their domains and ranges.
+[p8:8]                                                           π π
+[p8:9]               sin–1      :      [–1, 1]       →          − 2 , 2 
+[p8:10]                                                                  
+[p8:11]               cos –1     :      [–1, 1]       →         [0, π]
+[p8:12]                                                           π π
+[p8:13]               cosec –1   :      R – (–1,1)    →           − 2 , 2  – {0}
+[p8:14]                                                                   
+[p8:15]                                                                   π
+[p8:16]               sec –1     :      R – (–1, 1) →           [0, π] – { }
+[p8:17]                                                                   2
+[p8:18]                                                           −π π 
+[p8:19]               tan –1     :      R             →           , 
+[p8:20]                                                           2 2
+[p8:21]               cot –1     :      R             →         (0, π)
+[p9:0]  A Note                                                                    1
+[p9:1]      1. sin–1x should not be confused with (sin x)–1. In fact (sin x)–1 =        and
+[p9:2]                                                                            sin x
+[p9:3]         similarly for other trigonometric functions.
+[p9:4]      2. Whenever no branch of an inverse trigonometric functions is mentioned, we
+[p9:5]         mean the principal value branch of that function.
+[p9:6]      3. The value of an inverse trigonometric functions which lies in the range of
+[p9:7]         principal branch is called the principal value of that inverse trigonometric
+[p9:8]         functions.
+[p9:9]      We now consider some examples:
+[p9:10]                                              1 
+[p9:11] Example 1 Find the principal value of sin–1      .
+[p9:12]                                              2
+[p9:13]                     1                      1
+[p9:14] Solution Let sin–1     = y. Then, sin y =     .
+[p9:15]                     2                       2
+[p9:16]                                                                          −π π 
+[p9:17]      We know that the range of the principal value branch of sin–1 is      ,  and
+[p9:18]                                                                            2 2
+[p9:19]     π     1                                          1       π
+[p9:20] sin   =      . Therefore, principal value of sin–1       is
+[p9:21]     4      2                                         2       4
+[p9:22]                                                − 1 
+[p9:23] Example 2 Find the principal value of cot–1        
+[p9:24]                                                3
+[p9:25]                      −1 
+[p9:26] Solution Let cot–1        = y. Then,
+[p9:27]                      3
+[p9:28]                            −1         π             π         2π 
+[p9:29]                    cot y =    = − cot   = cot  π −  = cot  
+[p9:30]                             3         3             3         3 
+[p9:31]      We know that the range of principal value branch of cot–1 is (0, π) and
+[p9:32]       2π  −1                                       −1     2π
+[p9:33] cot   =        . Hence, principal value of cot–1       is
+[p9:34]       3     3                                      3       3
+[p9:35]                                    EXERCISE 2.1
+[p9:36] Find the principal values of the following:
+[p9:37]             1                         3
+[p9:38]   1. sin–1  −              2. cos–1  2           3. cosec–1 (2)
+[p9:39]             2                           
+[p9:40]                                        1
+[p9:41]   4. tan–1 (− 3)             5. cos–1  −             6. tan–1 (–1)
+[p9:42]                                        2
+[p10:0]             2                                                       1 
+[p10:1]   7. sec–1                   8. cot–1 ( 3)                9. cos–1  −  
+[p10:2]             3                                                         2
+[p10:3] 10. cosec–1 ( − 2 )
+[p10:4] Find the values of the following:
+[p10:5]                               1           1                            1             1
+[p10:6] 11. tan–1(1) + cos–1      −     + sin–1 −                  12. cos–1     + 2 sin–1
+[p10:7]                               2           2                            2             2
+[p10:8] 13. If sin–1 x = y, then
+[p10:9]                                                          π      π
+[p10:10]       (A) 0 ≤ y ≤ π                            (B) −       ≤ y≤
+[p10:11]                                                          2      2
+[p10:12]                                                          π      π
+[p10:13]       (C) 0 < y < π                            (D) −       < y<
+[p10:14]                                                          2      2
+[p10:15] 14. tan–1     3 − sec −1 ( − 2 ) is equal to
+[p10:16]                                     π                π                 2π
+[p10:17]       (A) π                 (B) −              (C)               (D)
+[p10:18]                                     3                3                  3

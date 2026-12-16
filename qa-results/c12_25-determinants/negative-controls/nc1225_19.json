@@ -1,0 +1,810 @@
+{
+ "generatedBy": "tools/browser-qa/walkClass12Pilot.mjs (checkpoint 124)",
+ "stage": "nc1225_19",
+ "NEGATIVE_CONTROL_injectedCss": "[data-visual-kind=\"matrix_array\"] td[data-entry^=\"1,\"]{border-top:2px solid #1e293b !important}",
+ "servedBuild": {
+  "origin": "http://localhost:45291/",
+  "dir": "dist-preview",
+  "mode": "preview",
+  "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+  "entryScripts": [
+   {
+    "path": "/assets/main-D9DJIHWk.js",
+    "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+   }
+  ],
+  "evidence": {
+   "file": "dist-preview.build-evidence.json",
+   "mode": "preview",
+   "scanOk": true,
+   "draftSections": 288
+  },
+  "verifiedAt": "2026-12-11T19:27:52.327Z"
+ },
+ "build": "vite preview build with VITE_ENABLE_AUTHORED_LEARN_PREVIEW=true, served on :4173",
+ "browser": "headless Chrome via puppeteer",
+ "viewports": [
+  "320x700",
+  "390x844",
+  "768x1024",
+  "1024x768",
+  "1440x900"
+ ],
+ "lessons": [
+  {
+   "id": "ncert_lemh1_s4_5_adjoint_lesson",
+   "kinds": [
+    "matrix_array"
+   ]
+  }
+ ],
+ "runs": 5,
+ "problems": 15,
+ "results": [
+  {
+   "viewport": "320x700",
+   "id": "ncert_lemh1_s4_5_adjoint_lesson",
+   "problems": [
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 320px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 320px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 320px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_array\"] td[data-entry^=\"1,\"]{border-top:2px solid #1e293b !important}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 230,
+     "h": 269,
+     "alt": 73,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 230,
+     "h": 249,
+     "alt": 119,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 230,
+     "h": 264,
+     "alt": 86,
+     "minFont": 16,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 3,
+   "workedExampleCards": 3,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     641,
+     700
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     472,
+     516
+    ],
+    "gap": 125,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "390x844",
+   "id": "ncert_lemh1_s4_5_adjoint_lesson",
+   "problems": [
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 390px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 390px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 390px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_array\"] td[data-entry^=\"1,\"]{border-top:2px solid #1e293b !important}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 300,
+     "h": 233,
+     "alt": 73,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 300,
+     "h": 213,
+     "alt": 119,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 300,
+     "h": 224,
+     "alt": 86,
+     "minFont": 16,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 3,
+   "workedExampleCards": 3,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "bottomClearance": {
+    "navShown": true,
+    "navRect": [
+     785,
+     844
+    ],
+    "label": "Finish lesson",
+    "controlRect": [
+     616,
+     660
+    ],
+    "gap": 124,
+    "pass": true,
+    "atScrollEnd": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "768x1024",
+   "id": "ncert_lemh1_s4_5_adjoint_lesson",
+   "problems": [
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 768px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 768px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 768px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_array\"] td[data-entry^=\"1,\"]{border-top:2px solid #1e293b !important}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 221,
+     "alt": 73,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 201,
+     "alt": 119,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 192,
+     "alt": 86,
+     "minFont": 16,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 3,
+   "workedExampleCards": 3,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1024x768",
+   "id": "ncert_lemh1_s4_5_adjoint_lesson",
+   "problems": [
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 1024px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 1024px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 1024px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_array\"] td[data-entry^=\"1,\"]{border-top:2px solid #1e293b !important}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 221,
+     "alt": 73,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 201,
+     "alt": 119,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 192,
+     "alt": 86,
+     "minFont": 16,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 3,
+   "workedExampleCards": 3,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  },
+  {
+   "viewport": "1440x900",
+   "id": "ncert_lemh1_s4_5_adjoint_lesson",
+   "problems": [
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 1440px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 1440px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 1440px"
+   ],
+   "activeStudent": true,
+   "previewNotice": true,
+   "chapterDiscovered": true,
+   "lessonRowDiscovered": true,
+   "lessonRowRoleTag": false,
+   "routeIdentity": true,
+   "injectedDefectCss": "[data-visual-kind=\"matrix_array\"] td[data-entry^=\"1,\"]{border-top:2px solid #1e293b !important}",
+   "stages": {
+    "Learn the idea": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "See it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Worked examples": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Try it": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    },
+    "Think deeper": {
+     "focused": true,
+     "active": true,
+     "focusStays": true,
+     "hit": true
+    }
+   },
+   "figures": [
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 221,
+     "alt": 73,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 201,
+     "alt": 119,
+     "minFont": 12,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    },
+    {
+     "stage": "See it",
+     "delimProblems": [
+      "matrix_array: matrix drawn as a closed box, not square brackets"
+     ],
+     "kind": "matrix_array",
+     "w": 638,
+     "h": 192,
+     "alt": 86,
+     "minFont": 16,
+     "minSvgTextPx": null,
+     "svgTextClipped": 0,
+     "collisionPairs": [],
+     "detProblems": null,
+     "localScroll": false,
+     "squareRatio": null,
+     "endpointsVisible": null,
+     "tableRows": null,
+     "tableCellsClipped": null,
+     "mirrorSlope": null,
+     "reflectedEndpointErrorPx": null,
+     "productPanels": null,
+     "productProblems": []
+    }
+   ],
+   "overflowPx": 0,
+   "clipped": 0,
+   "labelCollisions": 0,
+   "leaks": [],
+   "rawCombiningArrows": 0,
+   "labelLineCrossings": 0,
+   "vectorNames": 0,
+   "vectorArrowMisplaced": 0,
+   "missingGlyphs": [],
+   "glyphsChecked": 14,
+   "answerBands": 3,
+   "workedExampleCards": 3,
+   "feedback": {
+    "toggles": 6,
+    "shown": 6,
+    "withWhy": 6
+   },
+   "finishControl": {
+    "present": true,
+    "hit": true
+   },
+   "completedAfterReload": true,
+   "persistedKey": true,
+   "requiredKindsVisible": true,
+   "consoleErrors": 0
+  }
+ ]
+}

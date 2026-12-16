@@ -1,0 +1,116 @@
+{
+ "checkpoint": "132",
+ "version": "0.84.0-c12.24-determinants",
+ "verdict": "CLASS_12_DETERMINANTS_AUTHORING_FIRST_GREEN",
+ "qualification": [
+  "Chapter 4 core textbook Learn scope",
+  "26 authored draft units overall",
+  "II.2#05 satisfied in draft authoring; III.4#02, IV.1#03, IV.1#08 OPEN",
+  "broader arithmetic consolidation remains incomplete",
+  "Rational-only computation",
+  "AI instructional review only",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "remaining 60 units not authorized",
+  "SECURITY_SCAN_NOT_EXECUTED"
+ ],
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_DETERMINANTS_COMPLETION (C12-Q16; C12-DET-01..07)",
+ "ownerDecisions": {
+  "A": "BigInt intermediates allowed; displayed quantities representable; no rounding; representation limit is not mathematical invalidity",
+  "B": "Rational-only computation, real theory",
+  "C": "narrow elimination classifier; DET-07 solving by inverse method"
+ },
+ "base": {
+  "archive": "pragati-c12_23-matrices-HARDENED.zip",
+  "sha256": "d7b87e21b24c3fb0723d33a5188e91229d07b81687bb75c652be9eadaa2e8836",
+  "bytes": 302966104
+ },
+ "stageArchives": [
+  {
+   "stage": "A (infrastructure)",
+   "archive": "pragati-c12_24-determinants-infrastructure-FIRST-GREEN.zip",
+   "sha256": "e0e1c6a18370ba95aa2210d8fe7068c2e54177232e17ad1e944d1a3140bbfd73",
+   "bytes": 303121478,
+   "suite": [
+    189,
+    3804
+   ]
+  },
+  {
+   "stage": "B (DET-01..04)",
+   "archive": "pragati-c12_24-determinant-methods-FIRST-GREEN.zip",
+   "sha256": "def7154f5c8d2835b11ee175faedf7132108fd16804ce682c97c340dfeb17cd0",
+   "bytes": 303157048,
+   "suite": [
+    190,
+    3830
+   ]
+  },
+  {
+   "stage": "C (DET-05..07)",
+   "archive": "pragati-c12_24-determinants-authoring-FIRST-GREEN.zip",
+   "sha256": "5a1774fb23c8056d86ebf107279927b0b47a01714fab279f9aef7a40e427eb40",
+   "bytes": 303194660,
+   "suite": [
+    190,
+    3841
+   ]
+  }
+ ],
+ "artifacts": 8,
+ "units": 7,
+ "aiReview": {
+  "file": "class12-source/CLASS12_DETERMINANTS_AI_REVIEW.c12_24.json",
+  "major": 1,
+  "minor": 4,
+  "observation": 2,
+  "correctedMajorMinor": 5,
+  "notHumanReview": true
+ },
+ "obligations": {
+  "II.2#05": "SATISFIED_IN_DRAFT_AUTHORING",
+  "III.4#02": "OPEN",
+  "IV.1#03": "OPEN",
+  "IV.1#08": "OPEN"
+ },
+ "coverage": {
+  "authoredUnits": 26,
+  "remainingUnits": 60,
+  "artifacts": 29
+ },
+ "browser": {
+  "servedPreviewIndex": "d696af3e6629",
+  "acceptanceRuns": {
+   "chrome": 145,
+   "firefox": 145,
+   "webkit": 145,
+   "problems": 0
+  },
+  "chapter4AllWidths": {
+   "runs": 40,
+   "problems": 0
+  },
+  "negativeControls": "16/16 fire at 5/5 widths",
+  "allFamilyPresence": "0 missing"
+ },
+ "publicBuild": {
+  "adversarialCases": "9/9 pass",
+  "publicIndex": "b02dd2ed7eb5",
+  "draftsExposed": "0/288",
+  "previewDrafts": "288/288"
+ },
+ "finalGate": {
+  "testFiles": 190,
+  "tests": 3842,
+  "typecheck": "clean",
+  "manifestVerified": true
+ },
+ "calculusHandoff": {
+  "doc": "docs/CALCULUS_ARCHITECTURE_HANDOFF.md",
+  "implemented": false
+ },
+ "granularity": "Granularity question C12-Q4 stays OPEN.",
+ "security": "SECURITY_SCAN_NOT_EXECUTED",
+ "nextRecommended": "targeted Chapter 4 hardening (owner authorization required); Continuity and Differentiability not begun"
+}

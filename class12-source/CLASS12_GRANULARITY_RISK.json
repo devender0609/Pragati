@@ -1,0 +1,620 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16)",
+ "status": "PLANNING_FINDINGS",
+ "learnArtifactDenominator": null,
+ "c12Q4": "OPEN — granularity is decided by representative authoring pilots, not here",
+ "class11Context": {
+  "units": 93,
+  "artifacts": 90,
+  "sharedSourceKeys": 8,
+  "lesson": "Class 11 is many-to-many; this informs which Class 12 cases to watch, it does not dictate Class 12 structure"
+ },
+ "caseCounts": {
+  "SHARED_SOURCE_KEY": 16,
+  "LIKELY_MULTIPLE_LEARN_ARTIFACTS": 17,
+  "UNIT_SPANS_MULTIPLE_SCOPES": 26,
+  "OVERLY_BROAD_LESSON_RISK": 3,
+  "LIKELY_SHARED_LEARN_ARTIFACT": 1,
+  "DUPLICATED_OBJECTIVE_RISK": 4,
+  "PREREQUISITE_ORDERING_CONCERN": 4
+ },
+ "cases": [
+  {
+   "id": "GR-001",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-REL-01",
+    "C12-REL-02"
+   ],
+   "detail": "2 units draw content from 1.2"
+  },
+  {
+   "id": "GR-002",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-REL-03",
+    "C12-REL-04"
+   ],
+   "detail": "2 units draw content from 1.3"
+  },
+  {
+   "id": "GR-003",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-ITF-01",
+    "C12-ITF-02",
+    "C12-ITF-03"
+   ],
+   "detail": "3 units draw content from 2.2"
+  },
+  {
+   "id": "GR-004",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-MAT-02",
+    "C12-MAT-03"
+   ],
+   "detail": "2 units draw content from 3.3"
+  },
+  {
+   "id": "GR-005",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-MAT-04",
+    "C12-MAT-05",
+    "C12-MAT-06"
+   ],
+   "detail": "3 units draw content from 3.4"
+  },
+  {
+   "id": "GR-006",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-DET-01",
+    "C12-DET-02"
+   ],
+   "detail": "2 units draw content from 4.2"
+  },
+  {
+   "id": "GR-007",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-DET-06",
+    "C12-DET-07"
+   ],
+   "detail": "2 units draw content from 4.6"
+  },
+  {
+   "id": "GR-008",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-CTY-01",
+    "C12-CTY-02"
+   ],
+   "detail": "2 units draw content from 5.2"
+  },
+  {
+   "id": "GR-009",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-AOD-03",
+    "C12-AOD-04",
+    "C12-AOD-05",
+    "C12-AOD-06"
+   ],
+   "detail": "4 units draw content from 6.4"
+  },
+  {
+   "id": "GR-010",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-INT-01",
+    "C12-INT-02"
+   ],
+   "detail": "2 units draw content from 7.2"
+  },
+  {
+   "id": "GR-011",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-INT-05",
+    "C12-INT-06",
+    "C12-INT-07"
+   ],
+   "detail": "3 units draw content from 7.4"
+  },
+  {
+   "id": "GR-012",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-INT-09",
+    "C12-INT-11"
+   ],
+   "detail": "2 units draw content from 7.6"
+  },
+  {
+   "id": "GR-013",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-AOI-01",
+    "C12-AOI-02"
+   ],
+   "detail": "2 units draw content from 8.2"
+  },
+  {
+   "id": "GR-014",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-VEC-01",
+    "C12-VEC-02"
+   ],
+   "detail": "2 units draw content from 10.2"
+  },
+  {
+   "id": "GR-015",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-LP-02",
+    "C12-LP-03"
+   ],
+   "detail": "2 units draw content from 12.2.2"
+  },
+  {
+   "id": "GR-016",
+   "kind": "SHARED_SOURCE_KEY",
+   "units": [
+    "C12-PRB-05",
+    "C12-PRB-06"
+   ],
+   "detail": "2 units draw content from 13.5"
+  },
+  {
+   "id": "GR-017",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-REL-01"
+   ],
+   "detail": "4 primary requirements; demand HIGH/MEDIUM"
+  },
+  {
+   "id": "GR-018",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-ITF-02"
+   ],
+   "detail": "content from ['2.2', '2.3/F1']"
+  },
+  {
+   "id": "GR-019",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-MAT-01"
+   ],
+   "detail": "content from ['3.2', '3.2.1']"
+  },
+  {
+   "id": "GR-020",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-MAT-03"
+   ],
+   "detail": "content from ['3.3.1', '3.3']"
+  },
+  {
+   "id": "GR-021",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-MAT-04"
+   ],
+   "detail": "content from ['3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4']"
+  },
+  {
+   "id": "GR-022",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-MAT-04"
+   ],
+   "detail": "4 primary requirements; demand LOW/MEDIUM"
+  },
+  {
+   "id": "GR-023",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-MAT-05"
+   ],
+   "detail": "content from ['3.4.5', '3.4']"
+  },
+  {
+   "id": "GR-024",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-MAT-06"
+   ],
+   "detail": "content from ['3.4.6', '3.4']"
+  },
+  {
+   "id": "GR-025",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-MAT-06"
+   ],
+   "detail": "4 primary requirements; demand HIGH/MEDIUM"
+  },
+  {
+   "id": "GR-026",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-MAT-07"
+   ],
+   "detail": "content from ['3.5', '3.5.1']"
+  },
+  {
+   "id": "GR-027",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-DET-01"
+   ],
+   "detail": "content from ['4.2', '4.2.1', '4.2.2']"
+  },
+  {
+   "id": "GR-028",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-DET-02"
+   ],
+   "detail": "content from ['4.2.3', '4.2']"
+  },
+  {
+   "id": "GR-029",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-DET-05"
+   ],
+   "detail": "content from ['4.5', '4.5.1']"
+  },
+  {
+   "id": "GR-030",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-DET-05"
+   ],
+   "detail": "4 primary requirements; demand HIGH/HIGH"
+  },
+  {
+   "id": "GR-031",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-DET-07"
+   ],
+   "detail": "content from ['4.6.1', '4.6']"
+  },
+  {
+   "id": "GR-032",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-CTY-02"
+   ],
+   "detail": "content from ['5.2', '5.2.1']"
+  },
+  {
+   "id": "GR-033",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-CTY-07"
+   ],
+   "detail": "5 primary requirements; demand MEDIUM/MEDIUM"
+  },
+  {
+   "id": "GR-034",
+   "kind": "OVERLY_BROAD_LESSON_RISK",
+   "units": [
+    "C12-CTY-07"
+   ],
+   "detail": "5 primary requirements in one objective"
+  },
+  {
+   "id": "GR-035",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-AOD-05"
+   ],
+   "detail": "content from ['6.4.1', '6.4']"
+  },
+  {
+   "id": "GR-036",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-AOD-06"
+   ],
+   "detail": "0 primary requirements; demand HIGH/HIGH"
+  },
+  {
+   "id": "GR-037",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-INT-02"
+   ],
+   "detail": "content from ['7.2', '7.2.1']"
+  },
+  {
+   "id": "GR-038",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-INT-03"
+   ],
+   "detail": "content from ['7.3', '7.3.1']"
+  },
+  {
+   "id": "GR-039",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-INT-05"
+   ],
+   "detail": "5 primary requirements; demand MEDIUM/HIGH"
+  },
+  {
+   "id": "GR-040",
+   "kind": "OVERLY_BROAD_LESSON_RISK",
+   "units": [
+    "C12-INT-05"
+   ],
+   "detail": "5 primary requirements in one objective"
+  },
+  {
+   "id": "GR-041",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-INT-11"
+   ],
+   "detail": "content from ['7.6', '7.6.2']"
+  },
+  {
+   "id": "GR-042",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-INT-11"
+   ],
+   "detail": "4 primary requirements; demand MEDIUM/HIGH"
+  },
+  {
+   "id": "GR-043",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-INT-13"
+   ],
+   "detail": "content from ['7.8', '7.8.1', '7.8.2', '7.8.3']"
+  },
+  {
+   "id": "GR-044",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-INT-13"
+   ],
+   "detail": "4 primary requirements; demand HIGH/LOW"
+  },
+  {
+   "id": "GR-045",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-AOI-01"
+   ],
+   "detail": "4 primary requirements; demand HIGH/MEDIUM"
+  },
+  {
+   "id": "GR-046",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-AOI-02"
+   ],
+   "detail": "3 primary requirements; demand HIGH/HIGH"
+  },
+  {
+   "id": "GR-047",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-DE-01"
+   ],
+   "detail": "content from ['9.2', '9.2.1', '9.2.2']"
+  },
+  {
+   "id": "GR-048",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-DE-03"
+   ],
+   "detail": "content from ['9.4.1', '9.4']"
+  },
+  {
+   "id": "GR-049",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-DE-04"
+   ],
+   "detail": "3 primary requirements; demand HIGH/HIGH"
+  },
+  {
+   "id": "GR-050",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-DE-05"
+   ],
+   "detail": "2 primary requirements; demand HIGH/HIGH"
+  },
+  {
+   "id": "GR-051",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-VEC-03"
+   ],
+   "detail": "5 primary requirements; demand MEDIUM/LOW"
+  },
+  {
+   "id": "GR-052",
+   "kind": "OVERLY_BROAD_LESSON_RISK",
+   "units": [
+    "C12-VEC-03"
+   ],
+   "detail": "5 primary requirements in one objective"
+  },
+  {
+   "id": "GR-053",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-VEC-05"
+   ],
+   "detail": "content from ['10.5', '10.5.1', '10.5.2']"
+  },
+  {
+   "id": "GR-054",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-VEC-07"
+   ],
+   "detail": "content from ['10.6.1', '10.6']"
+  },
+  {
+   "id": "GR-055",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-VEC-09"
+   ],
+   "detail": "3 primary requirements; demand HIGH/HIGH"
+  },
+  {
+   "id": "GR-056",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-3DG-01"
+   ],
+   "detail": "content from ['11.2', '11.2.1']"
+  },
+  {
+   "id": "GR-057",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-3DG-02"
+   ],
+   "detail": "content from ['11.3', '11.3.1']"
+  },
+  {
+   "id": "GR-058",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-3DG-04"
+   ],
+   "detail": "content from ['11.5', '11.5.1']"
+  },
+  {
+   "id": "GR-059",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-3DG-04"
+   ],
+   "detail": "2 primary requirements; demand HIGH/HIGH"
+  },
+  {
+   "id": "GR-060",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-LP-01"
+   ],
+   "detail": "content from ['12.2', '12.2.1']"
+  },
+  {
+   "id": "GR-061",
+   "kind": "LIKELY_MULTIPLE_LEARN_ARTIFACTS",
+   "units": [
+    "C12-LP-02"
+   ],
+   "detail": "4 primary requirements; demand MEDIUM/HIGH"
+  },
+  {
+   "id": "GR-062",
+   "kind": "UNIT_SPANS_MULTIPLE_SCOPES",
+   "units": [
+    "C12-PRB-05"
+   ],
+   "detail": "content from ['13.5.1', '13.5.2', '13.5']"
+  },
+  {
+   "id": "GR-063",
+   "kind": "LIKELY_SHARED_LEARN_ARTIFACT",
+   "units": [
+    "C12-MAT-02",
+    "C12-MAT-03"
+   ],
+   "detail": "light units in §3.3 may be taught in one artifact"
+  },
+  {
+   "id": "GR-064",
+   "kind": "DUPLICATED_OBJECTIVE_RISK",
+   "units": [
+    "C12-AOD-05",
+    "C12-AOD-06"
+   ],
+   "detail": "C12-AOD-06 supports III.2#03.c, owned by C12-AOD-05"
+  },
+  {
+   "id": "GR-065",
+   "kind": "DUPLICATED_OBJECTIVE_RISK",
+   "units": [
+    "C12-AOD-03",
+    "C12-AOD-06"
+   ],
+   "detail": "C12-AOD-06 supports III.2#04.a, owned by C12-AOD-03"
+  },
+  {
+   "id": "GR-066",
+   "kind": "DUPLICATED_OBJECTIVE_RISK",
+   "units": [
+    "C12-AOD-04",
+    "C12-AOD-06"
+   ],
+   "detail": "C12-AOD-06 supports III.2#05.a, owned by C12-AOD-04"
+  },
+  {
+   "id": "GR-067",
+   "kind": "DUPLICATED_OBJECTIVE_RISK",
+   "units": [
+    "C12-INT-03",
+    "C12-INT-04"
+   ],
+   "detail": "C12-INT-04 supports III.3#02.a, owned by C12-INT-03"
+  },
+  {
+   "id": "GR-068",
+   "kind": "PREREQUISITE_ORDERING_CONCERN",
+   "units": [
+    "C12-AOD-06",
+    "C12-AOD-05"
+   ],
+   "detail": "the prerequisite's primary scope is numbered after the dependent unit's primary scope (a subsection of the same section): authoring order must follow the graph, not the numbering"
+  },
+  {
+   "id": "GR-069",
+   "kind": "PREREQUISITE_ORDERING_CONCERN",
+   "units": [
+    "C12-PRB-06",
+    "C12-PRB-05"
+   ],
+   "detail": "the prerequisite's primary scope is numbered after the dependent unit's primary scope (a subsection of the same section): authoring order must follow the graph, not the numbering"
+  },
+  {
+   "id": "GR-070",
+   "kind": "PREREQUISITE_ORDERING_CONCERN",
+   "units": [
+    "C12-REL-05",
+    "C12-REL-06"
+   ],
+   "detail": "REQUIRED_PREREQUISITE units sourced in §1.4 are needed by Chapters 2 and 5; they must be authored before those units even though they are not summative"
+  },
+  {
+   "id": "GR-071",
+   "kind": "PREREQUISITE_ORDERING_CONCERN",
+   "units": [
+    "C12-CTY-06"
+   ],
+   "detail": "§2.3 properties are OPTIONAL_ENRICHMENT but Exercise 5.3 Q9–15 were designed around them (convenience dependency only)"
+  }
+ ]
+}

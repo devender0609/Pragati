@@ -1,0 +1,118 @@
+[p47:32] 7.9 Evaluation of Definite Integrals by Substitution
+[p47:33] In the previous sections, we have discussed several methods for finding the indefinite
+[p47:34] integral. One of the important methods for finding the indefinite integral is the method
+[p47:35] of substitution.
+[p47:36]                          b
+[p47:37]       To evaluate ∫ f ( x) dx , by substitution, the steps could be as follows:
+[p47:38]                          a
+[p47:39]   1. Consider the integral without limits and substitute, y = f (x) or x = g(y) to reduce
+[p47:40]      the given integral to a known form.
+[p47:41]   2. Integrate the new integrand with respect to the new variable without mentioning
+[p47:42]      the constant of integration.
+[p47:43]   3. Resubstitute for the new variable and write the answer in terms of the original
+[p47:44]      variable.
+[p47:45]   4. Find the values of answers obtained in (3) at the given limits of integral and find
+[p47:46]      the difference of the values at the upper and lower limits.
+[p48:0]  A   Note In order to quicken this method, we can proceed as follows: After
+[p48:1]  performing steps 1, and 2, there is no need of step 3. Here, the integral will be kept
+[p48:2]  in the new variable itself, and the limits of the integral will accordingly be changed,
+[p48:3]  so that we can perform the last step.
+[p48:4] Let us illustrate this by examples.
+[p48:5]                              1
+[p48:6] Example 26 Evaluate ∫ 5 x4 x5 + 1 dx .
+[p48:7]                              −1
+[p48:8] Solution Put t = x5 + 1, then dt = 5x4 dx.
+[p48:9]                                                                           3           3
+[p48:10]                                                                       2 2  2
+[p48:11]                       ∫ 5x x + 1 dx = ∫ t dt =                          t = ( x5 + 1) 2
+[p48:12]                           4 5
+[p48:13] Therefore,
+[p48:14]                                                                       3    3
+[p48:15]                                                                           1
+[p48:16]                                             2 5          
+[p48:17]                                                         3
+[p48:18]                      1
+[p48:19]                     ∫ −15x        x + 1 dx =  ( x + 1) 2 
+[p48:20]                              4     5
+[p48:21] Hence,
+[p48:22]                                             3                         –1
+[p48:23]                                                       2 5
+[p48:24]                                                                 3             3
+[p48:25]                                                                           (
+[p48:26]                                                      = (1 + 1) 2 – (– 1) + 1 2 
+[p48:27]                                                       3 
+[p48:28]                                                                          5
+[p48:29]                                                                                   )
+[p48:30]                                                                                 
+[p48:31]                                                          2 2         
+[p48:32]                                                               3       3
+[p48:33]                                                                          2        4 2
+[p48:34]                                                      =       2 − 0 2  = (2 2) =
+[p48:35]                                                          3             3         3
+[p48:36]                                                                       
+[p48:37] Alternatively, first we transform the integral and then evaluate the transformed integral
+[p48:38] with new limits.
+[p48:39] Let                                   t = x5 + 1. Then dt = 5 x4 dx.
+[p48:40] Note that, when                      x = – 1, t = 0 and when x = 1, t = 2
+[p48:41] Thus, as x varies from – 1 to 1, t varies from 0 to 2
+[p48:42]                      1                                    2
+[p48:43] Therefore           ∫ −15x
+[p48:44]                              4
+[p48:45]                                   x5 + 1 dx = ∫               t dt
+[p48:46]                                                           0
+[p48:47]                                                                   2
+[p48:48]                                                        2  2       2 2           
+[p48:49]                                                               3            3     3
+[p48:50]                                                                                       2        4 2
+[p48:51]                                                      =     t    =     2   – 0 2
+[p48:52]                                                                                     = (2 2) =
+[p48:53]                                                        3        3             3         3
+[p48:54]                                                                   0
+[p48:55]                                        –1
+[p48:56]                              1 tan          x
+[p48:57] Example 27 Evaluate ∫                           dx
+[p48:58]                              0    1+ x   2
+[p49:0]                                    1
+[p49:1] Solution Let t = tan – 1x, then dt =   dx . The new limits are, when x = 0, t = 0 and
+[p49:2]                                 1 + x2
+[p49:3]                π                                                   π
+[p49:4] when x = 1, t = . Thus, as x varies from 0 to 1, t varies from 0 to .
+[p49:5]                4                                                   4
+[p49:6]                                                                                π
+[p49:7]                                                                  π
+[p49:8]                                      1 tan
+[p49:9]                                               –1
+[p49:10]                                                    x                     t  
+[p49:11]                                                                             2 4
+[p49:12]                                                                                         1  π2      π2
+[p49:13] Therefore                         ∫ 0 1+ x         2
+[p49:14]                                                      dx = ∫      4
+[p49:15]                                                                    t dt              =      – 0 =
+[p49:16]                                                                          2 0
+[p49:17]                                                                 0                       2  16      32
+[p49:18]                                                     EXERCISE 7.9
+[p49:19] Evaluate the integrals in Exercises 1 to 8 using substitution.
+[p49:20]                                                      π
+[p49:21]               1x                                                                            1      –1    2x 
+[p49:22]   1.     ∫ 0 x2 + 1 dx                   2.    ∫    0
+[p49:23]                                                      2
+[p49:24]                                                           sin φ cos5 φ d φ 3.           ∫ 0 sin  1 + x2  dx
+[p49:25]                                                                                              π
+[p49:26]               2                                                                                  sin x
+[p49:27]   4.     ∫0       x x + 2 (Put x + 2 = t2)                                     5.       ∫    2
+[p49:28]                                                                                             0 1 + cos 2 x
+[p49:29]                                                                                                           dx
+[p49:30]               2      dx                             1        dx                             2 1         1  2x
+[p49:31]   6.     ∫ 0 x + 4 – x2                  7.    ∫ −1 x2 + 2 x + 5               8.       ∫ 1  x – 2 x2  e dx
+[p49:32] Choose the correct answer in Exercises 9 and 10.
+[p49:33]                                                               1
+[p49:34]                                                     1 (x − x )3
+[p49:35]                                                             3
+[p49:36]   9. The value of the integral ∫ 1                                  dx is
+[p49:37]                                                    3
+[p49:38]                                                            x4
+[p49:39]          (A) 6                      (B) 0                           (C) 3                           (D) 4
+[p49:40]                           x
+[p49:41] 10. If f (x) = ∫ 0 t sin t dt , then f ′(x) is
+[p49:42]          (A) cosx + x sin x                                        (B) x sinx
+[p49:43]          (C) x cosx                                                (D) sinx + x cosx

@@ -1,0 +1,604 @@
+[p49:44] 7.10 Some Properties of Definite Integrals
+[p49:45] We list below some important properties of definite integrals. These will be useful in
+[p49:46] evaluating the definite integrals more easily.
+[p49:47]                      b               b
+[p49:48]        P0 :        ∫ a f ( x) dx = ∫ a f (t ) dt
+[p49:49]                      b                   a                                         a
+[p49:50]        P1 :        ∫ a f ( x) dx = – ∫ b f ( x) dx . In particular, ∫ a f ( x) dx = 0
+[p49:51]                      b               c                      b
+[p49:52]        P2 :        ∫ a f ( x) dx = ∫ a f ( x) dx + ∫ c f ( x) dx
+[p50:0]                      b                  b
+[p50:1]       P3 :         ∫ a f ( x) dx = ∫ a f (a + b − x) dx
+[p50:2]                      a                  a
+[p50:3]       P4 :         ∫ 0 f ( x) dx = ∫ 0 f (a − x) dx
+[p50:4]                (Note that P4 is a particular case of P3)
+[p50:5]                      2a                     a                   a
+[p50:6]       P5 :         ∫ 0 f ( x) dx = ∫ 0 f ( x) dx + ∫ 0 f (2a − x) dx
+[p50:7]                      2a                         a
+[p50:8]       P6 :         ∫ 0 f ( x) dx = 2 ∫ 0 f ( x) dx, if f (2a − x) = f ( x) and
+[p50:9]                                                              0 if f (2a – x) = – f (x)
+[p50:10]                             a                       a
+[p50:11]       P7 :     (i)        ∫ −a f ( x) dx = 2 ∫ 0 f ( x) dx , if f is an even function, i.e., if f (– x) = f (x).
+[p50:12]                             a
+[p50:13]                (ii) ∫            f ( x) dx = 0 , if f is an odd function, i.e., if f (– x) = – f (x).
+[p50:14]                             −a
+[p50:15] We give the proofs of these properties one by one.
+[p50:16] Proof of P0 It follows directly by making the substitution x = t.
+[p50:17] Proof of P1 Let F be anti derivative of f. Then, by the second fundamental theorem of
+[p50:18]                                                 b                                                    a
+[p50:19] calculus,           we          have     ∫ a f ( x) dx = F (b) – F (a) = – [F (a) − F (b)] = −∫ b f ( x) dx
+[p50:20]                                                                 a
+[p50:21] Here, we observe that, if a = b, then ∫ a f ( x) dx = 0 .
+[p50:22] Proof of P2 Let F be anti derivative of f. Then
+[p50:23]                                             b
+[p50:24]                                         ∫ a f ( x) dx = F(b) – F(a)                                      ... (1)
+[p50:25]                                           c
+[p50:26]                                         ∫ a f ( x) dx = F(c) – F(a)                                      ... (2)
+[p50:27]                                             b
+[p50:28] and                                     ∫ c f ( x) dx = F(b) – F(c)                                      ... (3)
+[p50:29]                                                         c               b                        b
+[p50:30]       Adding (2) and (3), we get ∫ f ( x) dx + ∫ f ( x ) dx = F(b) – F( a) = ∫ f ( x) dx
+[p50:31]                                                         a              c                         a
+[p50:32]       This proves the property P2.
+[p50:33] Proof of P3 Let t = a + b – x. Then dt = – dx. When x = a, t = b and when x = b, t = a.
+[p50:34] Therefore
+[p50:35]                b                        a
+[p50:36]              ∫ a f ( x) dx = −∫ b f (a + b – t ) dt
+[p51:0]                              b
+[p51:1]                         = ∫ a f (a + b – t ) dt (by P1)
+[p51:2]                              b
+[p51:3]                         = ∫ a f (a + b – x) dx by P0
+[p51:4] Proof of P4 Put t = a – x. Then dt = – dx. When x = 0, t = a and when x = a, t = 0. Now
+[p51:5] proceed as in P3.
+[p51:6]                                               2a                            a               2a
+[p51:7] Proof of P5 Using P2, we have ∫                    f ( x) dx = ∫ f ( x) dx + ∫                   f ( x ) dx .
+[p51:8]                                           0                             0                   a
+[p51:9] Let                t = 2a – x in the second integral on the right hand side. Then
+[p51:10]                   dt = – dx. When x = a, t = a and when x = 2a, t = 0. Also x = 2a – t.
+[p51:11] Therefore, the second integral becomes
+[p51:12]               2a                      0                                 a                           a
+[p51:13]             ∫ a f ( x) dx = – ∫ a f (2a – t ) dt = ∫ 0 f (2a – t ) dt = ∫ 0 f (2a – x) dx
+[p51:14]               2a                 a                      a
+[p51:15] Hence       ∫0     f ( x) dx = ∫ f ( x) dx + ∫ f (2a − x) dx
+[p51:16]                                  0                      0
+[p51:17]                                           2a                            a               a
+[p51:18] Proof of P6 Using P5, we have ∫                    f ( x) dx = ∫ f ( x ) dx + ∫ f (2a − x) dx                        ... (1)
+[p51:19]                                           0                             0               0
+[p51:20] Now, if                          f (2a – x) = f (x), then (1) becomes
+[p51:21]                                  2a                         a                   a                       a
+[p51:22]                              ∫ 0 f ( x) dx = ∫ 0 f ( x) dx + ∫ 0 f ( x) dx = 2∫ 0 f ( x) dx,
+[p51:23] and if                           f (2a – x) = – f (x), then (1) becomes
+[p51:24]                                  2a                             a               a
+[p51:25]                              ∫ 0 f ( x) dx = ∫ 0 f ( x) dx −∫ 0 f ( x) dx = 0
+[p51:26] Proof of P7 Using P2, we have
+[p51:27]                                  a                          0                   a
+[p51:28]                              ∫ −a f ( x) dx = ∫ −a f ( x) dx + ∫ 0 f ( x) dx . Then
+[p51:29] Let                                                t = – x in the first integral on the right hand side.
+[p51:30]                                               dt = – dx. When x = – a, t = a and when
+[p51:31]                                                x = 0, t = 0. Also x = – t.
+[p51:32]                                  a                                  0               a
+[p51:33] Therefore                    ∫ −a f ( x) dx = – ∫ a f (–t) dt +∫ 0 f ( x) dx
+[p51:34]                                                             a                       a
+[p51:35]                                                     = ∫ f (– x) dx + ∫ f ( x) dx                            (by P0) ... (1)
+[p51:36]                                                             0                       0
+[p52:0]       (i) Now, if f is an even function, then f (–x) = f (x) and so (1) becomes
+[p52:1]                a                 a                      a                         a
+[p52:2]              ∫ −a f ( x) dx = ∫ 0 f ( x) dx + ∫ 0 f ( x) dx = 2 ∫ 0 f ( x) dx
+[p52:3]       (ii) If f is an odd function, then f (–x) = – f (x) and so (1) becomes
+[p52:4]                a                       a                    a
+[p52:5]              ∫ −a   f ( x ) dx = − ∫ f ( x ) dx + ∫ f ( x) dx = 0
+[p52:6]                                      0                      0
+[p52:7]                                        2
+[p52:8] Example 28 Evaluate ∫                          x 3 – x dx
+[p52:9]                                      −1
+[p52:10] Solution We note that x3 – x ≥ 0 on [– 1, 0] and x3 – x ≤ 0 on [0, 1] and that
+[p52:11] x3 – x ≥ 0 on [1, 2]. So by P2 we write
+[p52:12]         2                          0                            1                         2
+[p52:13]       ∫ −1 x – x dx = ∫ −1 ( x – x) dx + ∫ 0 – ( x – x) dx + ∫1 ( x – x) dx
+[p52:14]                3                               3                     3                            3
+[p52:15]                                    0                            1                     2
+[p52:16]                              = ∫ −1 ( x – x) dx + ∫ 0 ( x – x ) dx + ∫1 ( x – x) dx
+[p52:17]                                                3                          3                   3
+[p52:18]                                                    0                          1                   2
+[p52:19]                                 x4 x2       x2 x4   x4 x2 
+[p52:20]                              =    –      +  –  + – 
+[p52:21]                                4    2 – 1  2   4 0  4  2 1
+[p52:22]                                  1 1 1 1                1 1
+[p52:23]                              = –  –  +  –  + ( 4 – 2) –  – 
+[p52:24]                                  4 2 2 4                4 2
+[p52:25]                                      1 1 1 1   1 1 3 3    11
+[p52:26]                              = –      + + − +2− + = − +2=
+[p52:27]                                      4 2 2 4   4 2 2 4     4
+[p52:28]                                      π
+[p52:29] Example 29 Evaluate ∫                4
+[p52:30]                                      –π
+[p52:31]                                         sin 2 x dx
+[p52:32]                                       4
+[p52:33] Solution We observe that sin2 x is an even function. Therefore, by P7 (i), we get
+[p52:34]             π                              π
+[p52:35]        ∫                     = 2 ∫ 4 sin x dx
+[p52:36]             4                           2
+[p52:37]             –π
+[p52:38]                sin 2 x dx
+[p52:39]                                        0
+[p52:40]              4
+[p52:41]                                         π                                  π
+[p52:42]                                           (1 − cos 2 x )
+[p52:43]                              = 2∫       4                dx         = ∫    4
+[p52:44]                                                                              (1 − cos 2 x ) dx
+[p52:45]                                        0        2                         0
+[p53:0]                                                         π
+[p53:1]                                  1        4  π 1   π      π 1
+[p53:2]                            =  x – sin 2 x  =  – sin  – 0 = –
+[p53:3]                                  2        0  4 2   2      4 2
+[p53:4]                                   π       x sin x
+[p53:5] Example 30 Evaluate ∫                               dx
+[p53:6]                                 0 1 + cos 2 x
+[p53:7]                        π     x sin x
+[p53:8] Solution Let I = ∫ 0                  dx . Then, by P4, we have
+[p53:9]                            1 + cos2 x
+[p53:10]                                   π (π − x ) sin (π − x) dx
+[p53:11]                       I=      ∫0            1 + cos2 (π − x)
+[p53:12]                                 π (π − x ) sin x dx                   π
+[p53:13]                                                                       sin x dx
+[p53:14]                            = ∫0                             = π∫                 −I
+[p53:15]                                            1 + cos x2              0 1 + cos 2 x
+[p53:16]                                       π    sin x dx
+[p53:17] or                   2 I = π ∫0
+[p53:18]                                           1 + cos2 x
+[p53:19]                               π π sin x dx
+[p53:20]                               2 ∫ 0 1 + cos 2 x
+[p53:21] or                    I=
+[p53:22]    Put cos x = t so that – sin x dx = dt. When x = 0, t = 1 and when x = π, t = – 1.
+[p53:23] Therefore, (by P1) we get
+[p53:24]                               – π −1 dt       π 1 dt
+[p53:25]                       I=
+[p53:26]                                2 ∫ 1 1+ t 2 =
+[p53:27]                                               2 ∫ −1 1 + t 2
+[p53:28]                                       1    dt                   1
+[p53:29]                            = π∫0               2 (by P7,
+[p53:30]                                                          since       is even function)
+[p53:31]                                           1+ t                 1+ t2
+[p53:32]                                                                             π        π
+[p53:33]                                                                                          2
+[p53:34]                                     –1 1                        −1
+[p53:35]                             π  tan   t   = π  tan –1
+[p53:36]                                                         1 – tan    0  = π      – 0   =
+[p53:37]                                                                             4      4
+[p53:38]                            =           0                          
+[p53:39]                                 1
+[p53:40] Example 31 Evaluate ∫ sin 5 x cos 4 x dx
+[p53:41]                                 −1
+[p53:42]                        1
+[p53:43] Solution Let I = ∫ sin x cos x dx . Let f(x) = sin5 x cos4 x. Then
+[p53:44]                       5     4
+[p53:45]                        −1
+[p53:46]    f (– x) = sin (– x) cos4 (– x) = – sin5 x cos4 x = – f (x), i.e., f is an odd function.
+[p53:47]                  5
+[p53:48] Therefore, by P7 (ii), I = 0
+[p54:0]                              π
+[p54:1]                                     sin 4 x
+[p54:2] Example 32 Evaluate ∫        2
+[p54:3]                                                    dx
+[p54:4]                             0 sin 4 x + cos 4 x
+[p54:5]                     π
+[p54:6]                            sin 4 x
+[p54:7] Solution Let I = ∫ 2                   dx                                        ... (1)
+[p54:8]                    0 sin 4 x + cos 4 x
+[p54:9] Then, by P4
+[p54:10]                          π
+[p54:11]               π   sin 4 ( − x)                          π
+[p54:12]                          2                                     cos 4 x
+[p54:13]       I =∫                                     dx = ∫ 2
+[p54:14]               2
+[p54:15]                                                                             dx   ... (2)
+[p54:16]              0   π              π                       0 cos 4 x + sin 4 x
+[p54:17]           sin 4 ( − x ) + cos4 ( − x)
+[p54:18]                  2              2
+[p54:19] Adding (1) and (2), we get
+[p54:20]                             π                                π           π
+[p54:21]                             2 sin x + cos x                                  π
+[p54:22]                                  4         4
+[p54:23]                   2I = ∫                          dx = ∫     2
+[p54:24]                                                                dx = [ x] 2 =
+[p54:25]                            0 sin 4 x + cos 4 x              0           0    2
+[p54:26]                         π
+[p54:27] Hence              I=
+[p54:28]                         4
+[p54:29]                             π
+[p54:30]                                  dx
+[p54:31] Example 33 Evaluate ∫
+[p54:32]                             3
+[p54:33]                             π
+[p54:34]                             6
+[p54:35]                               1 + tan x
+[p54:36]                     π                      π
+[p54:37]                          dx                        cos x dx
+[p54:38] Solution Let I = ∫ π3           = ∫ π3                                           ... (1)
+[p54:39]                     6
+[p54:40]                       1 + tan x     6
+[p54:41]                                                 cos x + sin x
+[p54:42]                                             π π    
+[p54:43]                             π           cos  + − x  dx
+[p54:44]                                             3 6    
+[p54:45]                    I= ∫
+[p54:46]                             3
+[p54:47] Then, by P3                 π
+[p54:48]                                     π π           π π    
+[p54:49]                             6   cos  + − x  + sin  + − x 
+[p54:50]                                      3  6          3  6  
+[p54:51]                             π
+[p54:52]                                      sin x
+[p54:53]                     = ∫ π3                    dx                                 ... (2)
+[p54:54]                             6
+[p54:55]                                 sin x + cos x
+[p54:56] Adding (1) and (2), we get
+[p54:57]                             π           π
+[p54:58]                                             π π π                           π
+[p54:59]                   2I = ∫
+[p54:60]                             3
+[p54:61]                             π
+[p54:62]                               dx =   [ ]
+[p54:63]                                       x π3 = − = . Hence              I=
+[p54:64]                                             3 6 6                          12
+[p54:65]                             6           6
+[p55:0]                                    π
+[p55:1] Example 34 Evaluate ∫ 2 log sin x dx
+[p55:2]                                    0
+[p55:3]                         π
+[p55:4] Solution Let I = ∫      2
+[p55:5]                           log sin x dx
+[p55:6]                        0
+[p55:7] Then, by P4
+[p55:8]                                   π                              π
+[p55:9]                                          π
+[p55:10]                        I = ∫ 2 log sin  − x  dx = ∫ 2 log cos x dx
+[p55:11]                             0
+[p55:12]                                         2            0
+[p55:13] Adding the two values of I, we get
+[p55:14]                         π
+[p55:15]               2I = ∫
+[p55:16]                        0
+[p55:17]                         2
+[p55:18]                             ( log sin x + log cos x ) dx
+[p55:19]                         π
+[p55:20]                 = ∫
+[p55:21]                        0
+[p55:22]                         2
+[p55:23]                             ( log sin x cos x + log 2 − log 2 ) dx (by adding and subtracting log 2)
+[p55:24]                         π                           π
+[p55:25]                 = ∫     2
+[p55:26]                           log sin 2 x dx −     ∫    2
+[p55:27]                                                       log 2 dx   (Why?)
+[p55:28]                        0                           0
+[p55:29]                                                                                                  π
+[p55:30]     Put 2x = t in the first integral. Then 2 dx = dt, when x = 0, t = 0 and when x =               ,
+[p55:31]                                                                                                  2
+[p55:32] t = π.
+[p55:33]                                  1 π                 π
+[p55:34] Therefore          2I =
+[p55:35]                                  2 ∫ 0
+[p55:36]                                        log sin t dt − log 2
+[p55:37]                                                      2
+[p55:38]                                        π
+[p55:39]                              2 2                π
+[p55:40]                             = ∫ 0 log sin t dt − log 2 [by P6 as sin (π – t) = sin t)
+[p55:41]                              2                  2
+[p55:42]                                   π
+[p55:43]                                                   π
+[p55:44]                             = ∫   2
+[p55:45]                                     log sin x dx − log 2 (by changing variable t to x)
+[p55:46]                                  0                2
+[p55:47]                                  π
+[p55:48]                             = I − log 2
+[p55:49]                                  2
+[p55:50]                                   π
+[p55:51]                                                        –π
+[p55:52] Hence                        ∫   0
+[p55:53]                                   2
+[p55:54]                                     log sin x dx   =
+[p55:55]                                                         2
+[p55:56]                                                           log 2 .
+[p56:0]                                              EXERCISE 7.10
+[p56:1] By using the properties of definite integrals, evaluate the integrals in Exercises 1 to 19.
+[p56:2]                                                                                                      3
+[p56:3]             π                                      π                                     π
+[p56:4]                                                                    sin x                        sin 2 x dx
+[p56:5]   1.   ∫   0
+[p56:6]             2
+[p56:7]               cos2 x dx                 2.    ∫   0
+[p56:8]                                                    2
+[p56:9]                                                               sin x + cos x
+[p56:10]                                                                             dx 3.   ∫   0
+[p56:11]                                                                                          2
+[p56:12]                                                                                                 3            3
+[p56:13]                                                                                              sin 2 x + cos 2 x
+[p56:14]             π
+[p56:15]                 cos5 x dx                         5                                     8
+[p56:16]   4.   ∫    2
+[p56:17]            0 sin 5 x + cos 5 x
+[p56:18]                                         5.    ∫ −5 | x + 2 | dx                6.   ∫ 2 x − 5 dx
+[p56:19]                                                    π
+[p56:20]            1                                                                            2
+[p56:21]        ∫ 0 x (1 − x) dx                       ∫                                     ∫ 0 x 2 − x dx
+[p56:22]                      n
+[p56:23]   7.                                    8.         4
+[p56:24]                                                      log (1 + tan x ) dx       9.
+[p56:25]                                                   0
+[p56:26]            π                                                                            π
+[p56:27]        ∫ 0 (2log sin x − log sin 2 x) dx                                            ∫
+[p56:28]            2                                                                            2
+[p56:29] 10.                                                                           11.       –π
+[p56:30]                                                                                            sin 2 x dx
+[p56:31]                                                                                          2
+[p56:32]                                                   π
+[p56:33]           x dx
+[p56:34]            π                                                                            2π
+[p56:35] 12. ∫                                         ∫                                     ∫ 0 cos x dx
+[p56:36]                                                   2                                              5
+[p56:37]                                        13.        –π
+[p56:38]                                                      sin 7 x dx              14.
+[p56:39]       0 1 + sin x
+[p56:40]                                                    2
+[p56:41]             π
+[p56:42]             2 sin x − cos x
+[p56:43]                                                   π                                     a            x
+[p56:44] 15.    ∫   0 1 + sin x cos x
+[p56:45]                              dx        16.    ∫ 0 log (1 + cos x) dx         17.    ∫0        x + a−x
+[p56:46]                                                                                                                  dx
+[p56:47]            4
+[p56:48] 18.    ∫ 0 x − 1 dx
+[p56:49]                          a                             a
+[p56:50] 19. Show that ∫ f ( x ) g ( x ) dx = 2 ∫ f ( x) dx , if f and g are defined as f(x) = f (a – x)
+[p56:51]                          0                            0
+[p56:52]        and g(x) + g(a – x) = 4
+[p56:53] Choose the correct answer in Exercises 20 and 21.
+[p56:54]                              π
+[p56:55] 20. The value of ∫           2
+[p56:56]                              −π
+[p56:57]                                 ( x 3 + x cos x + tan 5 x + 1) dx is
+[p56:58]                               2
+[p56:59]        (A) 0                     (B) 2                           (C) π              (D) 1
+[p56:60]                               π
+[p56:61]                                      4 + 3 sin x 
+[p56:62] 21. The value of ∫            2
+[p56:63]                                 log               dx           is
+[p56:64]                              0
+[p56:65]                                      4 + 3 cos x         
+[p56:66]                                         3
+[p56:67]        (A) 2                     (B)                             (C) 0              (D) –2
+[p56:68]                                         4
+[p57:0]                                     Miscellaneous Examples
+[p57:1] Example 35 Find ∫ cos 6 x 1 + sin 6 x dx
+[p57:2] Solution Put t = 1 + sin 6x, so that dt = 6 cos 6x dx
+[p57:3]                                                               1
+[p57:4]                                                           1 2
+[p57:5] Therefore           ∫ cos 6 x 1 + sin 6 x dx =            6∫
+[p57:6]                                                              t dt
+[p57:7]                                                                      3                           3
+[p57:8]                                                      1 2            1
+[p57:9]                                                     = × (t ) 2 + C = (1 + sin 6 x ) 2 + C
+[p57:10]                                                      6 3            9
+[p57:11]                                      1
+[p57:12]                  ( x 4 − x) 4
+[p57:13] Example 36 Find
+[p57:14]                 ∫ x5 dx
+[p57:15]                                                              1
+[p57:16]                                       1                 1 4
+[p57:17]                                                    (1 −    )
+[p57:18]                            ( x 4 − x) 4                 x 3 dx
+[p57:19] Solution We have
+[p57:20]                        ∫       x5
+[p57:21]                                           dx = ∫
+[p57:22]                                                        x4
+[p57:23]           1                             3
+[p57:24] Put 1 −     3
+[p57:25]               = 1 – x – 3 = t , so that 4 dx = dt
+[p57:26]           x                            x
+[p57:27]                         1                                                                 5
+[p57:28]                                     1                         5
+[p57:29]             ( x 4 − x) 4      1 4         1 4          4   1 4
+[p57:30] Therefore ∫              dx =   ∫ t   dt = × t 4 + C = 1 − 3  + C
+[p57:31]                   x 5
+[p57:32]                               3           3 5         15  x 
+[p57:33]                         x 4 dx
+[p57:34] Example 37 Find ∫
+[p57:35]                   ( x − 1) ( x 2 + 1)
+[p57:36] Solution We have
+[p57:37]                                     x4                         1
+[p57:38]                                               = ( x + 1) + 3
+[p57:39]                             ( x − 1) ( x + 1)
+[p57:40]                                         2
+[p57:41]                                                           x − x + x −1
+[p57:42]                                                                2
+[p57:43]                                                                             1
+[p57:44]                                                    = ( x + 1) +                                           ... (1)
+[p57:45]                                                                     ( x − 1) ( x 2 + 1)
+[p57:46]                                     1             A     Bx + C
+[p57:47] Now express                                  =         + 2                                                ... (2)
+[p57:48]                             ( x − 1)( x + 1)
+[p57:49]                                        2
+[p57:50]                                                ( x − 1) ( x + 1)
+[p58:0] So                                   1 = A (x2 + 1) + (Bx + C) (x – 1)
+[p58:1]                                        = (A + B) x2 + (C – B) x + A – C
+[p58:2]       Equating coefficients on both sides, we get A + B = 0, C – B = 0 and A – C = 1,
+[p58:3]               1           1
+[p58:4] which give A = , B = C = – . Substituting values of A, B and C in (2), we get
+[p58:5]               2           2
+[p58:6]                                1               1      1     x       1
+[p58:7]                                          =          −          −                     ... (3)
+[p58:8]                        ( x − 1) ( x + 1)
+[p58:9]                                    2
+[p58:10]                                            2( x − 1) 2 ( x + 1) 2( x + 1)
+[p58:11]                                                           2         2
+[p58:12] Again, substituting (3) in (1), we have
+[p58:13]                                 x4                          1      1     x       1
+[p58:14]                                            = ( x + 1) +          −          −
+[p58:15]                      ( x − 1) ( x + x + 1)
+[p58:16]                                  2
+[p58:17]                                                         2( x − 1) 2 ( x + 1) 2( x + 1)
+[p58:18]                                                                        2         2
+[p58:19] Therefore
+[p58:20]                    x4                x2      1           1                1
+[p58:21]       ∫ ( x − 1) ( x 2 + x + 1) dx =
+[p58:22]                                      2
+[p58:23]                                         + x + log x − 1 – log ( x 2 + 1) – tan – 1 x + C
+[p58:24]                                              2           4                2
+[p58:25]                                      1 
+[p58:26] Example 38 Find ∫  log (log x ) +            dx
+[p58:27]                                   (log x) 2 
+[p58:28]                                     1 
+[p58:29] Solution Let I = ∫ log (log x) +            dx
+[p58:30]                                  (log x) 2 
+[p58:31]                                           1
+[p58:32]                  = ∫ log (log x) dx + ∫          dx
+[p58:33]                                        (log x) 2
+[p58:34]     In the first integral, let us take 1 as the second function. Then integrating it by
+[p58:35] parts, we get
+[p58:36]                                             1                dx
+[p58:37]                 I = x log (log x ) − ∫           x dx + ∫
+[p58:38]                                          x log x          (log x ) 2
+[p58:39]                                           dx         dx
+[p58:40]                  = x log (log x ) − ∫          +∫                                    ... (1)
+[p58:41]                                          log x    (log x ) 2
+[p58:42]                            dx
+[p58:43]       Again, consider ∫         , take 1 as the second function and integrate it by parts,
+[p58:44]                           log x
+[p58:45]            dx      x               1      1  
+[p58:46] we have ∫ log x =  log x – ∫ x  –      2  
+[p58:47]                                                  dx                                 ... (2)
+[p58:48]                                (log x)  x   
+[p59:0] Putting (2) in (1), we get
+[p59:1]                               x         dx            dx                           x
+[p59:2]      I = x log (log x ) −         −∫          2
+[p59:3]                                                 +∫          2 =
+[p59:4]                                                                 x log (log x ) −       +C
+[p59:5]                             log x    (log x )      (log x )                      log x
+[p59:6] Example 39 Find ∫  cot x + tan x  dx
+[p59:7] Solution We have
+[p59:8]                     I = ∫  cot x + tan x  dx = ∫ tan x (1 + cot x ) dx
+[p59:9] Put tan x = t2, so that sec2 x dx = 2t dt
+[p59:10]                              2t dt
+[p59:11] or                  dx =
+[p59:12]                              1 + t4
+[p59:13]                                   1  2t
+[p59:14] Then                  I = ∫ t 1 + 2        dt
+[p59:15]                                t  (1 + t )
+[p59:16]                                           4
+[p59:17]                                                    1            1
+[p59:18]                            (t 2 + 1)          1 + 2  dt     1 + 2  dt
+[p59:19]                                      dt = 2 ∫ 
+[p59:20]                                                    t 
+[p59:21]                                                           =2∫ 
+[p59:22]                                                                   t 
+[p59:23]                        = 2∫ 4
+[p59:24]                             t +1                2 1         1
+[p59:25]                                                                     2
+[p59:26]                                                 t +        t −  + 2
+[p59:27]                                                     t2      t
+[p59:28]           1                  1
+[p59:29] Put t −     = y, so that 1 + 2  dt = dy. Then
+[p59:30]           t               t 
+[p59:31]                                                                     1
+[p59:32]                                                                    t − 
+[p59:33]                                  dy           –1 y              –1     t
+[p59:34]                       I = 2∫          = 2 tan       + C = 2 tan            +C
+[p59:35]                                       ( )
+[p59:36]                                     2
+[p59:37]                              y2 + 2               2                    2
+[p59:38]                                           t2 −1              – 1  tan x − 1 
+[p59:39]                        =      2 tan – 1         + C = 2 tan               +C
+[p59:40]                                           2t                      2 tan x 
+[p59:41]                         sin 2 x cos 2 x dx
+[p59:42] Example 40 Find ∫
+[p59:43]                              9 – cos 4 (2 x)
+[p59:44]                       sin 2 x cos 2 x
+[p59:45] Solution Let I = ∫                      dx
+[p59:46]                         9 – cos 4 2 x
+[p60:0] Put cos2 (2x) = t so that 4 sin 2x cos 2x dx = – dt
+[p60:1]                                1    dt      1       t        1        1          
+[p60:2] Therefore            I=–
+[p60:3]                                4 ∫ 9–t 2
+[p60:4]                                          = – sin –1   + C = − sin − 1  cos 2 2 x  + C
+[p60:5]                                             4       3        4        3          
+[p60:6]                                     3
+[p60:7] Example 41 Evaluate ∫ 2 x sin (π x) dx
+[p60:8]                                     −1
+[p60:9]                                       x sin π x for − 1 ≤ x ≤ 1
+[p60:10]                                      
+[p60:11] Solution Here f (x) = | x sin πx | =                          3
+[p60:12]                                      − x sin π x for 1 ≤ x ≤ 2
+[p60:13]                               3                                                     3
+[p60:14]                                                              1
+[p60:15] Therefore                 ∫   2
+[p60:16]                               −1
+[p60:17]                                  | x sin π x | dx =        ∫ −1 x sin π x dx + ∫   1
+[p60:18]                                                                                     2
+[p60:19]                                                                                       − x sin π x dx
+[p60:20]                                                                                     3
+[p60:21]                                                              1
+[p60:22]                                                          = ∫ −1 x sin π x dx − ∫   1
+[p60:23]                                                                                     2 x sin π x dx
+[p60:24] Integrating both integrals on righthand side, we get
+[p60:25]               3
+[p60:26]          ∫    2
+[p60:27]              −1
+[p60:28]                 | x sin π x | dx =
+[p60:29]                                              2  1 1 3 1
+[p60:30]                                     =         − − −      = +
+[p60:31]                                              π  π2 π  π π2
+[p60:32]                                     π         x dx
+[p60:33] Example 42 Evaluate ∫ 0
+[p60:34]                                         a cos x + b 2 sin 2 x
+[p60:35]                                          2         2
+[p60:36]                       π         x dx          π           ( π − x ) dx
+[p60:37] Solution Let I = ∫ 0                        =∫ 2                                    (using P4)
+[p60:38]                           a cos x + b sin x
+[p60:39]                            2        22   2    0 a cos ( π − x) + b 2 sin 2 ( π − x)
+[p60:40]                                                      2
+[p60:41]                            π                  dx                  π           x dx
+[p60:42]                  = π∫                                        −∫
+[p60:43]                           0 a 2 cos 2 x + b 2 sin 2 x             0 a 2 cos 2 x + b 2 sin 2 x
+[p60:44]                            π          dx
+[p60:45]                  = π ∫0                              −I
+[p60:46]                                a cos x + b 2 sin 2 x
+[p60:47]                                 2        2
+[p60:48]                            π          dx
+[p60:49] Thus          2I = π ∫ 0
+[p60:50]                                a cos x + b2 sin 2 x
+[p60:51]                                 2        2
+[p61:0]                                                                     π
+[p61:1]                         π π        dx         π             dx
+[p61:2] or             I=        ∫   2   2     2   2
+[p61:3]                                              = ⋅2 ∫ 2 2
+[p61:4]                         2 0 a cos x + b sin x 2    0 a cos x + b 2 sin 2 x
+[p61:5]                                                           2                (using P6)
+[p61:6]                                π                              π
+[p61:7]                                dx                     dx         
+[p61:8]                     π ∫ 4 2               + ∫2 2                 
+[p61:9]                    =  0 a cos x + b sin x
+[p61:10]                               2     2   2
+[p61:11]                                               π a cos x + b sin x 
+[p61:12]                                                      2     2   2
+[p61:13]                                              4
+[p61:14]                                                                   
+[p61:15]                            π                         π
+[p61:16]                      4 sec 2 x dx                2
+[p61:17]                                          2 cosec x dx
+[p61:18]                                                        
+[p61:19]                 = π  ∫              + ∫              2
+[p61:20]                      0 a + b tan x     π a cot x + b 
+[p61:21]                           2   2    2        2   2
+[p61:22]                                                      4
+[p61:23]                                                        
+[p61:24]                      1   dt          0   du   
+[p61:25]                                              2 (
+[p61:26]                 = π ∫ 2         − ∫              put tan x = t and cot x = u )
+[p61:27]                      0 a +b t       1 a u +b 
+[p61:28]                              2 2        2 2
+[p61:29]                                     1                        0
+[p61:30]                   π  –1 bt     π  –1 au     π  –1 b           a
+[p61:31]                                                            + tan –1  = π
+[p61:32]                                                                           2
+[p61:33]                 = ab  tan a  – ab  tan b  =     tan
+[p61:34]                             0            1  ab      a         b  2ab

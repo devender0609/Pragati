@@ -1,0 +1,68 @@
+{
+ "checkpoint": "126",
+ "stage": "B",
+ "version": "0.84.0-c12.18-relations",
+ "state": "FIRST_GREEN",
+ "what": "Relations: C12-REL-01 (two complementary artifacts) and C12-REL-02 authored as drafts; owner authorization recorded; relation/function model extended with independent oracles; REL-05 composition diagram made readable at 320 px (stacked layout).",
+ "base": {
+  "archive": "pragati-c12_18-stageA-default-build-FIRST-GREEN.zip",
+  "sha256": "2a2d335c6c90250bf576ba162970697547816cd1142425eaf58a4996475103df",
+  "bytes": 156453034,
+  "reverified": "qa-results/c12_18-default-build/STAGE_A_REVERIFICATION.json (the Stage A archive was produced earlier in this checkpoint by a session whose context was lost; its changes were reviewed and its checks re-run before it was used)"
+ },
+ "authorization": {
+  "record": "OWNER_AUTHORIZED_CLASS_12_RELATIONS_AND_FUNCTIONS_COMPLETION",
+  "where": [
+   "class12-source/CLASS12_SEQUENCING_EXCEPTION.json learnAuthoringBatchAuthorizations[0]",
+   "class12-source/CLASS12_POLICY_REGISTER.json C12-Q11 (question id)",
+   "src/curriculum/class12Pilot.ts CLASS12_C126_AUTHORIZATION"
+  ],
+  "pilotRecordUnchanged": true
+ },
+ "artifacts": [
+  "ncert_lemh1_s1_2_relation_types_lesson (C12-REL-01)",
+  "ncert_lemh1_s1_2_relation_rules_lesson (C12-REL-01)",
+  "ncert_lemh1_s1_2_equivalence_lesson (C12-REL-02)"
+ ],
+ "coverage": {
+  "authoredDraftUnits": 8,
+  "notStarted": 78,
+  "distinctArtifacts": 10
+ },
+ "qa": {
+  "tsc": 0,
+  "fullSuite": {
+   "filesDiscovered": 171,
+   "filesExecuted": 171,
+   "tests": 3522,
+   "passed": 3522,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "regenerateFixedPoint": true,
+  "oracles": "src/curriculum/__tests__/v0840C1218RelationsModel.test.ts (14 tests: all 512 relations on a 3-set, sets of size 0-2, all functions between sets of size 1-3, exact affine maps)",
+  "browser": {
+   "file": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.c12_18_stageB.json",
+   "engine": "headless Chrome (Linux)",
+   "runs": 50,
+   "problems": 0,
+   "artifacts": 10,
+   "derivedFrom": "CLASS12_PILOT_ARTIFACT_LEDGER.json"
+  },
+  "allFamilyPresence": {
+   "file": "class12-source/inspection/CLASS12_PILOT_ALL_FAMILY_PRESENCE.c12_18_stageB.txt",
+   "familiesWithNoFigure": 0
+  },
+  "adversarialDefaultBuild": {
+   "file": "qa-results/c12_18-default-build/ADVERSARIAL_DEFAULT_BUILD.stageB.json",
+   "allPass": true,
+   "draftDenominator": 269,
+   "draftsFoundInDefaultAndPublic": 0
+  }
+ },
+ "notDone": "Stage C (C12-REL-03, C12-REL-04, C12-REL-06) not yet authored; Firefox and WebKit walks are run at the final stage",
+ "humanReviewed": 0,
+ "published": 0,
+ "deployed": false
+}

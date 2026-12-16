@@ -1,0 +1,110 @@
+{
+  "checkpoint": "135",
+  "brief": "§35",
+  "tolerance": 0.000001,
+  "layers": {
+    "production verifier (verifyContinuityGraph, run inside continuityGraph)": "mathematical: the spec against the exact function",
+    "structural validator (validateContinuityGraph)": "shape of the spec only",
+    "rendered-DOM check (renderedAgreesWithSpec on ContinuityGraphFigure)": "what the renderer actually draws",
+    "ownership snapshot (piecewise/continuityGraph) + verifier": "caller objects cannot change a built function or graph"
+  },
+  "controls": [
+    {
+      "id": "GN01",
+      "defect": "an open circle drawn filled (spec)",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN02",
+      "defect": "a filled point drawn open (spec)",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN03",
+      "defect": "an open circle RENDERED filled (renderer)",
+      "detectedBy": "rendered-DOM check (renderedAgreesWithSpec on ContinuityGraphFigure)"
+    },
+    {
+      "id": "GN04",
+      "defect": "a filled point RENDERED open (renderer)",
+      "detectedBy": "rendered-DOM check (renderedAgreesWithSpec on ContinuityGraphFigure)"
+    },
+    {
+      "id": "GN05",
+      "defect": "the isolated value f(0) = 2 missing (Fig 5.2)",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN06",
+      "defect": "a point at the wrong coordinate (text)",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN07",
+      "defect": "a point drawn at the wrong place (number differs from its exact text)",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN08",
+      "defect": "a circle rendered at the wrong place (renderer)",
+      "detectedBy": "rendered-DOM check (renderedAgreesWithSpec on ContinuityGraphFigure)"
+    },
+    {
+      "id": "GN09",
+      "defect": "the hole at (1, 2) missing",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN10",
+      "defect": "a segment across the jump (parts joined)",
+      "detectedBy": "structural validator (validateContinuityGraph); production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN11",
+      "defect": "a segment across the excluded point x = 1, break removed",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN12",
+      "defect": "a wrong asymptote (x = 1 for 1/x)",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN13",
+      "defect": "a missing asymptote rendered (renderer drops the guide)",
+      "detectedBy": "rendered-DOM check (renderedAgreesWithSpec on ContinuityGraphFigure)"
+    },
+    {
+      "id": "GN14",
+      "defect": "a curve inconsistent with its expression (one sample off by 0.01)",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN15",
+      "defect": "a polyline not following its branch (renderer)",
+      "detectedBy": "rendered-DOM check (renderedAgreesWithSpec on ContinuityGraphFigure)"
+    },
+    {
+      "id": "GN16",
+      "defect": "a wrong boundary label in the definition (≤ written as <)",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN17",
+      "defect": "a wrong coordinate label on a point",
+      "detectedBy": "production verifier (verifyContinuityGraph, run inside continuityGraph)"
+    },
+    {
+      "id": "GN18",
+      "defect": "an unsigned negative tick (renderer drops the minus)",
+      "detectedBy": "rendered-DOM check (renderedAgreesWithSpec on ContinuityGraphFigure)"
+    },
+    {
+      "id": "GN19",
+      "defect": "an outdated expression after the caller mutates the rule object",
+      "detectedBy": "ownership snapshot (piecewise/continuityGraph) + verifier"
+    }
+  ],
+  "rendererMutations": "qa-results/c12_27-calculus/ADVERSARIAL_RENDERER_CONTROLS.json (the renderer source itself mutated; caught by N0/F1)",
+  "result": "every control detected in this run"
+}

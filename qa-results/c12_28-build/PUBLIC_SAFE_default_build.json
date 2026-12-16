@@ -1,0 +1,259 @@
+{
+ "mode": "public",
+ "ranAt": "2026-12-15T01:15:54.435Z",
+ "server": "http://localhost:37025/",
+ "servedBuild": {
+  "origin": "http://localhost:37025/",
+  "dir": "dist",
+  "mode": "public",
+  "indexSha256": "ff8ccc59ae7e6fa412570fe599f30bea9d74c09b46ffb12ddf8d8213f39c0c1f",
+  "entryScripts": [
+   {
+    "path": "/assets/main-DrkCfg1U.js",
+    "sha256": "651464739a0753364e609c32c88cc41ac33e5887a78d87d061b4e7cc21993bfd"
+   }
+  ],
+  "evidence": {
+   "file": "dist.build-evidence.json",
+   "mode": "public",
+   "scanOk": true,
+   "draftSections": 293
+  },
+  "verifiedAt": "2026-12-15T01:15:52.651Z"
+ },
+ "engine": "headless Google Chrome (Puppeteer), Linux",
+ "drafts": 293,
+ "results": [
+  {
+   "viewport": "390x844",
+   "grade": "class6",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "390x844",
+   "grade": "class9",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "390x844",
+   "grade": "class10",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "390x844",
+   "grade": "class11",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "390x844",
+   "grade": "class12",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "390x844",
+   "grade": "admin",
+   "adminCoverage": {
+    "reached": true,
+    "publicBanner": true,
+    "proseInDom": 0
+   },
+   "demonstrationPreview": {
+    "opened": true,
+    "notInBuildNotice": true,
+    "proseInDom": 0
+   },
+   "chapter7Preview": {
+    "opened": true,
+    "notInBuildNotice": true,
+    "proseInDom": 0
+   },
+   "pageErrors": []
+  },
+  {
+   "viewport": "1440x900",
+   "grade": "class6",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "1440x900",
+   "grade": "class9",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "1440x900",
+   "grade": "class10",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "1440x900",
+   "grade": "class11",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "1440x900",
+   "grade": "class12",
+   "catalogue": {
+    "chapterOpened": false,
+    "rows": 0,
+    "route": null,
+    "previewNotice": false,
+    "proseInDom": 0
+   },
+   "seededProgress": {
+    "rows": 0,
+    "route": null,
+    "proseInDom": 0
+   },
+   "downloadedFiles": 3,
+   "proseInDownloadedFiles": 0,
+   "pageErrors": []
+  },
+  {
+   "viewport": "1440x900",
+   "grade": "admin",
+   "adminCoverage": {
+    "reached": true,
+    "publicBanner": true,
+    "proseInDom": 0
+   },
+   "demonstrationPreview": {
+    "opened": true,
+    "notInBuildNotice": true,
+    "proseInDom": 0
+   },
+   "chapter7Preview": {
+    "opened": true,
+    "notInBuildNotice": true,
+    "proseInDom": 0
+   },
+   "pageErrors": []
+  }
+ ],
+ "problems": []
+}

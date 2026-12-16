@@ -1,0 +1,50 @@
+{
+ "scope": "Appendix 1, Appendix 2 (both OPTIONAL_ENRICHMENT) and the Supplementary Material page; read in full on 100–110 dpi renders, checkpoint 120",
+ "readBy": "page images read in full, checkpoint 120 (continuation)",
+ "files": {
+  "lemh1a1.pdf": {"renderDpi": 100, "pages": {
+   "1": {"meaning": "A.1.1 introduction (statements, converse, contrapositive from Classes IX–XI); A.1.2 what is a proof; direct proof (i) straightforward approach; Example 1 x² − 5x + 6 = 0 ⇒ x = 3 or x = 2 begins."},
+   "2": {"meaning": "Example 1 completed with justification of each step and the explanation p ⇒ r ⇒ s ⇒ … ⇒ q; Example 2 f: R → R, f(x) = 2x + 5 one-one (direct) begins.", "notation": "x₁, x₂ subscripts; ⇒ implications"},
+   "3": {"meaning": "Example 2 completed; (ii) mathematical induction (axiom for S ⊆ N); Example 3 A = [cos θ sin θ; −sin θ cos θ] ⇒ Aⁿ = [cos nθ sin nθ; −sin nθ cos nθ]: P(1), P(k).", "notation": "2×2 matrices with trigonometric entries; matrix powers Aⁿ, A¹, Aᵏ"},
+   "4": {"meaning": "Example 3 completed by matrix multiplication (cos(k + 1)θ, sin(k + 1)θ by addition formulae); (iii) proof by cases (p = r ∨ s ∨ t); Example 4 a = b cos C + c cos B in any triangle begins.", "notation": "Aᵏ⁺¹ = Aᵏ . A; ∨ for OR"},
+   "5": {"meaning": "Cases r (C acute), s (C obtuse), t (C right); Case (i) with Fig A1.1: BD = c cos B, CD = b cos C, a = BD + CD; Case (ii) with Fig A1.2: CD = −b cos C.",
+    "figures": {"Fig A1.1": "triangle A (top), B (left), C (right); D the foot of the altitude from A on BC (right-angle mark); side labels c (AB), b (AC), a (BC)",
+                "Fig A1.2": "triangle with ∠C obtuse: B, C on the base, D beyond C on BC produced (dashed), dashed altitude AD with right angle at D; side labels c, b, a"}},
+   "6": {"meaning": "Case (ii) a = BC = BD − CD = c cos B + b cos C; Case (iii) right angle at C with Fig A1.3; conclusion (r ∨ s ∨ t) ⇒ q; indirect proof: (i) contradiction; Example 5 infinitely many primes begins (N = P₁P₂…Pₖ + 1).",
+    "figures": {"Fig A1.3": "right triangle with the right angle at C (mark), B (left), A (top above C); labels c (AB), b (AC), a (BC)"},
+    "notation": "b cos 90⁰ = 0 — the superscript 0 is a degree sign"},
+   "7": {"meaning": "Example 5 completed (cases prime/composite — also uses proof by cases); (ii) contrapositive ~q ⇒ ~p; Example 6 f(x) = 2x + 5 one-one by contrapositive; Example 7 invertible ⇒ non-singular begins.", "notation": "~ for negation; ≠ chains"},
+   "8": {"meaning": "Example 7 completed: |A| = 0 ⇒ A⁻¹ = adj A/|A| does not exist; (iii) counter-example; Example 8 2^(2ⁿ) + 1 prime? (Fermat numbers): 5, 17, 257, then 2^(2⁵) + 1 = 2³² + 1 = 4294967297 = 641 × 6700417 (product checked).",
+    "notation": "NESTED EXPONENT 2^(2ⁿ) — a superscript on a superscript (read on the page; a text layer flattens it to '2 2n'); A⁻¹ inverse matrix; |A| determinant bars; adj A"},
+   "9": {"meaning": "Example 9 counter-example: f(x) = x², g(x) = eˣ, h(x) = sin x differentiable; φ(x) = |x| continuous but not differentiable at 0 disproves 'every continuous function is differentiable'.", "notation": "|x| absolute value; φ function name"}
+  }},
+  "lemh1a2.pdf": {"renderDpi": 100, "pages": {
+   "1": {"meaning": "A.2.1 introduction; A.2.2 why mathematical modelling — list of problems (i)–(iv) (river width, shot-put angle, tower height, Sun's temperature)."},
+   "2": {"meaning": "Problems (v)–(ix); A.2.3 principles of modelling (i)–(viii)."},
+   "3": {"meaning": "Steps 1–5 of modelling; Fig A.2.1 flowchart; Example 1 height of a tower (Fig A.2.2) Steps 1–2.",
+    "figures": {"Fig A.2.1": "flowchart: Physical Situation → (Introduce Physical Laws and Symbols) → Mathematical Model → (Solve) → Mathematical Solution → (Interpret) → Solution of Original Problem → Compare with Observation → 'In Good Agreement' → Accept the Model, or 'Not in Good Agreement' → Modify Hypothesis → back to Physical Situation",
+                "Fig A.2.2": "tower AB (A top, B foot); observer PQ with eye P at height h above Q; C on AB level with P; PC = l; angle of elevation α at P to A; angle of depression β at P to B (also marked at B); heights H (whole tower) and H − h (AC)"}},
+   "4": {"meaning": "Example 1: tan α = AC/PC = (H − h)/l, H = h + l tan α (1); Step 4 l unknown: tan β = h/l, l = h cot β; Example 2 firm with products P₁–P₃, raw materials R₁–R₃, clients F₁, F₂: order matrix A (2×3, rows F₁, F₂, columns P₁–P₃) and requirement matrix B (3×3) shown with bullet placeholders.",
+    "notation": "matrices with row/column labels outside the brackets and • placeholder entries (schematic, not numeric)"},
+   "5": {"meaning": "Step 3 AB (rows F, columns R) gives raw-material needs; Example 3 A = [10 15 6; 10 20 0], B = [3 4 0; 7 9 3; 5 12 7]: AB = [165 247 87; 170 220 60] (checked), needs 335, 467, 147 vs available 330, 455, 140; Remark A₁ = [9 12 6; 10 20 0]: A₁B = [141 216 78; 170 220 60] (checked).",
+    "notation": "numeric 2×3 and 3×3 matrices and their products, read entry by entry"},
+   "6": {"meaning": "A₁ needs 311, 436, 138 (checked) — within availability; Note; Query; Example 4 full use of raw materials: 3x + 7y + 5z = 330, 4x + 9y + 12z = 455, 3y + 7z = 140 written as [3 7 5; 4 9 12; 0 3 7][x; y; z] = [330; 455; 140].",
+    "notation": "matrix equation with a 3×3 coefficient matrix (the transpose of B — read on the page) and column vectors"},
+   "7": {"meaning": "Step 3 row-reduced to I[x; y; z] = [20; 35; 5]: x = 20, y = 35, z = 5 (checked in all three equations); Remark (F₁ wanted 6 of P₃); Example 5 medicines M₁, M₂: maximise Z = 8x + 7y subject to x ≤ 20000, y ≤ 40000, x + y ≤ 45000, 3x + y ≤ 66000, x, y ≥ 0; region OPQRST with vertices (0, 0), (20000, 0), (20000, 6000), (10500, 34500), (5000, 40000), (0, 40000) (intersections checked).",
+    "notation": "constraint list grouped by a right brace labelled (1) — grouping, not piecewise"},
+   "8": {"meaning": "Fig A.2.3 and Z at the six vertices: 0, 160000, 202000, 325500, 320000, 280000 — maximum ₹325500 at (10500, 34500) (all checked); Example 6 new product (cost and price) Step 1.",
+    "figures": {"Fig A.2.3": "axes X′OX, Y′OY; lines x = 20,000 (vertical), y = 40,000 (horizontal), x + y = 45,000 and 3x + y = 66,000; shaded hexagon O, P(20,000, 0), Q(20,000, 6,000), R(10,500, 34,500), S(5,000, 40,000), T(0, 40,000) — pointer labels"},
+    "findings": ["Appendix slip, folio 203: the first vertex line reads 'Z at P (0, 0) = 0' — the origin is O, not P (P is (20000, 0) on the next line). Printed labelling slip in OPTIONAL_ENRICHMENT material; recorded as ERR-55"]},
+   "9": {"meaning": "Example 6 formulation: C = a + bx (1), I = sx (2), P = (s − b)x − a (3); independent x, dependent C, I, P, parameters a, b, s; break-even x = a/(s − b)."},
+   "10": {"meaning": "Break-even interpretation; Remark dP/dx = s − b; Example 7 brine tank (1000 L, 250 g/L, inflow 200 g/L at 25 L/min): dy/dt = 5 − y/40, dy/dt + y/40 = 5 (1).", "notation": "dP/dx and dy/dt stacked Leibniz derivatives; 25(y/1000) = y/40"},
+   "11": {"meaning": "Solution y e^(t/40) = 200 e^(t/40) + C, y(t) = 200 + C e^(−t/40) (2); C = 50; y = 200 + 50e^(−t/40) (3); t = 40 logₑ(50/(y − 200)) (4); y > 200 always, 200 < y < 250 for t > 0 (checked); Limitations of modelling.",
+    "notation": "exponents t/40 and −t/40 printed as stacked fractions in superscript (read on the page); logₑ subscript base",
+    "findings": ["Appendix slip, folio 206: 'where, c is the constant of integration' — the equation uses capital C. Observation only"]},
+   "12": {"meaning": "Limitations of modelling concluded (computers, parameter choice, complex systems). Narrative."}
+  }},
+  "lemh1an.pdf#16": {"renderDpi": 110, "pages": {
+   "16": {"meaning": "SUPPLEMENTARY MATERIAL, Chapter 5, 'Theorem 5 (To be on page 129 under the heading Theorem 5)': (i) d/dx eˣ = eˣ from first principles using lim_{h→0} (eʰ − 1)/h = 1; (ii) d/dx logₑx = 1/x using lim_{h→0} logₑ(1 + h)/h = 1 with h = Δx/x. Target folio verified: Chapter 5 Theorem 5 sits on folio 129 (lemh105 p26, checkpoint-120 reading).",
+    "notation": "lim with subscript Δx → 0 and h → 0 under 'lim'; f′(x) printed with a straight prime in (ii); stacked fractions with exponent e^(x + Δx); logₑ with subscript base; nested fraction Δx/x inside log and as denominator"}
+  }}
+ }
+}

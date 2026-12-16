@@ -1,0 +1,52 @@
+[p19:22] 5.3.2 Derivatives of implicit functions
+[p19:23] Until now we have been differentiating various functions given in the form y = f (x).
+[p19:24] But it is not necessary that functions are always expressed in this form. For example,
+[p19:25] consider one of the following relationships between x and y:
+[p19:26]                              x–y–π=0
+[p19:27]                          x + sin xy – y = 0
+[p19:28]      In the first case, we can solve for y and rewrite the relationship as y = x – π. In
+[p19:29] the second case, it does not seem that there is an easy way to solve for y. Nevertheless,
+[p19:30] there is no doubt about the dependence of y on x in either of the cases. When a
+[p19:31] relationship between x and y is expressed in a way that it is easy to solve for y and
+[p19:32] write y = f (x), we say that y is given as an explicit function of x. In the latter case it
+[p20:0] is implicit that y is a function of x and we say that the relationship of the second type,
+[p20:1] above, gives function implicitly. In this subsection, we learn to differentiate implicit
+[p20:2] functions.
+[p20:3]                      dy
+[p20:4] Example 22 Find         if x – y = π.
+[p20:5]                      dx
+[p20:6] Solution One way is to solve for y and rewrite the above as
+[p20:7]                                   y=x–π
+[p20:8]                                    dy
+[p20:9] But then                               =1
+[p20:10]                                    dx
+[p20:11] Alternatively, directly differentiating the relationship w.r.t., x, we have
+[p20:12]                              d             dπ
+[p20:13]                                 ( x − y) =
+[p20:14]                              dx            dx
+[p20:15]                  dπ
+[p20:16]     Recall that       means to differentiate the constant function taking value π
+[p20:17]                  dx
+[p20:18] everywhere w.r.t., x. Thus
+[p20:19]                        d        d
+[p20:20]                           ( x) − ( y ) = 0
+[p20:21]                        dx       dx
+[p20:22] which implies that
+[p20:23]                                      dy   dx
+[p20:24]                                         =    =1
+[p20:25]                                      dx   dx
+[p20:26]                      dy
+[p20:27] Example 23 Find         , if y + sin y = cos x.
+[p20:28]                      dx
+[p20:29] Solution We differentiate the relationship directly with respect to x, i.e.,
+[p20:30]                       dy d            d
+[p20:31]                          + (sin y ) =    (cos x)
+[p20:32]                       dx dx           dx
+[p20:33] which implies using chain rule
+[p20:34]                         dy           dy
+[p20:35]                            + cos y ⋅    = – sin x
+[p20:36]                         dx           dx
+[p20:37]                                      dy       sin x
+[p20:38] This gives                              = −
+[p20:39]                                      dx     1 + cos y
+[p20:40] where                                   y ≠ (2n + 1) π

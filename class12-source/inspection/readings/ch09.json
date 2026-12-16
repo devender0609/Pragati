@@ -1,0 +1,360 @@
+{
+ "chapter": 9,
+ "file": "lemh203.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120 (continuation)",
+ "pages": {
+  "1": {
+   "meaning": "§9.1 introduction: find f with dy/dx = g(x), y = f(x) (1) — a differential equation; applications; chapter scope (first order – first degree methods); §9.2 basic concepts begin with equations (1)–(3) x² − 3x + 3 = 0, sin x + cos x = 0, x + y = 7.",
+   "decorative": [
+    "portrait: Henri Poincare (1854-1912)"
+   ],
+   "notation": {
+    "EXP": "x² − 3x + 3 = 0: square on x",
+    "PRIME": "f′(x): first derivative of f (text recalls Class XI and Chapter 5)",
+    "FRAC": "dy/dx = g(x): stacked Leibniz derivative"
+   },
+   "otherNotation": "equation number (1) is used twice on this page (for dy/dx = g(x) in §9.1 and for x² − 3x + 3 = 0 in §9.2); the numbering restarts — noted, not an erratum"
+  },
+  "2": {
+   "meaning": "Equation (4) x dy/dx + y = 0 as a differential equation; ordinary vs partial DEs; (5) 2 d²y/dx² + (dy/dx)³ = 0; Note: notation y′, y″, y‴ for dy/dx, d²y/dx², d³y/dx³ and yₙ for the nth derivative dⁿy/dxⁿ; §9.2.1 order defined; (6) dy/dx = eˣ.",
+   "notation": {
+    "PRIME": "y′ = dy/dx, y″ = d²y/dx², y‴ = d³y/dx³: one, two, three primes = derivative orders 1, 2, 3 (read on the page)",
+    "FRAC": "x dy/dx; 2 d²y/dx² + (dy/dx)³ — the cube applies to the whole first derivative, the 2 in d²y/dx² is the order; dⁿy/dxⁿ; dy/dx = eˣ"
+   },
+   "otherNotation": "SEMANTIC HAZARD: yₙ (subscript n) denotes the nth DERIVATIVE here, not the nth term of a sequence"
+  },
+  "3": {
+   "meaning": "(7) d²y/dx² + y = 0, (8) (d³y/dx³) + x²(d²y/dx²)³ = 0 — orders 1, 2, 3 for (6)–(8); §9.2.2 degree: needs a polynomial equation in derivatives; (9) d³y/dx³ + 2(d²y/dx²)² − dy/dx + y = 0, (10) (dy/dx)² + (dy/dx) − sin²y = 0, (11) dy/dx + sin(dy/dx) = 0; degrees: (6)–(9) one, (10) two, (11) undefined; Note: order and degree (if defined) are positive integers.",
+   "notation": {
+    "PRIME": "y′, y″, y‴ named as the derivatives in which the equation must be polynomial",
+    "FRAC": "d²y/dx², d³y/dx³ (order superscripts on d and on dx); (d²y/dx²)³ in (8): power 3 on the whole second derivative; (d²y/dx²)² in (9); (dy/dx)² in (10) — read on the page: the power sits outside the bracketed derivative and is the DEGREE, distinct from the order superscript inside"
+   },
+   "otherNotation": "sin²y — square on sin y, not on y"
+  },
+  "4": {
+   "meaning": "Example 1 order/degree: (i) dy/dx − cos x = 0 (1, 1); (ii) xy d²y/dx² + x(dy/dx)² − y dy/dx = 0 (2, 1); (iii) y‴ + y² + e^(y′) = 0 (3, undefined); Exercise 9.1 Q1–7.",
+   "notation": {
+    "EXP": "y², (dy/dx)², e^(y′) — the exponent of e is the derivative y′ (makes the equation non-polynomial); Q3 (ds/dt)⁴; Q6 (y‴)² + (y″)³ + (y′)⁴ + y⁵ = 0 — powers outside primed derivatives",
+    "PRIME": "y‴ (three strokes, order 3) in Example 1(iii), Q6, Q7; Q1 sin(y‴) read on a 300 dpi crop as three strokes; Q2 y′ + 5y = 0; Q7 y‴ + 2y″ + y′ = 0",
+    "FRAC": "Q1 d⁴y/dx⁴; Q3 (ds/dt)⁴ + 3s d²s/dt² = 0 (dependent variable s, independent t); Q4 (d²y/dx²)² + cos(dy/dx) = 0; Q5 d²y/dx² = cos 3x + sin 3x"
+   }
+  },
+  "5": {
+   "meaning": "Exercise 9.1 Q8–10 and MCQ Q11 (degree of (d²y/dx²)³ + (dy/dx)² + sin(dy/dx) + 1 = 0: options 3, 2, 1, not defined), Q12 (order of 2x² d²y/dx² − 3 dy/dx + y = 0); §9.3 general and particular solutions: (3) d²y/dx² + y = 0, solution curve y = φ(x) = a sin(x + b) (4), particular φ₁(x) = 2 sin(x + π/4) (5).",
+   "notation": {
+    "EXP": "Q8 y′ + y = eˣ; Q9 (y′)²; x² + 1 = 0, sin²x − cos x = 0; Q11 (d²y/dx²)³, (dy/dx)²; Q12 2x²",
+    "PRIME": "Q8 y′; Q9 y″ + (y′)² + 2y = 0; Q10 y″ + 2y′ + sin y = 0 — orders read from stroke counts",
+    "FRAC": "d²y/dx², dy/dx in Q11, Q12 and (3); b = π/4, x + π/4"
+   },
+   "otherNotation": "φ₁ subscript is a label for a particular solution; a, b ∈ R"
+  },
+  "6": {
+   "meaning": "General solution (arbitrary constants, primitive) vs particular solution; Example 2 y = e^(−3x) satisfies d²y/dx² + dy/dx − 6y = 0 (checked 9 − 3 − 6 = 0); Example 3 y = a cos x + b sin x satisfies d²y/dx² + y = 0 (derivatives computed).",
+   "notation": {
+    "FRAC": "dy/dx = −3e^(−3x), d²y/dx² = 9e^(−3x); dy/dx = −a sin x + b cos x, d²y/dx² = −a cos x − b sin x",
+    "EXP": "e^(−3x) with negative exponent −3x (whole exponent in superscript)"
+   }
+  },
+  "7": {
+   "meaning": "Example 3 completed (L.H.S. = 0); Exercise 9.2 Q1–10 verify solutions (explicit/implicit) with stated conditions, MCQ Q11 (constants in the general solution of a 4th-order DE: 0/2/3/4), Q12 (constants in a particular solution of a 3rd-order DE: 3/2/1/0); §9.4 methods for first order first degree DEs; §9.4.1 variables separable, dy/dx = F(x, y) (1).",
+   "notation": {
+    "EXP": "y = eˣ + 1; x² + 2x + C; 1 + x² under the radical (Q4); x² − y² under the radical (Q6); y² (Q7, Q9); a² − x² (Q10)",
+    "PRIME": "Q1 y″ − y′ = 0; Q2–Q7 y′; Q8 (y sin y + cos y + x) y′ = y; Q9 y²y′ + y² + 1 = 0",
+    "FRAC": "Q4 y′ = xy/(1 + x²); Q7 y′ = y²/(1 − xy) (xy ≠ 1); Q10 x + y dy/dx = 0 (y ≠ 0); d²y/dx²; dy/dx = F(x, y)"
+   },
+   "otherNotation": "radicals: Q4 y = √(1 + x²); Q6 x√(x² − y²) with domain condition (x ≠ 0 and x > y or x < −y); Q10 y = √(a² − x²), x ∈ (−a, a); Q9 tan⁻¹y inverse tangent"
+  },
+  "8": {
+   "meaning": "Variable separable form dy/dx = h(y)·g(x) (2); separate (3) when h(y) ≠ 0; integrate (4): H(y) = G(x) + C; Example 4 dy/dx = (x + 1)/(2 − y), y ≠ 2: x² + y² + 2x − 4y + C = 0, C = 2C₁ (checked).",
+   "notation": {
+    "INT": "indefinite ∫(1/h(y)) dy = ∫g(x) dx; ∫(2 − y) dy = ∫(x + 1) dx — each side integrated in its own variable",
+    "EXP": "y²/2, x²/2, x² + y²",
+    "FRAC": "dy/dx = h(y)·g(x); (1/h(y)) dy = g(x) dx — the differentials are separated (dy and dx used as separate factors); (x + 1)/(2 − y)"
+   },
+   "otherNotation": "C₁ subscript constant; C = 2C₁ renames the arbitrary constant"
+  },
+  "9": {
+   "meaning": "Example 5 dy/dx = (1 + y²)/(1 + x²): tan⁻¹y = tan⁻¹x + C; Example 6 dy/dx = −4xy², y(0) = 1: y = 1/(2x² − C), C = −1, y = 1/(2x² + 1) (checked); Example 7 statement x dy = (2x² + 1) dx (x ≠ 0) through (1, 1).",
+   "notation": {
+    "EXP": "1 + y², 1 + x², −4xy² (square on y only), dy/y², −2x², 2x² ± C",
+    "INT": "indefinite: ∫dy/(1 + y²) = ∫dx/(1 + x²); ∫dy/y² = −4∫x dx",
+    "INV": "tan⁻¹y = tan⁻¹x + C — inverse tangent of each variable",
+    "FRAC": "dy/(1 + y²) = dx/(1 + x²) (separated); dy/y² = −4x dx; −1/y; 1/(2x² − C), 1/(2x² + 1)"
+   },
+   "otherNotation": "Example 6 divides by y under 'If y ≠ 0' — the constant solution y = 0 is not discussed (not needed for the stated condition y(0) = 1)"
+  },
+  "10": {
+   "meaning": "Example 7 solved: dy = (2x + 1/x) dx, y = x² + log|x| + C, through (1, 1) gives C = 0; Example 8 slope 2x/y² through (−2, 3): y² dy = 2x dx, y³/3 = x² + C (3); footnote on Leibniz notation dy/dx treated as separable symbols (ref. Courant & John).",
+   "notation": {
+    "EXP": "2x² + 1, x², y², y³/3",
+    "INT": "indefinite: ∫dy = ∫(2x + 1/x) dx; ∫y² dy = ∫2x dx",
+    "FRAC": "dy* = ((2x² + 1)/x) dx* — the asterisks are footnote markers on dy and dx, not operators; slope 2x/y²; dy/dx = 2x/y²; y³/3"
+   },
+   "otherNotation": "log|x| absolute value; footnote author 'Fritz John Spinger – Verlog' (Springer-Verlag) — non-mathematical typo, not recorded as an erratum"
+  },
+  "11": {
+   "meaning": "Example 8 completed: C = 5, y³/3 = x² + 5 or y = (3x² + 15)^(1/3) (checked); Example 9 continuous growth at 5% p.a.: P = 1000e^(t/20), doubling time t = 20 logₑ2; Exercise 9.3 Q1 dy/dx = (1 − cos x)/(1 + cos x), Q2 dy/dx = √(4 − y²) (−2 < y < 2).",
+   "notation": {
+    "EXP": "y³, x², (3x² + 15)^(1/3) — stacked fractional exponent on the whole bracket; e^(t/20) with a stacked fraction as exponent; e^(C₁) (subscripted constant as exponent); P = Ce^(t/20)",
+    "FRAC": "dp/dt = (5/100) × P = P/20; dp/P = dt/20; t/20 + C₁; Q1 (1 − cos x)/(1 + cos x)"
+   },
+   "otherNotation": "Q2 √(4 − y²) radical over the whole difference with condition −2 < y < 2; logₑ2 subscript base e",
+   "findings": [
+    "Notation inconsistency, folio 310, Example 9: the derivative is printed dp/dt (lower-case p) while the principal is P (upper case) throughout (dp/dt = P/20, dp/P = dt/20). The intended quantity is P; printed notational slip, recorded as an observation (no change of meaning)"
+   ]
+  },
+  "12": {
+   "meaning": "Exercise 9.3 Q3–10 general solutions; Q11–14 particular solutions with conditions; Q15 curve through (0, 0) with y′ = eˣ sin x; Q16 xy dy/dx = (x + 2)(y + 2) through (1, −1); Q17–19 word problems (slope × y = x; slope twice that to (−4, −3) through (−2, 1); balloon radius 3 → 6 in 3 s).",
+   "notation": {
+    "EXP": "sec²x, sec²y, eˣ, e⁻ˣ (negative exponent), (1 + x²)(1 + y²), x⁵, y⁵, x³ + x² + x + 1, 2x² + x, x² − 1",
+    "PRIME": "Q15 y′ = eˣ sin x: first derivative",
+    "FRAC": "dy/dx in Q3, Q6, Q8, Q9, Q11–14, Q16; Q13 cos(dy/dx) = a (a ∈ R) — derivative inside cos"
+   },
+   "otherNotation": "Q9 dy/dx = sin⁻¹x inverse sine; Q3 condition (y ≠ 1)"
+  },
+  "13": {
+   "meaning": "Exercise 9.3 Q20 (r% for doubling in 10 years, logₑ2 = 0.6931), Q21 (Rs 1000 at 5% for 10 years, e^0.5 = 1.648), Q22 (bacteria 10% in 2 hours, time to double), MCQ Q23 general solution of dy/dx = e^(x + y) (options eˣ + e⁻ʸ = C, …); §9.4.2 homogeneous DEs: F₁ = y² + 2xy, F₂ = 2x − 3y, F₃ = cos(y/x), F₄ = sin x + cos y; F(λx, λy) = λⁿF(x, y) definition; F₁, F₂, F₃ of degree 2, 1, 0; F₄ not homogeneous.",
+   "notation": {
+    "EXP": "e^0.5; e^(x + y) — the exponent is the whole sum x + y; options eˣ, e⁻ʸ, e⁻ˣ, eʸ with negative exponents; y² + 2xy; λ², λ⁰, λⁿ (exponent n ∈ N)",
+    "FRAC": "dy/dx = e^(x + y); cos(y/x), cos(λy/λx) = cos(y/x)"
+   },
+   "otherNotation": "subscripts F₁…F₄ label functions; logₑ2 base-e subscript"
+  },
+  "14": {
+   "meaning": "F₁ = x² h₁(y/x) or y² h₂(x/y); F₂ = x¹ h₃(y/x) or y¹ h₄(x/y); F₃ = x⁰ h₅(y/x); F₄ ≠ xⁿ h₆(y/x), ≠ yⁿ h₇(x/y) for any n ∈ N; homogeneous of degree n iff F = xⁿ g(y/x) or yⁿ h(x/y); homogeneous DE dy/dx = F(x, y) with F of degree zero; method: dy/dx = g(y/x) (1), y = v·x (2), dy/dx = v + x dv/dx (3).",
+   "notation": {
+    "FRAC": "y²/x² + 2y/x; 1 + 2x/y; 2 − 3y/x; 2x/y − 3; arguments y/x and x/y stacked; dy/dx = v + x dv/dx — the dv/dx is a derivative of the new variable v",
+    "EXP": "x², y², x¹, y¹, x⁰ (exponents 1 and 0 printed explicitly to display the degree), xⁿ, yⁿ"
+   },
+   "otherNotation": "h₁…h₇ subscripted function names; 'homogenous' spelling as printed"
+  },
+  "15": {
+   "meaning": "Homogeneous method continued: v + x dv/dx = g(v), x dv/dx = g(v) − v (4), dv/(g(v) − v) = dx/x (5), integrate (6), replace v by y/x; Note: for dx/dy = F(x, y) use x = vy; Example 10 (x − y) dy/dx = x + 2y shown homogeneous: F(λx, λy) = λ(x + 2y)/λ(x − y) = λ⁰·f(x, y).",
+   "notation": {
+    "FRAC": "v + x dv/dx; dv/(g(v) − v) = dx/x; ∫(1/x) dx; dx/dy = F(x, y) = h(x/y) — the inverted derivative dx/dy, x as dependent variable; (x + 2y)/(x − y)",
+    "INT": "indefinite: ∫dv/(g(v) − v) = ∫(1/x) dx + C (6)"
+   },
+   "otherNotation": "exponent λ⁰ shows degree zero",
+   "findings": [
+    "Notational slip, folio 314: F(λx, λy) = … = λ⁰·f(x, y) uses lower-case f for the function defined as F(x, y) two lines earlier; observation only (meaning unaffected)"
+   ]
+  },
+  "16": {
+   "meaning": "Example 10 continued: alternatively dy/dx = (1 + 2y/x)/(1 − y/x) = g(y/x) (2); y = vx (3), dy/dx = v + x dv/dx (4); x dv/dx = (v² + v + 1)/(1 − v); separated (v − 1)/(v² + v + 1) dv = −dx/x; integrated, ½∫(2v + 1 − 3)/(v² + v + 1) dv = −log|x| + C₁.",
+   "notation": {
+    "FRAC": "compound fraction (1 + 2y/x)/(1 − y/x) — fractions inside the numerator and denominator; (1 + 2v)/(1 − v) − v = (v² + v + 1)/(1 − v); (v − 1)/(v² + v + 1) dv = −dx/x",
+    "INT": "indefinite ∫(v − 1)/(v² + v + 1) dv = −∫dx/x; ½∫(2v + 1 − 3)/(v² + v + 1) dv",
+    "EXP": "v² + v + 1"
+   },
+   "otherNotation": "log|x| absolute value; the text says 'Integrating both sides of equation (5)' but no line on this page carries the label (5) (the separated equation is unnumbered) — reference to an unprinted label, observation only"
+  },
+  "17": {
+   "meaning": "Example 10 completed: ½ log|v² + v + 1| − (3/2)(2/√3) tan⁻¹((2v + 1)/√3) = −log|x| + C₁; with v = y/x: log|x² + xy + y²| = 2√3 tan⁻¹((x + 2y)/(√3x)) + C (checked step by step); Example 11 x cos(y/x) dy/dx = y cos(y/x) + x, written as dy/dx = (y cos(y/x) + x)/(x cos(y/x)) (1).",
+   "notation": {
+    "EXP": "v² + v + 1; (v + 1/2)² + (√3/2)² — the squares apply to whole brackets; log x² (square on x inside log); y²/x²; y² + xy + x²",
+    "FRAC": "(2v + 1)/(v² + v + 1); 1/((v + 1/2)² + (√3/2)²); 2/√3; (2v + 1)/√3; (2y + x)/(√3x); (x + 2y)/(√3x); (y cos(y/x) + x)/(x cos(y/x))"
+   },
+   "otherNotation": "tan⁻¹ inverse tangent with stacked arguments; √3 over 3 only; absolute bars |v² + v + 1|, |x|, |(y²/x² + y/x + 1)x²|"
+  },
+  "18": {
+   "meaning": "Example 11: F(λx, λy) = λ⁰[F(x, y)] — homogeneous of degree zero; y = vx (2), dy/dx = v + x dv/dx (3); x dv/dx = 1/cos v; cos v dv = dx/x; ∫cos v dv = ∫(1/x) dx.",
+   "notation": {
+    "FRAC": "F(x, y) = (y cos(y/x) + x)/(x cos(y/x)); λ[y cos(y/x) + x]/λ(x cos(y/x)); dy/dx = v + x dv/dx; (v cos v + 1)/cos v − v = 1/cos v; cos v dv = dx/x",
+    "INT": "indefinite ∫cos v dv = ∫(1/x) dx"
+   },
+   "otherNotation": "λ⁰ degree-zero exponent"
+  },
+  "19": {
+   "meaning": "Example 11 completed: sin v = log|Cx|, sin(y/x) = log|Cx|; Example 12 2y e^(x/y) dx + (y − 2x e^(x/y)) dy = 0, particular solution with x = 0 when y = 1: dx/dy = (2x e^(x/y) − y)/(2y e^(x/y)) (1), F(λx, λy) = λ⁰[F(x, y)]; substitution x = vy (2), dx/dy = v + y dv/dy.",
+   "notation": {
+    "EXP": "e^(x/y): a stacked fraction x/y as the exponent of e (read on the page; the text layer scatters it)",
+    "FRAC": "dx/dy — x as the dependent variable (Note form); (2x e^(x/y) − y)/(2y e^(x/y)); v + y dv/dy"
+   },
+   "otherNotation": "log|x| + log|C| = log|Cx|; λ⁰"
+  },
+  "20": {
+   "meaning": "Example 12 completed: y dv/dy = −1/(2eᵛ), 2eᵛ dv = −dy/y, 2eᵛ = −log|y| + C, 2e^(x/y) + log|y| = C (3), C = 2 from x = 0, y = 1, particular solution 2e^(x/y) + log|y| = 2; Example 13 family with slope (x² + y²)/(2xy) is x² − y² = cx (set-up).",
+   "notation": {
+    "EXP": "eᵛ, e^(x/y), e⁰; x² + y², x² − y² = cx",
+    "INT": "indefinite ∫2eᵛ·dv = −∫dy/y",
+    "FRAC": "(2v eᵛ − 1)/(2eᵛ) − v = −1/(2eᵛ); −dy/y; (x² + y²)/(2xy); dy/dx"
+   },
+   "otherNotation": "log|y|, log|1| absolute values"
+  },
+  "21": {
+   "meaning": "Example 13 solved: dy/dx = (1 + y²/x²)/(2y/x) (1) homogeneous; y = vx; x dv/dx = (1 − v²)/(2v); 2v/(v² − 1) dv = −dx/x; log|v² − 1| = −log|x| + log|C₁|; (v² − 1)x = ±C₁; (y² − x²) = ±C₁x or x² − y² = Cx (checked).",
+   "notation": {
+    "EXP": "y²/x², 1 ± v², v² − 1, y² − x², x² − y²",
+    "INT": "indefinite ∫2v/(v² − 1) dv = −∫(1/x) dx",
+    "FRAC": "compound (1 + y²/x²)/(2y/x); v + x dv/dx = (1 + v²)/(2v); 2v/(1 − v²) dv = dx/x"
+   },
+   "otherNotation": "log|v² − 1|, log|(v² − 1)(x)|, log|C₁| absolute values; ±C₁ sign absorbed into C"
+  },
+  "22": {
+   "meaning": "Exercise 9.4 Q1–10 show homogeneous and solve; Q11–15 particular solutions (conditions y(1) = 1, y(1) = 1, y(1) = π/4, y(1) = 0, y(1) = 2); MCQ Q16 dx/dy = h(x/y) solved by substitution (A) y = vx (B) v = yx (C) x = vy (D) x = v.",
+   "notation": {
+    "EXP": "x² + xy, x² + y², x² − y², x² − 2y² + xy, e^(x/y) (Q10, stacked x/y exponent), sin²(y/x) (Q13: square on sin), xy + y², 2xy + y² − 2x²",
+    "PRIME": "Q2 y′ = (x + y)/x",
+    "FRAC": "Q5 x² dy/dx; Q8 x dy/dx − y + x sin(y/x) = 0; Q14 dy/dx − y/x + cosec(y/x) = 0; Q15 −2x² dy/dx; Q16 dx/dy = h(x/y); Q9 log(y/x); Q10 (1 − x/y)"
+   },
+   "otherNotation": "Q6 √(x² + y²) radical over the whole sum; Q7 braces { } are grouping, not piecewise; Q16 'of the from' typo for 'form' (non-mathematical)"
+  },
+  "23": {
+   "meaning": "MCQ Q17 which DE is homogeneous ((A) (4x + 6y + 5) dy − (3y + 2x + 4) dx = 0, (B) (xy) dx − (x³ + y³) dy = 0, (C) (x³ + 2y²) dx + 2xy dy = 0, (D) y² dx + (x² − xy − y²) dy = 0); §9.4.3 linear DEs dy/dx + Py = Q (P, Q constants or functions of x); examples; second form dx/dy + P₁x = Q₁ (functions of y); method: multiply (1) by g(x) to get (2).",
+   "notation": {
+    "EXP": "x³ + y³, x³ + 2y², y², x² − xy − y², eˣ, y²e⁻ʸ (negative exponent −y)",
+    "FRAC": "dy/dx + Py = Q; dy/dx + (1/x)y = eˣ; dy/dx + (y/(x log x)) = 1/x; dx/dy + P₁x = Q₁; dx/dy + x = cos y; dx/dy + (−2x)/y = y²e⁻ʸ; g(x) dy/dx + P·(g(x)) y = Q·g(x)"
+   },
+   "otherNotation": "P₁, Q₁ subscripted coefficient functions of y"
+  },
+  "24": {
+   "meaning": "Derivation of the integrating factor: require g(x) dy/dx + P g(x) y = d/dx[y·g(x)] ⇒ P g(x) = g′(x) ⇒ P = g′(x)/g(x) ⇒ ∫P dx = log(g(x)) ⇒ g(x) = e^(∫P dx) = I.F.; d/dx(y e^(∫P dx)) = Q e^(∫P dx); y·e^(∫P dx) = ∫(Q e^(∫P dx)) dx; final general-solution line.",
+   "notation": {
+    "PRIME": "g′(x): first derivative of the integrating-factor candidate",
+    "INT": "indefinite integrals ∫P dx placed as EXPONENTS of e (e^(∫P dx), e^(−∫P dx)) — read on a 250 dpi crop; ∫(g′(x)/g(x)) dx; ∫(Q·e^(∫P dx)) dx",
+    "FRAC": "d/dx[y·g(x)]; g′(x)/g(x); d/dx(y e^(∫P dx))"
+   },
+   "findings": [
+    "ERR-31: folio 323, first line — 'Choose g(x) in such a way that R.H.S. becomes a derivative of y·g(x)'; the expression required to be the derivative is the LEFT-hand side g(x) dy/dx + P·g(x) y of (2) (the same page later says 'the L.H.S. becomes the derivative'). Printed wording error",
+    "ERR-32: folio 323, final line of the derivation — printed 'y = e^(−∫P dx)·∫(Q·e^(∫P dx)) dx + C' (250 dpi crop, re-read c121 at 400 dpi): the constant C is not multiplied by e^(−∫P dx). From y·e^(∫P dx) = ∫(Q e^(∫P dx)) dx + C the general solution is y = e^(−∫P dx)[∫(Q e^(∫P dx)) dx + C]. Printed mathematical error; confirmed c121: folio 324 Step (iii) and the worked examples use y·(I.F.) = ∫(Q × I.F.) dx + C; for dy/dx + y = 1 the printed form gives y = 1 + C, a solution only when C = 0, while the integrating-factor method gives y = 1 + Ce^(−x)"
+   ],
+   "correctionC1213": {
+    "supersededFindings": [
+     "ERR-32: folio 323, final line of the derivation — printed 'y = e^(−∫P dx)·∫(Q·e^(∫P dx)) dx + C' (read on a 250 dpi crop): the constant C is not multiplied by e^(−∫P dx). From y·e^(∫P dx) = ∫(Q e^(∫P dx)) dx + C the general solution is y = e^(−∫P dx)[∫(Q e^(∫P dx)) dx + C]. Printed mathematical error (the steps on folio 324 and the worked examples use the correct form y·(I.F.) = ∫(Q × I.F.) dx + C — to be confirmed on that page)"
+    ],
+    "reasons": [
+     "c121 resolved 'to be confirmed' and added a computational counter-example"
+    ]
+   }
+  },
+  "25": {
+   "meaning": "Steps for first order linear DEs: (i) dy/dx + Py = Q, (ii) I.F. = e^(∫P dx), (iii) y(I.F.) = ∫(Q × I.F.) dx + C (correct form — the constant is on the integral side); dx/dy + P₁x = Q₁ case with x·(I.F.) = ∫(Q₁ × I.F.) dy + C; Example 14 dy/dx − y = cos x: P = −1, I.F. = e^(∫−1 dx) = e⁻ˣ; ye⁻ˣ = ∫e⁻ˣ cos x dx + C (1); I by parts begun.",
+   "notation": {
+    "INT": "e^(∫P dx) — indefinite integral as exponent; e^(∫−1 dx) = e⁻ˣ; ∫(Q × I.F.) dx + C; ∫(Q₁ × I.F.) dy + C (integration in y); ∫e⁻ˣ cos x dx; ∫(−sin x)(−e⁻ˣ) dx",
+    "FRAC": "dy/dx + Py = Q; dx/dy + P₁x = Q₁; e⁻ˣ dy/dx − e⁻ˣ y; cos x (e⁻ˣ/(−1))"
+   },
+   "findings": [
+    "ERR-33: folio 324 — for dx/dy + P₁x = Q₁ the integrating factor is printed 'I.F = e^(P₁ dy)' with no integral sign (250 dpi crop; c121 400 dpi crop and content-stream check: no glyph, outline or character code in the gap, so the omission is renderer-independent); text layer agrees 'e P1 dy'; intended e^(∫P₁ dy). Printed mathematical error",
+    "ERR-34: folio 324, Example 14 — printed '(dy/dx)(y e⁻ˣ) = e⁻ˣ cos x' (read on a 250 dpi crop); the operator should be d/dx(y e⁻ˣ). Printed notation error (dy/dx in place of the operator d/dx)",
+    "ERR-32 is local: the Steps on this folio state y(I.F.) = ∫(Q × I.F.) dx + C correctly"
+   ],
+   "correctionC1213": {
+    "supersededFindings": [
+     "ERR-33: folio 324 — for dx/dy + P₁x = Q₁ the integrating factor is printed 'I.F = e^(P₁ dy)' with no integral sign (read on a 250 dpi crop; the text layer agrees 'e P1 dy'); intended e^(∫P₁ dy). Printed mathematical error"
+    ],
+    "reasons": [
+     "c121 confirmed the integral sign is genuinely absent, not a missed glyph"
+    ]
+   }
+  },
+  "26": {
+   "meaning": "Example 14 completed: I = (sin x − cos x)e⁻ˣ/2; y = (sin x − cos x)/2 + Ceˣ; Example 15 x dy/dx + 2y = x² (x ≠ 0): P = 2/x, Q = x, I.F. = e^(∫(2/x) dx) = e^(2 log x) = e^(log x²) = x²; y·x² = ∫x³ dx + C; y = x²/4 + Cx⁻².",
+   "notation": {
+    "INT": "∫sin x e⁻ˣ dx, ∫cos x(−e⁻ˣ) dx, ∫cos x e⁻ˣ dx (cyclic by parts); e^(∫(2/x) dx) (integral with a fraction integrand as exponent); ∫(x)(x²) dx + C = ∫x³ dx + C",
+    "FRAC": "I = (sin x − cos x)e⁻ˣ/2; ((sin x − cos x)/2)e⁻ˣ + C; x dy/dx + 2y = x²; dy/dx + (2/x)y = x; P = 2/x; x²/4",
+    "EXP": "e⁻ˣ, eˣ, e^(2 log x), e^(log x²) — the exponent of e is log x² (the square on x inside the log); e^(log f(x)) = f(x); x², x³, Cx⁻² (negative exponent)"
+   },
+   "otherNotation": "the identity e^(log x²) = x² is used for x ≠ 0 (stated in the problem)"
+  },
+  "27": {
+   "meaning": "Example 16 y dx − (x + 2y²) dy = 0 written dx/dy − x/y = 2y (linear in x): P₁ = −1/y, Q₁ = 2y, I.F. = e^(∫−(1/y) dy) = e^(−log y) = e^(log(y)⁻¹) = 1/y; x/y = 2y + C, x = 2y² + Cy; Example 17 dy/dx + y cot x = 2x + x² cot x (x ≠ 0), y = 0 at x = π/2: P = cot x, I.F. = e^(∫cot x dx) = e^(log sin x) = sin x; y sin x = ∫(2x + x² cot x) sin x dx + C.",
+   "notation": {
+    "INT": "exponents e^(∫−(1/y) dy) and e^(∫cot x dx) — indefinite integrals in the exponent, integration variable y in Example 16; ∫(2y)(1/y) dy + C = ∫(2dy) + C; ∫(2x + x² cot x) sin x dx + C",
+    "FRAC": "dx/dy − x/y = 2y; P₁ = −1/y; 1/y; x·(1/y); dy/dx + y cot x; dy/dx + Py = Q",
+    "EXP": "2y², x² cot x; e^(−log y), e^(log(y)⁻¹) — negative exponent −1 on y inside the log in the exponent"
+   },
+   "otherNotation": "e^(−log y) = 1/y assumes y > 0 (not stated); Example 17's stated condition '(x ≠ 0)' — the solution divides by sin x and states '(sin x ≠ 0)' on folio 327"
+  },
+  "28": {
+   "meaning": "Example 17 completed: y sin x = x² sin x + C (1) (the ∫x² cos x dx terms cancel), C = −π²/4, y = x² − π²/(4 sin x) (sin x ≠ 0); Example 18 slope = x + xy through (0, 1): dy/dx − xy = x (1), P = −x, Q = x, I.F. = e^(∫−x dx) = e^(−x²/2).",
+   "notation": {
+    "INT": "∫2x sin x dx + ∫x² cos x dx + C; by parts sin x(2x²/2) − ∫cos x(2x²/2) dx; e^(∫−x dx) exponent",
+    "FRAC": "(2x²/2); (π/2)² sin(π/2); C = −π²/4; π²/(4 sin x); dy/dx = x + xy",
+    "EXP": "(π/2)² — square on the whole fraction π/2; π²; e^(−x²/2) — a stacked fraction −x²/2 in the exponent"
+   }
+  },
+  "29": {
+   "meaning": "Example 18 completed: y·e^(−x²/2) = ∫x e^(−x²/2) dx + C (2); t = −x²/2, I = −e^(−x²/2); y = −1 + Ce^(x²/2) (3); through (0, 1): C = 2, y = −1 + 2e^(x²/2) (checked); Exercise 9.5 Q1–8 general solutions (Q4, Q5 with 0 ≤ x < π/2; Q8 x ≠ 0).",
+   "notation": {
+    "INT": "indefinite ∫(x)(e^(−x²/2)) dx + C; −∫eᵗ dt",
+    "EXP": "e^(−x²/2) and e^(x²/2): stacked fractions as exponents (read on the page — the text layer scatters them); e⁰; Q2 e^(−2x); Q3 x²; Q5 cos²x; Q6 x² log x; Q8 (1 + x²)",
+    "FRAC": "−x²/2 = t; Q1–Q7 dy/dx; Q3 y/x; Q7 (2/x) log x; bounds π/2 in Q4–Q5"
+   }
+  },
+  "30": {
+   "meaning": "Exercise 9.5 Q9–12 (Q9 x ≠ 0, Q12 y > 0), Q13–15 particular solutions (y(π/3) = 0, y(1) = 0, y(π/2) = 2), Q16–17 curve word problems, MCQ Q18 I.F. of x dy/dx − y = 2x² (e⁻ˣ, e⁻ʸ, 1/x, x), Q19 I.F. of (1 − y²) dx/dy + yx = ay (−1 < y < 1) (1/(y² − 1), 1/√(y² − 1), 1/(1 − y²), 1/√(1 − y²)); Miscellaneous Example 19 statement y = c₁e^(ax) cos bx + c₂e^(ax) sin bx satisfies d²y/dx² − 2a dy/dx + (a² + b²)y = 0.",
+   "notation": {
+    "EXP": "y², 3y², x², (1 + x²), 2x²; e⁻ˣ, e⁻ʸ; e^(ax) with exponent ax; a² + b²",
+    "FRAC": "x dy/dx; (x + y) dy/dx = 1; (x + 3y²) dy/dx = y; (1 + x²) dy/dx + 2xy = 1/(1 + x²); dy/dx − 3y cot x = sin 2x; (1 − y²) dx/dy + yx = ay — dx/dy with x dependent; MCQ options 1/(y² − 1), 1/(1 − y²); d²y/dx² − 2a dy/dx"
+   },
+   "otherNotation": "Q19 options (B) 1/√(y² − 1) and (D) 1/√(1 − y²): radicals over the whole difference; c₁, c₂ subscripted constants"
+  },
+  "31": {
+   "meaning": "Example 19 verified: y = e^(ax)[c₁ cos bx + c₂ sin bx]; dy/dx (2); d²y/dx²; substitution gives e^(ax)[0 × sin bx + 0 × cos bx] = 0 (coefficients checked: sin terms a²c₂ − 2abc₁ − b²c₂ − 2a²c₂ + 2abc₁ + a²c₂ + b²c₂ = 0, cos terms likewise 0); Example 20 log(dy/dx) = 3x + 4y, y(0) = 0: dy/dx = e^(3x + 4y).",
+   "notation": {
+    "EXP": "e^(ax) — exponent ax; a²c₂, b²c₂, a²c₁, b²c₁ (squares on a, b, with subscripted constants); (a² + b²); e^(3x + 4y) — the whole sum in the exponent",
+    "FRAC": "dy/dx, d²y/dx² (order 2); log(dy/dx) — the derivative inside a logarithm"
+   },
+   "otherNotation": "subscripts c₁, c₂ label constants (not powers)"
+  },
+  "32": {
+   "meaning": "Example 20 completed: dy/dx = e^(3x)·e^(4y); e^(−4y) dy = e^(3x) dx; e^(−4y)/(−4) = e^(3x)/3 + C; 4e^(3x) + 3e^(−4y) + 12C = 0 (2); C = −7/12; particular 4e^(3x) + 3e^(−4y) − 7 = 0 (checked); Example 21 (x dy − y dx) y sin(y/x) = (y dx + x dy) x cos(y/x) rewritten as dy/dx = (xy cos(y/x) + y² sin(y/x))/(xy sin(y/x) − x² cos(y/x)), divided by x² (1).",
+   "notation": {
+    "EXP": "e^(3x), e^(4y), e^(−4y) (negative exponent), e^(−4y)/(−4), e^(3x)/3; x², y², y²/x²",
+    "INT": "indefinite ∫e^(−4y) dy = ∫e^(3x) dx — each in its own variable",
+    "FRAC": "dy/e^(4y) = e^(3x) dx; C = −7/12; compound fraction ((y/x) cos(y/x) + (y²/x²) sin(y/x)) / ((y/x) sin(y/x) − cos(y/x))"
+   }
+  },
+  "33": {
+   "meaning": "Example 21 solved as homogeneous: y = vx (2); x dv/dx = 2v cos v/(v sin v − cos v); ((v sin v − cos v)/(v cos v)) dv = 2dx/x; ∫tan v dv − ∫(1/v) dv = 2∫(1/x) dx; log|sec v| − log|v| = 2 log|x| + log|C₁|; sec v/(vx²) = ±C₁ (3); sec(y/x) = Cxy (checked).",
+   "notation": {
+    "INT": "indefinite ∫((v sin v − cos v)/(v cos v)) dv = 2∫(1/x) dx; ∫tan v dv − ∫(1/v) dv",
+    "FRAC": "dy/dx = g(y/x); dy/dx = v + x dv/dx; (v cos v + v² sin v)/(v sin v − cos v); 2v cos v/(v sin v − cos v); 2dx/x; sec v/(vx²); compound sec(y/x)/((y/x)(x²))"
+   },
+   "otherNotation": "log|sec v|, log|v|, log|x|, log|C₁| absolute values; C = ±C₁ (sign absorbed)"
+  },
+  "34": {
+   "meaning": "Example 22 (tan⁻¹y − x) dy = (1 + y²) dx as linear in x: dx/dy + x/(1 + y²) = tan⁻¹y/(1 + y²) (1); P₁ = 1/(1 + y²), Q₁ = tan⁻¹y/(1 + y²); I.F. = e^(∫dy/(1 + y²)) = e^(tan⁻¹y); x e^(tan⁻¹y) = ∫(tan⁻¹y/(1 + y²)) e^(tan⁻¹y) dy + C (2); t = tan⁻¹y; I = eᵗ(t − 1); x = (tan⁻¹y − 1) + Ce^(−tan⁻¹y); Miscellaneous Exercise on Chapter 9 heading and Q1 instruction.",
+   "notation": {
+    "INV": "tan⁻¹y throughout — inverse tangent (not 1/tan y); also as exponent e^(tan⁻¹y) and e^(−tan⁻¹y)",
+    "INT": "e^(∫(1/(1 + y²)) dy) — integral with a stacked integrand in the exponent (correct ∫ present here, contrast ERR-33); ∫(…)e^(tan⁻¹y) dy + C; ∫t eᵗ dt = teᵗ − ∫1·eᵗ dt",
+    "FRAC": "dx/dy + x/(1 + y²) = tan⁻¹y/(1 + y²); P₁ = 1/(1 + y²); (1/(1 + y²)) dy = dt"
+   },
+   "otherNotation": "exponents eᵗ, e^(tan⁻¹y); (1 + y²) square on y"
+  },
+  "35": {
+   "meaning": "Miscellaneous Exercise 9: Q1 order/degree of (i) d²y/dx² + 5x(dy/dx)² − 6y = log x, (ii) (dy/dx)³ − 4(dy/dx)² + 7y = sin x, (iii) d⁴y/dx⁴ − sin(d³y/dx³) = 0; Q2 verify (i)–(iv); Q3 prove x² − y² = c(x² + y²)² solves (x³ − 3xy²) dx = (y³ − 3x²y) dy; Q4 dy/dx + √((1 − y²)/(1 − x²)) = 0; Q5 (x + y + 1) = A(1 − x − y − 2xy); Q6 through (0, π/4); Q7 (1 + e^(2x)) dy + (1 + y²)eˣ dx = 0, y(0) = 1; Q8 y e^(x/y) dx = (x e^(x/y) + y²) dy (y ≠ 0).",
+   "notation": {
+    "EXP": "(dy/dx)², (dy/dx)³ — powers on whole derivatives (degree); x², eˣ, e⁻ˣ, y² log y, (x² + y²)², x³ − 3xy², y³ − 3x²y, e^(2x), e^(x/y) (stacked exponent)",
+    "FRAC": "d²y/dx², d⁴y/dx⁴, d³y/dx³ inside sin (makes (iii) non-polynomial); x d²y/dx² + 2 dy/dx; (x² + y²) dy/dx; dy/dx + (y² + y + 1)/(x² + x + 1) = 0; point (0, π/4)"
+   },
+   "otherNotation": "Q4 √((1 − y²)/(1 − x²)): one radical over the whole quotient"
+  },
+  "36": {
+   "meaning": "Miscellaneous Exercise 9 Q9 (x − y)(dx + dy) = dx − dy, y(0) = −1 (hint x − y = t); Q10 [e^(−2√x)/√x − y/√x] dx/dy = 1 (x ≠ 0); Q11 dy/dx + y cot x = 4x cosec x, y(π/2) = 0; Q12 (x + 1) dy/dx = 2e⁻ʸ − 1, y(0) = 0; MCQ Q13 (y dx − x dy)/y = 0 (xy = C, x = Cy², y = Cx, y = Cx²); Q14 general solution of dx/dy + P₁x = Q₁ (options with e^(∫P₁ dy) or e^(∫P₁ dx), multiplier x or y); Q15 eˣ dy + (y eˣ + 2x) dx = 0.",
+   "notation": {
+    "INT": "Q14 options: (A) y e^(∫P₁ dy) = ∫(Q₁e^(∫P₁ dy)) dy + C, (B) y·e^(∫P₁ dx) = ∫(Q₁e^(∫P₁ dx)) dx + C, (C) x e^(∫P₁ dy) = ∫(Q₁e^(∫P₁ dy)) dy + C, (D) x e^(∫P₁ dx) = ∫(Q₁e^(∫P₁ dx)) dx + C — integrals as exponents, read on the page; the correct option (C) carries ∫ in the exponent",
+    "FRAC": "Q10 e^(−2√x)/√x − y/√x times dx/dy (x as dependent variable); Q11 dy/dx + y cot x; Q12 (x + 1) dy/dx; Q13 (y dx − x dy)/y = 0; Q14 dx/dy + P₁x = Q₁",
+    "EXP": "Q10 e^(−2√x) — the whole −2√x is the exponent; Q12 2e⁻ʸ − 1 (negative exponent on y only); Q13 options Cy², Cx²; Q14 exponents ∫P₁ dy / ∫P₁ dx on e; Q15 eˣ dy + (y eˣ + 2x) dx, options x eʸ + x², x eʸ + y², y eˣ + x², y eʸ + x²"
+   },
+   "otherNotation": "Q10 e^(−2√x): a radical inside an exponent; √x denominators; Q12 e⁻ʸ; Q15 eˣ, e^y options"
+  },
+  "37": {
+   "meaning": "Chapter 9 Summary (DE, order, degree when polynomial, general vs particular solution, variable separable, homogeneous dy/dx = f(x, y) or dx/dy = g(x, y) with degree-zero homogeneous functions, linear dy/dx + Py = Q); Historical Note begins (Leibniz, 11 Nov 1675, ∫y dy = ½y²; separation of variables 1691).",
+   "notation": {
+    "INT": "the historical identity ∫y dy = ½y² (indefinite, constant omitted as printed in the narrative); ∫ quoted as a symbol",
+    "FRAC": "dy/dx = f(x, y), dx/dy = g(x, y), dy/dx + Py = Q; ½y²"
+   },
+   "otherNotation": "Summary describes the general solution as having 'as many arbitrary constants as the order'"
+  },
+  "38": {
+   "meaning": "Historical Note continued (James and John Bernoulli, Lagrange 1774, Poincaré; John Bernoulli's 1715 letter: x²y″ = 2y leading to parabolas, hyperbolas, cubics; qualitative analysis). Non-instructional narrative.",
+   "notation": {
+    "PRIME": "x²y″ = 2y: second derivative (two strokes) — not flagged by the detector, read on the page"
+   }
+  }
+ },
+ "uncaptionedVisuals": [],
+ "chapterFindings": []
+}

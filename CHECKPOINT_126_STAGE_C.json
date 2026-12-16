@@ -1,0 +1,84 @@
+{
+ "checkpoint": "126",
+ "stage": "C",
+ "version": "0.84.0-c12.18-relations",
+ "state": "FIRST_GREEN",
+ "what": "Complete Chapter 1 batch: C12-REL-03, C12-REL-04 and C12-REL-06 authored as drafts (REL-01/02 from Stage B); AI instructional review of the six new artifacts and the changed REL-05 artifact; exact-number consolidation PROPOSAL (no migration); REL-05 fingerprint reconciled.",
+ "base": {
+  "archive": "pragati-c12_18-stageB-relations-FIRST-GREEN.zip",
+  "sha256": "ad5d80a1a3f090ee8afadce21bf12b1e7671668421864cf254c77aa91a69d9f8",
+  "bytes": 156508593
+ },
+ "artifactsAdded": [
+  "ncert_lemh1_s1_3_one_one_lesson (C12-REL-03)",
+  "ncert_lemh1_s1_3_onto_bijective_lesson (C12-REL-04)",
+  "ncert_lemh1_s1_4_f2_invertible_lesson (C12-REL-06)"
+ ],
+ "coverage": {
+  "canonicalUnits": 86,
+  "materiallyAuthoredUnits": 11,
+  "remainingUncoveredUnits": 75,
+  "distinctArtifacts": 13,
+  "status": "11_OF_11_AUTHORIZED_UNITS_MATERIALLY_AUTHORED"
+ },
+ "aiReview": {
+  "file": "class12-source/CLASS12_RELATIONS_AI_REVIEW.c12_18.json",
+  "kind": "AI_INSTRUCTIONAL_REVIEW",
+  "totals": {
+   "artifacts": 7,
+   "objectives": 22,
+   "findings": 22,
+   "corrected": 21,
+   "openObservations": 1
+  }
+ },
+ "qa": {
+  "tsc": 0,
+  "fullSuite": {
+   "filesDiscovered": 171,
+   "filesExecuted": 171,
+   "tests": 3539,
+   "passed": 3539,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "regenerateFixedPoint": true,
+  "validateDecomposition": "valid, 86 units, 157 edges, 0 violations",
+  "decompositionMutationHarness": "21/21",
+  "mutationHarness": "ok, production untouched",
+  "adversarialDefaultBuild": {
+   "file": "qa-results/c12_18-default-build/ADVERSARIAL_DEFAULT_BUILD.final.json",
+   "allPass": true,
+   "cases": 9
+  },
+  "draftDenominator": 272,
+  "publicSafe": {
+   "defaultBuild": 0,
+   "explicitPublic": 0,
+   "class12": "class12-source/inspection/CLASS12_PILOT_PUBLIC_SAFE.json, 0 problems",
+   "previewNegativeControl": "finds the drafts; 0 problems"
+  },
+  "browser": {
+   "chrome": {
+    "runs": 65,
+    "problems": 0,
+    "browser": "headless Chrome via puppeteer"
+   },
+   ".firefox": {
+    "runs": 65,
+    "problems": 0,
+    "browser": "Playwright firefox (Linux build; not a real device)"
+   },
+   ".webkit": {
+    "runs": 65,
+    "problems": 0,
+    "browser": "Playwright webkit (Linux build; not a real device, not Safari)"
+   }
+  },
+  "allFamilyPresence": "class12-source/inspection/CLASS12_PILOT_ALL_FAMILY_PRESENCE.c12_18.txt: 0 families missing",
+  "glyphControl": "qa-results/c12_18-final/GLYPH_DETECTOR_CONTROL.txt: flags U+E123, U+F8FF, U+20D7; draws the lesson characters"
+ },
+ "hawkscan": "not run: no HAWK_API_KEY configured; no credentials requested or invented",
+ "humanReview": "none; every Class 12 artifact authored_draft; nothing published or deployed"
+}

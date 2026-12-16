@@ -1,0 +1,299 @@
+{
+ "checkpoint": "136",
+ "brief": "§11 (retain the 7 renderer mutations; add controls for the new visual families)",
+ "harness": "isolated copy /tmp/mut136/pragati (src, tools, qa-results, class12-source copied from the final c12.28 source; node_modules linked); one mutation applied at a time, the listed test files run, the file restored; one harness at a time",
+ "testFiles": {
+  "retained": [
+   "src/curriculum/__tests__/v0840C1227ContinuityLessons.test.tsx",
+   "src/curriculum/__tests__/v0840C1226ContinuityLessons.test.tsx",
+   "src/curriculum/__tests__/v0840C1228CalculusBatch2.test.tsx"
+  ],
+  "new": [
+   "src/curriculum/__tests__/v0840C1228CalculusBatch2.test.tsx"
+  ]
+ },
+ "summary": {
+  "controls": 22,
+  "retained": 7,
+  "new": 15,
+  "detected": 22,
+  "undetected": []
+ },
+ "controls": [
+  {
+   "id": "RM01",
+   "origin": "retained from c12.27 (continuity graph)",
+   "mutation": "open circle rendered filled",
+   "layer": "rendered-DOM check",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM02",
+   "origin": "retained from c12.27 (continuity graph)",
+   "mutation": "filled point rendered open",
+   "layer": "rendered-DOM check",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM03",
+   "origin": "retained from c12.27 (continuity graph)",
+   "mutation": "branches merged into one path in every polyline",
+   "layer": "rendered-DOM check",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM04",
+   "origin": "retained from c12.27 (continuity graph)",
+   "mutation": "minus sign dropped from negative ticks",
+   "layer": "rendered-DOM check",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "G3",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM05",
+   "origin": "retained from c12.27 (continuity graph)",
+   "mutation": "asymptote guides not drawn",
+   "layer": "rendered-DOM check",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "GN13",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM06",
+   "origin": "retained from c12.27 (continuity graph)",
+   "mutation": "points drawn reflected in the x-axis",
+   "layer": "rendered-DOM check",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM07",
+   "origin": "retained from c12.27 (continuity graph)",
+   "mutation": "verifier skips the point-label check",
+   "layer": "production verifier",
+   "file": "src/curriculum/continuityFigures.ts",
+   "detected": true,
+   "failingTests": [
+    "GN17"
+   ]
+  },
+  {
+   "id": "PR01",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR01: branches joined: one polyline across the gap",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G3"
+   ]
+  },
+  {
+   "id": "PR02",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR02: y axis not flipped (curve drawn upside down)",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "G3",
+    "G4",
+    "G6",
+    "N0"
+   ]
+  },
+  {
+   "id": "PR03",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR03: arrowhead points against increasing t",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "G4",
+    "N0"
+   ]
+  },
+  {
+   "id": "PR04",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR04: tangent drawn with slope sign reversed",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "G4",
+    "N0"
+   ]
+  },
+  {
+   "id": "PR05",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR05: vertical tangent drawn horizontal",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G4"
+   ]
+  },
+  {
+   "id": "PR06",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR06: tangent drawn at every marker, established or not",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "G7",
+    "N0"
+   ]
+  },
+  {
+   "id": "PR07",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR07: negative tick labels lose the minus sign",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "G3",
+    "G4",
+    "N0"
+   ]
+  },
+  {
+   "id": "PR08",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR08: marker drawn at the parameter value, not the point",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "N0"
+   ]
+  },
+  {
+   "id": "PR09",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR09: marker labels dropped",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "G4",
+    "N0"
+   ]
+  },
+  {
+   "id": "PR10",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR10: parameter range not written",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "G3",
+    "G4",
+    "N0"
+   ]
+  },
+  {
+   "id": "PR11",
+   "origin": "new at c12.28 (parametric curve)",
+   "mutation": "PR11: tangent label shows another tangent's text",
+   "layer": "renderer (parametric curve)",
+   "file": "src/features/learn/ParametricCurveFigure.tsx",
+   "detected": true,
+   "failingTests": [
+    "G1",
+    "G4",
+    "N0"
+   ]
+  },
+  {
+   "id": "MV01",
+   "origin": "new at c12.28 (mastery check)",
+   "mutation": "MV01: mastery check not rendered",
+   "layer": "renderer (mastery check)",
+   "file": "src/features/learn/LearnSectionView.tsx",
+   "detected": true,
+   "failingTests": [
+    "L5"
+   ]
+  },
+  {
+   "id": "MV02",
+   "origin": "new at c12.28 (mastery check)",
+   "mutation": "MV02: mastery reveal omits the reasoning",
+   "layer": "renderer (mastery check)",
+   "file": "src/features/learn/LearnSectionView.tsx",
+   "detected": true,
+   "failingTests": [
+    "L5"
+   ]
+  },
+  {
+   "id": "MV03",
+   "origin": "new at c12.28 (mastery check)",
+   "mutation": "MV03: only the first mastery item rendered",
+   "layer": "renderer (mastery check)",
+   "file": "src/features/learn/LearnSectionView.tsx",
+   "detected": true,
+   "failingTests": [
+    "L5"
+   ]
+  },
+  {
+   "id": "MV04",
+   "origin": "new at c12.28 (mastery check)",
+   "mutation": "MV04: mastery check shown on every lesson (empty section)",
+   "layer": "renderer (mastery check)",
+   "file": "src/features/learn/LearnSectionView.tsx",
+   "detected": true,
+   "failingTests": [
+    "L5"
+   ]
+  }
+ ],
+ "run": {
+  "retained (RM01–RM07)": "final source after the slope-label fix; ContinuityGraphFigure.tsx unchanged afterwards",
+  "new (PR01–PR11, MV01–MV04)": "final source after every correction (including the label clearance)"
+ }
+}

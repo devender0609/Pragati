@@ -1,0 +1,897 @@
+{
+ "chapter": 7,
+ "file": "lemh201.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120",
+ "pages": {
+  "1": {
+   "meaning": "§7.1 introduction: antiderivatives (primitives), indefinite integral, integration; motivating problems (function from derivative; area).",
+   "decorative": [
+    "portrait: G.W. Leibniz (1646-1716)"
+   ],
+   "notation": {
+    "PRIME": "f′ printed as f with an acute-style prime ('f ′ exists', 'given f ′'): first derivative"
+   }
+  },
+  "2": {
+   "meaning": "FTC mentioned; scope; §7.2 integration as inverse of differentiation: d/dx(sin x) = cos x, d/dx(x³/3) = x², d/dx(eˣ) = eˣ; arbitrary constant C; d/dx[F(x) + C] = f(x).",
+   "notation": {
+    "FRAC": "d/dx(x³/3) = x² — stacked fraction x³/3; d/dx F(x) = f(x), ∀x ∈ I"
+   }
+  },
+  "3": {
+   "meaning": "Family {F + C, C ∈ R}; Remark (same derivative ⇒ differ by a constant); symbol ∫f(x) dx; Notation y = ∫f(x) dx; Table 7.1.",
+   "layouts": {
+    "L-7.1": "Table 7.1 rows: ∫f(x) dx — Integral of f with respect to x; f(x) in ∫f(x) dx — Integrand; x in ∫f(x) dx — Variable of integration; Integrate — Find the integral; An integral of f — A function F such that F′(x) = f(x); Integration — The process of finding the integral; Constant of Integration — Any real number C, considered as constant function"
+   },
+   "notation": {
+    "INT": "∫f(x) dx with no limits (indefinite) and differential dx",
+    "PRIME": "df/dx = f′ = g′ − h′; f′(x) = 0 (acute-style primes)",
+    "FRAC": "df/dx, dy/dx = f(x)"
+   }
+  },
+  "4": {
+   "meaning": "Standard formulae (i)-(xi): derivatives and corresponding integrals (xⁿ, 1, cos, sin, sec², cosec², sec tan, cosec cot, sin⁻¹, −cos⁻¹, tan⁻¹, eˣ).",
+   "notation": {
+    "INT": "all indefinite: ∫xⁿ dx = x^(n+1)/(n + 1) + C, n ≠ −1; ∫dx/√(1 − x²) = sin⁻¹x + C; ∫dx/√(1 − x²) = −cos⁻¹x + C; ∫dx/(1 + x²) = tan⁻¹x + C — dx sits in the numerator",
+    "EXP": "x^(n+1), sec²x, cosec²x",
+    "FRAC": "x^(n+1)/(n + 1); 1/√(1 − x²) radical over 1 − x²; 1/(1 + x²)",
+    "INV_OBSERVED": "sin⁻¹, cos⁻¹, tan⁻¹ inverse functions"
+   }
+  },
+  "5": {
+   "meaning": "Formulae (xii) ∫(1/x) dx = log|x| + C, (xiii) ∫aˣ dx = aˣ/log a + C; Note (intervals); §7.2.1 Property (I) (d/dx ∫f = f; ∫f′ = f + C) with proof; Property (II).",
+   "notation": {
+    "INT": "indefinite ∫f(x) dx, ∫f′(x) dx; d/dx placed directly before ∫ (derivative of the integral)",
+    "PRIME": "f′(x) = d/dx f(x) (acute-style prime)",
+    "FRAC": "d/dx(log|x|) = 1/x; d/dx(aˣ/log a) = aˣ"
+   },
+   "observations": [
+    "log|x|: absolute-value bars enclose x only"
+   ]
+  },
+  "6": {
+   "meaning": "Proof of Property (II) (∫f − ∫g = C ⇒ equivalent families); Note; Property (III) ∫[f + g] = ∫f + ∫g with proof; Property (IV) statement.",
+   "notation": {
+    "INT": "indefinite integrals throughout; families {∫f(x) dx + C₁, C₁ ∈ R}",
+    "FRAC": "d/dx[∫f dx − ∫g dx] = 0 — d/dx applied to the bracketed difference"
+   }
+  },
+  "7": {
+   "meaning": "Property (IV) proof; Property (V) (linear combination of n functions); method of inspection; Example 1 (cos 2x, 3x² + 4x³) parts (i)-(ii).",
+   "notation": {
+    "INT": "∫[k₁f₁(x) + … + kₙfₙ(x)] dx = k₁∫f₁ dx + … + kₙ∫fₙ dx (subscripted k, f)",
+    "EXP": "3x² + 4x³, x³ + x⁴",
+    "FRAC": "cos 2x = (1/2) d/dx(sin 2x) = d/dx((1/2) sin 2x)"
+   }
+  },
+  "8": {
+   "meaning": "Example 1 (iii) (log|x| for x ≠ 0 from both branches); Example 2 (∫(x³ − 1)/x² dx, ∫(x^(2/3) + 1) dx, ∫(x^(3/2) + 2eˣ − 1/x) dx) parts (i)-(ii); Note (single constant).",
+   "notation": {
+    "INT": "indefinite; ∫(1/x) dx = log|x|",
+    "EXP": "x^(1+1)/(1+1), x^(−2+1)/(−2+1), x^(2/3+1)/(2/3 + 1) = (3/5)x^(5/3) — fractional and sum exponents fully superscript",
+    "FRAC": "(x³ − 1)/x² numerator x³ − 1; d/dx[log(−x)] = (1/(−x))(−1) = 1/x"
+   }
+  },
+  "9": {
+   "meaning": "Example 2 (iii) result (2/5)x^(5/2) + 2eˣ − log|x| + C; Example 3 (sin + cos; cosec(cosec + cot); (1 − sin x)/cos²x); Example 4 (F with F(0) = 3) begins.",
+   "notation": {
+    "INT": "indefinite integrals only (folio 233): every ∫ closes with the differential dx — Example 2(iii) ∫(x^(3/2) + 2eˣ − 1/x) dx split into ∫x^(3/2) dx + ∫2eˣ dx − ∫(1/x) dx; Example 3 ∫(sin x + cos x) dx, ∫cosec x(cosec x + cot x) dx, ∫(1 − sin x)/cos²x dx",
+    "EXP": "cosec²x, cos²x, sec²x, 4x³ − 6, x⁴ − 6x, x^(3/2), x^(5/2)",
+    "FRAC": "(1 − sin x)/cos²x = 1/cos²x − sin x/cos²x"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "10": {
+   "meaning": "Example 4 concluded F(x) = x⁴ − 6x + 3; Remarks (i) family, (ii) ∫e^(−x²) dx not elementary, (iii) other variables ∫y⁴ dy; Exercise 7.1 Q1-14.",
+   "notation": {
+    "INT": "indefinite with differentials dx and dy",
+    "EXP": "e^(−x²) (exponent −x², a square inside the superscript); y^(4+1)/(4 + 1) = y⁵/5; Q3 e²ˣ; Q4 (ax + b)²; Q5 sin 2x − 4e³ˣ; Q6 4e³ˣ + 1; Q8 ax² + bx + c; Q11 (x³ + 5x² − 4)/x²; Q13 (x³ − x² + x − 1)/(x − 1)",
+    "RAD_OBSERVED": "Q10 (√x − 1/√x)²; Q12 (x³ + 3x + 4)/√x; Q14 (1 − x)√x"
+   }
+  },
+  "11": {
+   "meaning": "Exercise 7.1 Q15-22 (incl. MCQs on the antiderivative of √x + 1/√x and on f with f(2) = 0); §7.3 methods of integration listed; §7.3.1 substitution x = g(t) introduced.",
+   "notation": {
+    "INT": "indefinite ∫ … dx",
+    "EXP": "Q15 √x(3x² + 2x + 3); Q17 2x² − 3 sin x + 5√x; Q19 sec²x/cosec²x; Q20 (2 − 3 sin x)/cos²x; Q21 options with x^(1/3), x^(1/2), x^(3/2), x^(2/3), x²; Q22 4x³ − 3/x⁴ and options x⁴ + 1/x³ ± 129/8, x³ + 1/x⁴ ± 129/8",
+    "RAD_OBSERVED": "Q21 (√x + 1/√x)"
+   }
+  },
+  "12": {
+   "meaning": "Change of variable formula I = ∫f(g(t))g′(t) dt; Example 5 (sin mx; 2x sin(x² + 1); tan⁴√x sec²√x/√x; sin(tan⁻¹x)/(1 + x²)) parts (i)-(iii) start.",
+   "notation": {
+    "INT": "indefinite with differentials dx, dt",
+    "EXP": "tan⁴√x sec²√x — power 4 on tan, power 2 on sec, both of √x; x² + 1",
+    "INV": "sin(tan⁻¹x)/(1 + x²) — inverse tangent inside sin",
+    "PRIME": "dx/dt = g′(t), dx = g′(t) dt (acute-style prime)",
+    "FRAC": "derivative of √x is (1/2)x^(−1/2) = 1/(2√x); (1/(2√x)) dx = dt giving dx = 2t dt"
+   }
+  },
+  "13": {
+   "meaning": "Example 5 (iii) result (2/5)tan⁵√x + C, alternative tan√x = t; (iv) −cos(tan⁻¹x) + C; standard integrals (i) ∫tan x dx = log|sec x| + C, (ii) ∫cot x dx = log|sin x| + C (start).",
+   "notation": {
+    "INT": "indefinite (folio 237): differentials dt and du after substitution (2∫tan⁴t sec²t dt = 2∫u⁴ du), dx in the original integrals ∫tan⁴√x sec²√x/√x dx, ∫sin(tan⁻¹x)/(1 + x²) dx, ∫tan x dx; ∫dt/t with dt in the numerator",
+    "INV": "tan⁻¹x = t; derivative 1/(1 + x²)",
+    "FRAC": "∫−dt/t = −log|t|"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "14": {
+   "meaning": "Standard integrals (ii) concluded, (iii) ∫sec x dx = log|sec x + tan x| + C, (iv) ∫cosec x dx = log|cosec x − cot x| + C; Example 6 (sin³x cos²x; sin x/sin(x + a); 1/(1 + tan x)) part (i) start.",
+   "notation": {
+    "INT": "indefinite (folio 238): dx in ∫cot x dx, ∫sec x dx, ∫cosec x dx and Example 6 (∫sin³x cos²x dx, ∫sin x/sin(x + a) dx, ∫1/(1 + tan x) dx); dt after substitution, written in the numerator of ∫dt/t",
+    "FRAC": "sec x(sec x + tan x)/(sec x + tan x); −log|(cosec²x − cot²x)/(cosec x − cot x)| — bars enclose the whole fraction"
+   },
+   "observations": [
+    "derivation (iv) writes 'Put cosec x + cot x = t so that −cosec x(cosec x + cot x) dx = dt' — correct since d/dx(cosec x + cot x) = −cosec x cot x − cosec²x"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "15": {
+   "meaning": "Example 6 (i) result −(1/3)cos³x + (1/5)cos⁵x + C; (ii) x cos a − sin a log|sin(x + a)| + C; (iii) begins with (1/2)∫dx + (1/2)∫(cos x − sin x)/(cos x + sin x) dx.",
+   "notation": {
+    "INT": "indefinite (folio 239): dt after t = cos x (−∫(1 − t²)t² dt) and t = x + a (∫sin(t − a)/sin t dt, cos a∫dt − sin a∫cot t dt); dx in ∫sin x/sin(x + a) dx and ∫dx/(1 + tan x) (dx in the numerator); constants C₁ combined into C",
+    "EXP_OBSERVED": "(1 − t²)t², t³/3 − t⁵/5, cos³x, cos⁵x"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite; constants C₁ combined into C"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "16": {
+   "meaning": "Example 6 (iii) concluded: x/2 + (1/2)log|cos x + sin x| + C; Exercise 7.2 Q1-20.",
+   "notation": {
+    "INT": "indefinite (folio 240): I = ∫(cos x − sin x)/(cos x + sin x) dx, then ∫dt/t after t = cos x + sin x; ∫dx/(1 + tan x) with dx in the numerator; constants C₁, C₂ combined into C",
+    "EXP": "Q1 2x/(1 + x²); Q2 (log x)²/x; Q8 x√(1 + 2x²); Q9 (4x + 2)√(x² + x + 1); Q12 (x³ − 1)^(1/3) x⁵; Q13 x²/(2 + 3x³)³; Q14 1/(x(log x)ᵐ); Q15 x/(9 − 4x²); Q16 e^(2x+3); Q17 x/e^(x²); Q19-20 e²ˣ, e⁻²ˣ",
+    "INV_OBSERVED": "Q18 e^(tan⁻¹x)/(1 + x²) — inverse tangent in the exponent",
+    "RAD_OBSERVED": "Q6 √(ax + b), Q7 x√(x + 2), Q10 1/(x − √x), Q11 x/√(x + 4)"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite; constants C₁, C₂ combined"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "17": {
+   "meaning": "Exercise 7.2 Q21-39 (incl. MCQs Q38-39); §7.3.2 integration using trigonometric identities; Example 7 statement (cos²x, sin 2x cos 3x, sin³x).",
+   "notation": {
+    "INT": "indefinite (folio 241): Exercise 7.2 Q38 ∫(10x⁹ + 10ˣ logₑ10) dx/(x¹⁰ + 10ˣ) and Q39 ∫dx/(sin²x cos²x) — dx in the numerator; Example 7 ∫cos²x dx, ∫sin 2x cos 3x dx, ∫sin³x dx",
+    "EXP": "tan²(2x − 3), sec²(7 − 4x), cos²x(1 − tan x)², (1 + cos x)², (1 + log x)², (x + log x)², 10x⁹ + 10ˣ logₑ10, x¹⁰ + 10ˣ, (10ˣ − x¹⁰)⁻¹, sin²x cos²x, cos²x, sin³x",
+    "INV": "Q23 sin⁻¹x/√(1 − x²); Q37 x³ sin(tan⁻¹x⁴)/(1 + x⁸) — tan⁻¹ of x⁴",
+    "FRAC": "Q38 ∫(10x⁹ + 10ˣ logₑ10) dx/(x¹⁰ + 10ˣ) with dx in the numerator",
+    "RAD_OBSERVED": "Q26 cos√x/√x; Q27 √(sin 2x) cos 2x; Q28 cos x/√(1 + sin x); Q34 √(tan x)/(sin x cos x)"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "18": {
+   "meaning": "Example 7 solutions (identities cos 2x = 2cos²x − 1; sin x cos y = ½[sin(x + y) + sin(x − y)]; sin 3x = 3 sin x − 4 sin³x; alternative substitution); Remark (answers equivalent).",
+   "notation": {
+    "INT": "indefinite (folio 242): dx in ∫cos²x dx, ∫(1 + cos 2x) dx split as ½∫dx + ½∫cos 2x dx, ∫sin 2x cos 3x dx, ∫sin³x dx; dt after cos x = t (−∫(1 − t²) dt)",
+    "EXP_OBSERVED": "cos²x = (1 + cos 2x)/2; sin³x = (3 sin x − sin 3x)/4; (1 − t²), t³/3, cos³x"
+   },
+   "observations": [
+    "(ii) uses sin 2x cos 3x = ½[sin 5x − sin x], i.e. sin(x − y) with x = 2x, y = 3x gives sin(−x) = −sin x (consistent with the printed minus)"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "19": {
+   "meaning": "Exercise 7.3 Q1-24 (trigonometric integrands; MCQs Q23-24); §7.4 integrals of particular functions: formula (1) ∫dx/(x² − a²) = (1/2a) log|(x − a)/(x + a)| + C.",
+   "notation": {
+    "INT": "indefinite (folio 243): Exercise 7.3 Q23 ∫(sin²x − cos²x)/(sin²x cos²x) dx, Q24 ∫eˣ(1 + x)/cos²(eˣx) dx; §7.4 formula (1) ∫dx/(x² − a²) with dx in the numerator",
+    "EXP": "sin²(2x + 5), sin³(2x + 1), sin³x cos³x, sin⁴x, cos⁴2x, tan³2x sec 2x, tan⁴x, (sin³x + cos³x)/(sin²x cos²x), (cos 2x + 2 sin²x)/cos²x, 1/(sin x cos³x), cos 2x/(cos x + sin x)², (sin²x − cos²x)/(sin²x cos²x), cos²(eˣx)",
+    "INV": "Q21 sin⁻¹(cos x)",
+    "FRAC": "formula (1) 1/(2a) times log of |(x − a)/(x + a)|: bars enclose the whole quotient"
+   },
+   "observations": [
+    "Q24 option (A) is printed '−cot(exˣ) + C' — a garbled distractor (intended −cot(xeˣ)); the correct option (B) tan(xeˣ) + C is unaffected (minor typographical)"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "20": {
+   "meaning": "Formulae (2)-(6) and proofs of (1)-(2) begin (partial fractions of 1/(x² − a²) and 1/(a² − x²)).",
+   "notation": {
+    "INT": "indefinite (folio 244): formulae (2)–(6) ∫dx/(a² − x²), ∫dx/(x² + a²), ∫dx/√(x² − a²), ∫dx/√(a² − x²), ∫dx/√(x² + a²) — dx in the numerator throughout; proof of (1) splits ∫dx/(x² − a²) into ∫dx/(x − a) − ∫dx/(x + a)",
+    "RAD": "VERIFIED ON THE PAGE: (4) ∫dx/√(x² − a²) = log|x + √(x² − a²)| + C, (5) ∫dx/√(a² − x²) = sin⁻¹(x/a) + C, (6) ∫dx/√(x² + a²) = log|x + √(x² + a²)| + C — radicals over the whole x² ∓ a²; (1)-(3) have NO radicals (x² − a², a² − x², x² + a² bare). The text layer drops every radical here (ERR-05)",
+    "EXP": "x² − a², a² − x², x² + a² squares",
+    "INV": "(3) (1/a) tan⁻¹(x/a); (5) sin⁻¹(x/a)",
+    "FRAC": "1/(x² − a²) = (1/2a)[1/(x − a) − 1/(x + a)]"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "21": {
+   "meaning": "Proof of (2) concluded; Note; proofs of (3) x = a tan θ, (4) x = a sec θ, (5) x = a sin θ, (6) x = a tan θ (start).",
+   "notation": {
+    "INT": "indefinite, differentials dx and dθ",
+    "EXP": "a sec²θ dθ / (a² tan²θ + a²); a² sec²θ − a²; a² − a² sin²θ",
+    "INV": "(1/a) tan⁻¹(x/a); sin⁻¹(x/a)",
+    "RAD": "VERIFIED: √(a² sec²θ − a²), √(x²/a² − 1), √(x² − a²), √(a² − x²), √(a² − a² sin²θ), √(x² + a²), √(a² tan²θ + a²) — radicals span the full differences/sums",
+    "FRAC": "log|x/a + √(x²/a² − 1)|; C = C₁ − log|a|"
+   }
+  },
+  "22": {
+   "meaning": "(6) concluded; derived forms (7) ∫dx/(ax² + bx + c) by completing the square, (8) ∫dx/√(ax² + bx + c), (9) ∫(px + q)/(ax² + bx + c) dx via px + q = A d/dx(ax² + bx + c) + B.",
+   "notation": {
+    "INT": "indefinite (folio 246): formula (7) ∫dx/(ax² + bx + c) reduced by x + b/(2a) = t, dx = dt to (1/a)∫dt/(t² ± k²); (8) ∫dx/√(ax² + bx + c); (9) ∫(px + q)/(ax² + bx + c) dx",
+    "EXP": "ax² + bx + c = a[(x + b/2a)² + (c/a − b²/4a²)]; c/a − b²/4a² = ±k²; t² ± k²",
+    "RAD": "VERIFIED: (8) radical over the whole ax² + bx + c; √(x²/a² + 1), √(x² + a²)",
+    "FRAC": "(1/a)∫dt/(t² ± k²)"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "23": {
+   "meaning": "(10) ∫(px + q) dx/√(ax² + bx + c); Example 8 (∫dx/(x² − 16), ∫dx/√(2x − x²)); Example 9 (i) ∫dx/(x² − 6x + 13).",
+   "notation": {
+    "INT": "indefinite (folio 247): (10) ∫(px + q) dx/√(ax² + bx + c) with dx in the numerator; Examples 8–9 ∫dx/(x² − 16), ∫dx/√(2x − x²), ∫dx/(x² − 6x + 13), ∫dx/(3x² + 13x − 10), ∫dx/√(5x² − 2x); dt after x − 1 = t and x − 3 = t (∫dt/√(1 − t²), ∫dt/(t² + 2²))",
+    "EXP": "x² − 4², (x − 1)², x² − 6x + 3² − 3² + 13 = (x − 3)² + 4, t² + 2²",
+    "INV": "sin⁻¹(t), sin⁻¹(x − 1), (1/2) tan⁻¹(t/2), (1/2) tan⁻¹((x − 3)/2)",
+    "RAD": "VERIFIED (folio 247): √(2x − x²) = √(1 − (x − 1)²), √(1 − t²), √(5x² − 2x) — radicals over the full quadratic",
+    "FRAC": "(1/8) log|(x − 4)/(x + 4)|"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "24": {
+   "meaning": "Example 9 (ii) ∫dx/(3x² + 13x − 10) by completing the square = (1/17) log|(3x − 2)/(x + 5)| + C.",
+   "notation": {
+    "INT": "indefinite (folio 248): ∫dx/(3x² + 13x − 10) reduced by x + 13/6 = t, dx = dt to (1/3)∫dt/(t² − (17/6)²)",
+    "EXP": "3[(x + 13/6)² − (17/6)²]; t² − (17/6)²",
+    "FRAC": "1/(3 × 2 × 17/6) log|(t − 17/6)/(t + 17/6)|; (6x − 4)/(6x + 30)"
+   },
+   "findings": [
+    "ERR-28: Example 9(ii), folio 248, cites '[by 7.4 (i)]' — the formulae of §7.4 are numbered (1)-(10) in Arabic numerals; intended 7.4 (1) (printed reference slip)"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "25": {
+   "meaning": "Example 9 (iii) ∫dx/√(5x² − 2x) = (1/√5) log|x − 1/5 + √(x² − 2x/5)| + C; Example 10 (i) ∫(x + 2)/(2x² + 6x + 5) dx set up with A = 1/4, B = 1/2.",
+   "notation": {
+    "INT": "indefinite (folio 249): ∫dx/√(5x² − 2x) → (1/√5)∫dt/√(t² − (1/5)²) after x − 1/5 = t; Example 10 ∫(x + 2)/(2x² + 6x + 5) dx = ¼∫(4x + 6)/(2x² + 6x + 5) dx + ½∫dx/(2x² + 6x + 5) = ¼I₁ + ½I₂ (named sub-integrals); ∫(x + 3)/√(5 − 4x − x²) dx",
+    "EXP": "5(x² − 2x/5), (x − 1/5)² − (1/5)², 2x² + 6x + 5",
+    "RAD": "VERIFIED: √(5(x² − 2x/5)), √((x − 1/5)² − (1/5)²), √(t² − (1/5)²), √(x² − 2x/5), √(5 − 4x − x²), 1/√5",
+    "FRAC": "x + 2 = A d/dx(2x² + 6x + 5) + B = A(4x + 6) + B"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite; I₁, I₂ named sub-integrals"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "26": {
+   "meaning": "Example 10 (i) concluded: (1/4) log|2x² + 6x + 5| + (1/2) tan⁻¹(2x + 3) + C; (ii) ∫(x + 3)/√(5 − 4x − x²) dx set up with A = −1/2, B = 1.",
+   "notation": {
+    "INT": "indefinite (folio 250): I₁ = ∫dt/t after 2x² + 6x + 5 = t, (4x + 6) dx = dt; I₂ = ∫dx/(2x² + 6x + 5) = ½∫dt/(t² + (½)²) after x + 3/2 = t; dx in the result line",
+    "EXP": "2x² + 6x + 5, x² + 3x + 5/2, (x + 3/2)² + (1/2)², t² + (1/2)², 5 − 4x − x²",
+    "INV": "tan⁻¹ 2t, tan⁻¹ 2(x + 3/2) = tan⁻¹(2x + 3)",
+    "FRAC": "1/(2 × 1/2) tan⁻¹ 2t; C = C₁/4 + C₂/2"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite; I₁, I₂"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "27": {
+   "meaning": "Example 10 (ii) concluded: −√(5 − 4x − x²) + sin⁻¹((x + 2)/3) + C; Exercise 7.4 Q1-9.",
+   "notation": {
+    "INT": "indefinite (folio 251): ∫(x + 3)/√(5 − 4x − x²) dx = −½∫(−4 − 2x) dx/√(5 − 4x − x²) + ∫dx/√(5 − 4x − x²); I₁ = ∫dt/√t, I₂ = ∫dt/√(3² − t²) after x + 2 = t",
+    "EXP": "Q1 3x²/(x⁶ + 1); Q5 3x/(1 + 2x⁴); Q6 x²/(1 − x⁶); Q8 x²/√(x⁶ + a⁶); Q9 sec²x/√(tan²x + 4)",
+    "INV": "sin⁻¹(t/3), sin⁻¹((x + 2)/3)",
+    "RAD_OBSERVED": "√(5 − 4x − x²) = √(9 − (x + 2)²); ∫dt/√t = 2√t; Q2 1/√(1 + 4x²); Q3 1/√((2 − x)² + 1); Q4 1/√(9 − 25x²); Q7 (x − 1)/√(x² − 1) — radicals over full expressions"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "28": {
+   "meaning": "Exercise 7.4 Q10-25 (incl. MCQs Q24-25); §7.5 integration by partial fractions: proper/improper rational functions.",
+   "notation": {
+    "INT": "indefinite (folio 252): Exercise 7.4 Q24 ∫dx/(x² + 2x + 2), Q25 ∫dx/√(9x − 4x²) — dx in the numerator; the other items are integrands without ∫",
+    "EXP": "Q11 9x² + 6x + 5; Q18 1 + 2x + 3x²; Q22 x² − 2x − 5; Q24 x² + 2x + 2; 9x − 4x²",
+    "INV": "Q24 options x tan⁻¹(x + 1), tan⁻¹(x + 1), (x + 1)tan⁻¹x, tan⁻¹x; Q25 options (1/9, 1/2, 1/3, 1/2) sin⁻¹((9x − 8)/8 or (8x − 9)/9 or (9x − 8)/9)",
+    "FRAC": "P(x)/Q(x), Q(x) ≠ 0",
+    "RAD_OBSERVED": "Q10 √(x² + 2x + 2), Q12 √(7 − 6x − x²), Q13 √((x − 1)(x − 2)), Q14 √(8 + 3x − x²), Q15 √((x − a)(x − b)), Q16 √(2x² + x − 3), Q17 √(x² − 1), Q19 √((x − 5)(x − 4)), Q20 √(4x − x²), Q21 √(x² + 2x + 3), Q23 √(x² + 4x + 10), Q25 √(9x − 4x²)"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "29": {
+   "meaning": "Long division P/Q = T + P₁/Q; Table 7.2 of partial-fraction forms.",
+   "layouts": {
+    "L-7.2": "re-read at 120 dpi: S.No. 1 (px + q)/((x − a)(x − b)), a ≠ b → A/(x − a) + B/(x − b); 2 (px + q)/(x − a)² → A/(x − a) + B/(x − a)²; 3 (px² + qx + r)/((x − a)(x − b)(x − c)) → A/(x − a) + B/(x − b) + C/(x − c); 4 (px² + qx + r)/((x − a)²(x − b)) → A/(x − a) + B/(x − a)² + C/(x − b); 5 (px² + qx + r)/((x − a)(x² + bx + c)) → A/(x − a) + (Bx + C)/(x² + bx + c), where x² + bx + c cannot be factorised further"
+   },
+   "notation": {
+    "INT": "∫P(x)/Q(x) dx indefinite",
+    "EXP": "(x − a)², px² + qx + r, x² + bx + c"
+   }
+  },
+  "30": {
+   "meaning": "Example 11 (∫dx/((x + 1)(x + 2)) = log|(x + 1)/(x + 2)| + C) citing '[Table 7.2 (i)]'; Remark (≡ for identities); Example 12 statement (∫(x² + 1)/(x² − 5x + 6) dx, improper).",
+   "notation": {
+    "INT": "indefinite (folio 254): Example 11 ∫dx/((x + 1)(x + 2)) split into ∫dx/(x + 1) − ∫dx/(x + 2); Example 12 ∫(x² + 1)/(x² − 5x + 6) dx",
+    "EXP": "x² + 1, x² − 5x + 6",
+    "FRAC": "1/((x + 1)(x + 2)) = A/(x + 1) + B/(x + 2)"
+   },
+   "observations": [
+    "'[Table 7.2 (i)]' uses a Roman numeral for a row numbered '1.' in the table (same reference-style slip as ERR-28)"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "31": {
+   "meaning": "Example 12 (division then partial fractions: x − 5 log|x − 2| + 10 log|x − 3| + C, A = −5, B = 10); Example 13 (Table 7.2 (4): (11/4) log|(x + 1)/(x + 3)| + 5/(2(x + 1)) + C).",
+   "notation": {
+    "INT": "indefinite (folio 255): ∫(x² + 1)/(x² − 5x + 6) dx = ∫dx − 5∫dx/(x − 2) + 10∫dx/(x − 3); Example 13 ∫(3x − 2)/((x + 1)²(x + 3)) dx split into (11/4)∫dx/(x + 1) − (5/2)∫dx/(x + 1)² − (11/4)∫dx/(x + 3)",
+    "EXP": "x² + 1, x² − 5x + 6, (x + 1)², x² + 4x + 3, x² + 2x + 1 — coefficient matching verified (4A + B + 2C = 3, 3A + 3B + C = −2 hold for A = 11/4, B = −5/2, C = −11/4)"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "32": {
+   "meaning": "Example 14 (x²/((x² + 1)(x² + 4)) via y = x²: −(1/3) tan⁻¹x + (2/3) tan⁻¹(x/2) + C); Example 15 statement (substitution then partial fractions).",
+   "notation": {
+    "INT": "indefinite, differential dφ for Example 15",
+    "EXP": "x², x² + 1, x² + 4, cos²φ",
+    "INV_OBSERVED": "tan⁻¹x, tan⁻¹(x/2)"
+   }
+  },
+  "33": {
+   "meaning": "Example 15 concluded (3 log(2 − sin φ) + 4/(2 − sin φ) + C, Table 7.2 (2)); Example 16 (∫(x² + x + 1)/((x + 2)(x² + 1)) dx) begins — cites '[Table 2.2(5)]' (ERR-09, confirmed again on this render).",
+   "notation": {
+    "INT": "indefinite (folio 257): Example 15 ∫(3 sin φ − 2) cos φ/(5 − cos²φ − 4 sin φ) dφ becomes ∫(3y − 2) dy/(5 − (1 − y²) − 4y) after y = sin φ; I = 3∫dy/(y − 2) + 4∫dy/(y − 2)²; Example 16 ∫(x² + x + 1) dx/((x + 2)(x² + 1))",
+    "EXP": "5 − (1 − y²) − 4y = y² − 4y + 4 = (y − 2)², x² + x + 1, x² + 1",
+    "FRAC": "(3y − 2)/(y − 2)² = A/(y − 2) + B/(y − 2)²; Example 16 integrand printed as (x² + x + 1 dx)/((x + 2)(x² + 1)) with dx inside the numerator"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "34": {
+   "meaning": "Example 16 concluded ((3/5) log|x + 2| + (1/5) log|x² + 1| + (1/5) tan⁻¹x + C); Exercise 7.5 Q1-17.",
+   "notation": {
+    "INT": "indefinite (folio 258): ∫(x² + x + 1)/((x² + 1)(x + 2)) dx = (3/5)∫dx/(x + 2) + (1/5)∫2x/(x² + 1) dx + (1/5)∫dx/(x² + 1)",
+    "EXP": "Q2 x² − 9, Q5 x² + 3x + 2, Q6 1 − x², Q7 x² + 1, Q8 (x − 1)², Q9 x³ − x² − x + 1, Q10 x² − 1, Q11 x² − 4, Q12 x³ + x + 1, Q13 1 + x², Q14 (x + 2)², Q15 x⁴ − 1, Q16 x(xⁿ + 1) with hint x^(n−1), xⁿ = t",
+    "INV": "(1/5) tan⁻¹x"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "35": {
+   "meaning": "Exercise 7.5 Q18-23 (MCQs Q22-23); §7.6 integration by parts derived: ∫u dv/dx dx = uv − ∫v du/dx dx; u = f(x), dv/dx = g(x).",
+   "notation": {
+    "INT": "indefinite (folio 259): Exercise 7.5 Q22 ∫x dx/((x − 1)(x − 2)), Q23 ∫dx/(x(x² + 1)); §7.6 by parts ∫u(dv/dx) dx = uv − ∫v(du/dx) dx; v = ∫g(x) dx",
+    "EXP": "(x² + 1)(x² + 2)/((x² + 3)(x² + 4)); x(x⁴ − 1); log|(x − 1)²/(x − 2)| options with squares inside",
+    "PRIME": "du/dx = f′(x) (acute-style prime)",
+    "FRAC": "d/dx(uv) = u dv/dx + v du/dx"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "36": {
+   "meaning": "Parts formula ∫f g dx = f∫g dx − ∫[f′∫g dx] dx and its verbal statement; Example 17 (x cos x; wrong choice increases the power); Remarks (i) not universal (√x sin x), (ii) constant in ∫g superfluous (start).",
+   "notation": {
+    "INT": "indefinite; nested ∫[∫g(x) dx] f′(x) dx",
+    "PRIME": "f′(x) (acute-style prime) — derivative of the first function"
+   }
+  },
+  "37": {
+   "meaning": "Remark (ii) concluded (k cancels); (iii) choice of first function; Example 18 (∫log x dx = x log x − x + C); Example 19 (x eˣ); Example 20 statement (x sin⁻¹x/√(1 − x²)) and substitution t = 1 − x².",
+   "notation": {
+    "INT": "indefinite (folio 261): ∫x cos x dx, ∫(sin x + k) dx, ∫k dx; Example 18 ∫log x dx and ∫(log x·1) dx = log x∫1 dx − ∫[d/dx(log x)∫1 dx] dx; Example 19 ∫x eˣ dx; Example 20 ∫x sin⁻¹x/√(1 − x²) dx with ∫x dx/√(1 − x²) and dt = −2x dx",
+    "INV": "x sin⁻¹x/√(1 − x²): first function sin⁻¹x (inverse sine)"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "38": {
+   "meaning": "Example 20 concluded (x − √(1 − x²) sin⁻¹x + C); Example 21 (∫eˣ sin x dx = (eˣ/2)(sin x − cos x) + C, recurring integral); §7.6.1 ∫eˣ[f(x) + f′(x)] dx = eˣf(x) + C derived.",
+   "notation": {
+    "INT": "indefinite (folio 262): ∫x dx/√(1 − x²) = −½∫dt/√t; Example 21 ∫eˣ sin x dx (cyclic: ∫eˣ cos x dx gives I₁, then I recurs); §7.6.1 ∫eˣ[f(x) + f′(x)] dx = ∫eˣ f(x) dx + ∫eˣ f′(x) dx",
+    "EXP": "eˣ factors (exponent x)",
+    "INV": "sin⁻¹x = θ alternative",
+    "PRIME": "f′(x) (acute-style prime)",
+    "RAD_OBSERVED": "√(1 − x²), ∫dt/√t = −√t"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite; I, I₁ recurring"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "39": {
+   "meaning": "Result of 7.6.1; Example 22 (eˣ(tan⁻¹x + 1/(1 + x²)) → eˣ tan⁻¹x + C; (x² + 1)eˣ/(x + 1)² → ((x − 1)/(x + 1))eˣ + C); Exercise 7.6 Q1-15.",
+   "notation": {
+    "INT": "indefinite (folio 263): ∫eˣ[f(x) + f′(x)] dx = eˣ f(x) + C; Example 22 ∫eˣ(tan⁻¹x + 1/(1 + x²)) dx and ∫(x² + 1)eˣ/(x + 1)² dx — dx throughout",
+    "EXP": "x² eˣ, x² log x, (log x)², (x² + 1)/(x + 1)², (x² − 1 + 1 + 1)/(x + 1)²",
+    "INV": "tan⁻¹x, f′(x) = 1/(1 + x²); Q7 x sin⁻¹x, Q8 x tan⁻¹x, Q9 x cos⁻¹x, Q10 (sin⁻¹x)², Q11 x cos⁻¹x/√(1 − x²), Q13 tan⁻¹x",
+    "PRIME": "f′(x) = 2/(x + 1)²"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "40": {
+   "meaning": "Exercise 7.6 Q16-24 (MCQs Q23-24); §7.6.2 integrals ∫√(x² − a²) dx, ∫√(x² + a²) dx, ∫√(a² − x²) dx; derivation (i) begins.",
+   "notation": {
+    "INT": "indefinite (folio 264): Exercise 7.6 Q23 ∫x²e^(x³) dx, Q24 ∫eˣ sec x(1 + tan x) dx; §7.6.2 ∫√(x² − a²) dx, ∫√(x² + a²) dx, ∫√(a² − x²) dx, then I = x√(x² − a²) − ∫x²/√(x² − a²) dx",
+    "EXP": "Q17 xeˣ/(1 + x)²; Q20 (x − 3)eˣ/(x − 1)³; Q21 e²ˣ sin x; Q23 ∫x² e^(x³) dx with options (1/3)e^(x³), (1/3)e^(x²), (1/2)e^(x³), (1/2)e^(x²)",
+    "INV_OBSERVED": "Q22 sin⁻¹(2x/(1 + x²))",
+    "RAD": "VERIFIED (folio 264): (i) √(x² − a²), (ii) √(x² + a²), (iii) √(a² − x²) — radicals over the full difference/sum; I = x√(x² − a²) − ∫x²/√(x² − a²) dx = x√(x² − a²) − ∫(x² − a² + a²)/√(x² − a²) dx"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "41": {
+   "meaning": "§7.6.2 completion of I = ∫√(x² − a²) dx by parts; results (ii) ∫√(x² + a²) dx and (iii) ∫√(a² − x²) dx; alternative trig substitutions; Example 23 ∫√(x² + 2x + 5) dx via (x + 1)² + 4; Example 24 statement ∫√(3 − 2x − x²) dx = ∫√(4 − (x + 1)²) dx.",
+   "notation": {
+    "RAD": "every radical spans the whole quadratic: √(x² − a²), √(x² + a²), √(a² − x²), √(x² + 2x + 5), √((x + 1)² + 4), √(y² + 2²), √(3 − 2x − x²), √(4 − (x + 1)²); dx/√(x² − a²) has the radical in the denominator only",
+    "EXP": "x², a², y², (x + 1)², 2² superscripts; a²/2 coefficients",
+    "INT": "indefinite only; differentials dx and (after substitution) dy",
+    "FRAC": "x/2, a²/2, 1/2, 4/2 stacked coefficients; dx/√(x² − a²) stacked integrand"
+   }
+  },
+  "42": {
+   "meaning": "Example 24 completed: (1/2)(x + 1)√(3 − 2x − x²) + 2 sin⁻¹((x + 1)/2) + C; Exercise 7.7 Q1–9 (√ of quadratics, Q9 √(1 + x²/9)) and MCQ Q10–11.",
+   "notation": {
+    "RAD": "radicals over whole radicands: √(4 − x²), √(1 − 4x²), √(x² + 4x + 6), √(x² + 4x + 1), √(1 − 4x − x²), √(x² + 4x − 5), √(1 + 3x − x²), √(x² + 3x), √(1 + x²/9); Q11 options include 3√2 (radical over 2 only)",
+    "EXP": "x², y² and the exponent 3/2 on (1 + x²) in Q10 (B), (C) — a stacked fractional exponent",
+    "INT": "indefinite; dx, dy",
+    "INV": "sin⁻¹(y/2), sin⁻¹((x + 1)/2): inverse sine",
+    "FRAC": "(x + 1)/2 inside sin⁻¹; 1/2, 4/2, 9/2 coefficients; x²/9 under the radical in Q9"
+   }
+  },
+  "43": {
+   "meaning": "§7.7 definite integral ∫ₐᵇ f(x) dx, lower/upper limit, F(b) − F(a); §7.8.1 area function A(x) = ∫ₐˣ f(x) dx (1) with Fig 7.1; theorems stated without proof; §7.8.2 Theorem 1: A′(x) = f(x) for all x ∈ [a, b].",
+   "figures": {
+    "Fig 7.1": {
+     "labels": "axes X′OX, Y′OY with origin O; points a, x, b on the x-axis; curve labelled y = f(x) above the axis, increasing; region from a to x light-shaded and labelled A(x); region from x to b darker shade",
+     "relationship": "A(x) is the area under y = f(x) from a to x (f(x) > 0 assumed, stated in the text)"
+    }
+   },
+   "notation": {
+    "INT": "∫ₐᵇ f(x) dx with lower limit a and upper limit b printed as sub/superscripts on ∫; ∫ₐˣ f(x) dx with variable upper limit x (the same letter as the integration variable, as printed)",
+    "PRIME": "A′(x) = f(x): single prime (ERR-04 confirms the text layer's A′′ is an extraction artifact; the page shows one prime)"
+   }
+  },
+  "44": {
+   "meaning": "§7.8.3 Theorem 2: ∫ₐᵇ f(x) dx = [F(x)]ₐᵇ = F(b) − F(a); Remarks (i)–(iv) incl. continuity requirement, example ∫₋₂³ x(x² − 1)^(1/2) dx erroneous since undefined on −1 < x < 1; steps (i)–(ii) for evaluation (constant C cancels).",
+   "notation": {
+    "INT": "limits a, b; −2 and 3 on ∫₋₂³; evaluation bracket [F(x)]ₐᵇ with sub/superscript limits; indefinite ∫f(x) dx in step (i)"
+   }
+  },
+  "45": {
+   "meaning": "Example 25 (i)–(iv) statements; solutions (i) ∫₂³ x² dx = 19/3, (ii) ∫₄⁹ √x/(30 − x^(3/2))² dx via t = 30 − x^(3/2) giving 19/99 (arithmetic checked: (2/3)(1/3 − 1/22) = 19/99), (iii) set-up.",
+   "notation": {
+    "INT": "limits read on the page (folio 269): ∫₂³x² dx, ∫₄⁹√x/(30 − x^(3/2))² dx, ∫₁² x dx/((x + 1)(x + 2)), ∫₀^(π/4) sin³2t cos 2t dt — differential dt in (iv); antiderivative step with dt after 30 − x^(3/2) = t (−(2/3)∫dt/t²); F(9) − F(4) with evaluation bracket [ ]₄⁹",
+    "EXP": "x², x³, sin³ 2t, t²; fractional exponent x^(3/2) stacked inside (30 − x^(3/2))² — the outer square applies to the whole bracket",
+    "FRAC": "√x/(30 − x^(3/2))²: radical numerator, squared-bracket denominator; x dx/((x + 1)(x + 2)); x³/3; 27/3 − 8/3 = 19/3; −(3/2)√x dx = dt"
+   },
+   "otherNotation": "√x (radical over x only) in (ii), unflagged by the detector",
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "limits read on the page: ∫₂³, ∫₄⁹, ∫₁², ∫₀^(π/4); F(9) − F(4) with evaluation bracket [ ]₄⁹"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "46": {
+   "meaning": "Example 25 (iii) by partial fractions: x/((x + 1)(x + 2)) = −1/(x + 1) + 2/(x + 2), value log(32/27) (checked); (iv) ∫₀^(π/4) sin³2t cos 2t dt = 1/8 via u = sin 2t; Exercise 7.8 Q1–11 (definite integrals).",
+   "notation": {
+    "INT": "∫₀^(π/4); F(π/4) − F(0); Exercise limits ∫₋₁¹, ∫₂³, ∫₁², ∫₀^(π/4), ∫₀^(π/2), ∫₄⁵, ∫_(π/6)^(π/4) (Q8, lower π/6), ∫₀¹ (Q9, Q10), ∫₂³ (Q11); differentials dx, dt, du"
+   },
+   "otherNotation": "Q9 dx/√(1 − x²) radical over 1 − x²; Q11 dx/(x² − 1); sin⁴(π/2); log of |x + 1|, |x + 2| with absolute-value bars"
+  },
+  "47": {
+   "meaning": "Exercise 7.8 Q12–20 (definite integrals) and MCQ Q21–22; §7.9 evaluation of definite integrals by substitution: four-step procedure.",
+   "notation": {
+    "INT": "limits read: Q12 ∫₀^(π/2), Q13 ∫₂³, Q14 ∫₀¹, Q15 ∫₀¹, Q16 ∫₁², Q17 ∫₀^(π/4), Q18 ∫₀^π, Q19 ∫₀², Q20 ∫₀¹, Q21 ∫₁^(√3) (upper limit √3), Q22 ∫₀^(2/3) (upper limit the fraction 2/3); procedure ∫ₐᵇ f(x) dx",
+    "EXP": "cos²x, x², 5x², sec²x, x³, sin²(x/2), cos²(x/2), 9x²; Q15 integrand x·e^(x²) — a nested superscript (x² is the exponent of e); Q20 x·eˣ",
+    "FRAC": "x dx/(x² + 1), (2x + 3)/(5x² + 1), 5x²/(x² + 4x + 3), (6x + 3)/(x² + 4), sin(πx/4), dx/(1 + x²), dx/(4 + 9x²); MCQ options π/3, 2π/3, π/6, π/12, π/24, π/4"
+   }
+  },
+  "48": {
+   "meaning": "Note (keep the new variable and change the limits); Example 26 ∫₋₁¹ 5x⁴√(x⁵ + 1) dx = 4√2/3 by both methods (checked: (2/3)·2^(3/2) = 4√2/3); limits t: 0 → 2; Example 27 statement ∫₀¹ tan⁻¹x/(1 + x²) dx.",
+   "notation": {
+    "INT": "∫₋₁¹ (lower −1), ∫₀² after substitution, evaluation brackets [ ]₋₁¹ and [ ]₀²; ∫₀¹ in Example 27; differentials dx, dt",
+    "EXP": "x⁴, x⁵, t^(3/2), (x⁵ + 1)^(3/2), 2^(3/2), 0^(3/2), 1⁵, (−1)⁵: fractional exponent 3/2 stacked as a superscript"
+   },
+   "otherNotation": "√(x⁵ + 1) radical over the whole binomial; √t; 2√2 and 4√2/3 (radical over 2 only); tan⁻¹x inverse tangent in Example 27"
+  },
+  "49": {
+   "meaning": "Example 27 solution t = tan⁻¹x, limits 0 → π/4, value π²/32 (checked); Exercise 7.9 Q1–8 (substitution) and MCQ Q9–10 (Q10 f(x) = ∫₀ˣ t sin t dt, find f′(x)); §7.10 properties listed P₀, P₁ (incl. ∫ₐᵃ = 0), P₂.",
+   "notation": {
+    "INT": "∫₀¹, ∫₀^(π/4) with new limits, [t²/2]₀^(π/4); exercise limits ∫₀¹, ∫₀^(π/2), ∫₀², ∫₋₁¹, ∫₁², Q9 ∫_(1/3)^1 (lower limit 1/3), Q10 ∫₀ˣ (variable upper limit); properties ∫ₐᵇ f(x) dx = ∫ₐᵇ f(t) dt, = −∫ᵦᵃ, ∫ₐᶜ + ∫꜀ᵇ; differentials dx, dt, dφ",
+    "EXP": "x², t², π², cos⁵φ, cos²x, e^(2x), 2x², x³, x⁴; Q9 (x − x³)^(1/3) with stacked exponent 1/3; Q4 'Put x + 2 = t²'",
+    "PRIME": "Q10 f′(x): first derivative of the integral function",
+    "FRAC": "dt = dx/(1 + x²); π/4; π²/16, π²/32; x/(x² + 1); 2x/(1 + x²) inside sin⁻¹; sin x/(1 + cos²x); dx/(x + 4 − x²); dx/(x² + 2x + 5); (1/x − 1/(2x²)); (x − x³)^(1/3)/x⁴"
+   },
+   "otherNotation": "t = tan⁻¹x and sin⁻¹(2x/(1 + x²)) inverse trig; Q2 √(sin φ) radical over sin φ; Q4 x√(x + 2) radical over x + 2; P-subscripts P₀, P₁, P₂ are labels"
+  },
+  "50": {
+   "meaning": "Properties P₃ (a + b − x), P₄ (a − x, special case of P₃), P₅ (0 to 2a split), P₆ (2∫₀ᵃ if f(2a − x) = f(x), 0 if = −f(x)), P₇ (i) even: 2∫₀ᵃ, (ii) odd: 0; proofs of P₀, P₁, P₂ (equations (1)–(3)); proof of P₃ begun (t = a + b − x).",
+   "notation": {
+    "INT": "limits a, b; 0, a; 0, 2a; −a, a; a, c and c, b; reversed −∫ᵦᵃ; ∫ₐᵃ = 0; differentials dx and dt"
+   },
+   "findings": [
+    "§7.10 lists SEVEN properties P₀–P₇ (P₇ even/odd on [−a, a]); the section intent for 7.10 said 'P0–P6' and is corrected from this page"
+   ]
+  },
+  "51": {
+   "meaning": "Proof of P₃ completed (by P₁, P₀); proofs of P₄ (t = a − x), P₅ (split at a, t = 2a − x), P₆ (cases f(2a − x) = ±f(x)), P₇ begun (t = −x on [−a, 0]) ending at equation (1).",
+   "notation": {
+    "INT": "limits read: ∫ₐᵇ, ∫₀^(2a), ∫₀ᵃ, ∫ₐ^(2a), −∫ₐ⁰ (reversed after t = 2a − x), ∫₋ₐᵃ, ∫₋ₐ⁰, −∫ₐ⁰ f(−t) dt; differentials dx and dt change with the substitution"
+   }
+  },
+  "52": {
+   "meaning": "P₇ (i) even ⇒ 2∫₀ᵃ, (ii) odd ⇒ 0; Example 28 ∫₋₁² |x³ − x| dx = 11/4 by splitting at 0 and 1 (checked: 1/4 + 1/4 + 9/4); Example 29 ∫₋π/4^(π/4) sin²x dx via P₇(i) begun.",
+   "notation": {
+    "INT": "∫₋ₐᵃ f(x) dx = 2∫₀ᵃ f(x) dx (even) and = 0 (odd); Example 28 ∫₋₁²|x³ − x| dx split into ∫₋₁⁰, ∫₀¹, ∫₁² (x³ − x) dx; evaluation brackets [ ]₋₁⁰, [ ]₀¹, [ ]₁²; Example 29 ∫ from −π/4 to π/4 of sin²x dx (stacked fractions as limits), then 2∫₀^(π/4) sin²x dx — differential dx throughout",
+    "EXP": "x³, x⁴/4, x²/2, sin²x"
+   },
+   "otherNotation": "|x³ − x|: absolute-value bars spanning the whole cubic (sign analysis on [−1, 0], [0, 1], [1, 2] read on the page)",
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "∫₋ₐᵃ, ∫₀ᵃ; ∫₋₁², ∫₋₁⁰, ∫₀¹, ∫₁²; evaluation brackets [ ]₋₁⁰, [ ]₀¹, [ ]₁²; ∫ with lower limit −π/4 and upper π/4 (stacked fractions as limits), then ∫₀^(π/4)"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "53": {
+   "meaning": "Example 29 completed: [x − ½ sin 2x]₀^(π/4) = π/4 − 1/2; Example 30 ∫₀^π x sin x/(1 + cos²x) dx by P₄, then t = cos x, P₁, P₇: π²/4 (checked); Example 31 ∫₋₁¹ sin⁵x cos⁴x dx = 0 (odd, P₇(ii)).",
+   "notation": {
+    "INT": "∫₀^π x sin x/(1 + cos²x) dx (Example 30) with dx; after cos x = t, −sin x dx = dt: reversed ∫₁^(−1) dt/(1 + t²) then (by P₁) ∫₋₁¹ dt/(1 + t²) and π∫₀¹ dt/(1 + t²); [tan⁻¹ t]₀¹; [ ]₀^(π/4); Example 31 ∫₋₁¹ sin⁵x cos⁴x dx",
+    "EXP": "cos²x, cos²(π − x), t², π², sin⁵x, cos⁴x, sin⁵(−x), cos⁴(−x)",
+    "INV": "tan⁻¹t, tan⁻¹1, tan⁻¹0 — inverse tangent, values π/4 and 0"
+   },
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "∫₀^π; reversed ∫₁^(−1) then (by P₁) ∫₋₁¹; ∫₀¹; [tan⁻¹ t]₀¹; [ ]₀^(π/4); ∫₋₁¹ in Example 31"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "54": {
+   "meaning": "Example 32 ∫₀^(π/2) sin⁴x/(sin⁴x + cos⁴x) dx = π/4 by P₄ and adding (1), (2); Example 33 ∫_(π/6)^(π/3) dx/(1 + √tan x) = π/12 by P₃ (a + b − x = π/3 + π/6 − x).",
+   "notation": {
+    "GIF": "DETECTOR FALSE POSITIVE: the only square brackets with x are evaluation brackets [x]₀^(π/2) and [x]_(π/6)^(π/3) — the antiderivative of 1, with limits; no greatest-integer function on this page",
+    "INT": "Example 32 ∫₀^(π/2) sin⁴x/(sin⁴x + cos⁴x) dx (upper limit π/2 stacked); Example 33 ∫_(π/6)^(π/3) dx/(1 + √tan x) (both limits stacked fractions; dx in the numerator); [x]₀^(π/2) = π/2; [x]_(π/6)^(π/3) = π/3 − π/6 = π/6 — differential dx throughout",
+    "FRAC": "sin⁴x/(sin⁴x + cos⁴x); sin⁴(π/2 − x)/(sin⁴(π/2 − x) + cos⁴(π/2 − x)) = cos⁴x/(cos⁴x + sin⁴x); dx/(1 + √tan x) = √cos x dx/(√cos x + √sin x); after P₃ the radicals contain cos(π/3 + π/6 − x) and sin(π/3 + π/6 − x)"
+   },
+   "otherNotation": "radicals over tan x, cos x, sin x and over cos(π/3 + π/6 − x), sin(π/3 + π/6 − x) — each radical covers the whole function value",
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "∫₀^(π/2) (upper limit π/2 stacked); ∫_(π/6)^(π/3) (both limits stacked fractions); [x]₀^(π/2) = π/2; [x]_(π/6)^(π/3) = π/3 − π/6 = π/6"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "55": {
+   "meaning": "Example 34 ∫₀^(π/2) log sin x dx = −(π/2) log 2 via P₄, adding, log 2 add/subtract, t = 2x (limits 0 → π), P₆ since sin(π − t) = sin t.",
+   "notation": {
+    "INT": "∫₀^(π/2) throughout; after 2x = t, ∫₀^π with factor 1/2; then (2/2)∫₀^(π/2) by P₆; the 'Why?' step ∫₀^(π/2) log 2 dx = (π/2) log 2; differentials dx, dt (2dx = dt)"
+   }
+  },
+  "56": {
+   "meaning": "Exercise 7.10 Q1–19 (properties of definite integrals; Q19 show ∫₀ᵃ f g = 2∫₀ᵃ f if f(x) = f(a − x), g(x) + g(a − x) = 4) and MCQ Q20–21.",
+   "notation": {
+    "INT": "Exercise 7.10, all definite with differential dx: ∫₀^(π/2) (Q1–4, 10, 15, 21), ∫₋₅⁵ (Q5), ∫₂⁸ (Q6), ∫₀¹ (Q7), ∫₀^(π/4) (Q8), ∫₀² (Q9), ∫_(−π/2)^(π/2) (Q11, Q13, Q20: stacked −π/2 lower), ∫₀^π (Q12, Q16), ∫₀^(2π) (Q14), ∫₀ᵃ (Q17, Q19), ∫₀⁴ (Q18); Q3, Q4, Q12 carry dx in the numerator",
+    "EXP": "cos²x, cos⁵x, sin⁵x, sin²x, sin⁷x, (1 − x)ⁿ (exponent n), x³, tan⁵x; Q3 sin^(3/2)x and cos^(3/2)x — stacked fractional exponents on the function names",
+    "FRAC": "Q2 √sin x/(√sin x + √cos x); Q3 sin^(3/2)x dx/(sin^(3/2)x + cos^(3/2)x); Q4 cos⁵x dx/(sin⁵x + cos⁵x); Q12 x dx/(1 + sin x); Q15 (sin x − cos x)/(1 + sin x cos x); Q17 √x/(√x + √(a − x)); Q21 log((4 + 3 sin x)/(4 + 3 cos x)); limits −π/2, π/2 stacked"
+   },
+   "otherNotation": "radicals: Q2 √sin x/(√sin x + √cos x); Q9 x√(2 − x); Q17 √x/(√x + √(a − x)); absolute values |x + 2| (Q5), |x − 5| (Q6), |x − 1| (Q18)",
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "limits read: ∫₀^(π/2) (Q1–4, 10, 15, 21), ∫₋₅⁵ (Q5), ∫₂⁸ (Q6), ∫₀¹ (Q7), ∫₀^(π/4) (Q8), ∫₀² (Q9), ∫_(−π/2)^(π/2) (Q11, Q13, Q20: stacked −π/2 lower), ∫₀^π (Q12, Q16), ∫₀^(2π) (Q14), ∫₀ᵃ (Q17, Q19), ∫₀⁴ (Q18)"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "57": {
+   "meaning": "Miscellaneous Examples (inside §7.10's extent): Example 35 ∫cos 6x √(1 + sin 6x) dx = (1/9)(1 + sin 6x)^(3/2) + C (checked 1/6 · 2/3); Example 36 ∫(x⁴ − x)^(1/4)/x⁵ dx = (4/15)(1 − 1/x³)^(5/4) + C (checked); Example 37 x⁴/((x − 1)(x² + 1)) = (x + 1) + 1/(x³ − x² + x − 1), partial fractions A/(x − 1) + (Bx + C)/(x² + 1) set up.",
+   "notation": {
+    "EXP": "stacked fractional exponents: t^(1/2), (t)^(3/2), (1 + sin 6x)^(3/2), (x⁴ − x)^(1/4), (1 − 1/x³)^(1/4), t^(1/4), t^(5/4), (1 − 1/x³)^(5/4); negative exponent x⁻³ in '1 − 1/x³ = 1 − x⁻³ = t'; x⁴, x⁵, x³, x², (x² + 1)",
+    "INT": "indefinite only; dx, dt (dt = 6 cos 6x dx; (3/x⁴) dx = dt)",
+    "FRAC": "(x⁴ − x)^(1/4)/x⁵ = (1 − 1/x³)^(1/4)/x⁴; 1/6 × 2/3; 1/3 × 4/5; 4/15; x⁴/((x − 1)(x² + 1)); 1/(x³ − x² + x − 1); A/(x − 1) + (Bx + C)/(x² + 1)",
+    "RAD": "√(1 + sin 6x): radical over the whole binomial; no other radical on the page (the quadratic forms flagged are under no radical)"
+   }
+  },
+  "58": {
+   "meaning": "Example 37 completed: A = 1/2, B = C = −1/2; integral x²/2 + x + ½ log|x − 1| − ¼ log(x² + 1) − ½ tan⁻¹x + C; Example 38 ∫[log(log x) + 1/(log x)²] dx by parts (1)–(2).",
+   "notation": {
+    "EXP": "x², (x² + 1), x⁴, (log x)² — the square applies to log x, not to x",
+    "INT": "indefinite; dx",
+    "INV": "tan⁻¹x inverse tangent (from ∫ dx/(x² + 1))",
+    "FRAC": "1/(2(x − 1)), (1/2)·x/(x² + 1), 1/(2(x² + 1)); 1/(log x)²; dx/log x; 1/(x log x)"
+   },
+   "findings": [
+    "ERR-29: Example 37, folio 282 — after substituting (3) in (1), the left side is printed x⁴/((x − 1)(x² + x + 1)) and the final integral line is printed ∫x⁴/((x − 1)(x² + x + 1)) dx; the example (folio 281) is x⁴/((x − 1)(x² + 1)) and every other step and the answer use x² + 1. Printed mathematical error (read on a 220 dpi crop; the text layer agrees)"
+   ]
+  },
+  "59": {
+   "meaning": "Example 38 completed: x log(log x) − x/log x + C; Example 39 ∫[√cot x + √tan x] dx via tan x = t², t − 1/t = y: √2 tan⁻¹((tan x − 1)/√(2 tan x)) + C; Example 40 statement ∫ sin 2x cos 2x dx/√(9 − cos⁴(2x)).",
+   "notation": {
+    "EXP": "(log x)², sec²x, t², t⁴, (t − 1/t)², (√2)², cos⁴(2x) — the fourth power applies to cos(2x)",
+    "INT": "indefinite; dx, dt, dy (2t dt = sec²x dx; (1 + 1/t²) dt = dy)",
+    "INV": "tan⁻¹(y/√2), tan⁻¹((t − 1/t)/√2), tan⁻¹((t² − 1)/(√2 t)), tan⁻¹((tan x − 1)/√(2 tan x)): inverse tangent with stacked arguments"
+   },
+   "otherNotation": "radicals: √cot x, √tan x, √tan x (1 + cot x); √2 over 2 only; final √(2 tan x) — radical over the product 2 tan x; √(9 − cos⁴(2x)) over the whole difference"
+  },
+  "60": {
+   "meaning": "Example 40 completed: t = cos²(2x), −(1/4) sin⁻¹((1/3) cos²2x) + C; Example 41 ∫₋₁^(3/2) |x sin πx| dx split at 1 = 3/π + 1/π² (checked: 2/π + (1/π + 1/π²)); Example 42 ∫₀^π x dx/(a² cos²x + b² sin²x) via P₄ to 2I = π∫₀^π dx/(a² cos²x + b² sin²x).",
+   "notation": {
+    "INT": "∫₋₁^(3/2) (upper limit 3/2 stacked); ∫₋₁¹ and ∫₁^(3/2) after the split; evaluation brackets [ ]₋₁¹ and [ ]₁^(3/2); ∫₀^π; indefinite ∫ dt/√(9 − t²)",
+    "INV": "sin⁻¹(t/3), sin⁻¹[(1/3) cos²2x] inverse sine"
+   },
+   "otherNotation": "piecewise brace for |x sin πx|: x sin πx for −1 ≤ x ≤ 1, −x sin πx for 1 ≤ x ≤ 3/2 (two cases, both endpoints closed — the overlap at x = 1 is harmless since both give 0); absolute-value bars over x sin(πx); radical √(9 − t²)"
+  },
+  "61": {
+   "meaning": "Example 42 completed: via P₆, split at π/4, tan x = t and cot x = u: π²/(2ab) (checked: tan⁻¹(b/a) + tan⁻¹(a/b) = π/2); Miscellaneous Exercise on Chapter 7, Q1–17 (indefinite integrals; hints for Q3 x = a/t, Q5 x = t⁶).",
+   "notation": {
+    "INT": "∫₀^π, ∫₀^(π/2) (×2 by P₆), ∫₀^(π/4) + ∫_(π/4)^(π/2), ∫₀¹ dt/(a² + b²t²) − ∫₁⁰ du/(a²u² + b²), brackets [tan⁻¹(bt/a)]₀¹ and [tan⁻¹(au/b)]₁⁰",
+    "EXP": "a²cos²x + b²sin²x, sec²x, tan²x, cosec²x, cot²x, b²t², a²u², π²; Q1 x³; Q4 x²(x⁴ + 1)^(3/4); Q5 x^(1/2) + x^(1/3), x^(1/3)(1 + x^(1/6)), t⁶; Q8 e^(5 log x) − e^(4 log x) over e^(3 log x) − e^(2 log x) (whole products as exponents); Q10 sin⁸, cos⁸x, sin²x cos²x; Q12 x³/√(1 − x⁸); Q13 eˣ; Q14 (x² + 1)(x² + 4); Q15 cos³x e^(log sin x); Q16 e^(3 log x)(x⁴ + 1)⁻¹ (negative exponent); Q17 [f(ax + b)]ⁿ",
+    "INV": "tan⁻¹(bt/a), tan⁻¹(au/b), tan⁻¹(b/a), tan⁻¹(a/b)",
+    "PRIME": "Q17 f′(ax + b): first derivative of f evaluated at ax + b"
+   },
+   "otherNotation": "radicals: Q2 1/(√(x + a) + √(x + b)); Q3 x√(ax − x²); Q9 cos x/√(4 − sin²x); Q12 √(1 − x⁸)",
+   "findings": [
+    "ERR-30: Miscellaneous Exercise 7, Q10, folio 285 — numerator printed 'sin⁸ − cos⁸ x' with no argument on sin⁸ (read on a 220 dpi crop; text layer agrees 'sin 8 − cos8 x'); intended sin⁸x − cos⁸x. Printed typographical omission"
+   ]
+  },
+  "62": {
+   "meaning": "Miscellaneous Exercise 7 Q18–23 (indefinite), Q24–31 (definite), Q32–37 (prove), MCQ Q38–40.",
+   "notation": {
+    "INT": "Miscellaneous Exercise 7, all with differential dx: limits Q24 ∫_(π/2)^π, Q25 ∫₀^(π/4), Q26 ∫₀^(π/2), Q27 ∫_(π/6)^(π/3), Q28 ∫₀¹ (dx in the numerator), Q29 ∫₀^(π/4), Q30 ∫₀^(π/2), Q31 ∫₁⁴, Q32 ∫₁³ (dx in the numerator), Q33 ∫₀¹, Q34 ∫₋₁¹, Q35 ∫₀^(π/2), Q36 ∫₀^(π/4), Q37 ∫₀¹; Q38 ∫dx/(eˣ + e⁻ˣ), Q39 ∫cos 2x/(sin x + cos x)² dx indefinite",
+    "EXP": "Q18 sin³x; Q21 x² + x + 1 over (x + 1)²(x + 2); Q23 (x² + 1), x⁴; Q24 eˣ; Q25 cos⁴x + sin⁴x; Q26 cos²x, 4 sin²x; Q32 x²(x + 1); Q33 xeˣ; Q34 x¹⁷cos⁴x; Q35 sin³x; Q36 2 tan³x; Q38 eˣ + e⁻ˣ (negative exponent), e^(−x) in options; Q39 (sin x + cos x)²",
+    "INV": "Q22 tan⁻¹√((1 − x)/(1 + x)); Q30 sin 2x tan⁻¹(sin x); Q37 sin⁻¹x = π/2 − 1; Q38 options tan⁻¹(eˣ), tan⁻¹(e⁻ˣ)",
+    "FRAC": "Q24 eˣ(1 − sin x)/(1 − cos x); Q25 sin x cos x/(cos⁴x + sin⁴x); Q26 cos²x dx/(cos²x + 4 sin²x); Q27 (sin x + cos x)/√(sin 2x); Q28 dx/(√(1 + x) − √x); Q29 (sin x + cos x)/(9 + 16 sin 2x); Q32 dx/(x²(x + 1)) = 2/3 + log(2/3); Q38 dx/(eˣ + e⁻ˣ); Q39 cos 2x/(sin x + cos x)²",
+    "RAD": "Q18 1/√(sin³x sin(x + α)): radical over the whole product; Q19 √((1 − √x)/(1 + √x)) — outer radical over the quotient, inner radicals over x; Q22 √((1 − x)/(1 + x)) inside tan⁻¹; Q23 √(x² + 1); Q27 √(sin 2x); Q28 √(1 + x) − √x"
+   },
+   "otherNotation": "Q31 [|x − 1| + |x − 2| + |x − 3|]: square brackets are grouping (not greatest integer), absolute values on each term",
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "limits read: Q24 ∫_(π/2)^π, Q25 ∫₀^(π/4), Q26 ∫₀^(π/2), Q27 ∫_(π/6)^(π/3), Q28 ∫₀¹, Q29 ∫₀^(π/4), Q30 ∫₀^(π/2), Q31 ∫₁⁴, Q32 ∫₁³, Q33 ∫₀¹, Q34 ∫₋₁¹, Q35 ∫₀^(π/2), Q36 ∫₀^(π/4), Q37 ∫₀¹; Q38–39 indefinite"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "63": {
+   "meaning": "MCQ Q39 options (A) −1/(sin x + cos x) + C … (D) 1/(sin x + cos x)²; Q40 if f(a + b − x) = f(x) then ∫ₐᵇ x f(x) dx equals (A)–(D) multiples (a + b)/2, (b − a)/2 of ∫ₐᵇ; Chapter Summary begins: integration as inverse of differentiation, indefinite integral, linearity properties, standard integral (i) ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C, n ≠ −1.",
+   "notation": {
+    "INT": "∫ₐᵇ x f(x) dx in Q40 and ∫ₐᵇ f(b − x) dx, ∫ₐᵇ f(b + x) dx, ∫ₐᵇ f(x) dx in its options; indefinite integrals in the Summary (∫f(x) dx = F(x) + C, ∫[f(x) + g(x)] dx, ∫k f(x) dx, ∫xⁿ dx, ∫dx = x + C) — differential dx throughout",
+    "FRAC": "−1/(sin x + cos x); 1/(sin x + cos x)²; (a + b)/2, (b − a)/2; d/dx F(x) = f(x); xⁿ⁺¹/(n + 1)"
+   },
+   "otherNotation": "subscripted f₁, f₂, …, fₙ and k₁, k₂, …, kₙ are labels; log|sin x ± cos x| absolute values",
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "∫ₐᵇ in Q40 and all options; indefinite integrals in the summary"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "64": {
+   "meaning": "Summary: standard integrals (ii)–(xiv) incl. ∫dx/√(1 − x²) = sin⁻¹x + C = −cos⁻¹x + C, ∫dx/(1 + x²) = tan⁻¹x + C = −cot⁻¹x + C, ∫aˣ dx = aˣ/log a + C, ∫(1/x) dx = log|x| + C; partial fractions recalled (P(x)/Q(x) = T(x) + P₁(x)/Q(x)) and forms 1–2.",
+   "notation": {
+    "EXP": "sec²x, cosec²x, x² in 1 − x² and 1 + x², eˣ, aˣ, (x − a)²",
+    "INT": "indefinite throughout (Summary, folio 288): ∫cos x dx, ∫sin x dx, ∫sec²x dx, ∫cosec²x dx, ∫sec x tan x dx, ∫cosec x cot x dx, ∫dx/√(1 − x²), ∫dx/(1 + x²), ∫eˣ dx, ∫aˣ dx, ∫(1/x) dx — differential dx, written in the numerator for the dx/… forms",
+    "FRAC": "dx/√(1 − x²), dx/(1 + x²), aˣ/log a, P(x)/Q(x), P₁(x)/Q(x), (px + q)/((x − a)(x − b)) = A/(x − a) + B/(x − b), (px + q)/(x − a)² = A/(x − a) + B/(x − a)²"
+   },
+   "otherNotation": "radicals √(1 − x²) in (viii), (ix); inverse trig sin⁻¹, cos⁻¹, tan⁻¹, cot⁻¹ in (viii)–(xi) — the summary records both antiderivative forms differing by a constant",
+   "findings": [
+    "Imprecision, not recorded as an erratum: folio 288 says division is used 'if degree of P(x) is greater than the degree of Q(x)'; an improper rational function also includes equal degree. Authoring note: state 'greater than or equal to'"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite throughout"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "65": {
+   "meaning": "Summary continued: partial-fraction forms 3–5 (with x² + bx + c irreducible); integration by substitution: ∫tan, cot, sec, cosec; integrals of special functions (i)–(vi).",
+   "notation": {
+    "EXP": "px² + qx + r, (x − a)², x² + bx + c, x² − a², a² − x², x² + a²",
+    "INT": "indefinite throughout (Summary, folio 289): ∫tan x dx, ∫cot x dx, ∫sec x dx, ∫cosec x dx; special integrals ∫dx/(x² − a²), ∫dx/(a² − x²), ∫dx/(x² + a²), ∫dx/√(x² − a²), ∫dx/√(a² − x²), ∫dx/√(x² + a²) with dx in the numerator",
+    "FRAC": "(px² + qx + r)/((x − a)(x − b)(x − c)) = A/(x − a) + B/(x − b) + C/(x − c); …/((x − a)²(x − b)); …/((x − a)(x² + bx + c)) = A/(x − a) + (Bx + C)/(x² + bx + c); (1/2a) log|(x − a)/(x + a)|, (1/2a) log|(a + x)/(a − x)|, (1/a) tan⁻¹(x/a)",
+    "RAD": "special integrals (iv) dx/√(x² − a²) = log|x + √(x² − a²)| + C, (v) dx/√(a² − x²) = sin⁻¹(x/a) + C, (vi) dx/√(x² + a²) = log|x + √(x² + a²)| + C — radicals over the whole quadratic; (i)–(iii) have NO radical (bare x² − a², a² − x², x² + a²)"
+   },
+   "otherNotation": "absolute values |sec x|, |sin x|, |sec x + tan x|, |cosec x − cot x|, |(x − a)/(x + a)|",
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "indefinite throughout"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  },
+  "66": {
+   "meaning": "Summary: integration by parts formula (first × ∫second − ∫[d/dx first · ∫second]); ∫eˣ[f(x) + f′(x)] dx = eˣ f(x) + C; special types (i)–(iii) √(x² ∓ a²), √(a² − x²); (iv) dx/(ax² + bx + c), dx/√(ax² + bx + c) by completing the square; (v) (px + q) numerators via A d/dx(ax² + bx + c) + B; area definition begins.",
+   "notation": {
+    "EXP": "eˣ; x² − a², x² + a², a² − x², a²/2; ax² + bx + c; (x + b/2a)², b²/4a²",
+    "INT": "indefinite; one definite ∫ₐᵇ f(x) dx (area definition, limits a, b)",
+    "PRIME": "f′(x) in ∫eˣ[f(x) + f′(x)] dx — first derivative",
+    "RAD": "(i) ∫√(x² − a²) dx = (x/2)√(x² − a²) − (a²/2) log|x + √(x² − a²)| + C; (ii) ∫√(x² + a²) dx = (x/2)√(x² + a²) + (a²/2) log|x + √(x² + a²)| + C; (iii) ∫√(a² − x²) dx = (x/2)√(a² − x²) + (a²/2) sin⁻¹(x/a) + C; (iv)–(v) √(ax² + bx + c) in denominators; each radical spans the whole quadratic",
+    "FRAC": "d/dx f₁(x) inside the bracket; x/2, a²/2; dx/(ax² + bx + c); (px + q) dx/(ax² + bx + c); a[x² + (b/a)x + c/a] = a[(x + b/2a)² + (c/a − b²/4a²)]"
+   }
+  },
+  "67": {
+   "meaning": "Summary ends: area function A(x) = ∫ₐˣ f(x) dx; first FTC A′(x) = f(x) for all x ∈ [a, b]; second FTC ∫ₐᵇ f(x) dx = [F(x) + C]ₐᵇ = F(b) − F(a); limits of integration named.",
+   "notation": {
+    "INT": "∫ₐˣ f(x) dx (variable upper limit, area function A(x)), ∫ₐᵇ f(x) dx = [F(x) + C]ₐᵇ = F(b) − F(a) (Summary, folio 291) — differential dx",
+    "PRIME": "A′(x) = f(x): single prime",
+    "FRAC": "d/dx F(x) = f(x): stacked Leibniz operator"
+   },
+   "findings": [
+    "Summary folio 291 defines A(x) 'for all x ≥ a' while the theorem is stated on [a, b]; consistent with §7.8.1 within [a, b]; no erratum recorded"
+   ],
+   "correctionC1213": {
+    "supersededNotation": {
+     "INT": "∫ₐˣ (variable upper limit), ∫ₐᵇ; evaluation bracket [F(x) + C]ₐᵇ"
+    },
+    "reasons": [
+     "c121 evidence contract: the INT reading did not state the family semantics (bounds/definiteness and differential, or the account of a false positive); page re-rendered (~108 dpi) and re-read"
+    ]
+   }
+  }
+ },
+ "uncaptionedVisuals": [],
+ "chapterFindings": []
+}

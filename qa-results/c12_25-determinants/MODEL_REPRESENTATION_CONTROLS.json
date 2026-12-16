@@ -1,0 +1,20 @@
+{
+ "generatedBy": "v0840C1225Lessons N0–N3",
+ "controls": [
+  {
+   "control": "caption omits the matrix identity",
+   "detected": true,
+   "layer": "model test C3/N1"
+  },
+  {
+   "control": "incorrect inverse name (P for P⁻¹)",
+   "detected": true,
+   "layer": "model test N2 (and C1224 B8)"
+  },
+  {
+   "control": "wrong matrix identity in a caption that keeps the letter",
+   "detected": false,
+   "layer": "not detected automatically — needs instructional review or screenshot reading"
+  }
+ ]
+}

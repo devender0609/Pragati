@@ -1,0 +1,72 @@
+[p15:17]                      Miscellaneous Exercise on Chapter 1
+[p15:18]                                                                                    x
+[p15:19]   1. Show that the function f : R → {x ∈ R : – 1 < x < 1} defined by f ( x ) =            ,
+[p15:20]                                                                                  1+ | x |
+[p15:21]       x ∈ R is one one and onto function.
+[p15:22]   2. Show that the function f : R → R given by f (x) = x3 is injective.
+[p15:23]   3. Given a non empty set X, consider P(X) which is the set of all subsets of X.
+[p15:24]      Define the relation R in P(X) as follows:
+[p15:25]      For subsets A, B in P(X), ARB if and only if A ⊂ B. Is R an equivalence relation
+[p15:26]      on P(X)? Justify your answer.
+[p15:27]   4. Find the number of all onto functions from the set {1, 2, 3,......, n} to itself.
+[p15:28]   5. Let A = {– 1, 0, 1, 2}, B = {– 4, – 2, 0, 2} and f, g : A → B be functions defined
+[p15:29]                                                   1
+[p15:30]       by f (x) = x2 – x, x ∈ A and g ( x) = 2 x −    − 1, x ∈ A. Are f and g equal?
+[p15:31]                                                   2
+[p15:32]       Justify your answer. (Hint: One may note that two functions f : A → B and
+[p15:33]       g : A → B such that f (a) = g (a) ∀ a ∈ A, are called equal functions).
+[p16:0]   6. Let A = {1, 2, 3}. Then number of relations containing (1, 2) and (1, 3) which are
+[p16:1]      reflexive and symmetric but not transitive is
+[p16:2]      (A) 1               (B) 2               (C) 3              (D) 4
+[p16:3]   7. Let A = {1, 2, 3}. Then number of equivalence relations containing (1, 2) is
+[p16:4]      (A) 1               (B) 2               (C) 3              (D) 4
+[p16:5]                                       Summary
+[p16:6] In this chapter, we studied different types of relations and equivalence relation,
+[p16:7] composition of functions, invertible functions and binary operations. The main features
+[p16:8] of this chapter are as follows:
+[p16:9]   ® Empty relation is the relation R in X given by R = φ ⊂ X × X.
+[p16:10]   ® Universal relation is the relation R in X given by R = X × X.
+[p16:11]   ® Reflexive relation R in X is a relation with (a, a) ∈ R ∀ a ∈ X.
+[p16:12]   ® Symmetric relation R in X is a relation satisfying (a, b) ∈ R implies (b, a) ∈ R.
+[p16:13]   ® Transitive relation R in X is a relation satisfying (a, b) ∈ R and (b, c) ∈ R
+[p16:14]        implies that (a, c) ∈ R.
+[p16:15]   ® Equivalence relation R in X is a relation which is reflexive, symmetric and
+[p16:16]        transitive.
+[p16:17]   ® Equivalence class [a] containing a ∈ X for an equivalence relation R in X is
+[p16:18]        the subset of X containing all elements b related to a.
+[p16:19]   ® A function f : X → Y is one-one (or injective) if
+[p16:20]      f (x1) = f (x2) ⇒ x1 = x2 ∀ x1, x2 ∈ X.
+[p16:21]   ® A function f : X → Y is onto (or surjective) if given any y ∈ Y, ∃ x ∈ X such
+[p16:22]     that f (x) = y.
+[p16:23]   ® A function f : X → Y is one-one and onto (or bijective), if f is both one-one
+[p16:24]     and onto.
+[p16:25]   ® Given a finite set X, a function f : X → X is one-one (respectively onto) if and
+[p16:26]     only if f is onto (respectively one-one). This is the characteristic property of a
+[p16:27]     finite set. This is not true for infinite set
+[p17:0]                                 Historical Note
+[p17:1]      The concept of function has evolved over a long period of time starting from
+[p17:2] R. Descartes (1596-1650), who used the word ‘function’ in his manuscript
+[p17:3] “Geometrie” in 1637 to mean some positive integral power xn of a variable x
+[p17:4] while studying geometrical curves like hyperbola, parabola and ellipse. James
+[p17:5] Gregory (1636-1675) in his work “ Vera Circuli et Hyperbolae Quadratura”
+[p17:6] (1667) considered function as a quantity obtained from other quantities by
+[p17:7] successive use of algebraic operations or by any other operations. Later G. W.
+[p17:8] Leibnitz (1646-1716) in his manuscript “Methodus tangentium inversa, seu de
+[p17:9] functionibus” written in 1673 used the word ‘function’ to mean a quantity varying
+[p17:10] from point to point on a curve such as the coordinates of a point on the curve, the
+[p17:11] slope of the curve, the tangent and the normal to the curve at a point. However,
+[p17:12] in his manuscript “Historia” (1714), Leibnitz used the word ‘function’ to mean
+[p17:13] quantities that depend on a variable. He was the first to use the phrase ‘function
+[p17:14] of x’. John Bernoulli (1667-1748) used the notation φx for the first time in 1718 to
+[p17:15] indicate a function of x. But the general adoption of symbols like f, F, φ, ψ ... to
+[p17:16] represent functions was made by Leonhard Euler (1707-1783) in 1734 in the first
+[p17:17] part of his manuscript “Analysis Infinitorium”. Later on, Joeph Louis Lagrange
+[p17:18] (1736-1813) published his manuscripts “Theorie des functions analytiques” in
+[p17:19] 1793, where he discussed about analytic function and used the notion f (x), F(x),
+[p17:20] φ (x) etc. for different function of x. Subsequently, Lejeunne Dirichlet
+[p17:21] (1805-1859) gave the definition of function which was being used till the set
+[p17:22] theoretic definition of function presently used, was given after set theory was
+[p17:23] developed by Georg Cantor (1845-1918). The set theoretic definition of function
+[p17:24] known to us presently is simply an abstraction of the definition given by Dirichlet
+[p17:25] in a rigorous manner.
+[p17:26]                                     —v —

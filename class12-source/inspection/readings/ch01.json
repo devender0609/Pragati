@@ -1,0 +1,133 @@
+{
+ "chapter": 1,
+ "file": "lemh101.pdf",
+ "renderDpi": 120,
+ "readBy": "page images read in full, checkpoint 120",
+ "pages": {
+  "1": {
+   "meaning": "§1.1 introduction: relation as subset of A×B, notation a R b; preview still mentions binary operations (ERR-03).",
+   "decorative": [
+    "portrait: Lejeune Dirichlet (1805-1859)"
+   ]
+  },
+  "2": {
+   "meaning": "§1.2 Definitions 1-3 (empty, universal; reflexive, symmetric, transitive); Example 1.",
+   "notation": {
+    "PRIME": "R′ is a NAME of a second relation (R′ = {(a,b) : |a − b| ≥ 0}), not a derivative; prime printed once"
+   }
+  },
+  "3": {
+   "meaning": "Definition 4 (equivalence); Examples 2-5 (congruent triangles; perpendicular lines; finite relation; 2 divides a − b).",
+   "figures": {
+    "Fig 1.1": {
+     "labels": "three lines L1, L2, L3; L2 vertical, L1 and L3 horizontal (L3 above, L1 below)",
+     "relationship": "L1 ⊥ L2 and L2 ⊥ L3 but L1 ∥ L3: counter-example to transitivity of ⊥ (Example 3)"
+    }
+   }
+  },
+  "4": {
+   "meaning": "Equivalence classes [0], [1] for Example 5; partition of Z into A1, A2, A3 by remainder mod 3; Example 6 statement.",
+   "notation": {
+    "EXP": "A1, A2, A3, Ai, Aj are SUBSCRIPTS flattened by extraction, not powers; no exponent on page"
+   }
+  },
+  "5": {
+   "meaning": "Example 6 solution; Exercise 1.1 Q1-5.",
+   "otherNotation": "b² and b³ in Q2, Q5 printed as superscripts (unflagged by detector)"
+  },
+  "6": {
+   "meaning": "Exercise 1.1 Q6-14 (equivalence relations, classes, |a − b| even / multiple of 4)."
+  },
+  "7": {
+   "meaning": "Exercise 1.1 Q15-16 (MCQ); §1.3 introduction; Definitions 5 (one-one) and 6 (onto) referring to Fig 1.2."
+  },
+  "8": {
+   "meaning": "Fig 1.2; Remark (onto iff range = codomain); Definition 7 (bijective); Examples 7-8.",
+   "figures": {
+    "Fig 1.2": {
+     "labels": "(i) f1: X1={1,2,3,4} → X2={a,b,c,d,e,f}, 1→a, 2→b, 3→d, 4→c; (ii) f2: X1 → X2, 1→b, 2→b, 3→c, 4→d; (iii) f3: X1 → X3={a,b,c}, 1→a, 2→a, 3→b, 4→c; (iv) f4: X1 → X4={a,b,c,d}, 1→b, 2→c, 3→a, 4→d (read on a 250 dpi crop)",
+     "relationship": "f1 one-one not onto; f2 neither; f3 onto not one-one; f4 bijective (text p7-8)"
+    }
+   }
+  },
+  "9": {
+   "meaning": "Example 9 (2x bijective on R), Example 10 (onto not one-one on N), Example 11 (x² neither), Example 12 statement (piecewise on N).",
+   "figures": {
+    "Fig 1.3": {
+     "labels": "axes X′OX, Y′OY, origin O; line y = f(x) = 2x through O with arrowheads both ends",
+     "relationship": "graph of an injective and surjective linear map"
+    },
+    "Fig 1.4": {
+     "labels": "parabola f(x) = x²; points marked f(−1) = 1 at x = −1 and f(1) = 1 at x = 1 with a horizontal segment at height 1; caption line 'The image of 1 and −1 under f is 1.'",
+     "relationship": "two inputs share an image: not one-one"
+    }
+   }
+  },
+  "10": {
+   "meaning": "Example 12 solution; Examples 13-14 (finite-set onto ⇔ one-one); Remark; Exercise 1.2 Q1-3.",
+   "notation": {
+    "EXP": "x², x³ in Q2(i)-(v) printed as superscripts; x1, x2 subscripts",
+    "GIF": "Q3 defines [x] as the greatest integer ≤ x — brackets are the greatest-integer function"
+   }
+  },
+  "11": {
+   "meaning": "Exercise 1.2 Q4-12 (modulus, signum, piecewise f(n), (x − 2)/(x − 3), x⁴, 3x).",
+   "notation": {
+    "PIECE": "Q5 signum: brace with three cases 1 if x > 0; 0 if x = 0; and a third value rendered '1, if x < 0' — the minus position holds an undefined character code (0x13) drawn in a NON-EMBEDDED TimesNewRoman font; Poppler renders nothing there and pdftotext extracts nothing, so the digital file shows no minus while the physical print status cannot be determined from the file (c121 content-stream scan, tools/class12 encoding audit); the signum function as named requires −1 for x < 0 (ERR-10); Q9 piecewise (n+1)/2 if n odd, n/2 if n even with brace"
+   },
+   "findings": [
+    "ERR-10: Exercise 1.2 Q5, folio 11, signum third case — the digital file renders and extracts '1, if x < 0' (undefined code 0x13 at the minus position in a non-embedded font; physical print status undeterminable); mathematically −1 (the Signum Function as named). Source-file encoding defect, reclassified c121 from 'printed mathematical error'"
+   ],
+   "correctionC1213": {
+    "superseded": {
+     "notation.PIECE": "Q5 signum: brace with three cases 1 if x > 0; 0 if x = 0; '1, if x < 0' — the minus on the third value is ABSENT on the page and in the text layer (ERR-10); Q9 piecewise (n+1)/2 if n odd, n/2 if n even with brace",
+     "findings": [
+      "ERR-10: Exercise 1.2 Q5, folio 11, signum third case printed '1, if x < 0'; mathematically −1 (the Signum Function as named)"
+     ]
+    },
+    "reason": "c120 claimed the minus was absent on the PAGE; c121 found the glyph code is present but undefined in a non-embedded font, so only the digital rendering is known"
+   }
+  },
+  "12": {
+   "meaning": "§1.4 Definition 8 (composition) with Fig 1.5; Examples 15-16 (gof ≠ fog); Definition 9 (invertible, inverse f⁻¹); Example 17 statement.",
+   "figures": {
+    "Fig 1.5": {
+     "labels": "sets A (point x), B (point f(x)), C (point g(f(x))); arrows f: A→B, g: B→C, and gof: A→C",
+     "relationship": "composite maps x directly to g(f(x))"
+    }
+   },
+   "notation": {
+    "INV": "f⁻¹ printed with superscript −1 (Definition 9): inverse function, not reciprocal",
+    "COMPOSITION_PRINTED_AS_LETTER": "composition is PRINTED as italic 'gof', 'fog' (letter o), not ∘ — the extracted 'o' is faithful; interpretation g∘f"
+   }
+  },
+  "13": {
+   "meaning": "Example 17 completion (g(y) = (y − 3)/4, gof = I_N, fog = I_Y); Miscellaneous Examples 18-20.",
+   "notation": {
+    "EXP": "flagged '4x + 3 − 3' is linear; R1, R2 are subscripts; no powers on page",
+    "FRAC": "(y − 3)/4 and (4x + 3 − 3)/4 stacked fractions; numerator = whole parenthesised expression"
+   }
+  },
+  "14": {
+   "meaning": "Examples 21-25 (kernel relation equivalence; counting one-one maps 3! = 6; counting relations; identity I_N)."
+  },
+  "15": {
+   "meaning": "Example 26 (sin, cos one-one on [0, π/2] but f + g not); Miscellaneous Exercise Q1-5.",
+   "notation": {
+    "EXP": "Q5 f(x) = x² − x (power 2); Q2 x³",
+    "ABS": "Q1 x/(1 + |x|) — bars are absolute value in denominator only; Q5 g(x) = 2|x − 1/2| − 1, bars enclose x − 1/2 only"
+   }
+  },
+  "16": {
+   "meaning": "Miscellaneous Exercise Q6-7 (MCQ counting); Summary (no new content; still mentions binary operations)."
+  },
+  "17": {
+   "meaning": "Historical Note (non-instructional narrative).",
+   "nonInstructional": "HISTORICAL_NOTE"
+  }
+ },
+ "uncaptionedVisuals": [],
+ "chapterFindings": [
+  "Composition is printed with the letter o ('gof') throughout §1.4 — the COMPOSITION_RING hazard is a printing convention, faithfully extracted."
+ ]
+}

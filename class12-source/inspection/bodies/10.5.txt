@@ -1,0 +1,253 @@
+[p9:7] 10.5 Multiplication of a Vector by a Scalar
+[p9:8] Let be a given vector and λ a scalar. Then the product of the vector by the scalar
+[p9:9] λ, denoted as λ , is called the multiplication of vector by the scalar λ. Note that, λ
+[p9:10] is also a vector, collinear to the vector . The vector λ has the direction same (or
+[p9:11] opposite) to that of vector according as the value of λ is positive (or negative). Also,
+[p9:12] the magnitude of vector λ is | λ | times the magnitude of the vector , i.e.,
+[p9:13]                                |λ | = |λ | | |
+[p9:14]      A geometric visualisation of multiplication of a vector by a scalar is given
+[p9:15] in Fig 10.12.
+[p9:16]                                                                                        a
+[p9:17]                                               2a
+[p9:18]                                                                                   –2
+[p9:19]                                                               2 a
+[p9:20]                      2 a
+[p9:21]  a
+[p9:22]                                                                1
+[p9:23]                       1
+[p9:24]                                            Fig 10.12
+[p9:25]     When λ = – 1, then λ = – , which is a vector having magnitude equal to the
+[p9:26] magnitude of and direction opposite to that of the direction of . The vector – is
+[p9:27] called the negative (or additive inverse) of vector and we always have
+[p9:28]                                     + (– ) = (– ) +       =
+[p9:29]                       1
+[p9:30]       Also, if λ =        , provided ≠ 0 i.e. is not a null vector, then
+[p9:31]                      |a |
+[p9:32]                                     | λ | =| λ | | | =
+[p10:0] So, λ    represents the unit vector in the direction of . We write it as
+[p10:1]                                           1 r
+[p10:2]                                     â = r a
+[p10:3]                                          |a|
+[p10:4]  ANote For any scalar k, k 0r = 0.r
+[p10:5] 10.5.1 Components of a vector
+[p10:6] Let us take the points A(1, 0, 0), B(0, 1, 0) and C(0, 0, 1) on the x-axis, y-axis and
+[p10:7] z-axis, respectively. Then, clearly
+[p10:8]                         |     | = 1, |    | = 1 and |      |= 1
+[p10:9]     The vectors                 , each having magnitude 1,
+[p10:10] are called unit vectors along the axes OX, OY and OZ,
+[p10:11] respectively, and denoted by iˆ, ˆj and kˆ , respectively
+[p10:12] (Fig 10.13).
+[p10:13]                                                                             Fig 10.13
+[p10:14]     Now, consider the position vector     of a point P (x, y, z)
+[p10:15] as in Fig 10.14. Let P1 be the foot of the perpendicular from P on the plane XOY.
+[p10:16]                                             Fig 10.14
+[p10:17] We, thus, see that P1 P is parallel to z-axis. As iˆ, ˆj and kˆ are the unit vectors along the
+[p10:18] x, y and z-axes, respectively, and by the definition of the coordinates of P, we have
+[p10:19]                . Similarly,                 and             .
+[p11:0] Therefore, it follows that                     =
+[p11:1] and                                   =
+[p11:2] Hence, the position vector of P with reference to O is given by
+[p11:3]                                        =
+[p11:4]      This form of any vector is called its component form. Here, x, y and z are called
+[p11:5] as the scalar components of , and xiˆ, yjˆ and zkˆ are called the vector components
+[p11:6] of along the respective axes. Sometimes x, y and z are also termed as rectangular
+[p11:7] components.
+[p11:8]                                = xiˆ + yjˆ + zkˆ , is readily determined by applying the
+[p11:9]     The length of any vector r =
+[p11:10] Pythagoras theorem twice. We note that in the right angle triangle OQP1 (Fig 10.14)
+[p11:11]                                                =                              ,
+[p11:12] and in the right angle triangle OP1P, we have
+[p11:13]                                                =
+[p11:14]                                         = xiˆ + yjˆ + zkˆ is given by
+[p11:15]       Hence, the length of any vector r =
+[p11:16]                                             | | =
+[p11:17]       If         are any two vectors given in the component form a1iˆ + a2 ˆj + a3kˆ and
+[p11:18] b1iˆ + b2 ˆj + b3 kˆ , respectively, then
+[p11:19]  (i) the sum (or resultant) of the vectors                      is given by
+[p11:20]                       = (a1 + b1 )iˆ + (a2 + b2 ) ˆj + (a3 + b3 )kˆ
+[p11:21]  (ii) the difference of the vector                   is given by
+[p11:22]                       = ( a1 − b1 )iˆ + ( a2 − b2 ) ˆj + (a3 − b3 )kˆ
+[p11:23] (iii) the vectors              are equal if and only if
+[p11:24]                   a1 = b1, a2 = b2 and a3 = b3
+[p11:25] (iv) the multiplication of vector by any scalar λ is given by
+[p11:26]                   λ = ( λa1 )iˆ + (λa2 ) ˆj + (λa3 )kˆ
+[p12:0]       The addition of vectors and the multiplication of a vector by a scalar together give
+[p12:1] the following distributive laws:
+[p12:2]       Let         be any two vectors, and k and m be any scalars. Then
+[p12:3]    (i)
+[p12:4]   (ii)
+[p12:5]  (iii)
+[p12:6] Remarks
+[p12:7]  (i) One may observe that whatever be the value of λ, the vector λ is always
+[p12:8]      collinear to the vector . In fact, two vectors             are collinear if and only if
+[p12:9]      there exists a nonzero scalar λ such that          . If the vectors          are given
+[p12:10]      in the component form, i.e. a == a iˆ + a ˆj + a kˆ and
+[p12:11]                                                1       2      3                   , then the
+[p12:12]       two vectors are collinear if and only if
+[p12:13]                          b1iˆ + b2 ˆj + b3 kˆ = λ( a1iˆ + a2 ˆj + a3kˆ )
+[p12:14]       ⇔                  b1iˆ + b2 ˆj + b3 kˆ = (λa1 )iˆ + (λa2 ) ˆj + (λa3 ) kˆ
+[p12:15]       ⇔                            b1 = λ a1 , b2 = λ a2 , b3 = λ a3
+[p12:16]                                         b1   b  b
+[p12:17]       ⇔                                    = 2 = 3 =λ
+[p12:18]                                         a1   a2 a3
+[p12:19]  (ii) If a == a1iˆ + a2 ˆj + a3 kˆ , then a1, a2, a3 are also called direction ratios of .
+[p12:20] (iii) In case if it is given that l, m, n are direction cosines of a vector, then liˆ + mjˆ + nkˆ
+[p12:21]       = (cos α)iˆ + (cos β) ˆj + (cos γ )kˆ is the unit vector in the direction of that vector,
+[p12:22]       where α, β and γ are the angles which the vector makes with x, y and z axes
+[p12:23]       respectively.
+[p12:24] Example 4 Find the values of x, y and z so that the vectors                                  and
+[p12:25]                 are equal.
+[p12:26] Solution Note that two vectors are equal if and only if their corresponding components
+[p12:27] are equal. Thus, the given vectors         will be equal if and only if
+[p12:28]                                   x = 2, y = 2, z = 1
+[p13:0] Example 5 Let                    and                . Is        ? Are the vectors         equal?
+[p13:1] Solution We have                                and
+[p13:2] So,           . But, the two vectors are not equal since their corresponding components
+[p13:3] are distinct.
+[p13:4] Example 6 Find unit vector in the direction of vector
+[p13:5] Solution The unit vector in the direction of a vector is given by                     .
+[p13:6] Now                                            =      2 2 + 32 + 12 = 14
+[p13:7]                            1                          2 ˆ   3 ˆ   1 ˆ
+[p13:8] Therefore       aˆ =          (2iˆ + 3 ˆj + kˆ) =        i+    j+    k
+[p13:9]                            14                         14    14    14
+[p13:10] Example 7 Find a vector in the direction of vector                            that has magnitude
+[p13:11] 7 units.
+[p13:12] Solution The unit vector in the direction of the given vector is
+[p13:13]                                                      1 ˆ              1 ˆ 2 ˆ
+[p13:14]                                                =        (i − 2 ˆj ) =    i−   j
+[p13:15]                                                       5                5    5
+[p13:16] Therefore, the vector having magnitude equal to 7 and in the direction of is
+[p13:17]                                            ∧     1 ∧ 2 ∧    7 ˆ 14 ˆ
+[p13:18]                                           7a = 7   i−   j =    i−   j
+[p13:19]                                                  5    5      5    5
+[p13:20] Example 8 Find the unit vector in the direction of the sum of the vectors,
+[p13:21] and                    .
+[p13:22] Solution The sum of the given vectors is
+[p13:23] and                                            =      42 + 32 + ( −2)2 = 29
+[p14:0] Thus, the required unit vector is
+[p14:1]                               1                        4 ˆ   3 ˆ   2 ˆ
+[p14:2]                          =        (4iˆ + 3 ˆj − 2kˆ) =    i+    j−    k
+[p14:3]                                29                      29    29    29
+[p14:4] Example 9 Write the direction ratio’s of the vector                           and hence calculate
+[p14:5] its direction cosines.
+[p14:6] Solution Note that the direction ratio’s a, b, c of a vector                   are just
+[p14:7] the respective components x, y and z of the vector. So, for the given vector, we have
+[p14:8] a = 1, b = 1 and c = –2. Further, if l, m and n are the direction cosines of the given
+[p14:9] vector, then
+[p14:10]                                  1 1    2 
+[p14:11] Thus, the direction cosines are   ,  ,–   .
+[p14:12]                                  6 6     6
+[p14:13] 10.5.2 Vector joining two points
+[p14:14] If P1(x1, y1, z1) and P2(x2, y2, z2) are any two
+[p14:15] points, then the vector joining P1 and P2 is the
+[p14:16] vector       (Fig 10.15).
+[p14:17]     Joining the points P1 and P2 with the origin
+[p14:18] O, and applying triangle law, from the triangle
+[p14:19] OP1P2 , we have
+[p14:20]                  =
+[p14:21]    Using the properties of vector addition, the
+[p14:22] above equation becomes                                                     Fig 10.15
+[p14:23]                    =
+[p14:24] i.e.               = ( x2iˆ + y2 ˆj + z2 kˆ ) − ( x1iˆ + y1 ˆj + z1kˆ )
+[p14:25]                    = ( x2 − x1 )iˆ + ( y2 − y1 ) ˆj + ( z2 − z1 ) kˆ
+[p14:26] The magnitude of vector           is given by
+[p14:27]             |    |=     ( x2 − x1 ) 2 + ( y2 − y1 )2 + ( z2 − z1 ) 2
+[p15:0] Example 10 Find the vector joining the points P(2, 3, 0) and Q(– 1, – 2, – 4) directed
+[p15:1] from P to Q.
+[p15:2] Solution Since the vector is to be directed from P to Q, clearly P is the initial point
+[p15:3] and Q is the terminal point. So, the required vector joining P and Q is the vector ,
+[p15:4] given by
+[p15:5]                                         = (−1 − 2)iˆ + (−2 − 3) ˆj + ( − 4 − 0) kˆ
+[p15:6] i.e.                                    = −3iˆ − 5 ˆj − 4kˆ.
+[p15:7] 10.5.3 Section formula
+[p15:8] Let P and Q be two points represented by the position vectors                    , respectively,
+[p15:9] with respect to the origin O. Then the line segment
+[p15:10] joining the points P and Q may be divided by a third
+[p15:11] point, say R, in two ways – internally (Fig 10.16)
+[p15:12] and externally (Fig 10.17). Here, we intend to find
+[p15:13] the position vector     for the point R with respect
+[p15:14] to the origin O. We take the two cases one by one.
+[p15:15] Case I When R divides PQ internally (Fig 10.16).
+[p15:16] If R divides       such that       =      ,                               Fig 10.16
+[p15:17] where m and n are positive scalars, we say that the point R divides           internally in the
+[p15:18] ratio of m : n. Now from triangles ORQ and OPR, we have
+[p15:19]                                         =
+[p15:20] and                                     =                      ,
+[p15:21] Therefore, we have                      =                (Why?)
+[p15:22] or                                      =                                  (on simplification)
+[p15:23]        Hence, the position vector of the point R which divides P and Q internally in the
+[p15:24] ratio of m : n is given by
+[p15:25]                                         =
+[p16:0] Case II When R divides PQ externally (Fig 10.17).
+[p16:1] We leave it to the reader as an exercise to verify
+[p16:2] that the position vector of the point R which divides
+[p16:3] the line segment PQ externally in the ratio
+[p16:4]              PR m
+[p16:5] m : n i.e.     =          is given by
+[p16:6]              QR n
+[p16:7]                                            =                                  Fig 10.17
+[p16:8] Remark If R is the midpoint of PQ , then m = n. And therefore, from Case I, the
+[p16:9] midpoint R of   , will have its position vector as
+[p16:10]                                            =
+[p16:11] Example 11 Consider two points P and Q with position vectors                            and
+[p16:12]              . Find the position vector of a point R which divides the line joining P and Q
+[p16:13] in the ratio 2:1, (i) internally, and (ii) externally.
+[p16:14] Solution
+[p16:15]  (i) The position vector of the point R dividing the join of P and Q internally in the
+[p16:16]       ratio 2:1 is
+[p16:17]                     =
+[p16:18]  (ii) The position vector of the point R dividing the join of P and Q externally in the
+[p16:19]       ratio 2:1 is
+[p16:20]                     =
+[p16:21] Example 12 Show that the points A(2iˆ − ˆj + kˆ ), B(iˆ − 3 ˆj − 5kˆ), C(3iˆ − 4 j − 4kˆ) are
+[p16:22] the vertices of a right angled triangle.
+[p16:23] Solution We have
+[p16:24]                     = (1 − 2)iˆ + (−3 + 1) ˆj + (−5 − 1)kˆ = −iˆ − 2 ˆj − 6kˆ
+[p16:25]                     = (3 − 1)iˆ + (−4 + 3) ˆj + (−4 + 5) kˆ = 2iˆ − ˆj + kˆ
+[p16:26] and                 = (2 − 3)iˆ + ( −1 + 4) ˆj + (1 + 4)kˆ = −iˆ + 3 ˆj + 5kˆ
+[p17:0] Further, note that
+[p17:1]                    =
+[p17:2] Hence, the triangle is a right angled triangle.
+[p17:3]                                      EXERCISE 10.2
+[p17:4]   1. Compute the magnitude of the following vectors:
+[p17:5]                                                     1 ˆ 1 ˆ 1 ˆ
+[p17:6]                = iˆ + ˆj + k ;    = 2iˆ − 7 ˆj − 3kˆ;  i+   j−
+[p17:7]                                                             =    k
+[p17:8]                                                      3    3    3
+[p17:9]   2. Write two different vectors having same magnitude.
+[p17:10]   3. Write two different vectors having same direction.
+[p17:11]   4. Find the values of x and y so that the vectors 2iˆ + 3 ˆj and xiˆ + yjˆ are equal.
+[p17:12]   5. Find the scalar and vector components of the vector with initial point (2, 1) and
+[p17:13]      terminal point (– 5, 7).
+[p17:14]   6. Find the sum of the vectors = iˆ − 2 ˆj + kˆ, = −2iˆ + 4 ˆj + 5kˆ and c =
+[p17:15]                                                                              = iˆ − 6 ˆj – 7 kˆ .
+[p17:16]   7. Find the unit vector in the direction of the vector a = iˆ + ˆj + 2kˆ .
+[p17:17]   8. Find the unit vector in the direction of vector , where P and Q are the points
+[p17:18]      (1, 2, 3) and (4, 5, 6), respectively.
+[p17:19]   9. For given vectors, = 2iˆ − ˆj + 2kˆ and = −iˆ + ˆj − kˆ , find the unit vector in the
+[p17:20]       direction of the vector         .
+[p17:21] 10. Find a vector in the direction of vector 5iˆ − ˆj + 2kˆ which has magnitude 8 units.
+[p17:22] 11. Show that the vectors 2iˆ − 3 ˆj + 4kˆ and − 4iˆ + 6 ˆj − 8kˆ are collinear.
+[p17:23] 12. Find the direction cosines of the vector iˆ + 2 ˆj + 3kˆ .
+[p17:24] 13. Find the direction cosines of the vector joining the points A (1, 2, –3) and
+[p17:25]     B (–1, –2, 1), directed from A to B.
+[p17:26] 14. Show that the vector iˆ + ˆj + kˆ is equally inclined to the axes OX, OY and OZ.
+[p17:27] 15. Find the position vector of a point R which divides the line joining two points P
+[p17:28]     and Q whose position vectors are iˆ + 2 ˆj − kˆ and – iˆ + ˆj + kˆ respectively, in the
+[p17:29]       ratio 2 : 1
+[p17:30]          (i) internally                          (ii) externally
+[p18:0] 16. Find the position vector of the mid point of the vector joining the points P(2, 3, 4)
+[p18:1]     and Q(4, 1, –2).
+[p18:2] 17. Show that the points A, B and C with position vectors,                     = 3iˆ − 4 ˆj − 4kˆ,
+[p18:3]          = 2iˆ − ˆj + kˆ and = iˆ − 3 ˆj − 5kˆ , respectively form the vertices of a right angled
+[p18:4]     triangle.
+[p18:5] 18. In triangle ABC (Fig 10.18), which of the following is not true:
+[p18:6]       (A)
+[p18:7]       (B)
+[p18:8]       (C)
+[p18:9]       (D)                                                                  Fig 10.18
+[p18:10] 19. If            are two collinear vectors, then which of the following are incorrect:
+[p18:11]       (A)
+[p18:12]       (B)
+[p18:13]       (C) the respective components of                 are not proportional
+[p18:14]       (D) both the vectors              have same direction, but different magnitudes.

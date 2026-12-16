@@ -1,0 +1,24 @@
+{
+ "canonicalEdge": "HELPFUL (unchanged)",
+ "artifactDependency": [
+  {
+   "artifactId": "ncert_lemh1_s4_6_1_inverse_method_lesson",
+   "assumes": "ncert_lemh1_s4_6_consistency_lesson",
+   "kind": "MAY_ASSUME_VOCABULARY",
+   "canonicalEdge": {
+    "from": "C12-DET-06",
+    "to": "C12-DET-07",
+    "strength": "HELPFUL"
+   },
+   "usedIn": [
+    "sequence.mayAssume \"When a system has exactly one solution (DET-06)\"",
+    "det07.i3 rationale (refers back to the DET-06 classification)",
+    "det07.m3 feedback (\"classify the system instead (DET-06)\")"
+   ],
+   "notRequiredBecause": "the inverse-matrix method needs only |A| ≠ 0 and A⁻¹ = adj A / |A| (DET-05); every DET-07 worked example decides existence from |A| itself",
+   "studentAccess": "not gated: catalogue order places DET-06 before DET-07 as a recommended sequence only"
+  }
+ ],
+ "featureCodeReadingPrerequisites": [],
+ "classification": "a helpful canonical prerequisite used by the DET-07 artifact as a may-assume reading dependency; not a required dependency and not an access blocker"
+}

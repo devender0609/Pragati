@@ -1,0 +1,6598 @@
+{
+ "generatedBy": "tools/class12/sectionIntents.py (checkpoints 119–120, c12.11–c12.12)",
+ "count": 65,
+ "expected": 65,
+ "everyRecordHasVerifiedBodyEvidence": true,
+ "recordsWithUnresolvedIssues": 0,
+ "recordsWithResolvedIssues": 59,
+ "recordsWithGovernedSourceIssues": 27,
+ "recordsWithAuthoringObligations": 5,
+ "issueRule": "c12.12: an issue leaves unresolvedIssues only into resolvedIssues with linked evidence, governedSourceIssues (an erratum with an authoring rule) or authoringObligations (CLASS12_AUTHORING_OBLIGATIONS.json).",
+ "records": [
+  {
+   "id": "1.1",
+   "title": "Introduction",
+   "chapter": 1,
+   "sourceFile": "lemh101.pdf",
+   "sourceSha256": "9d2abedec1052e72b51edbe1fe902f070f1debfca02c80d4d77e86003097848a",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 7
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 32
+    },
+    "bodyLines": 26
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [],
+   "bodyEvidence": [
+    {
+     "at": "1.1 p1:24",
+     "quote": "we define mathematically a relation R from A to B as an arbitrary subset",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "relation as a subset of A × B",
+   "mathematicalActions": "recall Cartesian product; read 'a R b'",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "LOW",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "set notation",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "C11 relations"
+   ],
+   "noveltyVsClass11": "RECALL_CLASS11",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "single definition reused by 1.2"
+   },
+   "authoredFrom": "reading of inspection/bodies/1.1.txt"
+  },
+  {
+   "id": "1.2",
+   "title": "Types of Relations",
+   "chapter": 1,
+   "sourceFile": "lemh101.pdf",
+   "sourceSha256": "9d2abedec1052e72b51edbe1fe902f070f1debfca02c80d4d77e86003097848a",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 2,
+     "bodyLine": 0
+    },
+    "end": {
+     "pdfPage": 7,
+     "bodyLine": 8
+    },
+    "bodyLines": 179
+   },
+   "catalogue": {
+    "definition": 4,
+    "theorem": 0,
+    "note": 1,
+    "example": 6,
+    "exercise": 1,
+    "figure": 1
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "I.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "I.1#01.a",
+     "I.1#01.b",
+     "I.1#01.c",
+     "I.1#01.d",
+     "I.1#02.a",
+     "I.1#02.b",
+     "I.1#02.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 1.1"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "1.2 p2:31",
+     "quote": "reflexive, if (a, a) ∈ R, for every a ∈ A",
+     "verified": true
+    },
+    {
+     "at": "1.2 p3:4",
+     "quote": "Show that R is an equivalence relation",
+     "verified": true
+    },
+    {
+     "at": "1.2 p2:32",
+     "quote": "symmetric, if (a1, a2) ∈ R implies that (a2, a1) ∈ R",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch01.json pages[3].figures['Fig 1.1']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 1.2|FLATTENED_EXPONENT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 1.2|PRIME_DERIVATIVE: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "empty, universal, reflexive, symmetric, transitive and equivalence relations; equivalence classes",
+   "mathematicalActions": "test each property on a given relation; prove a relation is an equivalence; find equivalence classes",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "HIGH"
+   },
+   "restrictions": "every property is relative to the set A on which R is defined",
+   "representationDemand": "roster, set-builder, geometric (Fig 1.1)",
+   "misconceptionRisks": "symmetric read as requiring (a, a); transitivity thought violated when the premise never holds; 'one example' taken as proof",
+   "prerequisites": [
+    "1.1",
+    "C11 sets"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "6 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "five properties + classes; each needs a definition, a test, a counter-example skill"
+   },
+   "authoredFrom": "reading of inspection/bodies/1.2.txt"
+  },
+  {
+   "id": "1.3",
+   "title": "Types of Functions",
+   "chapter": 1,
+   "sourceFile": "lemh101.pdf",
+   "sourceSha256": "9d2abedec1052e72b51edbe1fe902f070f1debfca02c80d4d77e86003097848a",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 7,
+     "bodyLine": 9
+    },
+    "end": {
+     "pdfPage": 11,
+     "bodyLine": 32
+    },
+    "bodyLines": 131
+   },
+   "catalogue": {
+    "definition": 3,
+    "theorem": 0,
+    "note": 2,
+    "example": 8,
+    "exercise": 1,
+    "figure": 8
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "I.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "I.1#03.a",
+     "I.1#03.b",
+     "I.1#04.a",
+     "I.1#04.b",
+     "I.1#04.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 1.2",
+    "Fig 1.3",
+    "Fig 1.4"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "GREATEST_INTEGER_BRACKET",
+    "PIECEWISE_BRACE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "1.3 p7:25",
+     "quote": "is defined to be one-one (or injective), if the images",
+     "verified": true
+    },
+    {
+     "at": "1.3 p8:7",
+     "quote": "Show that f is one-one",
+     "verified": true
+    },
+    {
+     "at": "1.3 p8:7",
+     "quote": "Show that f is one-one",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch01.json pages[8].figures['Fig 1.2']",
+      "inspection/readings/ch01.json pages[9].figures['Fig 1.3']",
+      "inspection/readings/ch01.json pages[9].figures['Fig 1.4']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 1.3|FLATTENED_EXPONENT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 1.3|PIECEWISE_BRACE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 1.3|GREATEST_INTEGER_BRACKET: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-10",
+     "category": "source-file encoding defect (physical print status unresolved)",
+     "authoring": "author −1 for x < 0; never reuse the digital rendering of this item; do not describe it as a printed error"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "one-one, onto, bijective functions",
+   "mathematicalActions": "test injectivity via f(x₁) = f(x₂) ⇒ x₁ = x₂; test surjectivity by solving y = f(x) in the codomain",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "answers depend on the stated domain and codomain",
+   "representationDemand": "arrow diagrams, graphs (Fig 1.2–1.4)",
+   "misconceptionRisks": "onto judged without reference to the codomain; finite-set counting used on infinite sets",
+   "prerequisites": [
+    "1.2",
+    "C11 functions"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "8 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "two independent properties, each with algebraic and diagrammatic tests"
+   },
+   "authoredFrom": "reading of inspection/bodies/1.3.txt"
+  },
+  {
+   "id": "1.4",
+   "title": "Composition of Functions and Invertible Function",
+   "chapter": 1,
+   "sourceFile": "lemh101.pdf",
+   "sourceSha256": "9d2abedec1052e72b51edbe1fe902f070f1debfca02c80d4d77e86003097848a",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 12,
+     "bodyLine": 0
+    },
+    "end": {
+     "pdfPage": 15,
+     "bodyLine": 16
+    },
+    "bodyLines": 112
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 0,
+    "note": 0,
+    "example": 12,
+    "exercise": 0,
+    "figure": 1
+   },
+   "cbseRelationship": {
+    "disposition": "NCERT_ONLY_REQUIRED_PREREQUISITE",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "Composition (Definition 8) and invertible functions (Definition 9). CBSE I.1 stops at 'One to one and onto functions', but §5.2 Theorem 2 and the chain rule use f∘g, and §2.2 builds inverse trig functions on Definition 9. Fragment dispositions: CLASS12_NCERT_ONLY_DISPOSITIONS.json."
+   },
+   "figures": [
+    "Fig 1.5"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INVERSE_SUPERSCRIPT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "1.4 p12:1",
+     "quote": "Definition 8 Let f : A → B and g : B → C be two functions. Then the composition of",
+     "verified": true
+    },
+    {
+     "at": "1.4 p12:15",
+     "quote": "Definition 9 A function f : X → Y is defined to be invertible, if there exists a function",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch01.json pages[12].figures['Fig 1.5']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 1.4|INVERSE_SUPERSCRIPT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 1.4|FLATTENED_EXPONENT: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "composition g∘f; invertible function and its inverse",
+   "mathematicalActions": "compose functions; show f is invertible via bijection; find f⁻¹",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "g∘f needs range(f) ⊆ domain(g); f invertible iff bijective",
+   "representationDemand": "arrow diagram (Fig 1.5)",
+   "misconceptionRisks": "order of composition reversed; f⁻¹ read as 1/f",
+   "prerequisites": [
+    "1.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "12 worked example(s) teach the actions above",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": "REQUIRED_PREREQUISITE, not CBSE-owned (see NCERT-only dispositions)"
+   },
+   "authoredFrom": "reading of inspection/bodies/1.4.txt"
+  },
+  {
+   "id": "2.1",
+   "title": "Introduction",
+   "chapter": 2,
+   "sourceFile": "lemh102.pdf",
+   "sourceSha256": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 5
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 20
+    },
+    "bodyLines": 16
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "INVERSE_SUPERSCRIPT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "2.1 p1:6",
+     "quote": "In Chapter 1, we have studied that the inverse of a function",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 2.1|INVERSE_SUPERSCRIPT: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "restriction of a function to make it invertible",
+   "mathematicalActions": "recall inverse functions and trigonometric graphs",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "1.4",
+    "C11 trigonometric functions"
+   ],
+   "noveltyVsClass11": "RECALL_CLASS11",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "prerequisite recall"
+   },
+   "authoredFrom": "reading of inspection/bodies/2.1.txt"
+  },
+  {
+   "id": "2.2",
+   "title": "Basic Concepts",
+   "chapter": 2,
+   "sourceFile": "lemh102.pdf",
+   "sourceSha256": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 21
+    },
+    "end": {
+     "pdfPage": 10,
+     "bodyLine": 18
+    },
+    "bodyLines": 258
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 2,
+    "exercise": 1,
+    "figure": 14
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "I.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "I.2#01.a",
+     "I.2#01.b",
+     "I.2#01.c",
+     "I.2#02.a",
+     "I.2#02.b",
+     "I.2#03.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 2.1",
+    "Fig 2.2",
+    "Fig 2.3",
+    "Fig 2.4",
+    "Fig 2.5",
+    "Fig 2.6"
+   ],
+   "notationFamilies": [
+    "COMPOSITION_RING",
+    "INVERSE_SUPERSCRIPT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "2.2 p2:0",
+     "quote": "We have also learnt in Chapter 1 that if f : X→Y such that f (x) = y is one-one and",
+     "verified": true
+    },
+    {
+     "at": "2.2 p2:38",
+     "quote": "We know from Chapter 1, that if y = f (x) is an invertible function, then x = f –1 (y)",
+     "verified": true
+    },
+    {
+     "at": "2.2 p2:10",
+     "quote": "If we restrict its domain to",
+     "verified": true
+    },
+    {
+     "at": "2.2 p9:12",
+     "quote": "Example 1 Find the principal value of sin–1",
+     "verified": true
+    },
+    {
+     "at": "2.2 p2:19",
+     "quote": "domain is [– 1, 1] and range could be any of the intervals",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch02.json pages[3].figures['Fig 2.1']",
+      "inspection/readings/ch02.json pages[4].figures['Fig 2.2']",
+      "inspection/readings/ch02.json pages[5].figures['Fig 2.3']",
+      "inspection/readings/ch02.json pages[6].figures['Fig 2.4']",
+      "inspection/readings/ch02.json pages[7].figures['Fig 2.5']",
+      "inspection/readings/ch02.json pages[8].figures['Fig 2.6']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 2.2|INVERSE_SUPERSCRIPT: 9/9 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 2.2|COMPOSITION_RING: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-11",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-56",
+     "category": "source-file encoding defect (physical print status unresolved)",
+     "authoring": "author the branch as [−3π/2, −π/2]; never reuse the digital rendering"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "sin⁻¹, cos⁻¹, tan⁻¹, cosec⁻¹, sec⁻¹, cot⁻¹; principal value branches",
+   "mathematicalActions": "state domains and principal ranges; read and sketch branch graphs; find principal values",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "values must lie in the principal range",
+   "representationDemand": "graphs Fig 2.1–2.6; domain/range table",
+   "misconceptionRisks": "sin⁻¹x read as 1/sin x; principal value taken outside the principal range",
+   "prerequisites": [
+    "1.4",
+    "C11 trigonometric functions"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "six functions × domain, range, branch, graph"
+   },
+   "authoredFrom": "reading of inspection/bodies/2.2.txt"
+  },
+  {
+   "id": "2.3",
+   "title": "Properties of Inverse Trigonometric Functions",
+   "chapter": 2,
+   "sourceFile": "lemh102.pdf",
+   "sourceSha256": "7387c02883d71d3f07a35f6c59b207677d7f62ad83e28a1f036f75c11e76531a",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 10,
+     "bodyLine": 19
+    },
+    "end": {
+     "pdfPage": 13,
+     "bodyLine": 38
+    },
+    "bodyLines": 138
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 4,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "NCERT_ENRICHMENT",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "Properties of inverse trigonometric functions (Examples 3-5, Exercise 2.2: simplest-form problems). CBSE I.2 lists only definition, range, domain, principal value branch and graphs; the one core identity it recalls is introduced in §2.2. Practice dependency (Exercise 5.3 Q9-15) recorded in CLASS12_NCERT_ONLY_DISPOSITIONS.json."
+   },
+   "figures": [],
+   "notationFamilies": [
+    "INVERSE_SUPERSCRIPT",
+    "PIECEWISE_BRACE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "2.3 p10:27",
+     "quote": "Let us recall that if y = sin–1x, then x = sin y and if x = sin y, then y = sin–1x",
+     "verified": true
+    },
+    {
+     "at": "2.3 p10:20",
+     "quote": "In this section, we shall prove some important properties of inverse trigonometric",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 2.3|INVERSE_SUPERSCRIPT: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 2.3|PIECEWISE_BRACE: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-12",
+     "category": "printed reference error",
+     "authoring": "cite the correct target; do not reproduce the stale reference"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "identities among inverse trigonometric functions",
+   "mathematicalActions": "simplify expressions to simplest form; apply identities",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "identities hold only on stated intervals",
+   "representationDemand": "algebraic",
+   "misconceptionRisks": "identities applied outside their intervals",
+   "prerequisites": [
+    "2.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": "MIXED: core recall vs optional enrichment fragments (NCERT-only dispositions)"
+   },
+   "authoredFrom": "reading of inspection/bodies/2.3.txt"
+  },
+  {
+   "id": "3.1",
+   "title": "Introduction",
+   "chapter": 3,
+   "sourceFile": "lemh103.pdf",
+   "sourceSha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 3
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 19
+    },
+    "bodyLines": 17
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "3.1 p1:2",
+     "quote": "The knowledge of matrices is necessary in various branches of mathematics",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 3.1|MATRIX_OR_DETERMINANT_ARRAY: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "matrix as a tool",
+   "mathematicalActions": "motivate",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "framing only"
+   },
+   "authoredFrom": "reading of inspection/bodies/3.1.txt"
+  },
+  {
+   "id": "3.2",
+   "title": "Matrix",
+   "chapter": 3,
+   "sourceFile": "lemh103.pdf",
+   "sourceSha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 20
+    },
+    "end": {
+     "pdfPage": 5,
+     "bodyLine": 37
+    },
+    "bodyLines": 129
+   },
+   "catalogue": {
+    "definition": 1,
+    "theorem": 0,
+    "note": 1,
+    "example": 3,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.1#01.a",
+     "II.1#01.b",
+     "II.1#12.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "3.2 p3:6",
+     "quote": "A matrix is an ordered rectangular array of numbers or functions",
+     "verified": true
+    },
+    {
+     "at": "3.2 p3:6",
+     "quote": "A matrix is an ordered rectangular array",
+     "verified": true
+    },
+    {
+     "at": "3.2 p3:22",
+     "quote": "is called a matrix of order m × n",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 3.2|MATRIX_OR_DETERMINANT_ARRAY: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "matrix, entries aᵢⱼ, order m × n",
+   "mathematicalActions": "read and construct matrices from rules aᵢⱼ = f(i, j)",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "LOW",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": "order is rows × columns",
+   "representationDemand": "rectangular arrays",
+   "misconceptionRisks": "order written columns × rows; aᵢⱼ indices swapped",
+   "prerequisites": [],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "3 worked example(s) teach the actions above",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": "array representation is a new semantic object"
+   },
+   "authoredFrom": "reading of inspection/bodies/3.2.txt"
+  },
+  {
+   "id": "3.3",
+   "title": "Types of Matrices",
+   "chapter": 3,
+   "sourceFile": "lemh103.pdf",
+   "sourceSha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 6,
+     "bodyLine": 0
+    },
+    "end": {
+     "pdfPage": 10,
+     "bodyLine": 13
+    },
+    "bodyLines": 160
+   },
+   "catalogue": {
+    "definition": 1,
+    "theorem": 0,
+    "note": 1,
+    "example": 2,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.1#02.a",
+     "II.1#03.a",
+     "II.1#03.b",
+     "II.1#03.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "3.3 p8:8",
+     "quote": "are said to be equal if",
+     "verified": true
+    },
+    {
+     "at": "3.3 p8:9",
+     "quote": "they are of the same order",
+     "verified": true
+    },
+    {
+     "at": "3.3 p6:4",
+     "quote": "A matrix is said to be a column matrix if it has only one column",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 3.3|MATRIX_OR_DETERMINANT_ARRAY: 5/5 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "column, row, square, diagonal, scalar, identity, zero matrices; equality",
+   "mathematicalActions": "classify matrices; solve equality for unknown entries",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": "equality needs equal order",
+   "representationDemand": "arrays",
+   "misconceptionRisks": "diagonal and scalar conflated",
+   "prerequisites": [
+    "3.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": "seven types + equality"
+   },
+   "authoredFrom": "reading of inspection/bodies/3.3.txt"
+  },
+  {
+   "id": "3.4",
+   "title": "Operations on Matrices",
+   "chapter": 3,
+   "sourceFile": "lemh103.pdf",
+   "sourceSha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 10,
+     "bodyLine": 14
+    },
+    "end": {
+     "pdfPage": 28,
+     "bodyLine": 10
+    },
+    "bodyLines": 623
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 2,
+    "example": 14,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.1#06.a",
+     "II.1#07.a",
+     "II.1#09.a",
+     "II.1#09.b",
+     "II.1#10.a",
+     "II.1#11.a",
+     "II.1#11.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "3.4 p11:3",
+     "quote": "the two matrices have to be of the same order",
+     "verified": true
+    },
+    {
+     "at": "3.4 p11:18",
+     "quote": "Since A, B are of the same order 2 × 3",
+     "verified": true
+    },
+    {
+     "at": "3.4 p12:12",
+     "quote": "In general, we may define multiplication of a matrix by a scalar as follows",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 3.4|FLATTENED_EXPONENT: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 3.4|MATRIX_OR_DETERMINANT_ARRAY: 13/13 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-13",
+     "category": "printed reference error",
+     "authoring": "cite the correct target; do not reproduce the stale reference"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "addition, scalar multiple, difference, product; their properties",
+   "mathematicalActions": "add, scale and multiply matrices; check conformability; verify properties",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "AB defined only when columns of A = rows of B",
+   "representationDemand": "arrays",
+   "misconceptionRisks": "AB = BA assumed; AB = O taken to force A = O or B = O",
+   "prerequisites": [
+    "3.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "14 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "four operations and two property sets; non-commutativity is a central idea"
+   },
+   "authoredFrom": "reading of inspection/bodies/3.4.txt"
+  },
+  {
+   "id": "3.5",
+   "title": "Transpose of a Matrix",
+   "chapter": 3,
+   "sourceFile": "lemh103.pdf",
+   "sourceSha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 28,
+     "bodyLine": 11
+    },
+    "end": {
+     "pdfPage": 30,
+     "bodyLine": 22
+    },
+    "bodyLines": 87
+   },
+   "catalogue": {
+    "definition": 1,
+    "theorem": 0,
+    "note": 0,
+    "example": 2,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.1#04.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "MATRIX_OR_DETERMINANT_ARRAY",
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "3.5 p28:15",
+     "quote": "the matrix obtained by interchanging",
+     "verified": true
+    },
+    {
+     "at": "3.5 p28:16",
+     "quote": "the rows and columns of A is called the transpose of A",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 3.5|MATRIX_OR_DETERMINANT_ARRAY: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 3.5|PRIME_DERIVATIVE: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "transpose A′ and its properties",
+   "mathematicalActions": "compute transposes; verify (AB)′ = B′A′",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": null,
+   "representationDemand": "arrays",
+   "misconceptionRisks": "(AB)′ = A′B′",
+   "prerequisites": [
+    "3.4"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": "one object, four properties"
+   },
+   "authoredFrom": "reading of inspection/bodies/3.5.txt"
+  },
+  {
+   "id": "3.6",
+   "title": "Symmetric and Skew Symmetric Matrices",
+   "chapter": 3,
+   "sourceFile": "lemh103.pdf",
+   "sourceSha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 30,
+     "bodyLine": 23
+    },
+    "end": {
+     "pdfPage": 35,
+     "bodyLine": 22
+    },
+    "bodyLines": 199
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 2,
+    "note": 0,
+    "example": 1,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.1#05.a",
+     "II.1#05.b",
+     "II.1#05.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "MATRIX_OR_DETERMINANT_ARRAY",
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "3.6 p30:24",
+     "quote": "Definition 4 A square matrix A = [aij] is said to be symmetric if A′ = A",
+     "verified": true
+    },
+    {
+     "at": "3.6 p31:21",
+     "quote": "Theorem 2 Any square matrix can be expressed as the sum of a symmetric and a",
+     "verified": true
+    },
+    {
+     "at": "3.6 p30:32",
+     "quote": "is said to be skew symmetric matrix if",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 3.6|MATRIX_OR_DETERMINANT_ARRAY: 6/6 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 3.6|PRIME_DERIVATIVE: 6/6 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-14",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "symmetric and skew-symmetric matrices",
+   "mathematicalActions": "classify; express a square matrix as P + Q",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "HIGH"
+   },
+   "restrictions": "square matrices only",
+   "representationDemand": "arrays",
+   "misconceptionRisks": "diagonal of a skew-symmetric matrix assumed arbitrary",
+   "prerequisites": [
+    "3.5"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "1 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": "two theorems with proofs"
+   },
+   "authoredFrom": "reading of inspection/bodies/3.6.txt"
+  },
+  {
+   "id": "3.7",
+   "title": "Invertible Matrices",
+   "chapter": 3,
+   "sourceFile": "lemh103.pdf",
+   "sourceSha256": "8d19ddd4eeeedb09d85a4aaedb8eef08f1642d9b48986ea80cc654008e2c5450",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 35,
+     "bodyLine": 23
+    },
+    "end": {
+     "pdfPage": 39,
+     "bodyLine": 2
+    },
+    "bodyLines": 121
+   },
+   "catalogue": {
+    "definition": 1,
+    "theorem": 2,
+    "note": 0,
+    "example": 3,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.1#12.a",
+     "II.1#12.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "INVERSE_SUPERSCRIPT",
+    "MATRIX_OR_DETERMINANT_ARRAY",
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "3.7 p35:27",
+     "quote": "matrix of A and it is denoted by A– 1. In that case A is said to be invertible",
+     "verified": true
+    },
+    {
+     "at": "3.7 p36:14",
+     "quote": "Theorem 4 If A and B are invertible matrices of the same order",
+     "verified": true
+    },
+    {
+     "at": "3.7 p36:6",
+     "quote": "Theorem 3 (Uniqueness of inverse) Inverse of a square matrix, if it exists, is unique",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 3.7|INVERSE_SUPERSCRIPT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 3.7|MATRIX_OR_DETERMINANT_ARRAY: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 3.7|PRIME_DERIVATIVE: 2/2 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "invertible matrix; uniqueness of inverse; (AB)⁻¹ = B⁻¹A⁻¹",
+   "mathematicalActions": "verify an inverse; reason about uniqueness",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "LOW",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "square matrices only",
+   "representationDemand": "arrays",
+   "misconceptionRisks": "(AB)⁻¹ = A⁻¹B⁻¹",
+   "prerequisites": [
+    "3.4"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "3 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": "definition + two theorems"
+   },
+   "authoredFrom": "reading of inspection/bodies/3.7.txt"
+  },
+  {
+   "id": "4.1",
+   "title": "Introduction",
+   "chapter": 4,
+   "sourceFile": "lemh104.pdf",
+   "sourceSha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 3
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 28
+    },
+    "bodyLines": 26
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "4.1 p1:20",
+     "quote": "which determines uniqueness of solution is associated with the matrix A",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 4.1|FLATTENED_EXPONENT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 4.1|MATRIX_OR_DETERMINANT_ARRAY: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "determinant as a number attached to a square matrix",
+   "mathematicalActions": "motivate via systems of equations",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "3.7"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "instructional definition"
+   },
+   "authoredFrom": "reading of inspection/bodies/4.1.txt"
+  },
+  {
+   "id": "4.2",
+   "title": "Determinant",
+   "chapter": 4,
+   "sourceFile": "lemh104.pdf",
+   "sourceSha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 29
+    },
+    "end": {
+     "pdfPage": 7,
+     "bodyLine": 14
+    },
+    "bodyLines": 187
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 3,
+    "example": 5,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.2#01.a",
+     "II.2#01.b",
+     "II.2#01.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "4.2 p2:11",
+     "quote": "Determinant of a matrix of order one",
+     "verified": true
+    },
+    {
+     "at": "4.2 p2:13",
+     "quote": "Determinant of a matrix of order two",
+     "verified": true
+    },
+    {
+     "at": "4.2 p2:32",
+     "quote": "Determinant of a matrix of order 3 × 3",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 4.2|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 4.2|MATRIX_OR_DETERMINANT_ARRAY: 7/7 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "determinants of order 1, 2, 3; expansion along any row or column",
+   "mathematicalActions": "evaluate determinants",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "defined for square matrices only",
+   "representationDemand": "bars |A|",
+   "misconceptionRisks": "|A| read as modulus; non-square determinants attempted",
+   "prerequisites": [
+    "3.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "5 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "three orders + six expansions"
+   },
+   "authoredFrom": "reading of inspection/bodies/4.2.txt"
+  },
+  {
+   "id": "4.3",
+   "title": "Area of a Triangle",
+   "chapter": 4,
+   "sourceFile": "lemh104.pdf",
+   "sourceSha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 7,
+     "bodyLine": 15
+    },
+    "end": {
+     "pdfPage": 8,
+     "bodyLine": 39
+    },
+    "bodyLines": 64
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 2,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.2#03.a",
+     "II.2#03.b",
+     "II.2#03.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "4.3 p7:16",
+     "quote": "4.3 Area of a Triangle",
+     "verified": true
+    },
+    {
+     "at": "4.3 p7:33",
+     "quote": "Example 6 Find the area of the triangle whose vertices are",
+     "verified": true
+    },
+    {
+     "at": "4.3 p7:28",
+     "quote": "Since area is a positive quantity, we always take the absolute value of the",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 4.3|FLATTENED_EXPONENT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 4.3|MATRIX_OR_DETERMINANT_ARRAY: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "area of a triangle by determinant; collinearity",
+   "mathematicalActions": "compute area; test collinearity; find unknown vertex",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "take the absolute value; area 0 ⇔ collinear",
+   "representationDemand": "coordinates, determinant",
+   "misconceptionRisks": "negative area reported",
+   "prerequisites": [
+    "4.2",
+    "C11 coordinate geometry"
+   ],
+   "noveltyVsClass11": "EXTENDS_CLASS11",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/4.3.txt"
+  },
+  {
+   "id": "4.4",
+   "title": "Minors and Cofactors",
+   "chapter": 4,
+   "sourceFile": "lemh104.pdf",
+   "sourceSha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 9,
+     "bodyLine": 0
+    },
+    "end": {
+     "pdfPage": 12,
+     "bodyLine": 18
+    },
+    "bodyLines": 121
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 0,
+    "note": 2,
+    "example": 4,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.2#02.a",
+     "II.2#02.b",
+     "II.2#02.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "4.4 p9:4",
+     "quote": "Minor of an element aij of a determinant is the determinant obtained by",
+     "verified": true
+    },
+    {
+     "at": "4.4 p9:4",
+     "quote": "Definition 1 Minor",
+     "verified": true
+    },
+    {
+     "at": "4.4 p9:16",
+     "quote": "Cofactor of an element aij , denoted by Aij is defined by",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 4.4|MATRIX_OR_DETERMINANT_ARRAY: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-15",
+     "category": "printed reference error",
+     "authoring": "cite the correct target; do not reproduce the stale reference"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "minors Mᵢⱼ and cofactors Aᵢⱼ",
+   "mathematicalActions": "compute minors/cofactors; expand by cofactors",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "arrays",
+   "misconceptionRisks": "sign (−1)^(i+j) dropped",
+   "prerequisites": [
+    "4.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/4.4.txt"
+  },
+  {
+   "id": "4.5",
+   "title": "Adjoint and Inverse of a Matrix",
+   "chapter": 4,
+   "sourceFile": "lemh104.pdf",
+   "sourceSha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 12,
+     "bodyLine": 19
+    },
+    "end": {
+     "pdfPage": 18,
+     "bodyLine": 34
+    },
+    "bodyLines": 214
+   },
+   "catalogue": {
+    "definition": 3,
+    "theorem": 4,
+    "note": 2,
+    "example": 4,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.2#04.a",
+     "II.2#04.b",
+     "II.2#04.c",
+     "II.2#04.d"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INVERSE_SUPERSCRIPT",
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "4.5 p12:25",
+     "quote": "Definition 3 The adjoint of a square matrix A = [aij]n × n is defined as the transpose of",
+     "verified": true
+    },
+    {
+     "at": "4.5 p12:26",
+     "quote": "the matrix [Aij]n × n, where Aij is the cofactor",
+     "verified": true
+    },
+    {
+     "at": "4.5 p13:18",
+     "quote": "We state the following theorem without proof",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 4.5|INVERSE_SUPERSCRIPT: 5/5 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 4.5|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 4.5|MATRIX_OR_DETERMINANT_ARRAY: 6/6 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "adjoint; singular/non-singular matrices; A⁻¹ = adj A / |A|",
+   "mathematicalActions": "compute adjoint and inverse; use A(adj A) = |A|I",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "inverse exists iff |A| ≠ 0",
+   "representationDemand": "arrays",
+   "misconceptionRisks": "adj A taken as cofactor matrix without transposing",
+   "prerequisites": [
+    "4.4",
+    "3.7"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "four theorems; inverse algorithm"
+   },
+   "authoredFrom": "reading of inspection/bodies/4.5.txt"
+  },
+  {
+   "id": "4.6",
+   "title": "Applications of Determinants and Matrices",
+   "chapter": 4,
+   "sourceFile": "lemh104.pdf",
+   "sourceSha256": "919d031e5c8a8cea13361d0ecd3791064d85b58bf315470c952a6fd60593e386",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 18,
+     "bodyLine": 35
+    },
+    "end": {
+     "pdfPage": 24,
+     "bodyLine": 10
+    },
+    "bodyLines": 205
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 4,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "II.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "II.2#05.a",
+     "II.2#05.b",
+     "II.2#05.c",
+     "II.2#06.a",
+     "II.2#06.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "INVERSE_SUPERSCRIPT",
+    "MATRIX_OR_DETERMINANT_ARRAY"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "4.6 p19:1",
+     "quote": "A system of equations is said to be consistent if its solution",
+     "verified": true
+    },
+    {
+     "at": "4.6 p22:19",
+     "quote": "Examine the consistency of the system of equations in Exercises 1 to 6",
+     "verified": true
+    },
+    {
+     "at": "4.6 p19:37",
+     "quote": "In this case, we calculate (adj A) B",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 4.6|INVERSE_SUPERSCRIPT: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 4.6|MATRIX_OR_DETERMINANT_ARRAY: 5/5 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-16",
+     "category": "source-file encoding defect (physical print status unresolved)",
+     "authoring": "author the matrix with [1 −2 1]; never reuse the digital rendering"
+    },
+    {
+     "erratum": "ERR-17",
+     "category": "source-file encoding defect (physical print status unresolved)",
+     "authoring": "author both matrices with their minus signs; never reuse the digital rendering"
+    },
+    {
+     "erratum": "ERR-57",
+     "category": "teaching gap",
+     "authoring": "teach the three outcomes and decide the (adj A)B = O case by elimination (look for a contradiction such as 0 = 1); never state that (adj A)B = O implies consistency or infinitely many solutions"
+    }
+   ],
+   "authoringObligations": [
+    {
+     "child": "II.2#05.c",
+     "ledger": "CLASS12_AUTHORING_OBLIGATIONS.json"
+    }
+   ],
+   "mathematicalObjects": "consistency of AX = B; solution X = A⁻¹B",
+   "mathematicalActions": "decide consistency; solve 2- and 3-variable systems",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "method needs |A| ≠ 0; |A| = 0 splits into (adj A)B = O / ≠ O",
+   "representationDemand": "matrix equation",
+   "misconceptionRisks": "|A| = 0 taken to mean no solution",
+   "prerequisites": [
+    "4.5"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "decision procedure with three outcomes"
+   },
+   "authoredFrom": "reading of inspection/bodies/4.6.txt"
+  },
+  {
+   "id": "5.1",
+   "title": "Introduction",
+   "chapter": 5,
+   "sourceFile": "lemh105.pdf",
+   "sourceSha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 5
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 18
+    },
+    "bodyLines": 14
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [],
+   "bodyEvidence": [
+    {
+     "at": "5.1 p1:6",
+     "quote": "This chapter is essentially a continuation of our study of",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "differentiation recalled",
+   "mathematicalActions": "recall derivatives of polynomial and trigonometric functions",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "C11 limits and derivatives"
+   ],
+   "noveltyVsClass11": "RECALL_CLASS11",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "prerequisite recall"
+   },
+   "authoredFrom": "reading of inspection/bodies/5.1.txt"
+  },
+  {
+   "id": "5.2",
+   "title": "Continuity",
+   "chapter": 5,
+   "sourceFile": "lemh105.pdf",
+   "sourceSha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 19
+    },
+    "end": {
+     "pdfPage": 15,
+     "bodyLine": 32
+    },
+    "bodyLines": 519
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 2,
+    "note": 3,
+    "example": 20,
+    "exercise": 1,
+    "figure": 13
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.1#01.a",
+     "III.1#01.b",
+     "III.1#01.c",
+     "III.1#01.d",
+     "III.1#01.e"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 5.1",
+    "Fig 5.2",
+    "Fig 5.3",
+    "Fig 5.4",
+    "Fig 5.5",
+    "Fig 5.6",
+    "Fig 5.7",
+    "Fig 5.8"
+   ],
+   "notationFamilies": [
+    "COMPOSITION_RING",
+    "FLATTENED_EXPONENT",
+    "GREATEST_INTEGER_BRACKET",
+    "LIMIT_SUBSCRIPT",
+    "PIECEWISE_BRACE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "5.2 p12:15",
+     "quote": "Theorem 2 Suppose f and g are real valued functions such that (f o g) is defined at c",
+     "verified": true
+    },
+    {
+     "at": "5.2 p2:34",
+     "quote": "continuity as follows: a function is continuous at x = c if the function is defined at",
+     "verified": true
+    },
+    {
+     "at": "5.2 p5:1",
+     "quote": "Example 7 Is the function defined by f (x) = | x |, a continuous function?",
+     "verified": true
+    },
+    {
+     "at": "5.2 p2:1",
+     "quote": "the left (respectively right) hand limit of f at 0",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch05.json pages[1].figures['Fig 5.1']",
+      "inspection/readings/ch05.json pages[2].figures['Fig 5.2']",
+      "inspection/readings/ch05.json pages[6].figures['Fig 5.3']",
+      "inspection/readings/ch05.json pages[7].figures['Fig 5.4']",
+      "inspection/readings/ch05.json pages[7].figures['Fig 5.5']",
+      "inspection/readings/ch05.json pages[8].figures['Fig 5.6']",
+      "inspection/readings/ch05.json pages[8].figures['Fig 5.7']",
+      "inspection/readings/ch05.json pages[9].figures['Fig 5.8']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 5.2|FLATTENED_EXPONENT: 6/6 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.2|PIECEWISE_BRACE: 9/9 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.2|GREATEST_INTEGER_BRACKET: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.2|COMPOSITION_RING: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.2|LIMIT_SUBSCRIPT: 10/10 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-19",
+     "category": "printed mathematical error (figure)",
+     "authoring": "redraw Fig 5.3 with the point (−1/3, −3) and explicitly signed negative ticks"
+    },
+    {
+     "erratum": "ERR-20",
+     "category": "printed mathematical error (figure)",
+     "authoring": "redraw with correct labels/points; do not reuse the printed figure as-is"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "continuity at a point and on a set; algebra of continuous functions; composition",
+   "mathematicalActions": "test continuity via limits; locate discontinuities; find constants for continuity",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "continuity is judged only at points of the domain",
+   "representationDemand": "graphs Fig 5.1–5.8; piecewise definitions",
+   "misconceptionRisks": "a point outside the domain called a discontinuity; one-sided limits ignored",
+   "prerequisites": [
+    "C11 limits",
+    "1.4"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "20 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "definition, many function families, piecewise work"
+   },
+   "authoredFrom": "reading of inspection/bodies/5.2.txt"
+  },
+  {
+   "id": "5.3",
+   "title": "Differentiability",
+   "chapter": 5,
+   "sourceFile": "lemh105.pdf",
+   "sourceSha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 15,
+     "bodyLine": 33
+    },
+    "end": {
+     "pdfPage": 22,
+     "bodyLine": 30
+    },
+    "bodyLines": 259
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 3,
+    "note": 1,
+    "example": 4,
+    "exercise": 2,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.1#02.a",
+     "III.1#02.b",
+     "III.1#03.a",
+     "III.1#03.b",
+     "III.1#04.a",
+     "III.1#04.b",
+     "III.1#05.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "COMPOSITION_RING",
+    "FLATTENED_EXPONENT",
+    "GREATEST_INTEGER_BRACKET",
+    "INVERSE_SUPERSCRIPT",
+    "LIMIT_SUBSCRIPT",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "5.3 p22:7",
+     "quote": "9. y = sin–1",
+     "verified": true
+    },
+    {
+     "at": "5.3 p16:28",
+     "quote": "we say that a function f is differentiable at a point c in its domain if both",
+     "verified": true
+    },
+    {
+     "at": "5.3 p16:27",
+     "quote": "we say that f is not differentiable at c",
+     "verified": true
+    },
+    {
+     "at": "5.3 p17:1",
+     "quote": "Theorem 3 If a function f is differentiable at a point c, then it is also continuous at that",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 5.3|INVERSE_SUPERSCRIPT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.3|FLATTENED_EXPONENT: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.3|STACKED_FRACTION_OR_LEIBNIZ: 6/6 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.3|PRIME_DERIVATIVE: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.3|GREATEST_INTEGER_BRACKET: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.3|COMPOSITION_RING: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.3|LIMIT_SUBSCRIPT: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-21",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-22",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "differentiability; chain rule; implicit and inverse-trig derivatives",
+   "mathematicalActions": "differentiate composite, implicit and inverse-trig functions; relate differentiability and continuity",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "differentiable ⇒ continuous, not conversely",
+   "representationDemand": "Leibniz and prime notation",
+   "misconceptionRisks": "continuity taken to imply differentiability (|x| at 0)",
+   "prerequisites": [
+    "5.2",
+    "C11 derivatives",
+    "2.2"
+   ],
+   "noveltyVsClass11": "EXTENDS_CLASS11",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "2 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "three subsections, three new techniques"
+   },
+   "authoredFrom": "reading of inspection/bodies/5.3.txt"
+  },
+  {
+   "id": "5.4",
+   "title": "Exponential and Logarithmic Functions",
+   "chapter": 5,
+   "sourceFile": "lemh105.pdf",
+   "sourceSha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 22,
+     "bodyLine": 31
+    },
+    "end": {
+     "pdfPage": 27,
+     "bodyLine": 20
+    },
+    "bodyLines": 177
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 1,
+    "note": 0,
+    "example": 2,
+    "exercise": 1,
+    "figure": 7
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.1#06.a",
+     "III.1#06.b",
+     "III.1#06.c",
+     "III.1#07.a",
+     "III.1#07.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 5.9",
+    "Fig 5.10",
+    "Fig 5.11"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INVERSE_SUPERSCRIPT",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "5.4 p23:25",
+     "quote": "The exponential function with positive base b > 1 is the function",
+     "verified": true
+    },
+    {
+     "at": "5.4 p23:27",
+     "quote": "The graph of y = 10x is given in the Fig 5.9",
+     "verified": true
+    },
+    {
+     "at": "5.4 p24:14",
+     "quote": "Then we say logarithm of a to base b is x if",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch05.json pages[23].figures['Fig 5.9']",
+      "inspection/readings/ch05.json pages[24].figures['Fig 5.10']",
+      "inspection/readings/ch05.json pages[25].figures['Fig 5.11']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 5.4|INVERSE_SUPERSCRIPT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.4|FLATTENED_EXPONENT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.4|STACKED_FRACTION_OR_LEIBNIZ: 2/2 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-01",
+     "category": "printed reference error",
+     "authoring": "cite folio 223 / the Supplementary Material segment, never 'page 222'"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "eˣ, logₑx and their derivatives",
+   "mathematicalActions": "differentiate exponential/log functions",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "log defined for positive arguments",
+   "representationDemand": "graphs Fig 5.9–5.11",
+   "misconceptionRisks": "log(a + b) = log a + log b",
+   "prerequisites": [
+    "C11 (exponents)"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/5.4.txt"
+  },
+  {
+   "id": "5.5",
+   "title": "Logarithmic Differentiation",
+   "chapter": 5,
+   "sourceFile": "lemh105.pdf",
+   "sourceSha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 27,
+     "bodyLine": 21
+    },
+    "end": {
+     "pdfPage": 31,
+     "bodyLine": 33
+    },
+    "bodyLines": 165
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 4,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.1#08.a",
+     "III.1#08.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INVERSE_SUPERSCRIPT",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "5.5 p27:26",
+     "quote": "By taking logarithm (to base e) the above may be rewritten as",
+     "verified": true
+    },
+    {
+     "at": "5.5 p27:37",
+     "quote": "positive as otherwise their logarithms are not defined",
+     "verified": true
+    },
+    {
+     "at": "5.5 p27:25",
+     "quote": "y = f (x) = [u(x)]v (x)",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 5.5|INVERSE_SUPERSCRIPT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.5|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.5|STACKED_FRACTION_OR_LEIBNIZ: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.5|PRIME_DERIVATIVE: 2/2 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "logarithmic differentiation",
+   "mathematicalActions": "differentiate products/quotients/powers f(x)^g(x)",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "f(x) > 0",
+   "representationDemand": "algebraic",
+   "misconceptionRisks": "power rule applied to xˣ",
+   "prerequisites": [
+    "5.4"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/5.5.txt"
+  },
+  {
+   "id": "5.6",
+   "title": "Derivatives of Functions in Parametric Forms",
+   "chapter": 5,
+   "sourceFile": "lemh105.pdf",
+   "sourceSha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 31,
+     "bodyLine": 34
+    },
+    "end": {
+     "pdfPage": 34,
+     "bodyLine": 19
+    },
+    "bodyLines": 101
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 4,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.1#09.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "PIECEWISE_BRACE",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "5.6 p32:3",
+     "quote": "is said to be parametric form with t as a parameter",
+     "verified": true
+    },
+    {
+     "at": "5.6 p32:10",
+     "quote": "whenever ≠ 0",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 5.6|FLATTENED_EXPONENT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.6|STACKED_FRACTION_OR_LEIBNIZ: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.6|PRIME_DERIVATIVE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.6|PIECEWISE_BRACE: 2/2 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "parametric functions",
+   "mathematicalActions": "find dy/dx = (dy/dt)/(dx/dt)",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "dx/dt ≠ 0",
+   "representationDemand": "Leibniz",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "5.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/5.6.txt"
+  },
+  {
+   "id": "5.7",
+   "title": "Second Order Derivative",
+   "chapter": 5,
+   "sourceFile": "lemh105.pdf",
+   "sourceSha256": "fba3ab4455b472773e03524fb25d263732e3e57c6e1ad7bbcc889a6eaa39ee4b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 34,
+     "bodyLine": 20
+    },
+    "end": {
+     "pdfPage": 41,
+     "bodyLine": 25
+    },
+    "bodyLines": 310
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 2,
+    "example": 9,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.1#10.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INVERSE_SUPERSCRIPT",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "5.7 p34:28",
+     "quote": "which is called the second order derivative of y w.r.t. x and",
+     "verified": true
+    },
+    {
+     "at": "5.7 p34:31",
+     "quote": "The second order derivative of f (x) is denoted by f ″(x)",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 5.7|INVERSE_SUPERSCRIPT: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.7|FLATTENED_EXPONENT: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.7|STACKED_FRACTION_OR_LEIBNIZ: 5/5 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 5.7|PRIME_DERIVATIVE: 4/4 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-23",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "second order derivative",
+   "mathematicalActions": "compute d²y/dx²; verify differential relations",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "Leibniz, primes",
+   "misconceptionRisks": "d²y/dx² taken as (dy/dx)²",
+   "prerequisites": [
+    "5.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "9 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/5.7.txt"
+  },
+  {
+   "id": "6.1",
+   "title": "Introduction",
+   "chapter": 6,
+   "sourceFile": "lemh106.pdf",
+   "sourceSha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 5
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 15
+    },
+    "bodyLines": 11
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [],
+   "bodyEvidence": [
+    {
+     "at": "6.1 p1:10",
+     "quote": "how the derivative can be used (i) to determine rate of change of quantities",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "applications of derivatives",
+   "mathematicalActions": "motivate",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "5"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "framing only"
+   },
+   "authoredFrom": "reading of inspection/bodies/6.1.txt"
+  },
+  {
+   "id": "6.2",
+   "title": "Rate of Change of Quantities",
+   "chapter": 6,
+   "sourceFile": "lemh106.pdf",
+   "sourceSha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 16
+    },
+    "end": {
+     "pdfPage": 6,
+     "bodyLine": 3
+    },
+    "bodyLines": 175
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 6,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.2#01.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "PIECEWISE_BRACE",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "6.2 p1:26",
+     "quote": "represents the rate of change",
+     "verified": true
+    },
+    {
+     "at": "6.2 p1:19",
+     "quote": "rate of change of distance s with",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 6.2|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 6.2|STACKED_FRACTION_OR_LEIBNIZ: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 6.2|PRIME_DERIVATIVE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 6.2|PIECEWISE_BRACE: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "derivative as rate of change",
+   "mathematicalActions": "compute rates; related rates",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "units",
+   "representationDemand": "word problems",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "5.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "6 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/6.2.txt"
+  },
+  {
+   "id": "6.3",
+   "title": "Increasing and Decreasing Functions",
+   "chapter": 6,
+   "sourceFile": "lemh106.pdf",
+   "sourceSha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 6,
+     "bodyLine": 4
+    },
+    "end": {
+     "pdfPage": 13,
+     "bodyLine": 32
+    },
+    "bodyLines": 245
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 1,
+    "note": 2,
+    "example": 7,
+    "exercise": 1,
+    "figure": 10
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.2#02.a",
+     "III.2#02.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 6.1",
+    "Fig 6.2",
+    "Fig 6.3",
+    "Fig 6.4",
+    "Fig 6.5",
+    "Fig 6.6"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "6.3 p6:32",
+     "quote": "Let I be an interval contained in the domain of a real valued function f",
+     "verified": true
+    },
+    {
+     "at": "6.3 p6:34",
+     "quote": "increasing on I if x1 < x2 in I",
+     "verified": true
+    },
+    {
+     "at": "6.3 p7:19",
+     "quote": "Theorem 1 Let f be continuous on [a, b] and differentiable on the open interval",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch06.json pages[6].figures['Fig 6.1']",
+      "inspection/readings/ch06.json pages[7].figures['Fig 6.2']",
+      "inspection/readings/ch06.json pages[9].figures['Fig 6.3']",
+      "inspection/readings/ch06.json pages[9].figures['Fig 6.4']",
+      "inspection/readings/ch06.json pages[10].figures['Fig 6.5']",
+      "inspection/readings/ch06.json pages[11].figures['Fig 6.6']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 6.3|FLATTENED_EXPONENT: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 6.3|PRIME_DERIVATIVE: 4/4 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-02",
+     "category": "printed reference error",
+     "authoring": "do not point learners to a Chapter 5 MVT; treat the proof as outside scope or supply the MVT as a prerequisite note (also a teaching gap: the proof depends on an untaught theorem)"
+    },
+    {
+     "erratum": "ERR-24",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "increasing/decreasing (strict) functions on intervals",
+   "mathematicalActions": "find intervals via the sign of f′",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "intervals split at critical points",
+   "representationDemand": "sign charts Fig 6.3–6.6, graphs",
+   "misconceptionRisks": "f′ > 0 at a point taken as increasing on an interval",
+   "prerequisites": [
+    "5.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "7 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/6.3.txt"
+  },
+  {
+   "id": "6.4",
+   "title": "Maxima and Minima",
+   "chapter": 6,
+   "sourceFile": "lemh106.pdf",
+   "sourceSha256": "8fa2f383f84c031011fc1ce2938fe0221f2d7df5570493bcb27e59de9e7a7060",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 13,
+     "bodyLine": 33
+    },
+    "end": {
+     "pdfPage": 37,
+     "bodyLine": 22
+    },
+    "bodyLines": 815
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 5,
+    "note": 12,
+    "example": 24,
+    "exercise": 1,
+    "figure": 34
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.2#03.a",
+     "III.2#03.b",
+     "III.2#03.c",
+     "III.2#04.a",
+     "III.2#05.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 6.7",
+    "Fig 6.8",
+    "Fig 6.9",
+    "Fig 6.10",
+    "Fig 6.11",
+    "Fig 6.12",
+    "Fig 6.13",
+    "Fig 6.14",
+    "Fig 6.15",
+    "Fig 6.16",
+    "Fig 6.17",
+    "Fig 6.18",
+    "Fig 6.19",
+    "Fig 6.20",
+    "Fig 6.21",
+    "Fig 6.22",
+    "Fig 6.23"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INVERSE_SUPERSCRIPT",
+    "PIECEWISE_BRACE",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "6.4 p17:5",
+     "quote": "points B and D may be regarded as points of local maximum value",
+     "verified": true
+    },
+    {
+     "at": "6.4 p18:24",
+     "quote": "Theorem 3 (First Derivative Test)",
+     "verified": true
+    },
+    {
+     "at": "6.4 p18:17",
+     "quote": "which either f ′(c) = 0 or f is not differentiable is",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch06.json pages[15].figures['Fig 6.7']",
+      "inspection/readings/ch06.json pages[15].figures['Fig 6.8']",
+      "inspection/readings/ch06.json pages[15].figures['Fig 6.9']",
+      "inspection/readings/ch06.json pages[16].figures['Fig 6.10']",
+      "inspection/readings/ch06.json pages[17].figures['Fig 6.11']",
+      "inspection/readings/ch06.json pages[17].figures['Fig 6.12']",
+      "inspection/readings/ch06.json pages[18].figures['Fig 6.13']",
+      "inspection/readings/ch06.json pages[19].figures['Fig 6.14']",
+      "inspection/readings/ch06.json pages[20].figures['Fig 6.15']",
+      "inspection/readings/ch06.json pages[23].figures['Fig 6.16']",
+      "inspection/readings/ch06.json pages[23].figures['Fig 6.17']",
+      "inspection/readings/ch06.json pages[25].figures['Fig 6.18']",
+      "inspection/readings/ch06.json pages[26].figures['Fig 6.19']",
+      "inspection/readings/ch06.json pages[32].figures['Fig 6.20']",
+      "inspection/readings/ch06.json pages[33].figures['Fig 6.21']",
+      "inspection/readings/ch06.json pages[34].figures['Fig 6.22']",
+      "inspection/readings/ch06.json pages[36].figures['Fig 6.23']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 6.4|INVERSE_SUPERSCRIPT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 6.4|FLATTENED_EXPONENT: 8/8 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 6.4|STACKED_FRACTION_OR_LEIBNIZ: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 6.4|PRIME_DERIVATIVE: 17/17 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 6.4|PIECEWISE_BRACE: 2/2 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-25",
+     "category": "printed mathematical error",
+     "authoring": "author: absolute (global) maximum at c ∈ I iff f(c) ≥ f(x) for all x ∈ I (minimum: ≤); a strict (unique) extremum needs f(c) > f(x) [<] for all x ∈ I, x ≠ c; a local extremum needs the inequality only on (c − h, c + h) ∩ I for some h > 0. Never copy the printed definition"
+    },
+    {
+     "erratum": "ERR-26",
+     "category": "printed reference error",
+     "authoring": "cite the correct target; do not reproduce the stale reference"
+    },
+    {
+     "erratum": "ERR-27",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "local and absolute maxima/minima; critical points; first and second derivative tests",
+   "mathematicalActions": "locate and classify extrema; optimise in applications",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "absolute extrema on closed intervals; tests need differentiability",
+   "representationDemand": "graphs Fig 6.7–6.23, sign charts",
+   "misconceptionRisks": "f′(c) = 0 taken as sufficient; endpoints forgotten",
+   "prerequisites": [
+    "6.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "24 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "two tests, absolute extrema, word problems"
+   },
+   "authoredFrom": "reading of inspection/bodies/6.4.txt"
+  },
+  {
+   "id": "7.1",
+   "title": "Introduction",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 5
+    },
+    "end": {
+     "pdfPage": 2,
+     "bodyLine": 5
+    },
+    "bodyLines": 32
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.1 p1:17",
+     "quote": "function as a derivative are called anti derivatives (or",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.1|PRIME_DERIVATIVE: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "integration as inverse of differentiation; definite integral as area",
+   "mathematicalActions": "motivate",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "5"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "instructional definition"
+   },
+   "authoredFrom": "reading of inspection/bodies/7.1.txt"
+  },
+  {
+   "id": "7.2",
+   "title": "Integration as an Inverse Process of Differentiation",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 2,
+     "bodyLine": 6
+    },
+    "end": {
+     "pdfPage": 11,
+     "bodyLine": 28
+    },
+    "bodyLines": 412
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 2,
+    "example": 4,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#01.a",
+     "III.3#01.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.2 p2:39",
+     "quote": "then for any arbitrary real number C, (also called constant of integration)",
+     "verified": true
+    },
+    {
+     "at": "7.2 p2:34",
+     "quote": "C is customarily referred to as arbitrary constant",
+     "verified": true
+    },
+    {
+     "at": "7.2 p4:1",
+     "quote": "We already know the formulae for the derivatives of many important functions",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.2|FLATTENED_EXPONENT: 6/6 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.2|STACKED_FRACTION_OR_LEIBNIZ: 8/8 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.2|PRIME_DERIVATIVE: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.2|INTEGRAL_WITH_LIMITS: 9/9 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "antiderivative, indefinite integral, standard formulae",
+   "mathematicalActions": "find antiderivatives; verify by differentiation",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "family + C",
+   "representationDemand": "Table 7.1 vocabulary",
+   "misconceptionRisks": "constant of integration omitted",
+   "prerequisites": [
+    "5.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/7.2.txt"
+  },
+  {
+   "id": "7.3",
+   "title": "Methods of Integration",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 11,
+     "bodyLine": 29
+    },
+    "end": {
+     "pdfPage": 19,
+     "bodyLine": 32
+    },
+    "bodyLines": 329
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 3,
+    "exercise": 2,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#02.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "INVERSE_SUPERSCRIPT",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.3 p11:41",
+     "quote": "In this section, we consider the method of integration by substitution",
+     "verified": true
+    },
+    {
+     "at": "7.3 p11:42",
+     "quote": "can be transformed into another form by changing",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.3|INVERSE_SUPERSCRIPT: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.3|FLATTENED_EXPONENT: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.3|STACKED_FRACTION_OR_LEIBNIZ: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.3|PRIME_DERIVATIVE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.3|INTEGRAL_WITH_LIMITS: 9/9 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "substitution; trigonometric identities",
+   "mathematicalActions": "integrate by substitution",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "algebraic",
+   "misconceptionRisks": "dx not transformed",
+   "prerequisites": [
+    "7.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "3 worked example(s) teach the actions above",
+   "exerciseRole": "2 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "large technique space"
+   },
+   "authoredFrom": "reading of inspection/bodies/7.3.txt"
+  },
+  {
+   "id": "7.4",
+   "title": "Integrals of Some Particular Functions",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 19,
+     "bodyLine": 33
+    },
+    "end": {
+     "pdfPage": 28,
+     "bodyLine": 38
+    },
+    "bodyLines": 387
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 3,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#06.a",
+     "III.3#06.b",
+     "III.3#06.c",
+     "III.3#06.d",
+     "III.3#06.e",
+     "III.3#06.f",
+     "III.3#06.g",
+     "III.3#06.h",
+     "III.3#06.i"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "INVERSE_SUPERSCRIPT",
+    "RADICAL_OR_SQUARE_FORM",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.4 p20:31",
+     "quote": "Therefore, ∫ x2 – a 2 = 2a",
+     "verified": true
+    },
+    {
+     "at": "7.4 p20:31",
+     "quote": "∫ x – a – ∫ x + a",
+     "verified": true
+    },
+    {
+     "at": "7.4 p20:1",
+     "quote": "∫ a 2 – x 2 = 2a log a – x + C",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.4|INVERSE_SUPERSCRIPT: 5/5 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.4|FLATTENED_EXPONENT: 8/8 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.4|STACKED_FRACTION_OR_LEIBNIZ: 6/6 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.4|INTEGRAL_WITH_LIMITS: 10/10 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.4|RADICAL_OR_SQUARE_FORM: 4/4 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-05",
+     "category": "extraction defect (text layer only; the page is correct)",
+     "authoring": "author from the rendered page, never from the text layer"
+    },
+    {
+     "erratum": "ERR-28",
+     "category": "printed reference error",
+     "authoring": "cite the correct target; do not reproduce the stale reference"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "ten standard integral forms",
+   "mathematicalActions": "reduce integrals to the standard forms",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "radicals vs squares distinguish forms (ERR-05)",
+   "representationDemand": "algebraic",
+   "misconceptionRisks": "√ dropped, picking the wrong form",
+   "prerequisites": [
+    "7.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "3 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "ten forms"
+   },
+   "authoredFrom": "reading of inspection/bodies/7.4.txt"
+  },
+  {
+   "id": "7.5",
+   "title": "Integration by Partial Fractions",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 28,
+     "bodyLine": 39
+    },
+    "end": {
+     "pdfPage": 35,
+     "bodyLine": 29
+    },
+    "bodyLines": 293
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 6,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#03.a",
+     "III.3#03.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "INVERSE_SUPERSCRIPT",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.5 p28:46",
+     "quote": "is called proper, otherwise, it",
+     "verified": true
+    },
+    {
+     "at": "7.5 p29:5",
+     "quote": "how to integrate polynomials, the integration of any rational function is reduced to the",
+     "verified": true
+    },
+    {
+     "at": "7.5 p29:18",
+     "quote": "Table 7.2",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.5|INVERSE_SUPERSCRIPT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.5|FLATTENED_EXPONENT: 7/7 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.5|STACKED_FRACTION_OR_LEIBNIZ: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.5|INTEGRAL_WITH_LIMITS: 7/7 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-09",
+     "category": "printed reference error",
+     "authoring": "cite Table 7.2 (5) (added c12.12: the c12.11 entry lacked an authoring rule)"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "partial fractions of proper rational functions",
+   "mathematicalActions": "decompose and integrate",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "proper fraction; factorisable denominators",
+   "representationDemand": "Table 7.2",
+   "misconceptionRisks": "improper fractions not divided first",
+   "prerequisites": [
+    "7.3",
+    "C11 algebra"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "6 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "five decomposition forms"
+   },
+   "authoredFrom": "reading of inspection/bodies/7.5.txt"
+  },
+  {
+   "id": "7.6",
+   "title": "Integration by Parts",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 35,
+     "bodyLine": 30
+    },
+    "end": {
+     "pdfPage": 42,
+     "bodyLine": 51
+    },
+    "bodyLines": 320
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 8,
+    "exercise": 2,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#04.a",
+     "III.3#04.b",
+     "III.3#07.a",
+     "III.3#07.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "INVERSE_SUPERSCRIPT",
+    "PRIME_DERIVATIVE",
+    "RADICAL_OR_SQUARE_FORM",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.6 p36:4",
+     "quote": "If we take f as the first function and g as the second function, then this formula",
+     "verified": true
+    },
+    {
+     "at": "7.6 p36:11",
+     "quote": "Then, integration by parts gives",
+     "verified": true
+    },
+    {
+     "at": "7.6 p36:5",
+     "quote": "may be stated as follows",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.6|INVERSE_SUPERSCRIPT: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.6|FLATTENED_EXPONENT: 5/5 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.6|STACKED_FRACTION_OR_LEIBNIZ: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.6|PRIME_DERIVATIVE: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.6|INTEGRAL_WITH_LIMITS: 8/8 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.6|RADICAL_OR_SQUARE_FORM: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-05",
+     "category": "extraction defect (text layer only; the page is correct)",
+     "authoring": "author from the rendered page, never from the text layer"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "integration by parts; eˣ[f + f′]; special radical forms",
+   "mathematicalActions": "integrate products",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "algebraic",
+   "misconceptionRisks": "wrong choice of first function",
+   "prerequisites": [
+    "7.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "8 worked example(s) teach the actions above",
+   "exerciseRole": "2 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/7.6.txt"
+  },
+  {
+   "id": "7.7",
+   "title": "Definite Integral",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 43,
+     "bodyLine": 0
+    },
+    "end": {
+     "pdfPage": 43,
+     "bodyLine": 10
+    },
+    "bodyLines": 11
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#08.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "INTEGRAL_WITH_LIMITS"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.7 p43:8",
+     "quote": "lower limit of the integral and b is called the upper limit of the integral",
+     "verified": true
+    },
+    {
+     "at": "7.7 p43:11",
+     "quote": "points, i.e., F(b) – F(a)",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.7|INTEGRAL_WITH_LIMITS: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "definite integral",
+   "mathematicalActions": "interpret ∫ₐᵇ as F(b) − F(a)",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "LOW",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "notation",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "7.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/7.7.txt"
+  },
+  {
+   "id": "7.8",
+   "title": "Fundamental Theorem of Calculus",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 43,
+     "bodyLine": 11
+    },
+    "end": {
+     "pdfPage": 47,
+     "bodyLine": 31
+    },
+    "bodyLines": 202
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 2,
+    "note": 1,
+    "example": 1,
+    "exercise": 1,
+    "figure": 2
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#09.a",
+     "III.3#09.b",
+     "III.3#09.c",
+     "III.3#09.d"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 7.1"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.8 p43:37",
+     "quote": "the area function. Then A′′(x) = f (x), for all x ∈ [a, b]",
+     "verified": true
+    },
+    {
+     "at": "7.8 p43:36",
+     "quote": "Theorem 1 Let f be a continuous function on the closed interval [a, b] and let A (x) be",
+     "verified": true
+    },
+    {
+     "at": "7.8 p44:4",
+     "quote": "Theorem 2 Let f be continuous function defined on the closed interval [a, b] and F be",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch07.json pages[43].figures['Fig 7.1']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.8|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.8|STACKED_FRACTION_OR_LEIBNIZ: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.8|PRIME_DERIVATIVE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.8|INTEGRAL_WITH_LIMITS: 5/5 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-04",
+     "category": "extraction defect (text layer only; the page is correct)",
+     "authoring": "author from the rendered page, never from the text layer"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "area function; first and second fundamental theorems",
+   "mathematicalActions": "evaluate definite integrals via antiderivatives",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "theorems stated without proof (CBSE)",
+   "representationDemand": "Fig 7.1",
+   "misconceptionRisks": "C added in definite integrals",
+   "prerequisites": [
+    "7.7"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "1 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/7.8.txt"
+  },
+  {
+   "id": "7.9",
+   "title": "Evaluation of Definite Integrals by Substitution",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 47,
+     "bodyLine": 32
+    },
+    "end": {
+     "pdfPage": 49,
+     "bodyLine": 43
+    },
+    "bodyLines": 118
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 2,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#11.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.9 p48:39",
+     "quote": "with new limits",
+     "verified": true
+    },
+    {
+     "at": "7.9 p49:2",
+     "quote": "The new limits are, when x = 0, t = 0 and",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.9|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.9|STACKED_FRACTION_OR_LEIBNIZ: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.9|PRIME_DERIVATIVE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.9|INTEGRAL_WITH_LIMITS: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "substitution in definite integrals",
+   "mathematicalActions": "change the limits with the variable",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "notation",
+   "misconceptionRisks": "limits not changed",
+   "prerequisites": [
+    "7.8",
+    "7.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/7.9.txt"
+  },
+  {
+   "id": "7.10",
+   "title": "Some Properties of Definite Integrals",
+   "chapter": 7,
+   "sourceFile": "lemh201.pdf",
+   "sourceSha256": "bc4b4a0b2d3ec8d71d479c0ea549969028c2ac28d3613e97a888e2845144112f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 49,
+     "bodyLine": 44
+    },
+    "end": {
+     "pdfPage": 61,
+     "bodyLine": 34
+    },
+    "bodyLines": 604
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 15,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.3"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.3#10.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "GREATEST_INTEGER_BRACKET",
+    "INTEGRAL_WITH_LIMITS",
+    "INVERSE_SUPERSCRIPT",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "7.10 p49:49",
+     "quote": "P0 : ∫ a f ( x) dx = ∫ a f (t ) dt",
+     "verified": true
+    },
+    {
+     "at": "7.10 p49:51",
+     "quote": "P1 : ∫ a f ( x) dx = – ∫ b f ( x) dx",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 7.10|INVERSE_SUPERSCRIPT: 5/5 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.10|FLATTENED_EXPONENT: 6/6 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.10|STACKED_FRACTION_OR_LEIBNIZ: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.10|INTEGRAL_WITH_LIMITS: 13/13 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 7.10|GREATEST_INTEGER_BRACKET: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-29",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-30",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "properties P₀–P₇ of definite integrals (c12.12: the page lists P₇ even/odd on [−a, a]; c12.11 wrote P0–P6)",
+   "mathematicalActions": "apply properties to evaluate",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": null,
+   "representationDemand": "notation",
+   "misconceptionRisks": "property applied without its condition",
+   "prerequisites": [
+    "7.8"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "15 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "eight properties P₀–P₇, many examples"
+   },
+   "authoredFrom": "reading of inspection/bodies/7.10.txt"
+  },
+  {
+   "id": "8.1",
+   "title": "Introduction",
+   "chapter": 8,
+   "sourceFile": "lemh202.pdf",
+   "sourceSha256": "d15f9a85ea9e3a478769a37f46db76decbe3505e2453ee165c075cd76906945f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 4
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 21
+    },
+    "bodyLines": 18
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [
+     "III.4#02.b"
+    ],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [],
+   "bodyEvidence": [
+    {
+     "at": "8.1 p1:19",
+     "quote": "area between lines and arcs of circles, parabolas and",
+     "verified": true
+    },
+    {
+     "at": "8.1 p1:19",
+     "quote": "area between lines and arcs of circles, parabolas and",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [],
+   "governedSourceIssues": [],
+   "authoringObligations": [
+    {
+     "child": "III.4#02.b",
+     "ledger": "CLASS12_AUTHORING_OBLIGATIONS.json"
+    }
+   ],
+   "mathematicalObjects": "area by integration",
+   "mathematicalActions": "motivate",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "7"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "MOTIVATIONAL_FRAMING",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "framing"
+   },
+   "authoredFrom": "reading of inspection/bodies/8.1.txt"
+  },
+  {
+   "id": "8.2",
+   "title": "Area under Simple Curves",
+   "chapter": 8,
+   "sourceFile": "lemh202.pdf",
+   "sourceSha256": "d15f9a85ea9e3a478769a37f46db76decbe3505e2453ee165c075cd76906945f",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 22
+    },
+    "end": {
+     "pdfPage": 6,
+     "bodyLine": 41
+    },
+    "bodyLines": 189
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 4,
+    "exercise": 1,
+    "figure": 19
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.4"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.4#01.a",
+     "III.4#01.b",
+     "III.4#01.c",
+     "III.4#02.a",
+     "III.4#02.b",
+     "III.4#02.c",
+     "III.4#02.d"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 8.1",
+    "Fig 8.2",
+    "Fig 8.3",
+    "Fig 8.4",
+    "Fig 8.5",
+    "Fig 8.6",
+    "Fig 8.7",
+    "Fig 8.8",
+    "Fig 8.9",
+    "Fig 8.10"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "INVERSE_SUPERSCRIPT",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "8.2 p1:30",
+     "quote": "y = f (x), x-axis and the ordinates x = a and",
+     "verified": true
+    },
+    {
+     "at": "8.2 p3:2",
+     "quote": "Example 1 Find the area enclosed by the circle x2 + y2 = a2",
+     "verified": true
+    },
+    {
+     "at": "8.2 p2:9",
+     "quote": "the curve x = g (y), y-axis and the lines y = c",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch08.json pages[1].figures['Fig 8.1']",
+      "inspection/readings/ch08.json pages[2].figures['Fig 8.2']",
+      "inspection/readings/ch08.json pages[2].figures['Fig 8.3']",
+      "inspection/readings/ch08.json pages[3].figures['Fig 8.4']",
+      "inspection/readings/ch08.json pages[3].figures['Fig 8.5']",
+      "inspection/readings/ch08.json pages[4].figures['Fig 8.6']",
+      "inspection/readings/ch08.json pages[4].figures['Fig 8.7']",
+      "inspection/readings/ch08.json pages[5].figures['Fig 8.8']",
+      "inspection/readings/ch08.json pages[6].figures['Fig 8.9']",
+      "inspection/readings/ch08.json pages[6].figures['Fig 8.10']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 8.2|INVERSE_SUPERSCRIPT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 8.2|FLATTENED_EXPONENT: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 8.2|STACKED_FRACTION_OR_LEIBNIZ: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 8.2|PRIME_DERIVATIVE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 8.2|INTEGRAL_WITH_LIMITS: 5/5 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [
+    {
+     "child": "III.4#02.b",
+     "ledger": "CLASS12_AUTHORING_OBLIGATIONS.json"
+    }
+   ],
+   "mathematicalObjects": "area bounded by simple curves and axes",
+   "mathematicalActions": "set up strips; compute areas under lines, circles, parabolas, ellipses",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "simple curves only (CBSE)",
+   "representationDemand": "shaded regions Fig 8.1–8.10",
+   "misconceptionRisks": "signed integral reported as area",
+   "prerequisites": [
+    "7.8",
+    "C11 conics"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "4 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "region modelling + computation"
+   },
+   "authoredFrom": "reading of inspection/bodies/8.2.txt"
+  },
+  {
+   "id": "9.1",
+   "title": "Introduction",
+   "chapter": 9,
+   "sourceFile": "lemh203.pdf",
+   "sourceSha256": "fb6505ab814389b54088295036dde2a803d75520df4f83b942f90f4755c09b58",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 4
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 24
+    },
+    "bodyLines": 21
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "9.1 p1:16",
+     "quote": "An equation of the form (1) is known as a differential",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 9.1|STACKED_FRACTION_OR_LEIBNIZ: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.1|PRIME_DERIVATIVE: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "differential equation",
+   "mathematicalActions": "define",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "5"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "instructional definition"
+   },
+   "authoredFrom": "reading of inspection/bodies/9.1.txt"
+  },
+  {
+   "id": "9.2",
+   "title": "Basic Concepts",
+   "chapter": 9,
+   "sourceFile": "lemh203.pdf",
+   "sourceSha256": "fb6505ab814389b54088295036dde2a803d75520df4f83b942f90f4755c09b58",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 25
+    },
+    "end": {
+     "pdfPage": 5,
+     "bodyLine": 12
+    },
+    "bodyLines": 134
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 1,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.5"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.5#01.a",
+     "III.5#02.a",
+     "III.5#02.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "9.2 p2:9",
+     "quote": "In general, an equation involving derivative (derivatives) of the dependent variable",
+     "verified": true
+    },
+    {
+     "at": "9.2 p2:11",
+     "quote": "A differential equation involving derivatives of the dependent variable with respect",
+     "verified": true
+    },
+    {
+     "at": "9.2 p2:32",
+     "quote": "Order of a differential equation is defined as the order of the highest order derivative of",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 9.2|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.2|STACKED_FRACTION_OR_LEIBNIZ: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.2|PRIME_DERIVATIVE: 4/4 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "order and degree",
+   "mathematicalActions": "determine order/degree",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "degree defined only for polynomial equations in derivatives",
+   "representationDemand": "Leibniz",
+   "misconceptionRisks": "degree of a non-polynomial equation given",
+   "prerequisites": [
+    "5.7"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "1 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/9.2.txt"
+  },
+  {
+   "id": "9.3",
+   "title": "General and Particular Solutions of a Differential Equation",
+   "chapter": 9,
+   "sourceFile": "lemh203.pdf",
+   "sourceSha256": "fb6505ab814389b54088295036dde2a803d75520df4f83b942f90f4755c09b58",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 5,
+     "bodyLine": 13
+    },
+    "end": {
+     "pdfPage": 7,
+     "bodyLine": 31
+    },
+    "bodyLines": 99
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 2,
+    "exercise": 1,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.5"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.5#03.a",
+     "III.5#03.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "9.3 p6:5",
+     "quote": "The solution which contains arbitrary constants is called the general solution",
+     "verified": true
+    },
+    {
+     "at": "9.3 p7:30",
+     "quote": "The number of arbitrary constants in the particular solution of a differential equation",
+     "verified": true
+    },
+    {
+     "at": "9.3 p6:4",
+     "quote": "is called a particular solution of the given differential equation",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 9.3|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.3|STACKED_FRACTION_OR_LEIBNIZ: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.3|PRIME_DERIVATIVE: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "general and particular solutions",
+   "mathematicalActions": "verify solutions",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": null,
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "9.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/9.3.txt"
+  },
+  {
+   "id": "9.4",
+   "title": "Methods of Solving First Order, First Degree Differential Equations",
+   "chapter": 9,
+   "sourceFile": "lemh203.pdf",
+   "sourceSha256": "fb6505ab814389b54088295036dde2a803d75520df4f83b942f90f4755c09b58",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 7,
+     "bodyLine": 32
+    },
+    "end": {
+     "pdfPage": 34,
+     "bodyLine": 38
+    },
+    "bodyLines": 1105
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 19,
+    "exercise": 3,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "III.5"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "III.5#04.a",
+     "III.5#05.a",
+     "III.5#05.b",
+     "III.5#05.c",
+     "III.5#06.a",
+     "III.5#06.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INTEGRAL_WITH_LIMITS",
+    "INVERSE_SUPERSCRIPT",
+    "PRIME_DERIVATIVE",
+    "STACKED_FRACTION_OR_LEIBNIZ"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "9.4 p8:7",
+     "quote": "If h (y) ≠ 0, separating the variables, (2) can be rewritten as",
+     "verified": true
+    },
+    {
+     "at": "9.4 p7:36",
+     "quote": "9.4.1 Differential equations with variables separable",
+     "verified": true
+    },
+    {
+     "at": "9.4 p13:31",
+     "quote": "A function F(x, y) is said to be homogeneous function of degree n if",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 9.4|INVERSE_SUPERSCRIPT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.4|FLATTENED_EXPONENT: 16/16 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.4|STACKED_FRACTION_OR_LEIBNIZ: 24/24 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.4|PRIME_DERIVATIVE: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 9.4|INTEGRAL_WITH_LIMITS: 16/16 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-31",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-32",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-33",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-34",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "separable, homogeneous, linear first-order equations",
+   "mathematicalActions": "classify and solve",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "first order, first degree",
+   "representationDemand": null,
+   "misconceptionRisks": "integrating factor misapplied",
+   "prerequisites": [
+    "7",
+    "9.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "19 worked example(s) teach the actions above",
+   "exerciseRole": "3 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "three methods"
+   },
+   "authoredFrom": "reading of inspection/bodies/9.4.txt"
+  },
+  {
+   "id": "10.1",
+   "title": "Introduction",
+   "chapter": 10,
+   "sourceFile": "lemh204.pdf",
+   "sourceSha256": "c41979c010dd06c60aebf29e2a22ff211eff8e5aa64e6f23377dcdf9afcee985",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 5
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 26
+    },
+    "bodyLines": 22
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [
+     "IV.1#01.a"
+    ],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "10.1 p1:12",
+     "quote": "is a real number. Such quantities are called scalars",
+     "verified": true
+    },
+    {
+     "at": "10.1 p1:12",
+     "quote": "is a real number. Such quantities are called scalars",
+     "verified": true
+    },
+    {
+     "at": "10.1 p1:19",
+     "quote": "quantities, namely, scalar quantities such as length, mass",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 10.1|VECTOR_ARROW_HAT: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "vectors vs scalars",
+   "mathematicalActions": "distinguish",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "INSTRUCTIONAL_DEFINITION",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "instructional definition"
+   },
+   "authoredFrom": "reading of inspection/bodies/10.1.txt"
+  },
+  {
+   "id": "10.2",
+   "title": "Some Basic Concepts",
+   "chapter": 10,
+   "sourceFile": "lemh204.pdf",
+   "sourceSha256": "c41979c010dd06c60aebf29e2a22ff211eff8e5aa64e6f23377dcdf9afcee985",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 27
+    },
+    "end": {
+     "pdfPage": 4,
+     "bodyLine": 1
+    },
+    "bodyLines": 57
+   },
+   "catalogue": {
+    "definition": 1,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 10
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.1#01.b",
+     "IV.1#02.a",
+     "IV.1#02.b",
+     "IV.1#04.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 10.1",
+    "Fig 10.2",
+    "Fig 10.3"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "10.2 p2:4",
+     "quote": "line segment (Fig 10.1(iii)). Thus, a directed line segment has magnitude as well as",
+     "verified": true
+    },
+    {
+     "at": "10.2 p2:21",
+     "quote": "| |= x2 + y 2 + z2",
+     "verified": true
+    },
+    {
+     "at": "10.2 p3:6",
+     "quote": "cos γ are called direction cosines of the vector",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch10.json pages[2].figures['Fig 10.1']",
+      "inspection/readings/ch10.json pages[3].figures['Fig 10.2']",
+      "inspection/readings/ch10.json pages[3].figures['Fig 10.3']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 10.2|FLATTENED_EXPONENT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 10.2|VECTOR_ARROW_HAT: 2/2 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "position vector, magnitude, direction cosines",
+   "mathematicalActions": "compute magnitude and direction cosines",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "Fig 10.1–10.3",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "C11 3-D coordinates"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/10.2.txt"
+  },
+  {
+   "id": "10.3",
+   "title": "Types of Vectors",
+   "chapter": 10,
+   "sourceFile": "lemh204.pdf",
+   "sourceSha256": "c41979c010dd06c60aebf29e2a22ff211eff8e5aa64e6f23377dcdf9afcee985",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 4,
+     "bodyLine": 2
+    },
+    "end": {
+     "pdfPage": 5,
+     "bodyLine": 29
+    },
+    "bodyLines": 58
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 3,
+    "exercise": 1,
+    "figure": 6
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.1#03.a",
+     "IV.1#03.b",
+     "IV.1#03.c",
+     "IV.1#03.d",
+     "IV.1#03.e"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 10.4",
+    "Fig 10.5",
+    "Fig 10.6"
+   ],
+   "notationFamilies": [
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "10.3 p4:4",
+     "quote": "A vector whose initial and terminal points coincide, is called a zero vector",
+     "verified": true
+    },
+    {
+     "at": "10.3 p4:5",
+     "quote": "Zero vector can not be assigned a definite direction",
+     "verified": true
+    },
+    {
+     "at": "10.3 p4:8",
+     "quote": "A vector whose magnitude is unity (i.e., 1 unit) is called a unit vector",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch10.json pages[4].figures['Fig 10.4']",
+      "inspection/readings/ch10.json pages[5].figures['Fig 10.5']",
+      "inspection/readings/ch10.json pages[5].figures['Fig 10.6']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 10.3|VECTOR_ARROW_HAT: 2/2 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [
+    {
+     "child": "IV.1#03.e",
+     "ledger": "CLASS12_AUTHORING_OBLIGATIONS.json"
+    }
+   ],
+   "mathematicalObjects": "zero, unit, coinitial, collinear, equal, negative vectors",
+   "mathematicalActions": "classify",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "LOW",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "diagrams",
+   "misconceptionRisks": "equal vectors thought to need the same initial point",
+   "prerequisites": [
+    "10.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "3 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/10.3.txt"
+  },
+  {
+   "id": "10.4",
+   "title": "Addition of Vectors",
+   "chapter": 10,
+   "sourceFile": "lemh204.pdf",
+   "sourceSha256": "c41979c010dd06c60aebf29e2a22ff211eff8e5aa64e6f23377dcdf9afcee985",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 6,
+     "bodyLine": 0
+    },
+    "end": {
+     "pdfPage": 9,
+     "bodyLine": 6
+    },
+    "bodyLines": 88
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 2,
+    "example": 0,
+    "exercise": 0,
+    "figure": 18
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.1#06.a",
+     "IV.1#06.b",
+     "IV.1#06.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 10.7",
+    "Fig 10.8",
+    "Fig 10.9",
+    "Fig 10.10",
+    "Fig 10.11"
+   ],
+   "notationFamilies": [
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "10.4 p6:9",
+     "quote": "This is known as the triangle law of vector addition",
+     "verified": true
+    },
+    {
+     "at": "10.4 p7:22",
+     "quote": "the parallelogram law of vector addition",
+     "verified": true
+    },
+    {
+     "at": "10.4 p7:30",
+     "quote": "Property 1 For any two vectors",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch10.json pages[6].figures['Fig 10.7']",
+      "inspection/readings/ch10.json pages[6].figures['Fig 10.8']",
+      "inspection/readings/ch10.json pages[7].figures['Fig 10.9']",
+      "inspection/readings/ch10.json pages[8].figures['Fig 10.10']",
+      "inspection/readings/ch10.json pages[8].figures['Fig 10.11']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 10.4|VECTOR_ARROW_HAT: 4/4 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "vector addition (triangle, parallelogram laws)",
+   "mathematicalActions": "add vectors; use properties",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "diagrams Fig 10.7–10.11",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "10.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/10.4.txt"
+  },
+  {
+   "id": "10.5",
+   "title": "Multiplication of a Vector by a Scalar",
+   "chapter": 10,
+   "sourceFile": "lemh204.pdf",
+   "sourceSha256": "c41979c010dd06c60aebf29e2a22ff211eff8e5aa64e6f23377dcdf9afcee985",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 9,
+     "bodyLine": 7
+    },
+    "end": {
+     "pdfPage": 18,
+     "bodyLine": 14
+    },
+    "bodyLines": 253
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 2,
+    "example": 9,
+    "exercise": 1,
+    "figure": 17
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.1#05.a",
+     "IV.1#07.a",
+     "IV.1#08.a",
+     "IV.1#08.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 10.12",
+    "Fig 10.13",
+    "Fig 10.14",
+    "Fig 10.15",
+    "Fig 10.16",
+    "Fig 10.17",
+    "Fig 10.18"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "10.5 p11:6",
+     "quote": "as the scalar components of",
+     "verified": true
+    },
+    {
+     "at": "10.5 p11:5",
+     "quote": "This form of any vector is called its component form",
+     "verified": true
+    },
+    {
+     "at": "10.5 p9:10",
+     "quote": "λ, denoted as λ , is called the multiplication of vector by the scalar λ",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch10.json pages[9].figures['Fig 10.12']",
+      "inspection/readings/ch10.json pages[10].figures['Fig 10.13']",
+      "inspection/readings/ch10.json pages[10].figures['Fig 10.14']",
+      "inspection/readings/ch10.json pages[14].figures['Fig 10.15']",
+      "inspection/readings/ch10.json pages[15].figures['Fig 10.16']",
+      "inspection/readings/ch10.json pages[16].figures['Fig 10.17']",
+      "inspection/readings/ch10.json pages[18].figures['Fig 10.18']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 10.5|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 10.5|VECTOR_ARROW_HAT: 10/10 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-08",
+     "category": "teaching gap",
+     "authoring": "if external division is taught (obligation IV.1#08), supply the derivation; the printed formula itself is correct"
+    },
+    {
+     "erratum": "ERR-35",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    },
+    {
+     "erratum": "ERR-36",
+     "category": "printed mathematical error",
+     "authoring": "do not use the item as printed; any replacement option is a Pragati-authored correction, not NCERT intent"
+    },
+    {
+     "erratum": "ERR-40",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    }
+   ],
+   "authoringObligations": [
+    {
+     "child": "IV.1#08.b",
+     "ledger": "CLASS12_AUTHORING_OBLIGATIONS.json"
+    }
+   ],
+   "mathematicalObjects": "scalar multiple; components; vector joining two points; section formula",
+   "mathematicalActions": "compute components; divide a segment internally/externally",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": null,
+   "representationDemand": "component form",
+   "misconceptionRisks": "external division sign error",
+   "prerequisites": [
+    "10.4"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "9 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "three subsections"
+   },
+   "authoredFrom": "reading of inspection/bodies/10.5.txt"
+  },
+  {
+   "id": "10.6",
+   "title": "Product of Two Vectors",
+   "chapter": 10,
+   "sourceFile": "lemh204.pdf",
+   "sourceSha256": "c41979c010dd06c60aebf29e2a22ff211eff8e5aa64e6f23377dcdf9afcee985",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 18,
+     "bodyLine": 15
+    },
+    "end": {
+     "pdfPage": 34,
+     "bodyLine": 28
+    },
+    "bodyLines": 435
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 0,
+    "note": 2,
+    "example": 18,
+    "exercise": 2,
+    "figure": 23
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.1#09.a",
+     "IV.1#09.b",
+     "IV.1#09.c",
+     "IV.1#09.d",
+     "IV.1#10.a",
+     "IV.1#10.b",
+     "IV.1#10.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 10.19",
+    "Fig 10.20",
+    "Fig 10.21",
+    "Fig 10.22",
+    "Fig 10.23",
+    "Fig 10.24",
+    "Fig 10.25",
+    "Fig 10.26",
+    "Fig 10.27",
+    "Fig 10.28"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "10.6 p18:28",
+     "quote": "Definition 2 The scalar product of two nonzero vectors",
+     "verified": true
+    },
+    {
+     "at": "10.6 p19:8",
+     "quote": "perpendicular to each other",
+     "verified": true
+    },
+    {
+     "at": "10.6 p20:12",
+     "quote": "Then the projection of on l is a vector",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch10.json pages[19].figures['Fig 10.19']",
+      "inspection/readings/ch10.json pages[20].figures['Fig 10.20']",
+      "inspection/readings/ch10.json pages[23].figures['Fig 10.21']",
+      "inspection/readings/ch10.json pages[26].figures['Fig 10.22']",
+      "inspection/readings/ch10.json pages[26].figures['Fig 10.23']",
+      "inspection/readings/ch10.json pages[27].figures['Fig 10.24']",
+      "inspection/readings/ch10.json pages[27].figures['Fig 10.25']",
+      "inspection/readings/ch10.json pages[28].figures['Fig 10.26']",
+      "inspection/readings/ch10.json pages[28].figures['Fig 10.27']",
+      "inspection/readings/ch10.json pages[32].figures['Fig 10.28']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 10.6|FLATTENED_EXPONENT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 10.6|VECTOR_ARROW_HAT: 17/17 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-36",
+     "category": "printed mathematical error",
+     "authoring": "do not use the item as printed; any replacement option is a Pragati-authored correction, not NCERT intent"
+    },
+    {
+     "erratum": "ERR-37",
+     "category": "unresolved ambiguity",
+     "authoring": "author the observation without the redundant line; any particular case added is Pragati-authored"
+    },
+    {
+     "erratum": "ERR-38",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    },
+    {
+     "erratum": "ERR-39",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-41",
+     "category": "printed reference error",
+     "authoring": "cite the correct target; do not reproduce the stale reference"
+    },
+    {
+     "erratum": "ERR-42",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "dot product; projection; cross product",
+   "mathematicalActions": "compute products, angles, projections, areas",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": null,
+   "representationDemand": "diagrams Fig 10.19–10.27",
+   "misconceptionRisks": "cross product taken as commutative",
+   "prerequisites": [
+    "10.5"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "18 worked example(s) teach the actions above",
+   "exerciseRole": "2 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "two products and projection"
+   },
+   "authoredFrom": "reading of inspection/bodies/10.6.txt"
+  },
+  {
+   "id": "11.1",
+   "title": "Introduction",
+   "chapter": 11,
+   "sourceFile": "lemh205.pdf",
+   "sourceSha256": "f68fe586ef43f86f5d75dc3210b02860df7b65957133cb63a2ff498e563c1824",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 4
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 22
+    },
+    "bodyLines": 19
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "11.1 p1:5",
+     "quote": "dimensions, and the introduction to three dimensional",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 11.1|VECTOR_ARROW_HAT: 1/1 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "3-D geometry recalled",
+   "mathematicalActions": "recall",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "C11 intro to 3-D"
+   ],
+   "noveltyVsClass11": "RECALL_CLASS11",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "prerequisite recall"
+   },
+   "authoredFrom": "reading of inspection/bodies/11.1.txt"
+  },
+  {
+   "id": "11.2",
+   "title": "Direction Cosines and Direction Ratios of a Line",
+   "chapter": 11,
+   "sourceFile": "lemh205.pdf",
+   "sourceSha256": "f68fe586ef43f86f5d75dc3210b02860df7b65957133cb63a2ff498e563c1824",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 23
+    },
+    "end": {
+     "pdfPage": 5,
+     "bodyLine": 21
+    },
+    "bodyLines": 128
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 2,
+    "example": 5,
+    "exercise": 1,
+    "figure": 4
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.2#01.a",
+     "IV.2#01.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 11.1",
+    "Fig 11.2"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "11.2 p2:20",
+     "quote": "But l2 + m2 + n2 = 1",
+     "verified": true
+    },
+    {
+     "at": "11.2 p2:21",
+     "quote": "Therefore k (a2 + b2 + c2) = 1",
+     "verified": true
+    },
+    {
+     "at": "11.2 p4:1",
+     "quote": "x2 − x1 y2 − y1 z2 − z1",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch11.json pages[2].figures['Fig 11.1']",
+      "inspection/readings/ch11.json pages[3].figures['Fig 11.2']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 11.2|FLATTENED_EXPONENT: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "direction cosines and ratios of a line",
+   "mathematicalActions": "compute DCs/DRs",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "l² + m² + n² = 1",
+   "representationDemand": "Fig 11.1–11.2",
+   "misconceptionRisks": "DRs treated as unique",
+   "prerequisites": [
+    "10.2"
+   ],
+   "noveltyVsClass11": "EXTENDS_CLASS11",
+   "exampleRole": "5 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/11.2.txt"
+  },
+  {
+   "id": "11.3",
+   "title": "Equation of a Line in Space",
+   "chapter": 11,
+   "sourceFile": "lemh205.pdf",
+   "sourceSha256": "f68fe586ef43f86f5d75dc3210b02860df7b65957133cb63a2ff498e563c1824",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 5,
+     "bodyLine": 22
+    },
+    "end": {
+     "pdfPage": 7,
+     "bodyLine": 9
+    },
+    "bodyLines": 64
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 1,
+    "example": 1,
+    "exercise": 0,
+    "figure": 2
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.2#02.a",
+     "IV.2#02.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 11.3"
+   ],
+   "notationFamilies": [
+    "STACKED_FRACTION_OR_LEIBNIZ",
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "11.3 p6:8",
+     "quote": "i.e. λ = r −a",
+     "verified": true
+    },
+    {
+     "at": "11.3 p6:9",
+     "quote": "Conversely, for each value of the",
+     "verified": true
+    },
+    {
+     "at": "11.3 p6:20",
+     "quote": "Derivation of cartesian form from vector form",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch11.json pages[6].figures['Fig 11.3']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 11.3|STACKED_FRACTION_OR_LEIBNIZ: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 11.3|VECTOR_ARROW_HAT: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-45",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    },
+    {
+     "erratum": "ERR-46",
+     "category": "printed reference error",
+     "authoring": "cite the correct target; do not reproduce the stale reference"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "vector and Cartesian equations of a line",
+   "mathematicalActions": "write equations",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "Fig 11.3",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "11.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "1 worked example(s) teach the actions above",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/11.3.txt"
+  },
+  {
+   "id": "11.4",
+   "title": "Angle between Two Lines",
+   "chapter": 11,
+   "sourceFile": "lemh205.pdf",
+   "sourceSha256": "f68fe586ef43f86f5d75dc3210b02860df7b65957133cb63a2ff498e563c1824",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 7,
+     "bodyLine": 10
+    },
+    "end": {
+     "pdfPage": 9,
+     "bodyLine": 30
+    },
+    "bodyLines": 93
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 2,
+    "exercise": 0,
+    "figure": 2
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.2#05.a",
+     "IV.2#05.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 11.4"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "INVERSE_SUPERSCRIPT",
+    "PRIME_DERIVATIVE",
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "11.4 p7:22",
+     "quote": "cos θ = ... (1)",
+     "verified": true
+    },
+    {
+     "at": "11.4 p8:7",
+     "quote": "cos θ = | l1 l2 + m1m2 + n1n2 |",
+     "verified": true
+    },
+    {
+     "at": "11.4 p8:11",
+     "quote": "Two lines with direction ratios a1, b1, c1 and a2, b2, c2 are",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch11.json pages[7].figures['Fig 11.4']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 11.4|INVERSE_SUPERSCRIPT: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 11.4|FLATTENED_EXPONENT: 2/2 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 11.4|PRIME_DERIVATIVE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 11.4|VECTOR_ARROW_HAT: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-46",
+     "category": "printed reference error",
+     "authoring": "cite the correct target; do not reproduce the stale reference"
+    },
+    {
+     "erratum": "ERR-47",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-48",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "angle between two lines",
+   "mathematicalActions": "compute angles",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "Fig 11.4",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "11.3",
+    "10.6"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/11.4.txt"
+  },
+  {
+   "id": "11.5",
+   "title": "Shortest Distance between Two Lines",
+   "chapter": 11,
+   "sourceFile": "lemh205.pdf",
+   "sourceSha256": "f68fe586ef43f86f5d75dc3210b02860df7b65957133cb63a2ff498e563c1824",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 9,
+     "bodyLine": 31
+    },
+    "end": {
+     "pdfPage": 14,
+     "bodyLine": 38
+    },
+    "bodyLines": 212
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 2,
+    "exercise": 1,
+    "figure": 6
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "IV.2"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "IV.2#03.a",
+     "IV.2#04.a",
+     "IV.2#04.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 11.5",
+    "Fig 11.6",
+    "Fig 11.7"
+   ],
+   "notationFamilies": [
+    "FLATTENED_EXPONENT",
+    "VECTOR_ARROW_HAT"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "11.5 p9:43",
+     "quote": "such pair of lines are non coplanar and",
+     "verified": true
+    },
+    {
+     "at": "11.5 p10:7",
+     "quote": "For skew lines, the line of the shortest distance will be perpendicular to both",
+     "verified": true
+    },
+    {
+     "at": "11.5 p10:8",
+     "quote": "11.5.1 Distance between two skew lines",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch11.json pages[9].figures['Fig 11.5']",
+      "inspection/readings/ch11.json pages[10].figures['Fig 11.6']",
+      "inspection/readings/ch11.json pages[11].figures['Fig 11.7']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 11.5|FLATTENED_EXPONENT: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 11.5|VECTOR_ARROW_HAT: 5/5 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-49",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-50",
+     "category": "printed mathematical error (notation)",
+     "authoring": "use the intended notation; the semantic model must not ingest the printed glyph"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "shortest distance (skew, parallel lines)",
+   "mathematicalActions": "compute distances",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": null,
+   "representationDemand": "Fig 11.6–11.7",
+   "misconceptionRisks": "skew lines assumed to intersect",
+   "prerequisites": [
+    "11.3",
+    "10.6"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/11.5.txt"
+  },
+  {
+   "id": "12.1",
+   "title": "Introduction",
+   "chapter": 12,
+   "sourceFile": "lemh206.pdf",
+   "sourceSha256": "279e24218606f8e26d821cfdbf904132dc3c7f9b4064670afd19499bee64e32b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 4
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 31
+    },
+    "bodyLines": 28
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [],
+   "bodyEvidence": [
+    {
+     "at": "12.1 p1:12",
+     "quote": "A furniture dealer deals in only two items–tables and",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "optimisation with linear constraints",
+   "mathematicalActions": "motivating problem",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "C11 linear inequalities"
+   ],
+   "noveltyVsClass11": "EXTENDS_CLASS11",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "MOTIVATING_PROBLEM",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "motivating problem"
+   },
+   "authoredFrom": "reading of inspection/bodies/12.1.txt"
+  },
+  {
+   "id": "12.2",
+   "title": "Linear Programming Problem and its Mathematical Formulation",
+   "chapter": 12,
+   "sourceFile": "lemh206.pdf",
+   "sourceSha256": "279e24218606f8e26d821cfdbf904132dc3c7f9b4064670afd19499bee64e32b",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 2,
+     "bodyLine": 0
+    },
+    "end": {
+     "pdfPage": 11,
+     "bodyLine": 17
+    },
+    "bodyLines": 305
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 2,
+    "note": 3,
+    "example": 5,
+    "exercise": 1,
+    "figure": 16
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "V.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "V.1#01.a",
+     "V.1#01.b",
+     "V.1#02.a",
+     "V.1#03.a",
+     "V.1#03.b",
+     "V.1#03.c",
+     "V.1#04.a",
+     "V.1#04.b",
+     "V.1#04.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 12.1",
+    "Fig 12.2",
+    "Fig 12.3",
+    "Fig 12.4",
+    "Fig 12.5",
+    "Fig 12.6"
+   ],
+   "notationFamilies": [],
+   "bodyEvidence": [
+    {
+     "at": "12.2 p2:27",
+     "quote": "x≥0 ... (1)",
+     "verified": true
+    },
+    {
+     "at": "12.2 p2:29",
+     "quote": "(Non-negative constraints)",
+     "verified": true
+    },
+    {
+     "at": "12.2 p3:25",
+     "quote": "Objective function Linear function Z = ax + by, where a, b are constants, which has",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch12.json pages[4].figures['Fig 12.1']",
+      "inspection/readings/ch12.json pages[7].figures['Fig 12.2']",
+      "inspection/readings/ch12.json pages[7].figures['Fig 12.3']",
+      "inspection/readings/ch12.json pages[8].figures['Fig 12.4']",
+      "inspection/readings/ch12.json pages[9].figures['Fig 12.5']",
+      "inspection/readings/ch12.json pages[10].figures['Fig 12.6']"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-51",
+     "category": "printed mathematical error (figure)",
+     "authoring": "redraw with correct labels/points; do not reuse the printed figure as-is"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "LPP: objective, constraints, feasible region, corner points",
+   "mathematicalActions": "formulate; solve graphically; handle unbounded/infeasible cases",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "two variables; non-negativity",
+   "representationDemand": "feasible regions Fig 12.1–12.6, corner tables",
+   "misconceptionRisks": "optimum sought inside the region; unbounded max claimed without the half-plane test",
+   "prerequisites": [
+    "C11 linear inequalities"
+   ],
+   "noveltyVsClass11": "EXTENDS_CLASS11",
+   "exampleRole": "5 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": "formulation + method + special cases"
+   },
+   "authoredFrom": "reading of inspection/bodies/12.2.txt"
+  },
+  {
+   "id": "13.1",
+   "title": "Introduction",
+   "chapter": 13,
+   "sourceFile": "lemh207.pdf",
+   "sourceSha256": "354482a4adbacf6ece1a6a3e2cf49e9b1034cdb0a8cd7831822f790d54cb2b85",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 4
+    },
+    "end": {
+     "pdfPage": 1,
+     "bodyLine": 24
+    },
+    "bodyLines": 21
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 0,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "INTRODUCTION",
+    "cbseTopics": [],
+    "atomicChildrenEvidencedHere": [],
+    "basis": "chapter introduction, read in full (CLASS12_INTRODUCTION_DISPOSITIONS.json); owns no CBSE item by the ownership rule, which skips introductions"
+   },
+   "figures": [],
+   "notationFamilies": [],
+   "bodyEvidence": [
+    {
+     "at": "13.1 p1:5",
+     "quote": "In earlier Classes, we have studied the probability as a",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "probability recalled",
+   "mathematicalActions": "recall",
+   "demand": {
+    "conceptual": "LOW",
+    "procedural": "NONE",
+    "proofOrDerivation": "NONE"
+   },
+   "restrictions": null,
+   "representationDemand": "prose",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "C11 probability"
+   ],
+   "noveltyVsClass11": "RECALL_CLASS11",
+   "exampleRole": "no worked examples",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": "PREREQUISITE_RECALL",
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": "prerequisite recall"
+   },
+   "authoredFrom": "reading of inspection/bodies/13.1.txt"
+  },
+  {
+   "id": "13.2",
+   "title": "Conditional Probability",
+   "chapter": 13,
+   "sourceFile": "lemh207.pdf",
+   "sourceSha256": "354482a4adbacf6ece1a6a3e2cf49e9b1034cdb0a8cd7831822f790d54cb2b85",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 1,
+     "bodyLine": 25
+    },
+    "end": {
+     "pdfPage": 10,
+     "bodyLine": 2
+    },
+    "bodyLines": 309
+   },
+   "catalogue": {
+    "definition": 1,
+    "theorem": 0,
+    "note": 2,
+    "example": 7,
+    "exercise": 1,
+    "figure": 2
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "VI.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "VI.1#01.a",
+     "VI.1#01.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 13.1",
+    "Fig 13.2"
+   ],
+   "notationFamilies": [
+    "CONDITIONAL_PROBABILITY_BAR",
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "13.2 p2:37",
+     "quote": "that F has already occurred, and is denoted by P (E|F)",
+     "verified": true
+    },
+    {
+     "at": "13.2 p2:39",
+     "quote": "Thus P(E|F) =",
+     "verified": true
+    },
+    {
+     "at": "13.2 p3:25",
+     "quote": "Property 1 P (S|F) = P(F|F) = 1",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch13.json pages[7].figures['Fig 13.1']",
+      "inspection/readings/ch13.json pages[7].figures['Fig 13.2']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 13.2|PRIME_DERIVATIVE: 1/1 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 13.2|CONDITIONAL_PROBABILITY_BAR: 9/9 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-52",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "conditional probability",
+   "mathematicalActions": "compute P(E|F)",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": "P(F) ≠ 0",
+   "representationDemand": "Venn, tree",
+   "misconceptionRisks": "P(E|F) = P(F|E)",
+   "prerequisites": [
+    "13.1"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "7 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/13.2.txt"
+  },
+  {
+   "id": "13.3",
+   "title": "Multiplication Theorem on Probability",
+   "chapter": 13,
+   "sourceFile": "lemh207.pdf",
+   "sourceSha256": "354482a4adbacf6ece1a6a3e2cf49e9b1034cdb0a8cd7831822f790d54cb2b85",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 10,
+     "bodyLine": 3
+    },
+    "end": {
+     "pdfPage": 12,
+     "bodyLine": 7
+    },
+    "bodyLines": 78
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 0,
+    "example": 2,
+    "exercise": 0,
+    "figure": 0
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "VI.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "VI.1#02.a"
+    ],
+    "basis": "computed"
+   },
+   "figures": [],
+   "notationFamilies": [
+    "CONDITIONAL_PROBABILITY_BAR"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "13.3 p10:30",
+     "quote": "The above result is known as the multiplication rule of probability",
+     "verified": true
+    },
+    {
+     "at": "13.3 p11:11",
+     "quote": "By multiplication rule of probability, we have",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 13.3|CONDITIONAL_PROBABILITY_BAR: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "multiplication theorem",
+   "mathematicalActions": "compute joint probabilities",
+   "demand": {
+    "conceptual": "MEDIUM",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "tree",
+   "misconceptionRisks": null,
+   "prerequisites": [
+    "13.2"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "2 worked example(s) teach the actions above",
+   "exerciseRole": "no exercise in this section",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "LOW",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/13.3.txt"
+  },
+  {
+   "id": "13.4",
+   "title": "Independent Events",
+   "chapter": 13,
+   "sourceFile": "lemh207.pdf",
+   "sourceSha256": "354482a4adbacf6ece1a6a3e2cf49e9b1034cdb0a8cd7831822f790d54cb2b85",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 12,
+     "bodyLine": 8
+    },
+    "end": {
+     "pdfPage": 18,
+     "bodyLine": 18
+    },
+    "bodyLines": 230
+   },
+   "catalogue": {
+    "definition": 2,
+    "theorem": 0,
+    "note": 1,
+    "example": 5,
+    "exercise": 1,
+    "figure": 2
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "VI.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "VI.1#03.a",
+     "VI.1#03.b",
+     "VI.1#03.c"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 13.3"
+   ],
+   "notationFamilies": [
+    "CONDITIONAL_PROBABILITY_BAR",
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "13.4 p13:1",
+     "quote": "Definition 2 Two events E and F are said to be independent, if",
+     "verified": true
+    },
+    {
+     "at": "13.4 p13:30",
+     "quote": "Three events A, B and C are said to be mutually independent, if",
+     "verified": true
+    },
+    {
+     "at": "13.4 p13:19",
+     "quote": "Moreover, mutually exclusive events never have an outcome common, but",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch13.json pages[15].figures['Fig 13.3']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 13.4|PRIME_DERIVATIVE: 3/3 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 13.4|CONDITIONAL_PROBABILITY_BAR: 3/3 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [],
+   "authoringObligations": [],
+   "mathematicalObjects": "independent events",
+   "mathematicalActions": "test independence",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "MEDIUM",
+    "proofOrDerivation": "LOW"
+   },
+   "restrictions": null,
+   "representationDemand": "Venn",
+   "misconceptionRisks": "independent confused with mutually exclusive",
+   "prerequisites": [
+    "13.3"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "5 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "MEDIUM",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/13.4.txt"
+  },
+  {
+   "id": "13.5",
+   "title": "Bayes' Theorem",
+   "chapter": 13,
+   "sourceFile": "lemh207.pdf",
+   "sourceSha256": "354482a4adbacf6ece1a6a3e2cf49e9b1034cdb0a8cd7831822f790d54cb2b85",
+   "verifiedExtent": {
+    "start": {
+     "pdfPage": 18,
+     "bodyLine": 19
+    },
+    "end": {
+     "pdfPage": 30,
+     "bodyLine": 14
+    },
+    "bodyLines": 464
+   },
+   "catalogue": {
+    "definition": 0,
+    "theorem": 0,
+    "note": 3,
+    "example": 10,
+    "exercise": 1,
+    "figure": 3
+   },
+   "cbseRelationship": {
+    "disposition": "CBSE_OWNED",
+    "cbseTopics": [
+     "VI.1"
+    ],
+    "atomicChildrenEvidencedHere": [
+     "VI.1#04.a",
+     "VI.1#04.b",
+     "VI.1#05.a",
+     "VI.1#05.b"
+    ],
+    "basis": "computed"
+   },
+   "figures": [
+    "Fig 13.4"
+   ],
+   "notationFamilies": [
+    "CONDITIONAL_PROBABILITY_BAR",
+    "PRIME_DERIVATIVE"
+   ],
+   "bodyEvidence": [
+    {
+     "at": "13.5 p18:37",
+     "quote": "A set of events E1, E2, ..., En is said to represent a partition of the sample space S if",
+     "verified": true
+    },
+    {
+     "at": "13.5 p19:4",
+     "quote": "S if they are pairwise disjoint, exhaustive and have nonzero probabilities",
+     "verified": true
+    },
+    {
+     "at": "13.5 p19:12",
+     "quote": "13.5.2 Theorem of total probability",
+     "verified": true
+    }
+   ],
+   "unresolvedIssues": [],
+   "resolvedIssues": [
+    {
+     "issue": "figure labels not verified at legible resolution (c12.11)",
+     "evidence": [
+      "inspection/readings/ch13.json pages[19].figures['Fig 13.4']"
+     ]
+    },
+    {
+     "issue": "hazardous notation detected but not visually verified (c12.11)",
+     "evidence": [
+      "CLASS12_NOTATION_INVENTORY.json 13.5|PRIME_DERIVATIVE: 4/4 pages read",
+      "CLASS12_NOTATION_INVENTORY.json 13.5|CONDITIONAL_PROBABILITY_BAR: 10/10 pages read"
+     ]
+    }
+   ],
+   "governedSourceIssues": [
+    {
+     "erratum": "ERR-53",
+     "category": "printed mathematical error",
+     "authoring": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it"
+    },
+    {
+     "erratum": "ERR-54",
+     "category": "teaching gap",
+     "authoring": "keep the binomial distribution OUT of required scope; if the item is used, either supply a worked bridge (repeated independent trials counted by combinations) or exclude the item; do not create a unit"
+    }
+   ],
+   "authoringObligations": [],
+   "mathematicalObjects": "partition; total probability; Bayes' theorem",
+   "mathematicalActions": "compute posterior probabilities",
+   "demand": {
+    "conceptual": "HIGH",
+    "procedural": "HIGH",
+    "proofOrDerivation": "MEDIUM"
+   },
+   "restrictions": "partition must be exhaustive and disjoint",
+   "representationDemand": "tree, partition diagram",
+   "misconceptionRisks": "prior and posterior swapped",
+   "prerequisites": [
+    "13.4"
+   ],
+   "noveltyVsClass11": "NEW",
+   "exampleRole": "10 worked example(s) teach the actions above",
+   "exerciseRole": "1 exercise(s) practise the actions",
+   "introductionDisposition": null,
+   "decompositionPressure": {
+    "level": "HIGH",
+    "reason": null
+   },
+   "authoredFrom": "reading of inspection/bodies/13.5.txt"
+  }
+ ],
+ "noveltyCounts": {
+  "NEW": 55,
+  "EXTENDS_CLASS11": 5,
+  "RECALL_CLASS11": 5
+ },
+ "pressureCounts": {
+  "HIGH": 21,
+  "MEDIUM": 25,
+  "LOW": 19
+ }
+}

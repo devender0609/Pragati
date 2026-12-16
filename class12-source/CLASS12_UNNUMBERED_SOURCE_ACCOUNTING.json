@@ -1,0 +1,358 @@
+{
+ "generatedBy": "tools/class12/sourceScopeRecords.py (checkpoint 119, c12.11; errata ledger c121)",
+ "rule": "Internal segment IDs are used for unnumbered material; no official numbering is invented.",
+ "segments": {
+  "MISC_EXAMPLES": [
+   {
+    "id": "1.MISC_EXAMPLES",
+    "chapter": 1,
+    "insideSectionExtent": "1.4",
+    "startsAt": "p13:7",
+    "endsAt": "p15:16",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "2.MISC_EXAMPLES",
+    "chapter": 2,
+    "insideSectionExtent": "2.3",
+    "startsAt": "p13:23",
+    "endsAt": "p13:38",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "3.MISC_EXAMPLES",
+    "chapter": 3,
+    "insideSectionExtent": "3.7",
+    "startsAt": "p37:0",
+    "endsAt": "p39:2",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "4.MISC_EXAMPLES",
+    "chapter": 4,
+    "insideSectionExtent": "4.6",
+    "startsAt": "p23:10",
+    "endsAt": "p24:10",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "5.MISC_EXAMPLES",
+    "chapter": 5,
+    "insideSectionExtent": "5.7",
+    "startsAt": "p37:17",
+    "endsAt": "p41:25",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "6.MISC_EXAMPLES",
+    "chapter": 6,
+    "insideSectionExtent": "6.4",
+    "startsAt": "p31:15",
+    "endsAt": "p37:22",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "7.MISC_EXAMPLES",
+    "chapter": 7,
+    "insideSectionExtent": "7.10",
+    "startsAt": "p57:0",
+    "endsAt": "p61:34",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "8.MISC_EXAMPLES",
+    "chapter": 8,
+    "insideSectionExtent": "8.2",
+    "startsAt": "p5:34",
+    "endsAt": "p6:41",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "9.MISC_EXAMPLES",
+    "chapter": 9,
+    "insideSectionExtent": "9.4",
+    "startsAt": "p30:45",
+    "endsAt": "p34:38",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "10.MISC_EXAMPLES",
+    "chapter": 10,
+    "insideSectionExtent": "10.6",
+    "startsAt": "p32:13",
+    "endsAt": "p34:28",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   },
+   {
+    "id": "13.MISC_EXAMPLES",
+    "chapter": 13,
+    "insideSectionExtent": "13.5",
+    "startsAt": "p28:9",
+    "endsAt": "p30:14",
+    "disposition": "CHAPTER_SYNTHESIS_EXAMPLES",
+    "note": "worked examples drawing on the whole chapter; excluded from the host section's intent"
+   }
+  ],
+  "MISC_EXERCISE": [
+   {
+    "id": "1.MISC_EXERCISE",
+    "disposition": "SYNTHESIS"
+   },
+   {
+    "id": "2.MISC_EXERCISE",
+    "disposition": "MIXED_CORE_AND_ENRICHMENT_PRACTICE"
+   },
+   {
+    "id": "3.MISC_EXERCISE",
+    "disposition": "SYNTHESIS"
+   },
+   {
+    "id": "4.MISC_EXERCISE",
+    "disposition": "PRACTICE"
+   },
+   {
+    "id": "5.MISC_EXERCISE",
+    "disposition": "SYNTHESIS_WITH_NEW_REASONING"
+   },
+   {
+    "id": "6.MISC_EXERCISE",
+    "disposition": "SYNTHESIS"
+   },
+   {
+    "id": "7.MISC_EXERCISE",
+    "disposition": "PRACTICE"
+   },
+   {
+    "id": "8.MISC_EXERCISE",
+    "disposition": "PRACTICE"
+   },
+   {
+    "id": "9.MISC_EXERCISE",
+    "disposition": "SYNTHESIS"
+   },
+   {
+    "id": "10.MISC_EXERCISE",
+    "disposition": "PRACTICE"
+   },
+   {
+    "id": "11.MISC_EXERCISE",
+    "disposition": "PRACTICE"
+   },
+   {
+    "id": "13.MISC_EXERCISE",
+    "disposition": "SYNTHESIS_CROSS_CHAPTER"
+   }
+  ],
+  "SUMMARY": [
+   {
+    "id": "1.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "2.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "3.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "4.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "5.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "6.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "7.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "8.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "9.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "10.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "11.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "12.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   },
+   {
+    "id": "13.SUMMARY",
+    "disposition": "REFERENCE_RECAP"
+   }
+  ],
+  "HISTORICAL_NOTE": [
+   {
+    "id": "1.HISTORICAL_NOTE",
+    "disposition": "NON_INSTRUCTIONAL_HISTORY"
+   },
+   {
+    "id": "2.HISTORICAL_NOTE",
+    "disposition": "NON_INSTRUCTIONAL_HISTORY"
+   },
+   {
+    "id": "4.HISTORICAL_NOTE",
+    "disposition": "NON_INSTRUCTIONAL_HISTORY"
+   },
+   {
+    "id": "8.HISTORICAL_NOTE",
+    "disposition": "NON_INSTRUCTIONAL_HISTORY"
+   },
+   {
+    "id": "9.HISTORICAL_NOTE",
+    "disposition": "NON_INSTRUCTIONAL_HISTORY"
+   },
+   {
+    "id": "10.HISTORICAL_NOTE",
+    "disposition": "NON_INSTRUCTIONAL_HISTORY"
+   },
+   {
+    "id": "12.HISTORICAL_NOTE",
+    "disposition": "NON_INSTRUCTIONAL_HISTORY"
+   },
+   {
+    "id": "13.HISTORICAL_NOTE",
+    "disposition": "NON_INSTRUCTIONAL_HISTORY"
+   }
+  ],
+  "CHAPTER_INTRODUCTIONS": [
+   {
+    "id": "1.1",
+    "disposition": "INSTRUCTIONAL_DEFINITION"
+   },
+   {
+    "id": "2.1",
+    "disposition": "PREREQUISITE_RECALL"
+   },
+   {
+    "id": "3.1",
+    "disposition": "MOTIVATIONAL_FRAMING"
+   },
+   {
+    "id": "4.1",
+    "disposition": "INSTRUCTIONAL_DEFINITION"
+   },
+   {
+    "id": "5.1",
+    "disposition": "PREREQUISITE_RECALL"
+   },
+   {
+    "id": "6.1",
+    "disposition": "MOTIVATIONAL_FRAMING"
+   },
+   {
+    "id": "7.1",
+    "disposition": "INSTRUCTIONAL_DEFINITION"
+   },
+   {
+    "id": "8.1",
+    "disposition": "MOTIVATIONAL_FRAMING"
+   },
+   {
+    "id": "9.1",
+    "disposition": "INSTRUCTIONAL_DEFINITION"
+   },
+   {
+    "id": "10.1",
+    "disposition": "INSTRUCTIONAL_DEFINITION"
+   },
+   {
+    "id": "11.1",
+    "disposition": "PREREQUISITE_RECALL"
+   },
+   {
+    "id": "12.1",
+    "disposition": "MOTIVATING_PROBLEM"
+   },
+   {
+    "id": "13.1",
+    "disposition": "PREREQUISITE_RECALL"
+   }
+  ],
+  "SUPPLEMENTARY_MATERIAL": [
+   {
+    "id": "SUPPLEMENTARY_MATERIAL",
+    "disposition": "OPTIONAL_ENRICHMENT",
+    "folio": 223
+   }
+  ],
+  "APPENDICES": [
+   {
+    "id": "APPENDIX_1",
+    "disposition": "OPTIONAL_ENRICHMENT",
+    "folios": "187-195"
+   },
+   {
+    "id": "APPENDIX_2",
+    "disposition": "OPTIONAL_ENRICHMENT",
+    "folios": "196-207"
+   }
+  ],
+  "ANSWERS": [
+   {
+    "id": "ANSWERS_PART_I",
+    "disposition": "REFERENCE_ONLY",
+    "folios": "208-222"
+   },
+   {
+    "id": "ANSWERS_PART_II",
+    "disposition": "REFERENCE_ONLY",
+    "folios": "439-457"
+   }
+  ],
+  "NOTES_PAGES": [
+   {
+    "id": "NOTES_224",
+    "disposition": "NON_INSTRUCTIONAL"
+   },
+   {
+    "id": "NOTES_458",
+    "disposition": "NON_INSTRUCTIONAL"
+   }
+  ],
+  "PRELIMS": [
+   {
+    "id": "PRELIMS_PART_I",
+    "disposition": "NON_INSTRUCTIONAL_FRONT_MATTER"
+   },
+   {
+    "id": "PRELIMS_PART_II",
+    "disposition": "NON_INSTRUCTIONAL_FRONT_MATTER"
+   }
+  ],
+  "PORTRAIT_CAPTIONS": [
+   {
+    "id": "PORTRAITS",
+    "disposition": "DECORATIVE",
+    "note": "mathematician portraits on 11 of the 13 chapter-opening pages (chapters 3 and 6 have none; verified c12.12); not instructional visuals"
+   }
+  ]
+ },
+ "extentOverlapFinding": "Eleven chapters (1-10, 13) print 'Miscellaneous Examples' after the last numbered section and before the Miscellaneous Exercise. The c12.08 boundary rule (a section ends before the Miscellaneous Exercise) therefore places them inside the last section's extent and, where one exists, its last subsection's. The frozen extents are not changed; the segments are identified here and excluded from section intents."
+}

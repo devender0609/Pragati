@@ -1,0 +1,82 @@
+{
+ "checkpoint": "134",
+ "version": "0.84.0-c12.26-calculus-pilot",
+ "verdict": "CLASS_12_CALCULUS_PILOT_FIRST_GREEN",
+ "qualifiers": [
+  "three-unit representative calculus pilot only",
+  "29 authored draft canonical units overall",
+  "Chapter 5 coverage 3/10",
+  "limited expression and reasoning architecture",
+  "general symbolic mathematics unsupported",
+  "broader arithmetic consolidation incomplete",
+  "AI instructional review only",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "remaining 57 units not authorized"
+ ],
+ "security": "SECURITY_SCAN_NOT_EXECUTED",
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_CALCULUS_PILOT (C12-Q18)",
+ "authoredUnits": [
+  "C12-CTY-01",
+  "C12-CTY-02",
+  "C12-CTY-03"
+ ],
+ "coverage": {
+  "canonicalUnits": 86,
+  "authoredDraft": 29,
+  "notStarted": 57,
+  "distinctArtifacts": 32,
+  "chapter5": "3/10",
+  "reviewed": 0,
+  "adjudicated": 0,
+  "published": 0
+ },
+ "granularity": "Granularity question C12-Q4 stays OPEN.",
+ "browser": {
+  "buildIndex": "b75e081b0d41",
+  "chrome": [
+   160,
+   0
+  ],
+  "firefox": [
+   160,
+   0
+  ],
+  "webkit": [
+   160,
+   0
+  ],
+  "chapter5AllWidths": [
+   15,
+   0
+  ],
+  "glyphMissingOnlyPositiveControls": true,
+  "familiesWithNoFigure": 0
+ },
+ "publicBuild": {
+  "index": "f46adc512e47",
+  "drafts": 291,
+  "found": 0,
+  "adversarial": "9/9",
+  "previewControl": "291/291",
+  "calculusBundleScanProblems": 0
+ },
+ "evidence": {
+  "indexed": 2946,
+  "bundle1": 1224,
+  "bundle2": 1722,
+  "linkedC1226": 414,
+  "historyChecked": "checkpoints 127-133 all SHA-256 matched"
+ },
+ "externalAuditorNote": "the external auditor has not yet independently inspected the complete c12.25 package; not represented as completed",
+ "next": "focused calculus pilot-hardening checkpoint; do not begin CTY-04",
+ "finalGate": {
+  "testFiles": 194,
+  "tests": 3948,
+  "failures": 0,
+  "skipped": 0,
+  "suiteExit": 0,
+  "manifestVerifiedBeforeAndAfter": true
+ }
+}

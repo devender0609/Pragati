@@ -1,0 +1,93 @@
+{
+ "checkpoint": "135",
+ "brief": "§35 (renderer layer)",
+ "harness": "isolated copy; the renderer (or verifier) SOURCE mutated, the c12.27 and c12.26 lesson tests run, the file restored; baseline 55/55",
+ "testFiles": [
+  "src/curriculum/__tests__/v0840C1227ContinuityLessons.test.tsx",
+  "src/curriculum/__tests__/v0840C1226ContinuityLessons.test.tsx"
+ ],
+ "summary": {
+  "controls": 7,
+  "detected": 7
+ },
+ "controls": [
+  {
+   "id": "RM01",
+   "mutation": "open circle rendered filled",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "layer": "rendered-DOM check",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM02",
+   "mutation": "filled point rendered open",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "layer": "rendered-DOM check",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM03",
+   "mutation": "branches merged into one path in every polyline",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "layer": "rendered-DOM check",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM04",
+   "mutation": "minus sign dropped from negative ticks",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "layer": "rendered-DOM check",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "G3",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM05",
+   "mutation": "asymptote guides not drawn",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "layer": "rendered-DOM check",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "GN13",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM06",
+   "mutation": "points drawn reflected in the x-axis",
+   "file": "src/features/learn/ContinuityGraphFigure.tsx",
+   "layer": "rendered-DOM check",
+   "detected": true,
+   "failingTests": [
+    "F1",
+    "N0"
+   ]
+  },
+  {
+   "id": "RM07",
+   "mutation": "verifier skips the point-label check",
+   "file": "src/curriculum/continuityFigures.ts",
+   "layer": "production verifier",
+   "detected": true,
+   "failingTests": [
+    "GN17"
+   ]
+  }
+ ]
+}

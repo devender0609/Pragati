@@ -1,0 +1,107 @@
+{
+ "checkpoint": "127",
+ "version": "0.84.0-c12.19-exact-core",
+ "verdict": "CLASS_12_RELATIONS_HARDENED_EXACT_CORE_VERIFIED — AWAITING_NEXT_AUTHORING_AUTHORIZATION",
+ "qualification": [
+  "exact arithmetic core implemented",
+  "matrix and affine-function arithmetic migrated",
+  "broader arithmetic consolidation remains incomplete",
+  "Chapter 1 draft authoring hardened",
+  "no human review",
+  "no publication",
+  "no deployment",
+  "SECURITY_SCAN_NOT_EXECUTED",
+  "remaining units not authorized"
+ ],
+ "authorization": "OWNER_AUTHORIZED_CLASS_12_RELATIONS_HARDENING_AND_EXACT_RATIONAL_CORE (authorizes no unit)",
+ "base": {
+  "archive": "pragati-c12_18-relations-FIRST-GREEN.zip",
+  "sha256": "93cd43233acd983c3ba6fb1ff80babf9c61ed3aeccf31547e645931abd6928f5",
+  "bytes": 176762635,
+  "preservedUnchanged": true
+ },
+ "stageArchives": {
+  "A": {
+   "name": "pragati-c12_19-exact-rational-core-FIRST-GREEN.zip",
+   "bytes": 176890326,
+   "sha256": "6f5ac6e9bc09dbab34f3215845fb8a641fe5a2b0f89193cfc35ecf102b91ab50"
+  }
+ },
+ "wipArchives": {
+  "stageBC": {
+   "name": "pragati-c12_19-hardening-stageBC-WIP-NOT-FIRST-GREEN.zip",
+   "bytes": 178165743,
+   "sha256": "76a89d49ed0b1daa901fcb508119df5eceb587edc2c3a2e53b510c099c33745d"
+  }
+ },
+ "arithmetic": {
+  "core": "src/curriculum/exactRational.ts",
+  "migrated": [
+   "src/curriculum/matrix.ts",
+   "src/curriculum/relationsFunctions.ts (affine arithmetic)"
+  ],
+  "defectReproduction": "qa-results/c12_19-arith/DEFECT_REPRODUCTION_pre_migration.json",
+  "debtRegister": "docs/EXACT_ARITHMETIC_DEBT_REGISTER.md",
+  "unmigratedModules": 11
+ },
+ "aiReview": {
+  "file": "class12-source/CLASS12_RELATIONS_AI_REVIEW.c12_19.json",
+  "c12_18HistoryUnchanged": true
+ },
+ "nonMutation": "qa-results/c12_19-nonmutation/NON_MUTATION_EVIDENCE.json",
+ "servedBuild": "tools/browser-qa/servedBuild.mjs, tools/browser-qa/serveBuild.mjs; negative controls in qa-results/c12_19-served-build",
+ "qa": {
+  "tsc": {
+   "app": 0,
+   "build": 0
+  },
+  "fullSuite": {
+   "filesDiscovered": 175,
+   "filesExecuted": 175,
+   "tests": 3593,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0,
+   "trackedFilesChanged": 0
+  },
+  "adversarialDefaultBuild": "9/9",
+  "draftDenominator": 272,
+  "publicSafe": {
+   "default": 0,
+   "explicitPublic": 0,
+   "class12": 0,
+   "previewPositiveControl": "drafts found"
+  },
+  "browser": {
+   "chrome": {
+    "artifacts": 13,
+    "viewports": 5,
+    "problems": 0
+   },
+   "firefox": {
+    "artifacts": 13,
+    "viewports": 5,
+    "problems": 0
+   },
+   "webkit": {
+    "artifacts": 13,
+    "viewports": 5,
+    "problems": 0
+   }
+  },
+  "allFamilyPresence": "0 missing",
+  "glyphControl": "pass"
+ },
+ "coverage": {
+  "canonicalUnits": 86,
+  "authoredDraftUnits": 11,
+  "distinctArtifacts": 13,
+  "uncovered": 75,
+  "chapter1": "6/6",
+  "openObligations": 4,
+  "humanReviewed": 0,
+  "adjudicated": 0,
+  "published": 0
+ },
+ "report": "V0.84.0_C12_19_CHECKPOINT_REPORT.md"
+}

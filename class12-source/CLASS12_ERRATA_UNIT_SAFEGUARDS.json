@@ -1,0 +1,869 @@
+{
+ "generatedBy": "tools/class12/buildDecomposition.py (checkpoints 122–124, c12.14–c12.16)",
+ "errata": 57,
+ "linked": 56,
+ "withoutUnit": {
+  "ERR-55": "Appendix 2 (OPTIONAL_ENRICHMENT); no canonical unit draws on it"
+ },
+ "byClassification": {
+  "REFERENCE_MISMATCH": 12,
+  "EXTRACTION_DEFECT": 4,
+  "TEACHING_GAP": 3,
+  "SOURCE_ENCODING_DEFECT": 4,
+  "PRINTED_MATHEMATICAL_ERROR": 19,
+  "PRINTED_FIGURE_ERROR": 3,
+  "PRINTED_NOTATION_ERROR": 11,
+  "UNRESOLVED_AMBIGUITY": 1
+ },
+ "notAllMathematicalErrors": "the register mixes printed errors, encoding defects, reference mismatches, extraction artifacts, teaching gaps and ambiguities; only the PRINTED_* classes are confirmed printed errors",
+ "unresolvedElements": [
+  "ERR-10",
+  "ERR-16",
+  "ERR-17",
+  "ERR-19",
+  "ERR-36",
+  "ERR-37",
+  "ERR-43",
+  "ERR-56"
+ ],
+ "decompositionBlockers": [],
+ "focus": {
+  "ERR-25": [
+   "C12-AOD-03",
+   "C12-AOD-05"
+  ],
+  "ERR-32": [
+   "C12-DE-05"
+  ],
+  "ERR-33": [
+   "C12-DE-05"
+  ],
+  "ERR-36": [
+   "C12-VEC-04"
+  ],
+  "ERR-45": [
+   "C12-3DG-02"
+  ],
+  "ERR-49": [
+   "C12-3DG-04"
+  ],
+  "ERR-54": [
+   "C12-PRB-04"
+  ],
+  "ERR-56": [
+   "C12-ITF-01",
+   "C12-ITF-02"
+  ]
+ },
+ "records": [
+  {
+   "erratum": "ERR-01",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "CONTENT_LEVEL",
+   "where": "§5.4 Theorem 5* footnote, folio 129",
+   "units": [
+    "C12-CTY-07"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite folio 223 / the Supplementary Material segment, never 'page 222'",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-02",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "CONTENT_LEVEL",
+   "where": "§6.3, proof of Theorem 1",
+   "units": [
+    "C12-AOD-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "do not point learners to a Chapter 5 MVT; treat the proof as outside scope or supply the MVT as a prerequisite note (also a teaching gap: the proof depends on an untaught theorem)",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-03",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "CONTENT_LEVEL",
+   "where": "chapter introductions 1.1, 2.1, 4.1, 6.1, 8.1, 9.1, 11.1, 13.1",
+   "units": [
+    "C12-REL-01",
+    "C12-ITF-01",
+    "C12-DET-01",
+    "C12-AOD-01",
+    "C12-INT-01",
+    "C12-AOI-01",
+    "C12-DE-01",
+    "C12-3DG-01",
+    "C12-PRB-01"
+   ],
+   "noUnitReason": null,
+   "safeguard": "never reproduce a chapter preview verbatim; previews promise removed content",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-04",
+   "classification": "EXTRACTION_DEFECT",
+   "sourceStatus": "TEXT_LAYER_ONLY",
+   "where": "§7.8.2 Theorem 1, folio 267",
+   "units": [
+    "C12-INT-13"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the rendered page, never from the text layer",
+   "correctionAuthority": "NOT_A_CORRECTION",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-05",
+   "classification": "EXTRACTION_DEFECT",
+   "sourceStatus": "TEXT_LAYER_ONLY",
+   "where": "§7.4 formulae (1)–(10), §7.6.2, Exercise 7.7",
+   "units": [
+    "C12-INT-05",
+    "C12-INT-06",
+    "C12-INT-07",
+    "C12-INT-11"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the rendered page, never from the text layer",
+   "correctionAuthority": "NOT_A_CORRECTION",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-06",
+   "classification": "EXTRACTION_DEFECT",
+   "sourceStatus": "TEXT_LAYER_ONLY",
+   "where": "Exercise 8.1 Q4, folio 296",
+   "units": [
+    "C12-AOI-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the rendered page, never from the text layer",
+   "correctionAuthority": "NOT_A_CORRECTION",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-07",
+   "classification": "EXTRACTION_DEFECT",
+   "sourceStatus": "TEXT_LAYER_ONLY",
+   "where": "Chapters 10–11 (all vector notation)",
+   "units": [
+    "C12-VEC-01",
+    "C12-VEC-02",
+    "C12-VEC-03",
+    "C12-VEC-04",
+    "C12-VEC-05",
+    "C12-3DG-01",
+    "C12-3DG-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the rendered page, never from the text layer",
+   "correctionAuthority": "NOT_A_CORRECTION",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-08",
+   "classification": "TEACHING_GAP",
+   "sourceStatus": "CONTENT_LEVEL",
+   "where": "§10.5 Case II (external division)",
+   "units": [
+    "C12-VEC-06"
+   ],
+   "noUnitReason": null,
+   "safeguard": "if external division is taught (obligation IV.1#08), supply the derivation; the printed formula itself is correct",
+   "correctionAuthority": "NOT_A_CORRECTION",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-09",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "§7.5 Example 16, folio 257",
+   "units": [
+    "C12-INT-08"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite Table 7.2 (5) (added c12.12: the c12.11 entry lacked an authoring rule)",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-10",
+   "classification": "SOURCE_ENCODING_DEFECT",
+   "sourceStatus": "RENDERED_ONLY_ENCODING_DEFECT",
+   "where": "lemh101.pdf p11 (folio 11)",
+   "units": [
+    "C12-REL-03",
+    "C12-REL-04"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author −1 for x < 0; never reuse the digital rendering of this item; do not describe it as a printed error",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": "whether the physical printed book shows the minus cannot be determined from the digital file",
+   "decompositionAssessment": {
+    "materiallyAffectsObjective": "NO",
+    "objectiveDefinableSafely": "YES",
+    "requiredAuthoringCheck": "author −1 for x < 0 from the definition of signum; never reuse the digital rendering",
+    "blocker": false
+   }
+  },
+  {
+   "erratum": "ERR-11",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh102.pdf p6 (folio 23)",
+   "units": [
+    "C12-ITF-01"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-12",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh102.pdf p13 (folio 30)",
+   "units": [
+    "C12-ITF-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite the correct target; do not reproduce the stale reference",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-13",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh103.pdf p14 (folio 47)",
+   "units": [
+    "C12-MAT-04"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite the correct target; do not reproduce the stale reference",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-14",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh103.pdf p33 (folio 66)",
+   "units": [
+    "C12-MAT-08"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-15",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh104.pdf p10 (folio 85)",
+   "units": [
+    "C12-DET-04"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite the correct target; do not reproduce the stale reference",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-16",
+   "classification": "SOURCE_ENCODING_DEFECT",
+   "sourceStatus": "RENDERED_ONLY_ENCODING_DEFECT",
+   "where": "lemh104.pdf p21 (folio 96)",
+   "units": [
+    "C12-DET-07"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author the matrix with [1 −2 1]; never reuse the digital rendering",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": "physical print status undeterminable from the file",
+   "decompositionAssessment": {
+    "materiallyAffectsObjective": "NO",
+    "objectiveDefinableSafely": "YES",
+    "requiredAuthoringCheck": "author the matrix from the equation x − 2y + z = 0; verify |A| = 9",
+    "blocker": false
+   }
+  },
+  {
+   "erratum": "ERR-17",
+   "classification": "SOURCE_ENCODING_DEFECT",
+   "sourceStatus": "RENDERED_ONLY_ENCODING_DEFECT",
+   "where": "lemh104.pdf p23 (folio 98)",
+   "units": [
+    "C12-DET-07"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author both matrices with their minus signs; never reuse the digital rendering",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": "physical print status undeterminable from the file",
+   "decompositionAssessment": {
+    "materiallyAffectsObjective": "NO",
+    "objectiveDefinableSafely": "YES",
+    "requiredAuthoringCheck": "author both matrices with their minus signs; verify the product is I",
+    "blocker": false
+   }
+  },
+  {
+   "erratum": "ERR-18",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh104.pdf p25 (folio 100)",
+   "units": [
+    "C12-DET-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite the correct target; do not reproduce the stale reference",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-19",
+   "classification": "PRINTED_FIGURE_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh105.pdf p6 (folio 109)",
+   "units": [
+    "C12-CTY-01"
+   ],
+   "noUnitReason": null,
+   "safeguard": "redraw Fig 5.3 with the point (−1/3, −3) and explicitly signed negative ticks",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": "negative y-axis tick labels: a short stroke before 1 and 2 is indistinguishable from the tick mark; whether minus signs are printed is undecidable and NOT claimed as an error",
+   "decompositionAssessment": {
+    "materiallyAffectsObjective": "NO",
+    "objectiveDefinableSafely": "YES",
+    "requiredAuthoringCheck": "redraw Fig 5.3 with signed negative ticks and the point (−1/3, −3)",
+    "blocker": false
+   }
+  },
+  {
+   "erratum": "ERR-20",
+   "classification": "PRINTED_FIGURE_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh105.pdf p7 (folio 110)",
+   "units": [
+    "C12-CTY-01"
+   ],
+   "noUnitReason": null,
+   "safeguard": "redraw with correct labels/points; do not reuse the printed figure as-is",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-21",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh105.pdf p16 (folio 119)",
+   "units": [
+    "C12-CTY-03"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-22",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh105.pdf p21 (folio 124)",
+   "units": [
+    "C12-CTY-06"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-23",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh105.pdf p38 (folio 141)",
+   "units": [
+    "C12-CTY-04",
+    "C12-CTY-06"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-24",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh106.pdf p8 (folio 154)",
+   "units": [
+    "C12-AOD-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-25",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh106.pdf p14 (folio 160)",
+   "units": [
+    "C12-AOD-03",
+    "C12-AOD-05"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author: absolute (global) maximum at c ∈ I iff f(c) ≥ f(x) for all x ∈ I (minimum: ≤); a strict (unique) extremum needs f(c) > f(x) [<] for all x ∈ I, x ≠ c; a local extremum needs the inequality only on (c − h, c + h) ∩ I for some h > 0. Never copy the printed definition",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-26",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh106.pdf p16 (folio 162)",
+   "units": [
+    "C12-AOD-03"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite the correct target; do not reproduce the stale reference",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-27",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh106.pdf p21 (folio 167)",
+   "units": [
+    "C12-AOD-04"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-28",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh201.pdf p24 (folio 248)",
+   "units": [
+    "C12-INT-06"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite the correct target; do not reproduce the stale reference",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-29",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh201.pdf p58 (folio 282)",
+   "units": [
+    "C12-INT-08"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-30",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh201.pdf p61 (folio 285)",
+   "units": [
+    "C12-INT-04"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-31",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh203.pdf p24 (folio 323)",
+   "units": [
+    "C12-DE-05"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-32",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh203.pdf p24 (folio 323)",
+   "units": [
+    "C12-DE-05"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-33",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh203.pdf p25 (folio 324)",
+   "units": [
+    "C12-DE-05"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-34",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh203.pdf p25 (folio 324)",
+   "units": [
+    "C12-DE-05"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-35",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p14 (folio 351)",
+   "units": [
+    "C12-VEC-02",
+    "C12-VEC-05"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-36",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p18 (folio 355)",
+   "units": [
+    "C12-VEC-04"
+   ],
+   "noUnitReason": null,
+   "safeguard": "do not use the item as printed; any replacement option is a Pragati-authored correction, not NCERT intent",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": "NCERT's intended untrue option is unknown",
+   "decompositionAssessment": {
+    "materiallyAffectsObjective": "NO",
+    "objectiveDefinableSafely": "YES",
+    "requiredAuthoringCheck": "do not use Exercise 10.2 Q18 as printed; any replacement option is Pragati-authored",
+    "blocker": false
+   }
+  },
+  {
+   "erratum": "ERR-37",
+   "classification": "UNRESOLVED_AMBIGUITY",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p19 (folio 356)",
+   "units": [
+    "C12-VEC-07"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author the observation without the redundant line; any particular case added is Pragati-authored",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": "the printed \"particular case\" repeats the general statement; it is redundant, not false, and the intended particular case (e.g. a⃗·(−a⃗) = −|a⃗|²) is a conjecture",
+   "decompositionAssessment": {
+    "materiallyAffectsObjective": "NO",
+    "objectiveDefinableSafely": "YES",
+    "requiredAuthoringCheck": "omit the redundant line or label any added particular case as Pragati-authored",
+    "blocker": false
+   }
+  },
+  {
+   "erratum": "ERR-38",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p20 (folio 357)",
+   "units": [
+    "C12-VEC-07"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-39",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p27 (folio 364)",
+   "units": [
+    "C12-VEC-09"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-40",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p11 (folio 348)",
+   "units": [
+    "C12-VEC-01"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-41",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p29 (folio 366)",
+   "units": [
+    "C12-VEC-09"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite the correct target; do not reproduce the stale reference",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-42",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p34 (folio 371)",
+   "units": [
+    "C12-VEC-07"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-43",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p35 (folio 372)",
+   "units": [
+    "C12-VEC-07"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": "the restored statement (a⃗ + b⃗ + c⃗ equally inclined) is inferred from the standard problem",
+   "decompositionAssessment": {
+    "materiallyAffectsObjective": "NO",
+    "objectiveDefinableSafely": "YES",
+    "requiredAuthoringCheck": "if the item is used, the restored vector a⃗ + b⃗ + c⃗ must be stated as Pragati's reading",
+    "blocker": false
+   }
+  },
+  {
+   "erratum": "ERR-44",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh204.pdf p38 (folio 375)",
+   "units": [
+    "C12-VEC-09"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-45",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh205.pdf p6 (folio 382)",
+   "units": [
+    "C12-3DG-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-46",
+   "classification": "REFERENCE_MISMATCH",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh205.pdf p7 (folio 383)",
+   "units": [
+    "C12-3DG-03"
+   ],
+   "noUnitReason": null,
+   "safeguard": "cite the correct target; do not reproduce the stale reference",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-47",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh205.pdf p8 (folio 384)",
+   "units": [
+    "C12-3DG-03"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-48",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh205.pdf p8 (folio 384)",
+   "units": [
+    "C12-3DG-03"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-49",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh205.pdf p11 (folio 387)",
+   "units": [
+    "C12-3DG-04"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-50",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh205.pdf p12 (folio 388)",
+   "units": [
+    "C12-3DG-05"
+   ],
+   "noUnitReason": null,
+   "safeguard": "use the intended notation; the semantic model must not ingest the printed glyph",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-51",
+   "classification": "PRINTED_FIGURE_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh206.pdf p9 (folio 402)",
+   "units": [
+    "C12-LP-03"
+   ],
+   "noUnitReason": null,
+   "safeguard": "redraw with correct labels/points; do not reuse the printed figure as-is",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-52",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh207.pdf p4 (folio 409)",
+   "units": [
+    "C12-PRB-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-53",
+   "classification": "PRINTED_MATHEMATICAL_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh207.pdf p24 (folio 429)",
+   "units": [
+    "C12-PRB-06"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author from the corrected mathematics; never copy the printed form; if the item is used in practice, rewrite it",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-54",
+   "classification": "TEACHING_GAP",
+   "sourceStatus": "CONTENT_LEVEL",
+   "where": "lemh207.pdf p30 (folio 435)",
+   "units": [
+    "C12-PRB-04"
+   ],
+   "noUnitReason": null,
+   "safeguard": "keep the binomial distribution OUT of required scope; if the item is used, either supply a worked bridge (repeated independent trials counted by combinations) or exclude the item; do not create a unit",
+   "correctionAuthority": "NOT_A_CORRECTION",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-55",
+   "classification": "PRINTED_NOTATION_ERROR",
+   "sourceStatus": "PRINTED_IN_SOURCE_FILE",
+   "where": "lemh1a2.pdf p8 (folio appendix)",
+   "units": [],
+   "noUnitReason": "Appendix 2 (OPTIONAL_ENRICHMENT); no canonical unit draws on it",
+   "safeguard": "only relevant if Appendix 2 is used; label the origin O",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": null
+  },
+  {
+   "erratum": "ERR-56",
+   "classification": "SOURCE_ENCODING_DEFECT",
+   "sourceStatus": "RENDERED_ONLY_ENCODING_DEFECT",
+   "where": "lemh102.pdf p2 (folio 19)",
+   "units": [
+    "C12-ITF-01",
+    "C12-ITF-02"
+   ],
+   "noUnitReason": null,
+   "safeguard": "author the branch as [−3π/2, −π/2]; never reuse the digital rendering",
+   "correctionAuthority": "PRAGATI_PROPOSED (not an official NCERT erratum; no NCERT intent claimed)",
+   "unresolved": "physical print status undeterminable from the file",
+   "decompositionAssessment": {
+    "materiallyAffectsObjective": "NO",
+    "objectiveDefinableSafely": "YES",
+    "requiredAuthoringCheck": "author the branch interval as [−3π/2, −π/2]; check bijectivity of each listed branch",
+    "blocker": false
+   }
+  },
+  {
+   "erratum": "ERR-57",
+   "classification": "TEACHING_GAP",
+   "sourceStatus": "CONTENT_LEVEL",
+   "where": "lemh104.pdf p20 (folio 95)",
+   "units": [
+    "C12-DET-06"
+   ],
+   "noUnitReason": null,
+   "safeguard": "teach the three outcomes and decide the (adj A)B = O case by elimination (look for a contradiction such as 0 = 1); never state that (adj A)B = O implies consistency or infinitely many solutions",
+   "correctionAuthority": "NOT_A_CORRECTION",
+   "unresolved": null
+  }
+ ]
+}

@@ -1,0 +1,2426 @@
+{
+ "checkpoint": "136",
+ "generatedBy": "v0840C1228CalculusBatch2 V4",
+ "humanReview": "NONE — every analytical entry is AI analytical verification",
+ "categories": {
+  "EXACT_ALGEBRAIC_IDENTITY_VERIFIED": "The claim was proved equal to the derivative (or parametric quotient) at EVERY point where that exists, by an exact polynomial identity, and the claim is defined exactly there (the domains were compared exactly). Only for functions and claims without |·| and [·].",
+  "EXACT_MODEL_POINTWISE_VERIFIED": "At each LISTED point the exact derivative (limit of the difference quotient built with the actual function value) equals the claim exactly. Nothing is established at any other point.",
+  "AI_ANALYTICAL_DERIVATION_VERIFIED": "Outside the exact model (for example trigonometric functions): a complete analytical derivation written by the AI reviewer, independently of the authored solution, with every rule’s hypotheses and the domain checked. Not human review; not checked by the model.",
+  "PARTIALLY_VERIFIED": "Part of the claim was verified exactly (an identity on a different domain, or some listed points), and the rest was not established by the model.",
+  "UNSUPPORTED_BY_MODEL": "The exact model cannot decide the claim. This says nothing about whether the claim is correct.",
+  "UNRESOLVED": "Verification is incomplete. Not permitted for authored instructional content.",
+  "REFUTED": "An exact counterexample was found: the claim is wrong somewhere (or gives a value where no derivative exists, or none where one does). Not permitted for authored instructional content."
+ },
+ "method": {
+  "EXACT_MODEL": "derivativeChecker (Option A) on the very expressions the lesson quotes; the lesson module throws at load if a claim does not have the expected outcome",
+  "AI_ANALYTICAL": "helpers/class12CalculusClaimsC1228.ts"
+ },
+ "counts": {
+  "total": 75,
+  "EXACT_ALGEBRAIC_IDENTITY_VERIFIED": 28,
+  "EXACT_MODEL_POINTWISE_VERIFIED": 24,
+  "AI_ANALYTICAL_DERIVATION_VERIFIED": 23,
+  "PARTIALLY_VERIFIED": 0,
+  "UNSUPPORTED_BY_MODEL": 0,
+  "UNRESOLVED": 0
+ },
+ "entries": [
+  {
+   "id": "C04-01",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.3"
+   ],
+   "statement": "d/dx (3x − 1)² = 2 · (3x − 1) · 3",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": []
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-02",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.3"
+   ],
+   "statement": "d/dx 9x² − 6x + 1 = 18x − 6",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": []
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-27",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.3"
+   ],
+   "statement": "d/dx (3x − 1)¹² = 12(3x − 1)¹¹ · 3; checked at x = 0, 1/3",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "0",
+      "agreement": "AGREES",
+      "claimValue": "−36"
+     },
+     {
+      "point": "1/3",
+      "agreement": "AGREES",
+      "claimValue": "0"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-03",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.we1"
+   ],
+   "statement": "d/dx (1 − 2x)⁵ = −10(1 − 2x)⁴; checked at x = 1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES",
+      "claimValue": "−10"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-04",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.we2"
+   ],
+   "statement": "d/dx 1/(x² − 4) = (−2x)/((x² − 4)²); checked at x = 1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": -2,
+        "den": 1
+       },
+       {
+        "num": 2,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": -2,
+        "den": 1
+       },
+       {
+        "num": 2,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES",
+      "claimValue": "−2/9"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-05",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.we2"
+   ],
+   "statement": "chain rule for (1/u) ∘ (x² − 4) at 2: NOT_IN_DOMAIN",
+   "method": "EXACT_MODEL",
+   "expected": "NOT_IN_DOMAIN",
+   "outcome": "NOT_IN_DOMAIN",
+   "detail": {
+    "hypotheses": "FAIL",
+    "formulaValue": null,
+    "composite": "NOT_IN_DOMAIN"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-06",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.we3",
+    "expl.6"
+   ],
+   "statement": "d/dx ((x² + 1)³ + 1)² = 2 · ((x² + 1)³ + 1) · (3(x² + 1)²) · (2x); checked at x = 1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES",
+      "claimValue": "432"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-07",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.we5"
+   ],
+   "statement": "chain rule for (u²) ∘ (|x|) at 0: HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "outcome": "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "detail": {
+    "hypotheses": "FAIL",
+    "formulaValue": null,
+    "composite": "DIFFERENTIABLE"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-08",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.we5"
+   ],
+   "statement": "chain rule for (|u|) ∘ (2x − 1) at 1/2: HYPOTHESES_FAIL_COMPOSITE_NOT_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "HYPOTHESES_FAIL_COMPOSITE_NOT_DIFFERENTIABLE",
+   "outcome": "HYPOTHESES_FAIL_COMPOSITE_NOT_DIFFERENTIABLE",
+   "detail": {
+    "hypotheses": "FAIL",
+    "formulaValue": null,
+    "composite": "NOT_DIFFERENTIABLE"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-09",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.7"
+   ],
+   "statement": "chain rule for (u³) ∘ (|2x − 1|) at 1/2: HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "outcome": "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "detail": {
+    "hypotheses": "FAIL",
+    "formulaValue": null,
+    "composite": "DIFFERENTIABLE"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-10",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.4"
+   ],
+   "statement": "d/dx 5, where 1/x is defined = 0 for x ≠ 0; checked at x = 0, 2",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "0",
+      "agreement": "AGREES_NO_DERIVATIVE",
+      "claimValue": null
+     },
+     {
+      "point": "2",
+      "agreement": "AGREES",
+      "claimValue": "0"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-11",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.4"
+   ],
+   "statement": "chain rule for (5) ∘ (1/x) at 0: NOT_IN_DOMAIN",
+   "method": "EXACT_MODEL",
+   "expected": "NOT_IN_DOMAIN",
+   "outcome": "NOT_IN_DOMAIN",
+   "detail": {
+    "hypotheses": "FAIL",
+    "formulaValue": null,
+    "composite": "NOT_IN_DOMAIN"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-12",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.we6",
+    "expl.5"
+   ],
+   "statement": "d/dx ((x² − 1)/(x − 1))³ = 3(x + 1)² for x ≠ 1; checked at x = 1, 2",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 1,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 1,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES_NO_DERIVATIVE",
+      "claimValue": null
+     },
+     {
+      "point": "2",
+      "agreement": "AGREES",
+      "claimValue": "27"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-13",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.we6"
+   ],
+   "statement": "d/dx ((x² − 1)/(x − 1))³ = 3(x + 1)²",
+   "method": "EXACT_MODEL",
+   "expected": "PARTIALLY_VERIFIED",
+   "outcome": "PARTIALLY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 1,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "CLAIM_DEFINED_ON_MORE",
+     "claimDefinedOutsideTarget": {
+      "rational": [
+       {
+        "num": 1,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": []
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": "the lesson says this unqualified formula over-claims (it omits an exclusion); the checker's PARTIALLY_VERIFIED with CLAIM_DEFINED_ON_MORE verifies that"
+  },
+  {
+   "id": "C04-14",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.g1"
+   ],
+   "statement": "d/dx (x³ + 2x)⁴ = 4(x³ + 2x)³ · (3x² + 2); checked at x = 1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES",
+      "claimValue": "540"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-15",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.g2"
+   ],
+   "statement": "d/dx 1/((1 + x²)³) = (−6x)/((1 + x²)⁴); checked at x = 1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES",
+      "claimValue": "−3/8"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-16",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.g3"
+   ],
+   "statement": "chain rule for (|u|) ∘ (x³) at 0: HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "outcome": "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "detail": {
+    "hypotheses": "FAIL",
+    "formulaValue": null,
+    "composite": "DIFFERENTIABLE"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-17",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.i1"
+   ],
+   "statement": "d/dx (2x² − 3)³ = 12x · (2x² − 3)²; checked at x = 1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES",
+      "claimValue": "12"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-18",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.i2"
+   ],
+   "statement": "d/dx 1/((3x − 1)²) = (−6)/((3x − 1)³)",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 1,
+        "den": 3
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 1,
+        "den": 3
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": []
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-19",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.i3"
+   ],
+   "statement": "d/dx (5 − x³)⁴ = −12x² · (5 − x³)³; checked at x = 1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES",
+      "claimValue": "−768"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-20",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.i3"
+   ],
+   "statement": "the student's d/dx (5 − x³)⁴ = 4(5 − x³)³ is wrong",
+   "method": "EXACT_MODEL",
+   "expected": "REFUTED",
+   "outcome": "REFUTED",
+   "detail": {
+    "kind": "IDENTITY_FAILS",
+    "witness": {
+     "num": 0,
+     "den": 1
+    }
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": "the lesson says this (student's or over-broad) statement is wrong; the checker refutes it exactly, which verifies the lesson's claim"
+  },
+  {
+   "id": "C04-21",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.i5"
+   ],
+   "statement": "d/dx 5, where 1/x is defined = 0; checked at x = 0",
+   "method": "EXACT_MODEL",
+   "expected": "REFUTED",
+   "outcome": "REFUTED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "CLAIM_DEFINED_ON_MORE",
+     "claimDefinedOutsideTarget": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "0",
+      "agreement": "CLAIM_GIVES_VALUE_WHERE_NO_DERIVATIVE",
+      "claimValue": "0"
+     }
+    ]
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": "the lesson says this (student's or over-broad) statement is wrong; the checker refutes it exactly, which verifies the lesson's claim"
+  },
+  {
+   "id": "C04-22",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.mc1"
+   ],
+   "statement": "d/dx (4 − x²)³ = −6x · (4 − x²)²; checked at x = 1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "point": "1",
+      "agreement": "AGREES",
+      "claimValue": "−54"
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-23",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.mc2"
+   ],
+   "statement": "d/dx 2/((x − 3)²) = (−4)/((x − 3)³) for x ≠ 3",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 3,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 3,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": []
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-24",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.mc3"
+   ],
+   "statement": "chain rule for (u²) ∘ (|x − 2|) at 2: HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "outcome": "HYPOTHESES_FAIL_COMPOSITE_DIFFERENTIABLE",
+   "detail": {
+    "hypotheses": "FAIL",
+    "formulaValue": null,
+    "composite": "DIFFERENTIABLE"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-25",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.mc5"
+   ],
+   "statement": "chain rule for (1/u) ∘ (x² − 1) at 1: NOT_IN_DOMAIN",
+   "method": "EXACT_MODEL",
+   "expected": "NOT_IN_DOMAIN",
+   "outcome": "NOT_IN_DOMAIN",
+   "detail": {
+    "hypotheses": "FAIL",
+    "formulaValue": null,
+    "composite": "NOT_IN_DOMAIN"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C04-26",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.mc5"
+   ],
+   "statement": "chain rule for (1/u) ∘ (x² − 1) at 2: CHAIN_RULE_APPLIES",
+   "method": "EXACT_MODEL",
+   "expected": "CHAIN_RULE_APPLIES",
+   "outcome": "CHAIN_RULE_APPLIES",
+   "detail": {
+    "hypotheses": "HOLD",
+    "formulaValue": "−4/9",
+    "composite": "DIFFERENTIABLE"
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-01",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we1",
+    "expl.3"
+   ],
+   "statement": "x = t², y = t³: dy/dx = (3t)/2 for t ≠ 0",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "1",
+      "status": "AVAILABLE",
+      "agrees": true
+     },
+     {
+      "t": "2",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-02",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we1"
+   ],
+   "statement": "x = t², y = t³ at t = 0: quotient UNAVAILABLE_BOTH_ZERO, curve X_TURNS_BACK",
+   "method": "EXACT_MODEL",
+   "expected": "UNAVAILABLE_BOTH_ZERO/X_TURNS_BACK",
+   "outcome": "UNAVAILABLE_BOTH_ZERO/X_TURNS_BACK",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "UNAVAILABLE_BOTH_ZERO"
+    },
+    "shape": {
+     "kind": "X_TURNS_BACK",
+     "commonTangentLine": {
+      "slope": {
+       "num": 0,
+       "den": 1
+      }
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-03",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we1",
+    "expl.3"
+   ],
+   "statement": "x = t², y = t³ at t = 1: quotient AVAILABLE, curve GRAPH_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "outcome": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "detail": {
+    "point": "(1, 1)",
+    "quotient": {
+     "status": "AVAILABLE",
+     "dxdt": {
+      "num": 2,
+      "den": 1
+     },
+     "dydt": {
+      "num": 3,
+      "den": 1
+     },
+     "slope": {
+      "num": 3,
+      "den": 2
+     }
+    },
+    "shape": {
+     "kind": "GRAPH_DIFFERENTIABLE",
+     "slope": {
+      "num": 3,
+      "den": 2
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-04",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we2",
+    "expl.4"
+   ],
+   "statement": "x = t, y = t² − 2t: dy/dx = 2t − 2",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "1",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-05",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we2",
+    "expl.4"
+   ],
+   "statement": "x = t, y = t² − 2t at t = 1: quotient AVAILABLE, curve GRAPH_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "outcome": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "detail": {
+    "point": "(1, −1)",
+    "quotient": {
+     "status": "AVAILABLE",
+     "dxdt": {
+      "num": 1,
+      "den": 1
+     },
+     "dydt": {
+      "num": 0,
+      "den": 1
+     },
+     "slope": {
+      "num": 0,
+      "den": 1
+     }
+    },
+    "shape": {
+     "kind": "GRAPH_DIFFERENTIABLE",
+     "slope": {
+      "num": 0,
+      "den": 1
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-06",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we3"
+   ],
+   "statement": "x = 1/(1 + t), y = t/(1 + t): dy/dx = −1 for t ≠ −1",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": -1,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": -1,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "0",
+      "status": "AVAILABLE",
+      "agrees": true
+     },
+     {
+      "t": "3",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-07",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we5",
+    "cty09.i4"
+   ],
+   "statement": "x = t³, y = t³ at t = 0: quotient UNAVAILABLE_BOTH_ZERO, curve GRAPH_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "UNAVAILABLE_BOTH_ZERO/GRAPH_DIFFERENTIABLE",
+   "outcome": "UNAVAILABLE_BOTH_ZERO/GRAPH_DIFFERENTIABLE",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "UNAVAILABLE_BOTH_ZERO"
+    },
+    "shape": {
+     "kind": "GRAPH_DIFFERENTIABLE",
+     "slope": {
+      "num": 1,
+      "den": 1
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-08",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we5"
+   ],
+   "statement": "x = t³, y = t³: dy/dx = 1 for t ≠ 0",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "1",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-09",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we6"
+   ],
+   "statement": "x = t² − 1, y = t³ − t passes through (0, 0) exactly at t = −1 and t = 1 (for −10 ≤ t ≤ 10)",
+   "method": "EXACT_MODEL",
+   "expected": "−1,1",
+   "outcome": "−1,1",
+   "detail": [
+    {
+     "num": -1,
+     "den": 1
+    },
+    {
+     "num": 1,
+     "den": 1
+    }
+   ],
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-10",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we6"
+   ],
+   "statement": "x = t² − 1, y = t³ − t at t = −1: quotient AVAILABLE, curve GRAPH_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "outcome": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "AVAILABLE",
+     "dxdt": {
+      "num": -2,
+      "den": 1
+     },
+     "dydt": {
+      "num": 2,
+      "den": 1
+     },
+     "slope": {
+      "num": -1,
+      "den": 1
+     }
+    },
+    "shape": {
+     "kind": "GRAPH_DIFFERENTIABLE",
+     "slope": {
+      "num": -1,
+      "den": 1
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-11",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we6"
+   ],
+   "statement": "x = t² − 1, y = t³ − t at t = 1: quotient AVAILABLE, curve GRAPH_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "outcome": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "AVAILABLE",
+     "dxdt": {
+      "num": 2,
+      "den": 1
+     },
+     "dydt": {
+      "num": 2,
+      "den": 1
+     },
+     "slope": {
+      "num": 1,
+      "den": 1
+     }
+    },
+    "shape": {
+     "kind": "GRAPH_DIFFERENTIABLE",
+     "slope": {
+      "num": 1,
+      "den": 1
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-12",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we6"
+   ],
+   "statement": "x = t² − 1, y = t³ − t: dy/dx = (3t² − 1)/(2t) for t ≠ 0",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "−1",
+      "status": "AVAILABLE",
+      "agrees": true
+     },
+     {
+      "t": "1",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-13",
+   "artifact": "CTY-09",
+   "items": [
+    "expl.5",
+    "cty09.i4"
+   ],
+   "statement": "x = t³, y = t at t = 0: quotient UNAVAILABLE_DX_ZERO, curve VERTICAL_TANGENT",
+   "method": "EXACT_MODEL",
+   "expected": "UNAVAILABLE_DX_ZERO/VERTICAL_TANGENT",
+   "outcome": "UNAVAILABLE_DX_ZERO/VERTICAL_TANGENT",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "UNAVAILABLE_DX_ZERO",
+     "dydt": {
+      "num": 1,
+      "den": 1
+     }
+    },
+    "shape": {
+     "kind": "VERTICAL_TANGENT",
+     "direction": "POSITIVE"
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-14",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.g2"
+   ],
+   "statement": "x = t², y = t at t = 0: quotient UNAVAILABLE_DX_ZERO, curve X_TURNS_BACK",
+   "method": "EXACT_MODEL",
+   "expected": "UNAVAILABLE_DX_ZERO/X_TURNS_BACK",
+   "outcome": "UNAVAILABLE_DX_ZERO/X_TURNS_BACK",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "UNAVAILABLE_DX_ZERO",
+     "dydt": {
+      "num": 1,
+      "den": 1
+     }
+    },
+    "shape": {
+     "kind": "X_TURNS_BACK",
+     "commonTangentLine": {
+      "vertical": true
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-15",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.g1"
+   ],
+   "statement": "x = 2t + 1, y = t²: dy/dx = t",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "3",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-16",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.g3"
+   ],
+   "statement": "x = t², y = 4t: dy/dx = 2/t for t ≠ 0",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "1",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-17",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.g3"
+   ],
+   "statement": "the reversed quotient (dx/dt)/(dy/dt) = t/2 is not dy/dx for x = t², y = 4t",
+   "method": "EXACT_MODEL",
+   "expected": "REFUTED",
+   "outcome": "REFUTED",
+   "detail": {
+    "kind": "IDENTITY_FAILS",
+    "witness": {
+     "num": -1,
+     "den": 1
+    }
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": "the lesson says this (student's or over-broad) statement is wrong; the checker refutes it exactly, which verifies the lesson's claim"
+  },
+  {
+   "id": "C09-18",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.i1"
+   ],
+   "statement": "x = t³ + t, y = t²: dy/dx = (2t)/(3t² + 1)",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "1",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-19",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.i2"
+   ],
+   "statement": "x = 1/t, y = t²: dy/dx = −2t³ for t ≠ 0",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "1",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-20",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.i3"
+   ],
+   "statement": "x = t³, y = t² at t = 0: quotient UNAVAILABLE_BOTH_ZERO, curve VERTICAL_CUSP",
+   "method": "EXACT_MODEL",
+   "expected": "UNAVAILABLE_BOTH_ZERO/VERTICAL_CUSP",
+   "outcome": "UNAVAILABLE_BOTH_ZERO/VERTICAL_CUSP",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "UNAVAILABLE_BOTH_ZERO"
+    },
+    "shape": {
+     "kind": "VERTICAL_CUSP"
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-21",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.mc1"
+   ],
+   "statement": "x = t² + 1, y = 2t³: dy/dx = 3t for t ≠ 0",
+   "method": "EXACT_MODEL",
+   "expected": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "outcome": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "detail": {
+    "identity": {
+     "kind": "IDENTITY_HOLDS",
+     "targetExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "claimExclusions": {
+      "rational": [
+       {
+        "num": 0,
+        "den": 1
+       }
+      ],
+      "irrationalCount": 0
+     },
+     "domainRelation": "EQUAL",
+     "claimDefinedOutsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     },
+     "claimUndefinedInsideTarget": {
+      "rational": [],
+      "irrationalCount": 0
+     }
+    },
+    "points": [
+     {
+      "t": "1",
+      "status": "AVAILABLE",
+      "agrees": true
+     }
+    ]
+   },
+   "category": "EXACT_ALGEBRAIC_IDENTITY_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-22",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.mc2"
+   ],
+   "statement": "x = t³, y = t⁵ at t = 0: quotient UNAVAILABLE_BOTH_ZERO, curve GRAPH_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "UNAVAILABLE_BOTH_ZERO/GRAPH_DIFFERENTIABLE",
+   "outcome": "UNAVAILABLE_BOTH_ZERO/GRAPH_DIFFERENTIABLE",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "UNAVAILABLE_BOTH_ZERO"
+    },
+    "shape": {
+     "kind": "GRAPH_DIFFERENTIABLE",
+     "slope": {
+      "num": 0,
+      "den": 1
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-23",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.mc3"
+   ],
+   "statement": "x = t² − 4, y = t³ − 4t at t = −2: quotient AVAILABLE, curve GRAPH_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "outcome": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "AVAILABLE",
+     "dxdt": {
+      "num": -4,
+      "den": 1
+     },
+     "dydt": {
+      "num": 8,
+      "den": 1
+     },
+     "slope": {
+      "num": -2,
+      "den": 1
+     }
+    },
+    "shape": {
+     "kind": "GRAPH_DIFFERENTIABLE",
+     "slope": {
+      "num": -2,
+      "den": 1
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-24",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.mc3"
+   ],
+   "statement": "x = t² − 4, y = t³ − 4t at t = 2: quotient AVAILABLE, curve GRAPH_DIFFERENTIABLE",
+   "method": "EXACT_MODEL",
+   "expected": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "outcome": "AVAILABLE/GRAPH_DIFFERENTIABLE",
+   "detail": {
+    "point": "(0, 0)",
+    "quotient": {
+     "status": "AVAILABLE",
+     "dxdt": {
+      "num": 4,
+      "den": 1
+     },
+     "dydt": {
+      "num": 8,
+      "den": 1
+     },
+     "slope": {
+      "num": 2,
+      "den": 1
+     }
+    },
+    "shape": {
+     "kind": "GRAPH_DIFFERENTIABLE",
+     "slope": {
+      "num": 2,
+      "den": 1
+     }
+    }
+   },
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "C09-25",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.mc3"
+   ],
+   "statement": "x = t² − 4, y = t³ − 4t passes through (0, 0) exactly at t = −2 and t = 2 (for −10 ≤ t ≤ 10)",
+   "method": "EXACT_MODEL",
+   "expected": "−2,2",
+   "outcome": "−2,2",
+   "detail": [
+    {
+     "num": -2,
+     "den": 1
+    },
+    {
+     "num": 2,
+     "den": 1
+    }
+   ],
+   "category": "EXACT_MODEL_POINTWISE_VERIFIED",
+   "note": null
+  },
+  {
+   "id": "A04-01",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.8",
+    "cty04.we4"
+   ],
+   "statement": "d/dx cos(3x² − 1) = −6x sin(3x² − 1) for every real x",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "angles in radians; d/dx sin x = cos x and d/dx cos x = −sin x for every real x (Class 11, NCERT §12.4–§12.5: the limits sin h/h → 1 and (1 − cos h)/h → 0)",
+    "chain rule: g differentiable at c and f differentiable at g(c) ⇒ (f ∘ g)′(c) = f′(g(c))·g′(c)"
+   ],
+   "domain": "all real x (both functions are defined and differentiable everywhere)",
+   "derivation": [
+    "Let g(x) = 3x² − 1 (a polynomial: differentiable at every c, g′(c) = 6c) and f(u) = cos u (differentiable at every u, f′(u) = −sin u).",
+    "The hypotheses hold at every real c, so (f ∘ g)′(c) = −sin(3c² − 1)·6c = −6c sin(3c² − 1).",
+    "Check at c = 0: the formula gives 0; directly, cos(3h² − 1) − cos(−1) = O(h²), so the difference quotient tends to 0. Consistent."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A04-02",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.8",
+    "cty04.i4"
+   ],
+   "statement": "d/dx sin³x = 3 sin²x · cos x for every real x",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "angles in radians; d/dx sin x = cos x and d/dx cos x = −sin x for every real x (Class 11, NCERT §12.4–§12.5: the limits sin h/h → 1 and (1 − cos h)/h → 0)",
+    "chain rule: g differentiable at c and f differentiable at g(c) ⇒ (f ∘ g)′(c) = f′(g(c))·g′(c)",
+    "sin³x means (sin x)³"
+   ],
+   "domain": "all real x",
+   "derivation": [
+    "Inner g(x) = sin x, g′(x) = cos x; outer f(u) = u³, f′(u) = 3u²; both differentiable everywhere.",
+    "(f ∘ g)′(x) = 3(sin x)²·cos x.",
+    "Check at x = π/2: sin³ has a maximum there (sin x ≤ 1), derivative 0; the formula gives 3·1·0 = 0. Consistent."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A04-03",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.8"
+   ],
+   "statement": "d/dx sin(g(x)) = cos(g(x))·g′(x) and d/dx cos(g(x)) = −sin(g(x))·g′(x) wherever g is differentiable",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "angles in radians; d/dx sin x = cos x and d/dx cos x = −sin x for every real x (Class 11, NCERT §12.4–§12.5: the limits sin h/h → 1 and (1 − cos h)/h → 0)",
+    "chain rule: g differentiable at c and f differentiable at g(c) ⇒ (f ∘ g)′(c) = f′(g(c))·g′(c)"
+   ],
+   "domain": "every x at which g is differentiable",
+   "derivation": [
+    "sin and cos are differentiable at every real number, so the outer hypothesis holds at g(c) for every c; the only condition left is that g is differentiable at c.",
+    "Apply the chain rule with f = sin (f′ = cos) and f = cos (f′ = −sin)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A04-04",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.g4"
+   ],
+   "statement": "d/dx sin(4x − 1) = 4 cos(4x − 1) for every real x",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "angles in radians; d/dx sin x = cos x and d/dx cos x = −sin x for every real x (Class 11, NCERT §12.4–§12.5: the limits sin h/h → 1 and (1 − cos h)/h → 0)",
+    "chain rule: g differentiable at c and f differentiable at g(c) ⇒ (f ∘ g)′(c) = f′(g(c))·g′(c)"
+   ],
+   "domain": "all real x",
+   "derivation": [
+    "g(x) = 4x − 1, g′ = 4; f = sin, f′ = cos. (f ∘ g)′(x) = cos(4x − 1)·4."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A04-05",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.mc4"
+   ],
+   "statement": "d/dx cos(x²) = −2x sin(x²); the student's −sin(x²) is wrong",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "angles in radians; d/dx sin x = cos x and d/dx cos x = −sin x for every real x (Class 11, NCERT §12.4–§12.5: the limits sin h/h → 1 and (1 − cos h)/h → 0)",
+    "chain rule: g differentiable at c and f differentiable at g(c) ⇒ (f ∘ g)′(c) = f′(g(c))·g′(c)"
+   ],
+   "domain": "all real x",
+   "derivation": [
+    "g(x) = x², g′ = 2x; f = cos, f′ = −sin: (f ∘ g)′(x) = −sin(x²)·2x.",
+    "The student's expression differs from it wherever sin(x²) ≠ 0 and 2x ≠ 1; at x = 1: −2 sin 1 versus −sin 1, and sin 1 ≠ 0. So it is wrong."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A04-06",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.1",
+    "cty04.td1"
+   ],
+   "statement": "The sketch Δy/Δx = (Δy/Δu)(Δu/Δx) gives the chain rule when Δu ≠ 0 near the point; it does not cover Δu = 0, and dy/du, du/dx are limits, not fractions",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "g differentiable at c, so g is continuous at c (Theorem 3)"
+   ],
+   "domain": "n/a (reasoning)",
+   "derivation": [
+    "If g(c + h) ≠ g(c) for all small h ≠ 0, write the quotient as the product shown; Δu → 0 because g is continuous at c, so the first factor tends to f′(g(c)) and the second to g′(c).",
+    "If g(c + h) = g(c) for h arbitrarily close to 0, the first factor is undefined at those h; the standard proof uses the function φ(v) = (f(v) − f(g(c)))/(v − g(c)) for v ≠ g(c) and φ(g(c)) = f′(g(c)), which is continuous at g(c), giving the result in all cases.",
+    "The lesson states the sketch and says what it leaves out; NCERT omits the proof. Correct as stated."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A04-07",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.2",
+    "cty04.td2",
+    "expl.7"
+   ],
+   "statement": "The chain rule's hypotheses are sufficient, not necessary; a failed hypothesis proves nothing about the composite",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "chain rule: g differentiable at c and f differentiable at g(c) ⇒ (f ∘ g)′(c) = f′(g(c))·g′(c)"
+   ],
+   "domain": "n/a (logic)",
+   "derivation": [
+    "The theorem is an implication H ⇒ C. From not-H nothing follows about C.",
+    "Both possibilities occur: |x|² at 0 (not-H, C holds; model claim C04-07) and |2x − 1| at 1/2 (not-H, C fails; model claim C04-08)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A04-08",
+   "artifact": "CTY-04",
+   "items": [
+    "expl.0"
+   ],
+   "statement": "(x³ + 1)⁵ is u⁵ after u = x³ + 1; x³·(x + 1)⁵ is a product, not a composite of these pieces",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "definition of composition (C12-REL-05)"
+   ],
+   "domain": "n/a",
+   "derivation": [
+    "Evaluating (x³ + 1)⁵ computes x³ + 1 first and raises the result to the fifth power last: outer u ↦ u⁵, inner x ↦ x³ + 1.",
+    "x³·(x + 1)⁵ multiplies two values; neither function is applied to the other's output."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A04-09",
+   "artifact": "CTY-04",
+   "items": [
+    "cty04.mc5"
+   ],
+   "statement": "For f(u) = 1/u, g(x) = x² − 1: no derivative of f ∘ g at 1 (g(1) = 0); at 2, f′(g(2))·g′(2) = (−1/9)·4 = −4/9",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "chain rule: g differentiable at c and f differentiable at g(c) ⇒ (f ∘ g)′(c) = f′(g(c))·g′(c)"
+   ],
+   "domain": "x ≠ ±1",
+   "derivation": [
+    "g(1) = 0 is outside the domain of f, so f ∘ g has no value at 1 and no derivative.",
+    "g(2) = 3, f′(3) = −1/9, g′(2) = 4: product −4/9 (also model claim C04-26)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-01",
+   "artifact": "CTY-09",
+   "items": [
+    "expl.2",
+    "cty09.td1"
+   ],
+   "statement": "If x, y are differentiable at t₀ and x′(t₀) ≠ 0, the chord slopes tend to y′(t₀)/x′(t₀); if moreover x′ is continuous, the curve is locally a graph y = h(x)",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "x, y differentiable at t₀",
+    "x′(t₀) ≠ 0"
+   ],
+   "domain": "parameter values with x′(t₀) ≠ 0",
+   "derivation": [
+    "(x(t) − x(t₀))/(t − t₀) → x′(t₀) ≠ 0, so for t ≠ t₀ near t₀ this quotient is non-zero: x(t) ≠ x(t₀).",
+    "The chord slope equals the ratio of the two difference quotients; the denominator's limit is non-zero, so the ratio tends to y′(t₀)/x′(t₀).",
+    "Without continuity of x′, x need not be monotone near t₀ (x(t) = t + 2t² sin(1/t), x(0) = 0, has x′(0) = 1 but is not monotone on any interval around 0), so the \"graph of a function\" form needs x′ continuous. Every curve in the lesson is built from polynomials, quotients, sin and cos, whose derivatives are continuous on their domains. The c12.28 review found the unqualified form and it was corrected (AIR28-CTY09-1)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-02",
+   "artifact": "CTY-09",
+   "items": [
+    "expl.7",
+    "cty09.we4"
+   ],
+   "statement": "x = 3 cos t, y = 2 sin t: dy/dx = −(2/3) cot t where sin t ≠ 0; slope −2/3 at t = π/4; vertical tangent at t = 0, the point (3, 0)",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "angles in radians; d/dx sin x = cos x and d/dx cos x = −sin x for every real x (Class 11, NCERT §12.4–§12.5: the limits sin h/h → 1 and (1 − cos h)/h → 0)",
+    "A09-01"
+   ],
+   "domain": "sin t ≠ 0",
+   "derivation": [
+    "dx/dt = −3 sin t, dy/dt = 2 cos t (continuous). Where sin t ≠ 0, dy/dx = 2 cos t/(−3 sin t) = −(2/3) cot t.",
+    "At t = π/4, cot t = 1: slope −2/3.",
+    "At t = 0: dx/dt = 0, dy/dt = 2. x(t) = 3 cos t < 3 on both sides of 0, y changes sign: two arcs above and below (3, 0) whose chord slopes (2 sin t)/(3 cos t − 3) tend to −∞ and +∞. Equation x²/9 + y²/4 = 1; at (3, 0) the tangent line is x = 3, vertical."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-03",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.g4"
+   ],
+   "statement": "x = 2 sin t, y = cos t: dy/dx = −(1/2) tan t where cos t ≠ 0; vertical tangents at (±2, 0)",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "angles in radians; d/dx sin x = cos x and d/dx cos x = −sin x for every real x (Class 11, NCERT §12.4–§12.5: the limits sin h/h → 1 and (1 − cos h)/h → 0)",
+    "A09-01"
+   ],
+   "domain": "cos t ≠ 0",
+   "derivation": [
+    "dx/dt = 2 cos t, dy/dt = −sin t; quotient −sin t/(2 cos t) = −(1/2) tan t where cos t ≠ 0.",
+    "cos t = 0 at t = π/2 + kπ: x = ±2, y = 0 — the ends of the ellipse x²/4 + y² = 1, where the tangent is vertical."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-04",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.i5"
+   ],
+   "statement": "x = cos t, y = sin²t: dy/dx = −2 cos t where sin t ≠ 0; the curve is part of y = 1 − x²",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "angles in radians; d/dx sin x = cos x and d/dx cos x = −sin x for every real x (Class 11, NCERT §12.4–§12.5: the limits sin h/h → 1 and (1 − cos h)/h → 0)",
+    "A09-01"
+   ],
+   "domain": "sin t ≠ 0",
+   "derivation": [
+    "dy/dt = 2 sin t cos t, dx/dt = −sin t; where sin t ≠ 0 the quotient is −2 cos t.",
+    "y = 1 − cos²t = 1 − x²; its slope −2x = −2 cos t. Consistent."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-05",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.mc4"
+   ],
+   "statement": "For x = 3 cos t, y = 2 sin t, (−3 sin t)/(2 cos t) is upside down",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "A09-02"
+   ],
+   "domain": "n/a",
+   "derivation": [
+    "(dx/dt)/(dy/dt) = (−3 sin t)/(2 cos t) is dx/dy; dy/dx is its reciprocal (2 cos t)/(−3 sin t) = −(2/3) cot t (A09-02)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-06",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we1",
+    "expl.5"
+   ],
+   "statement": "x = t², y = t³ is the semicubical cusp y² = x³: branches y = ±x^(3/2), both tangent to the x-axis at the origin; no function y = h(x) near the origin",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "real powers with x ≥ 0"
+   ],
+   "domain": "all t",
+   "derivation": [
+    "y² = t⁶ = (t²)³ = x³. For t ≥ 0, y = t³ = (t²)^(3/2) = x^(3/2); for t ≤ 0, y = −x^(3/2).",
+    "d/dx x^(3/2) = (3/2)x^(1/2) → 0 as x → 0⁺: both branches touch the x-axis. Each x > 0 near 0 gives two points, so the curve is not a graph of a function of x there.",
+    "The checker's local analysis agrees: X_TURNS_BACK with common tangent slope 0 (claim C09-02)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-07",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.g2",
+    "expl.5"
+   ],
+   "statement": "x = t², y = t is the parabola x = y², with a vertical tangent line at the origin, not a graph of a function of x near it",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [],
+   "domain": "all t",
+   "derivation": [
+    "x = t² = y². Each x > 0 gives y = ±√x: two points, so not a graph of a function of x.",
+    "At the origin the parabola x = y² has tangent line x = 0 (dx/dy = 2y = 0 there). Checker: X_TURNS_BACK, common vertical tangent line (C09-14)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-08",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.i3",
+    "expl.5"
+   ],
+   "statement": "x = t³, y = t² is y = x^(2/3): a vertical cusp at the origin, no derivative",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "real cube roots"
+   ],
+   "domain": "all t",
+   "derivation": [
+    "t = x^(1/3) (real cube root, a bijection), so y = x^(2/3).",
+    "(y − 0)/(x − 0) = t²/t³ = 1/t → −∞ as t → 0⁻ and +∞ as t → 0⁺: vertical cusp. Checker: VERTICAL_CUSP (C09-20)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-09",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.mc2"
+   ],
+   "statement": "x = t³, y = t⁵ is y = x^(5/3), with slope 0 at the origin",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "real cube roots"
+   ],
+   "domain": "all t",
+   "derivation": [
+    "t = x^(1/3), y = t⁵ = x^(5/3); d/dx x^(5/3) = (5/3)x^(2/3), which is 0 at x = 0 (and differentiable there: (x^(5/3) − 0)/x = x^(2/3) → 0).",
+    "Checker: GRAPH_DIFFERENTIABLE, slope 0 (C09-22)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-10",
+   "artifact": "CTY-09",
+   "items": [
+    "expl.5"
+   ],
+   "statement": "x = t³, y = t has a vertical tangent at t = 0 (it is y = ∛x)",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [
+    "real cube roots"
+   ],
+   "domain": "all t",
+   "derivation": [
+    "t = ∛x, so y = ∛x; its chord slope ∛x/x = x^(−2/3) → +∞ from both sides: vertical tangent. Checker: VERTICAL_TANGENT (C09-13)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-11",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.we3"
+   ],
+   "statement": "x = 1/(1 + t), y = t/(1 + t) lies on x + y = 1 and misses exactly the point (0, 1)",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [],
+   "domain": "t ≠ −1",
+   "derivation": [
+    "x + y = (1 + t)/(1 + t) = 1 for t ≠ −1.",
+    "x = 1/(1 + t) takes every real value except 0 (solve for t = 1/x − 1, x ≠ 0), so every point of the line except (0, 1) is reached."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-12",
+   "artifact": "CTY-09",
+   "items": [
+    "cty09.i2"
+   ],
+   "statement": "x = 1/t, y = t² is y = 1/x², slope −2/x³ = −2t³",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [],
+   "domain": "t ≠ 0",
+   "derivation": [
+    "t = 1/x (x ≠ 0), y = 1/x², d/dx = −2/x³ = −2t³. Matches the model-verified formula (C09-19)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-13",
+   "artifact": "CTY-09",
+   "items": [
+    "expl.0"
+   ],
+   "statement": "x = t + 1, y = t² gives (1, 0) at t = 0, (3, 4) at t = 2, and y = (x − 1)²",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [],
+   "domain": "all t",
+   "derivation": [
+    "t = 0: (1, 0). t = 2: (3, 4). t = x − 1, so y = (x − 1)²."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  },
+  {
+   "id": "A09-14",
+   "artifact": "CTY-09",
+   "items": [
+    "expl.6",
+    "cty09.td2",
+    "expl.1"
+   ],
+   "statement": "Division by zero is not a verdict; a point reached at two parameter values can have two tangents",
+   "method": "AI_ANALYTICAL",
+   "category": "AI_ANALYTICAL_DERIVATION_VERIFIED",
+   "assumptions": [],
+   "domain": "n/a (reasoning)",
+   "derivation": [
+    "a/0 is undefined in ℝ; the formula therefore makes no statement where dx/dt = 0, and the four cases of expl.5 show every possibility occurs.",
+    "x = t² − 1, y = t³ − t reaches (0, 0) at t = ±1 (model C09-09) with slopes −1 and 1 (model C09-10, C09-11)."
+   ],
+   "verifiedBy": "AI (Claude), analytical derivation written independently of the lesson text",
+   "humanReview": "NONE"
+  }
+ ]
+}

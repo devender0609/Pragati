@@ -1,0 +1,10 @@
+{
+ "checkpoint": "124",
+ "stage": "A",
+ "state": "FIRST_GREEN",
+ "scope": "C12-REL-05 composition of functions (one artifact), under OWNER_AUTHORIZED_CLASS_12_AUTHORING_PILOT",
+ "tests": "162 files discovered = 162 executed, each once; 3425 tests, 3425 passed, 0 failed, 0 skipped; vitest exit 0",
+ "typecheck": "tsc --noEmit exit 0",
+ "browser": "class12-source/inspection/CLASS12_PILOT_BROWSER_QA.stageA.json (5 viewports, 0 problems); all-family presence 0 missing (CLASS12_PILOT_ALL_FAMILY_PRESENCE.stageA.txt)",
+ "notFinal": "Stages B and C follow; the final report and manifest are CHECKPOINT_124_MANIFEST.json and V0.84.0_C12_16_CHECKPOINT_REPORT.md"
+}

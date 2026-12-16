@@ -1,0 +1,83 @@
+[p38:30] 7.6.1 Integral of the type ∫ e x [ f (x) + f ′ (x )] dx
+[p38:31]                      I = ∫ e x [ f (x ) + f ′(x )] dx = ∫ e f (x) dx + ∫ e f ′(x) dx
+[p38:32]                                                            x              x
+[p38:33] We have
+[p38:34]                        = I1 + ∫ e f ′(x) dx, where I1 = ∫ e f (x) dx
+[p38:35]                                         x                             x
+[p38:36]                                                                                            ... (1)
+[p38:37]                          x
+[p38:38]       Taking f (x) and e as the first function and second function, respectively, in I1 and
+[p38:39] integrating it by parts, we have I1 = f (x) ex – ∫ f ′(x) e dx + C
+[p38:40]                                                                           x
+[p38:41] Substituting I1 in (1), we get
+[p38:42]                      I = e f (x) − ∫ f ′(x) e dx + ∫ e f ′(x) dx + C = ex f (x) + C
+[p38:43]                                  x                       x    x
+[p39:0]                          ∫ e [ f ( x ) + f ′( x )] dx = e x f ( x ) + C
+[p39:1]                             x
+[p39:2] Thus,
+[p39:3]                                                1              (x 2 + 1) e x
+[p39:4] Example 22 Find (i) ∫ e x (tan – 1 x +
+[p39:5]                                             1 + x2
+[p39:6]                                                    ) dx (ii) ∫ (x + 1)2 dx
+[p39:7] Solution
+[p39:8]                                               1
+[p39:9]     (i) We have I = ∫ e (tan x +
+[p39:10]                        x    –1
+[p39:11]                                                   ) dx
+[p39:12]                                            1 + x2
+[p39:13]                                                  1
+[p39:14]         Consider f (x) = tan– 1x, then f ′(x) =
+[p39:15]                                               1 + x2
+[p39:16]         Thus, the given integrand is of the form ex [ f (x) + f ′(x)].
+[p39:17]                                                    1
+[p39:18]         Therefore, I = ∫ e x (tan – 1 x +              ) dx = ex tan– 1x + C
+[p39:19]                                                 1 + x2
+[p39:20]                          (x 2 + 1) e x             2
+[p39:21]                                                 x x – 1 + 1+1)
+[p39:22]     (ii) We have I = ∫                 dx = ∫ e  [             ] dx
+[p39:23]                            (x + 1) 2                 (x + 1)2
+[p39:24]                                  x2 – 1         2                   x –1     2
+[p39:25]                      = ∫ ex [           2
+[p39:26]                                           +        2
+[p39:27]                                                      ] dx = ∫ e x [      +        ] dx
+[p39:28]                                 (x + 1)     (x +1)                  x + 1 (x+1) 2
+[p39:29]                          x −1                     2
+[p39:30]         Consider f (x ) =     , then f ′(x ) =
+[p39:31]                          x +1                  (x + 1) 2
+[p39:32]         Thus, the given integrand is of the form ex [f (x) + f ′(x)].
+[p39:33]                                x2 + 1 x       x −1 x
+[p39:34]         Therefore,          ∫ (x + 1)2 e dx = x + 1 e + C
+[p39:35]                                            EXERCISE 7.6
+[p39:36] Integrate the functions in Exercises 1 to 22.
+[p39:37]    1. x sin x            2. x sin 3x          3. x2 ex                          4. x log x
+[p39:38]    5. x log 2x           6. x2 log x          7. x sin– 1x                      8. x tan–1 x
+[p39:39]             –1                        –1    2
+[p39:40]                                                                x cos−1 x
+[p39:41]   9. x cos x             10. (sin x)                     11.                   12. x sec2 x
+[p39:42]                                                                 1 − x2
+[p39:43]  13. tan –1x             14. x (log x)2                  15. (x2 + 1) log x
+[p40:0]                            x ex                             x  1 + sin x 
+[p40:1]         x
+[p40:2]  16. e (sinx + cosx) 17.                               18. e  1 + cos x 
+[p40:3]                          (1 + x) 2                                       
+[p40:4]       x 1 1                 (x − 3) e x
+[p40:5]  19. e  – 2             20.                          21. e2x sin x
+[p40:6]         x x                  (x − 1)3
+[p40:7]         – 1  2x 
+[p40:8]  22. sin         2 
+[p40:9]              1+ x 
+[p40:10] Choose the correct answer in Exercises 23 and 24.
+[p40:11]        ∫ x e dx equals
+[p40:12]             2 x3
+[p40:13]  23.
+[p40:14]                 1 x3                                          1 x2
+[p40:15]        (A)        e +C                                 (B)      e +C
+[p40:16]                 3                                             3
+[p40:17]                 1 x3                                          1 x2
+[p40:18]        (C)        e +C                                 (D)      e +C
+[p40:19]                 2                                             2
+[p40:20]        ∫ e sec x (1 + tan x) dx equals
+[p40:21]             x
+[p40:22]  24.
+[p40:23]        (A) ex cos x + C                                (B) ex sec x + C
+[p40:24]        (C) ex sin x + C                                (D) ex tan x + C

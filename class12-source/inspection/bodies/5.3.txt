@@ -1,0 +1,259 @@
+[p15:33] 5.3. Differentiability
+[p15:34] Recall the following facts from previous class. We had defined the derivative of a real
+[p15:35] function as follows:
+[p15:36]     Suppose f is a real function and c is a point in its domain. The derivative of f at c is
+[p15:37] defined by
+[p15:38]                                                f (c + h ) − f (c )
+[p15:39]                                         lim
+[p15:40]                                         h →0           h
+[p16:0]                                                                                  d
+[p16:1] provided this limit exists. Derivative of f at c is denoted by f ′(c) or            ( f ( x)) | c . The
+[p16:2]                                                                                  dx
+[p16:3] function defined by
+[p16:4]                                                   f ( x + h) − f ( x )
+[p16:5]                                  f ′( x) = lim
+[p16:6]                                            h →0            h
+[p16:7] wherever the limit exists is defined to be the derivative of f. The derivative of f is
+[p16:8]                         d                              dy
+[p16:9] denoted by f ′ (x) or     ( f ( x)) or if y = f (x) by    or y′. The process of finding
+[p16:10]                        dx                              dx
+[p16:11] derivative of a function is called differentiation. We also use the phrase differentiate
+[p16:12] f (x) with respect to x to mean find f ′(x).
+[p16:13]      The following rules were established as a part of algebra of derivatives:
+[p16:14]   (1) (u ± v)′ = u′ ± v′
+[p16:15]   (2) (uv)′ = u′v + uv′ (Leibnitz or product rule)
+[p16:16]             ′
+[p16:17]  (3)  u  = u′v − uv′ , wherever v ≠ 0 (Quotient rule).
+[p16:18]       v         v2
+[p16:19]     The following table gives a list of derivatives of certain standard functions:
+[p16:20]                                              Table 5.3
+[p16:21]                       f (x)       xn              sin x         cos x    tan x
+[p16:22]                       f ′(x)    nx n – 1       cos x           – sin x   sec2 x
+[p16:23]    Whenever we defined derivative, we had put a caution provided the limit exists.
+[p16:24] Now the natural question is; what if it doesn’t? The question is quite pertinent and so is
+[p16:25]                   f (c + h ) − f (c )
+[p16:26] its answer. If lim                    does not exist, we say that f is not differentiable at c.
+[p16:27]                h →0       h
+[p16:28] In other words, we say that a function f is differentiable at a point c in its domain if both
+[p16:29]        f (c + h ) − f ( c )          f (c + h ) − f (c )
+[p16:30] lim–                        and lim+                     are finite and equal. A function is said
+[p16:31]  h →0          h                h →0         h
+[p16:32] to be differentiable in an interval [a, b] if it is differentiable at every point of [a, b]. As
+[p16:33] in case of continuity, at the end points a and b, we take the right hand limit and left hand
+[p16:34] limit, which are nothing but left hand derivative and right hand derivative of the function
+[p16:35] at a and b respectively. Similarly, a function is said to be differentiable in an interval
+[p16:36] (a, b) if it is differentiable at every point of (a, b).
+[p17:0] Theorem 3 If a function f is differentiable at a point c, then it is also continuous at that
+[p17:1] point.
+[p17:2] Proof Since f is differentiable at c, we have
+[p17:3]                                             f ( x ) − f (c )
+[p17:4]                                        lim                   = f ′(c)
+[p17:5]                                        x →c      x−c
+[p17:6] But for x ≠ c, we have
+[p17:7]                                                    f ( x ) − f (c )
+[p17:8]                                f (x) – f (c) =                      . ( x − c)
+[p17:9]                                                         x−c
+[p17:10]                                                     f ( x ) − f (c )            
+[p17:11] Therefore             lim [ f ( x) − f (c)] = lim                    . ( x − c) 
+[p17:12]                       x →c                    x →c       x−c                    
+[p17:13]                                                        f ( x ) − f (c ) 
+[p17:14] or              lim [ f ( x)] − lim [ f (c)] = lim                       . lim [( x − c)]
+[p17:15]                 x →c            x →c                 
+[p17:16]                                                 x →c       x−c          x →c
+[p17:17]                                              = f ′(c) . 0 = 0
+[p17:18] or                               lim f ( x) = f (c)
+[p17:19]                                  x →c
+[p17:20] Hence f is continuous at x = c.
+[p17:21] Corollary 1 Every differentiable function is continuous.
+[p17:22]     We remark that the converse of the above statement is not true. Indeed we have
+[p17:23] seen that the function defined by f (x) = | x | is a continuous function. Consider the left
+[p17:24] hand limit
+[p17:25]                                          f (0 + h) − f (0) −h
+[p17:26]                                 lim–                      =   = −1
+[p17:27]                                 h →0             h          h
+[p17:28]       The right hand limit
+[p17:29]                                              f (0 + h) − f (0) h
+[p17:30]                                    lim+                       = =1
+[p17:31]                                   h →0               h         h
+[p17:32]                                                                      f (0 + h) − f (0)
+[p17:33]       Since the above left and right hand limits at 0 are not equal, lim
+[p17:34]                                                                              h   h →0
+[p17:35] does not exist and hence f is not differentiable at 0. Thus f is not a differentiable
+[p17:36] function.
+[p17:37] 5.3.1 Derivatives of composite functions
+[p17:38] To study derivative of composite functions, we start with an illustrative example. Say,
+[p17:39] we want to find the derivative of f, where
+[p17:40]                                  f (x) = (2x + 1)3
+[p18:0]     One way is to expand (2x + 1)3 using binomial theorem and find the derivative as
+[p18:1] a polynomial function as illustrated below.
+[p18:2]                                  d           d
+[p18:3]                                     f ( x) =    (2 x + 1)3 
+[p18:4]                                  dx          dx
+[p18:5]                                         d
+[p18:6]                                            (8 x 3 + 12 x 2 + 6 x + 1)
+[p18:7]                                            =
+[p18:8]                                        dx
+[p18:9]                                     = 24x2 + 24x + 6
+[p18:10]                                     = 6 (2x + 1)2
+[p18:11] Now, observe that             f (x) = (h o g) (x)
+[p18:12] where g(x) = 2x + 1 and h(x) = x3. Put t = g(x) = 2x + 1. Then f(x) = h(t) = t3. Thus
+[p18:13]           df                                            dh dt
+[p18:14]              = 6 (2x + 1)2 = 3(2x + 1)2 . 2 = 3t2 . 2 =   ⋅
+[p18:15]           dx                                            dt dx
+[p18:16]     The advantage with such observation is that it simplifies the calculation in finding
+[p18:17] the derivative of, say, (2x + 1)100. We may formalise this observation in the following
+[p18:18] theorem called the chain rule.
+[p18:19] Theorem 4 (Chain Rule) Let f be a real valued function which is a composite of two
+[p18:20]                                                                      dt     dv
+[p18:21] functions u and v ; i.e., f = v o u. Suppose t = u (x) and if both      and    exist, we have
+[p18:22]                                                                      dx     dt
+[p18:23]                                         df dv dt
+[p18:24]                                            = ⋅
+[p18:25]                                         dx dt dx
+[p18:26]      We skip the proof of this theorem. Chain rule may be extended as follows. Suppose
+[p18:27] f is a real valued function which is a composite of three functions u, v and w ; i.e.,
+[p18:28]      f = (w o u) o v. If t = v (x) and s = u (t), then
+[p18:29]                              df d ( w o u ) dt dw ds dt
+[p18:30]                                 =          ⋅   =  ⋅ ⋅
+[p18:31]                              dx     dt       dx ds dt dx
+[p18:32] provided all the derivatives in the statement exist. Reader is invited to formulate chain
+[p18:33] rule for composite of more functions.
+[p18:34] Example 21 Find the derivative of the function given by f (x) = sin (x2).
+[p18:35] Solution Observe that the given function is a composite of two functions. Indeed, if
+[p18:36] t = u(x) = x2 and v(t) = sin t, then
+[p18:37]                        f (x) = (v o u) (x) = v(u(x)) = v(x2) = sin x2
+[p19:0]                                   dv             dt
+[p19:1] Put t = u(x) = x2. Observe that      = cos t and    = 2 x exist. Hence, by chain rule
+[p19:2]                                   dt             dx
+[p19:3]                                    df      dv dt
+[p19:4]                                         =     ⋅    = cos t ⋅ 2 x
+[p19:5]                                    dx      dt dx
+[p19:6] It is normal practice to express the final result only in terms of x. Thus
+[p19:7]                                     df
+[p19:8]                                        = cos t ⋅ 2 x = 2 x cos x 2
+[p19:9]                                     dx
+[p19:10]                                     EXERCISE 5.2
+[p19:11] Differentiate the functions with respect to x in Exercises 1 to 8.
+[p19:12]  1. sin (x2 + 5)            2. cos (sin x)            3. sin (ax + b)
+[p19:13]                                  sin (ax + b)
+[p19:14]   4. sec (tan ( x ))          5. cos (cx + d )           6. cos x3 . sin2 (x5)
+[p19:15]   7. 2 cot ( x 2 )         8. cos ( x )
+[p19:16]   9. Prove that the function f given by
+[p19:17]                                  f (x) = | x – 1 |, x ∈ R
+[p19:18]     is not differentiable at x = 1.
+[p19:19] 10. Prove that the greatest integer function defined by
+[p19:20]                                    f (x) = [x], 0 < x < 3
+[p19:21]       is not differentiable at x = 1 and x = 2.
+[p19:22] 5.3.2 Derivatives of implicit functions
+[p19:23] Until now we have been differentiating various functions given in the form y = f (x).
+[p19:24] But it is not necessary that functions are always expressed in this form. For example,
+[p19:25] consider one of the following relationships between x and y:
+[p19:26]                              x–y–π=0
+[p19:27]                          x + sin xy – y = 0
+[p19:28]      In the first case, we can solve for y and rewrite the relationship as y = x – π. In
+[p19:29] the second case, it does not seem that there is an easy way to solve for y. Nevertheless,
+[p19:30] there is no doubt about the dependence of y on x in either of the cases. When a
+[p19:31] relationship between x and y is expressed in a way that it is easy to solve for y and
+[p19:32] write y = f (x), we say that y is given as an explicit function of x. In the latter case it
+[p20:0] is implicit that y is a function of x and we say that the relationship of the second type,
+[p20:1] above, gives function implicitly. In this subsection, we learn to differentiate implicit
+[p20:2] functions.
+[p20:3]                      dy
+[p20:4] Example 22 Find         if x – y = π.
+[p20:5]                      dx
+[p20:6] Solution One way is to solve for y and rewrite the above as
+[p20:7]                                   y=x–π
+[p20:8]                                    dy
+[p20:9] But then                               =1
+[p20:10]                                    dx
+[p20:11] Alternatively, directly differentiating the relationship w.r.t., x, we have
+[p20:12]                              d             dπ
+[p20:13]                                 ( x − y) =
+[p20:14]                              dx            dx
+[p20:15]                  dπ
+[p20:16]     Recall that       means to differentiate the constant function taking value π
+[p20:17]                  dx
+[p20:18] everywhere w.r.t., x. Thus
+[p20:19]                        d        d
+[p20:20]                           ( x) − ( y ) = 0
+[p20:21]                        dx       dx
+[p20:22] which implies that
+[p20:23]                                      dy   dx
+[p20:24]                                         =    =1
+[p20:25]                                      dx   dx
+[p20:26]                      dy
+[p20:27] Example 23 Find         , if y + sin y = cos x.
+[p20:28]                      dx
+[p20:29] Solution We differentiate the relationship directly with respect to x, i.e.,
+[p20:30]                       dy d            d
+[p20:31]                          + (sin y ) =    (cos x)
+[p20:32]                       dx dx           dx
+[p20:33] which implies using chain rule
+[p20:34]                         dy           dy
+[p20:35]                            + cos y ⋅    = – sin x
+[p20:36]                         dx           dx
+[p20:37]                                      dy       sin x
+[p20:38] This gives                              = −
+[p20:39]                                      dx     1 + cos y
+[p20:40] where                                   y ≠ (2n + 1) π
+[p21:0] 5.3.3 Derivatives of inverse trigonometric functions
+[p21:1] We remark that inverse trigonometric functions are continuous functions, but we will
+[p21:2] not prove this. Now we use chain rule to find derivatives of these functions.
+[p21:3] Example 24 Find the derivative of f given by f (x) = sin–1 x assuming it exists.
+[p21:4] Solution Let y = sin–1 x. Then, x = sin y.
+[p21:5] Differentiating both sides w.r.t. x, we get
+[p21:6]                                                        dy
+[p21:7]                                            1 = cos y
+[p21:8]                                                        dx
+[p21:9]                                        dy     1         1
+[p21:10] which implies that                        =      =
+[p21:11]                                        dx   cos y cos (sin −1 x)
+[p21:12]                                                                         π π
+[p21:13]       Observe that this is defined only for cos y ≠ 0, i.e., sin–1 x ≠ − , , i.e., x ≠ – 1, 1,
+[p21:14]                                                                         2 2
+[p21:15] i.e., x ∈ (– 1, 1).
+[p21:16]       To make this result a bit more attractive, we carry out the following manipulation.
+[p21:17] Recall that for x ∈ (– 1, 1), sin (sin–1 x) = x and hence
+[p21:18]                     cos2 y = 1 – (sin y)2 = 1 – (sin (sin–1 x))2 = 1 – x2
+[p21:19]                  π π
+[p21:20] Also, since y ∈  − ,  , cos y is positive and hence cos y = 1 − x 2
+[p21:21]                  2 2
+[p21:22] Thus, for x ∈ (– 1, 1),
+[p21:23]                                     dy   1       1
+[p21:24]                                        =     =
+[p21:25]                                     dx cos y   1 − x2
+[p21:26]            f (x)              sin–1 x                        cos-1 x        tan-1x
+[p21:27]                               1                         −1                  1
+[p21:28]            f 1(x)                 1 − x2                       1 − x2        1 + x2
+[p21:29]       Domain off               (-1, 1)                   (-1, 1)              R
+[p22:0]                                       EXERCISE 5.3
+[p22:1]      dy
+[p22:2] Find    in the following:
+[p22:3]      dx
+[p22:4]   1. 2x + 3y = sin x            2. 2x + 3y = sin y          3. ax + by2 = cos y
+[p22:5]   4. xy + y2 = tan x + y        5. x2 + xy + y2 = 100       6. x3 + x2y + xy2 + y3 = 81
+[p22:6]                                                                           2x 
+[p22:7]   7. sin2 y + cos xy = κ        8. sin2 x + cos2 y = 1      9. y = sin–1         
+[p22:8]                                                                           1 + x2 
+[p22:9]                3 x − x3      1      1
+[p22:10] 10. y = tan–1         2 
+[p22:11]                            , −    <x<
+[p22:12]                1 − 3x         3      3
+[p22:13]                    1 − x2 
+[p22:14] 11.    y = cos −1         , 0 < x < 1
+[p22:15]                    1 + x2 
+[p22:16]                    1 − x2 
+[p22:17] 12.    y = sin −1         , 0 < x < 1
+[p22:18]                    1 + x2 
+[p22:19]                    2x  ,
+[p22:20] 13.    y = cos −1          −1 < x < 1
+[p22:21]                    1 + x2 
+[p22:22] 14.              (             )
+[p22:23]        y = sin −1 2 x 1 − x 2 , −
+[p22:24]                                      1
+[p22:25]                                         <x<
+[p22:26]                                             1
+[p22:27]                                       2      2
+[p22:28]                    1 ,          1
+[p22:29] 15.    y = sec −1  2      0< x<
+[p22:30]                    2x −1         2

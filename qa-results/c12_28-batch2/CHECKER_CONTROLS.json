@@ -1,0 +1,187 @@
+{
+ "checkpoint": "136",
+ "brief": "§10 (new controls for the derivative checker); C01–C12 are the twelve error classes listed in §10, in order; K01–K04 and C05b add kernel faults",
+ "harness": "isolated copy /tmp/mut136/pragati (src, tools, qa-results, class12-source copied from the final c12.28 source; node_modules linked); one mutation applied at a time, the listed test files run, the file restored; one harness at a time",
+ "testFiles": [
+  "src/curriculum/__tests__/v0840C1228DerivativeChecker.test.ts",
+  "src/curriculum/__tests__/v0840C1228CalculusBatch2.test.tsx"
+ ],
+ "summary": {
+  "controls": 17,
+  "detected": 17,
+  "undetected": []
+ },
+ "controls": [
+  {
+   "id": "C01",
+   "origin": "new at c12.28",
+   "mutation": "chain rule: the inner derivative is omitted from the formula",
+   "layer": "derivative checker (chain rule)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C02",
+   "origin": "new at c12.28",
+   "mutation": "chain rule claimed to apply although its hypotheses fail",
+   "layer": "derivative checker (chain rule)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C03",
+   "origin": "new at c12.28",
+   "mutation": "an original domain restriction is dropped (only the final denominator is kept)",
+   "layer": "identity kernel (domains)",
+   "file": "src/curriculum/continuity.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C04",
+   "origin": "new at c12.28",
+   "mutation": "the outer derivative is taken at the input c instead of the inner value g(c)",
+   "layer": "derivative checker (chain rule)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C05",
+   "origin": "new at c12.28",
+   "mutation": "parametric quotient reversed (dx/dt over dy/dt) at a point",
+   "layer": "derivative checker (parametric)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C05b",
+   "origin": "new at c12.28",
+   "mutation": "parametric quotient reversed in the exact identity",
+   "layer": "identity kernel (parametric)",
+   "file": "src/curriculum/continuity.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C06",
+   "origin": "new at c12.28",
+   "mutation": "0/0 treated as 0 (quotient declared available with slope 0)",
+   "layer": "derivative checker (parametric)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C07",
+   "origin": "new at c12.28",
+   "mutation": "a zero denominator treated as proof of non-differentiability",
+   "layer": "derivative checker (parametric local analysis)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C08",
+   "origin": "new at c12.28",
+   "mutation": "dx/dt reported as dy/dx",
+   "layer": "derivative checker (parametric)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "C09",
+   "origin": "new at c12.28",
+   "mutation": "global certification after pointwise checks only",
+   "layer": "derivative checker (categories)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": [
+    "A12",
+    "A6",
+    "E1"
+   ]
+  },
+  {
+   "id": "C10",
+   "origin": "new at c12.28",
+   "mutation": "unsupported mathematics reported as invalid",
+   "layer": "derivative checker (categories)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": [
+    "D2",
+    "D4",
+    "E1"
+   ]
+  },
+  {
+   "id": "C11",
+   "origin": "new at c12.28",
+   "mutation": "numerical approximation used as proof (tolerance comparison)",
+   "layer": "derivative checker (pointwise)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": [
+    "A14",
+    "E1"
+   ]
+  },
+  {
+   "id": "C12",
+   "origin": "new at c12.28",
+   "mutation": "differentiability certified at an isolated point",
+   "layer": "derivative checker (pointwise)",
+   "file": "src/curriculum/derivativeChecker.ts",
+   "detected": true,
+   "failingTests": [
+    "A13",
+    "E1"
+   ]
+  },
+  {
+   "id": "K01",
+   "origin": "new at c12.28",
+   "mutation": "the claim's own restrictions are ignored",
+   "layer": "identity kernel (domains)",
+   "file": "src/curriculum/continuity.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "K02",
+   "origin": "new at c12.28",
+   "mutation": "irrational exclusions ignored in the domain comparison",
+   "layer": "identity kernel (domains)",
+   "file": "src/curriculum/continuity.ts",
+   "detected": true,
+   "failingTests": [
+    "A15",
+    "E1"
+   ]
+  },
+  {
+   "id": "K03",
+   "origin": "new at c12.28",
+   "mutation": "the polynomial identity is not checked",
+   "layer": "identity kernel",
+   "file": "src/curriculum/continuity.ts",
+   "detected": true,
+   "failingTests": []
+  },
+  {
+   "id": "K04",
+   "origin": "new at c12.28",
+   "mutation": "quotient-rule sign error in the target",
+   "layer": "identity kernel",
+   "file": "src/curriculum/continuity.ts",
+   "detected": true,
+   "failingTests": []
+  }
+ ],
+ "run": "final source (after the /*#__PURE__*/ annotation, the slope-label placement fix and the node-figure arrow move)"
+}

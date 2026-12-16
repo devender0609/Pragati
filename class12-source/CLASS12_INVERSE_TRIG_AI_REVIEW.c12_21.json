@@ -1,0 +1,438 @@
+{
+ "checkpoint": 129,
+ "version": "c12.21",
+ "reviewKind": "AI_INSTRUCTIONAL_REVIEW",
+ "reviewer": "Claude (AI), automated",
+ "notHumanReview": "This is an AI review. It sets no lifecycle state: human review, adjudication and publication are 0 for every Class 12 artifact.",
+ "history": {
+  "previous": "CLASS12_INVERSE_TRIG_AI_REVIEW.c12_20.json",
+  "previousFindings": "c12.20: 8 MINOR findings, all corrected (Stage B 6: ITF-01 4, ITF-02 2; Stage C 2: ITF-03). Not recounted here."
+ },
+ "criteria": [
+  "mathematicalAccuracy",
+  "sourceAlignment",
+  "conceptualExplanation",
+  "workedExamples",
+  "studentChecks",
+  "feedback",
+  "representationQuality",
+  "misconceptions",
+  "prerequisiteUse"
+ ],
+ "artifacts": [
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_inverse_domains_lesson",
+   "units": [
+    "C12-ITF-01"
+   ],
+   "statusBefore": "AI_REVIEW_MINOR_EDITS_REQUIRED",
+   "statusAfter": "AI_REVIEW_ACCEPTABLE",
+   "criteria": {
+    "mathematicalAccuracy": {
+     "status": "MEETS",
+     "evidence": {
+      "explanation": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "visuals": [
+       "itf01_branch_table"
+      ]
+     },
+     "note": "All six branches re-derived independently (C1221 C1–C3); each listed sine branch is checked one-one and onto exactly."
+    },
+    "sourceAlignment": {
+     "status": "MEETS_AFTER_CORRECTION",
+     "evidence": {
+      "explanation": [
+       2
+      ]
+     },
+     "note": "§2.2 branches and the folio-25 table. The teacher note on ERR-56 was vague (\"a longer interval\") and did not place the defect in its source context; it now names the listed non-principal branches and the encoding defect."
+    },
+    "conceptualExplanation": {
+     "status": "MEETS_AFTER_CORRECTION",
+     "evidence": {
+      "explanation": [
+       0,
+       1
+      ],
+      "quote": [
+       "The domain and the range swap places"
+      ]
+     },
+     "note": "Periodicity → not one-one → no inverse (REL-06). The interchange of domain and range was implicit in the arrow notation only; it is now stated."
+    },
+    "workedExamples": {
+     "status": "MEETS",
+     "evidence": {
+      "workedExamples": [
+       "itf01.we1",
+       "itf01.we2",
+       "itf01.we3",
+       "itf01.we4",
+       "itf01.we5"
+      ]
+     },
+     "note": "Each re-derived."
+    },
+    "studentChecks": {
+     "status": "MEETS",
+     "evidence": {
+      "checks": [
+       "itf01.g1",
+       "itf01.g2",
+       "itf01.g3",
+       "itf01.i1",
+       "itf01.i2",
+       "itf01.i3",
+       "itf01.i4",
+       "itf01.i5"
+      ]
+     },
+     "note": ""
+    },
+    "feedback": {
+     "status": "MEETS",
+     "evidence": {
+      "checks": [
+       "itf01.i3"
+      ]
+     },
+     "note": "Feedback values interpolated from the evaluator; re-checked by hand."
+    },
+    "representationQuality": {
+     "status": "MEETS",
+     "evidence": {
+      "visuals": [
+       "itf01_branch_table"
+      ]
+     },
+     "note": "Real table: six rows, column and row headers; brackets and removed sets readable at 320 px (screenshots inspected)."
+    },
+    "misconceptions": {
+     "status": "MEETS",
+     "evidence": {},
+     "note": "Inverse as reciprocal; unrestricted domain; two-point secant domain; closed tan⁻¹ range; swapped domain and range."
+    },
+    "prerequisiteUse": {
+     "status": "MEETS",
+     "evidence": {},
+     "note": "REL-06 is the listed prerequisite and is used (invertible exactly when bijective)."
+    }
+   },
+   "findings": [
+    {
+     "id": "AIR21-ITF01-1",
+     "severity": "MINOR",
+     "criterion": "conceptualExplanation",
+     "found": "The swap of domain and range between the restricted function and its inverse was shown only in arrow notation, never said.",
+     "correction": {
+      "status": "CORRECTED",
+      "change": "Explanation 1 states it for sin and says the same holds for all six.",
+      "pinnedBy": "v0840C1221Lessons L2"
+     }
+    },
+    {
+     "id": "AIR21-ITF01-2",
+     "severity": "MINOR",
+     "criterion": "sourceAlignment",
+     "found": "The ERR-56 teacher note (\"if a copy of the text shows a longer interval\") did not say which interval, in which list, or that it is a non-principal branch.",
+     "correction": {
+      "status": "CORRECTED",
+      "change": "The note names the two non-principal branches listed in §2.2, the encoding defect of the first in the digital file, and that it is never the principal branch.",
+      "pinnedBy": "v0840C1221Lessons L2"
+     }
+    }
+   ],
+   "remainingLimitations": [
+    "Only the principal branches are evaluated; the alternative branches are shown as restrictions, not as inverse functions to compute with."
+   ],
+   "findingCounts": {
+    "MAJOR": 0,
+    "MINOR": 2,
+    "OBSERVATION": 0
+   }
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_principal_values_lesson",
+   "units": [
+    "C12-ITF-02"
+   ],
+   "statusBefore": "AI_REVIEW_MINOR_EDITS_REQUIRED",
+   "statusAfter": "AI_REVIEW_ACCEPTABLE",
+   "criteria": {
+    "mathematicalAccuracy": {
+     "status": "MEETS",
+     "evidence": {
+      "explanation": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7
+      ],
+      "quote": [
+       "sin⁻¹(sin 3π/5) = 2π/5"
+      ]
+     },
+     "note": "Every value equals the independent symmetry oracle (C1221 E1–E2) and the hand table (C1220 Y1, C1221 L1)."
+    },
+    "sourceAlignment": {
+     "status": "MEETS",
+     "evidence": {
+      "explanation": [
+       5,
+       6
+      ]
+     },
+     "note": "§2.2, §2.3 fragment F1 and Miscellaneous Example 6; no §2.3 F2 identity."
+    },
+    "conceptualExplanation": {
+     "status": "MEETS_AFTER_CORRECTION",
+     "evidence": {
+      "explanation": [
+       8
+      ],
+      "quote": [
+       "Finding a principal value is not the same as solving an equation"
+      ]
+     },
+     "note": "Principal value versus the general solution of an equation was not addressed; added with a check."
+    },
+    "workedExamples": {
+     "status": "MEETS",
+     "evidence": {
+      "workedExamples": [
+       "itf02.we1",
+       "itf02.we2",
+       "itf02.we3",
+       "itf02.we4",
+       "itf02.we5"
+      ]
+     },
+     "note": "Each re-derived."
+    },
+    "studentChecks": {
+     "status": "MEETS_AFTER_CORRECTION",
+     "evidence": {
+      "checks": [
+       "itf02.i9",
+       "itf02.i10"
+      ]
+     },
+     "note": "Two checks added: one separating the equation from the principal value, and one (sin⁻¹(sin 7π/6)) with an answer outside [0, 2π)."
+    },
+    "feedback": {
+     "status": "MEETS_AFTER_CORRECTION",
+     "evidence": {
+      "checks": [
+       "itf02.i9"
+      ]
+     },
+     "note": "Misconception feedback m1 said \"between 0 and π\" for both cos⁻¹ and cot⁻¹; it now gives the closed and open intervals."
+    },
+    "representationQuality": {
+     "status": "MEETS",
+     "evidence": {
+      "visuals": [
+       "itf02_branch_table"
+      ]
+     },
+     "note": "The table is recalled for checking answers."
+    },
+    "misconceptions": {
+     "status": "MEETS_AFTER_CORRECTION",
+     "evidence": {},
+     "note": "Five misconceptions, one (m5, equation versus principal value) added."
+    },
+    "prerequisiteUse": {
+     "status": "MEETS",
+     "evidence": {},
+     "note": "ITF-01 listed and used; Class 11 special values and quadrant signs in the readiness check."
+    }
+   },
+   "findings": [
+    {
+     "id": "AIR21-ITF02-1",
+     "severity": "MINOR",
+     "criterion": "conceptualExplanation",
+     "found": "The lesson did not separate finding a principal value from solving a trigonometric equation for all its solutions.",
+     "correction": {
+      "status": "CORRECTED",
+      "change": "Explanation 8, check i9 and misconception m5.",
+      "pinnedBy": "v0840C1221Lessons L2"
+     }
+    },
+    {
+     "id": "AIR21-ITF02-2",
+     "severity": "OBSERVATION",
+     "criterion": "feedback",
+     "found": "Misconception feedback m1 said \"between 0 and π\" for cos⁻¹ and cot⁻¹ alike, blurring the closed and open endpoints.",
+     "correction": {
+      "status": "CORRECTED",
+      "change": "\"[0, π] for cos⁻¹ and (0, π) for cot⁻¹\".",
+      "pinnedBy": "v0840C1221Lessons L2"
+     }
+    },
+    {
+     "id": "AIR21-ITF02-3",
+     "severity": "OBSERVATION",
+     "criterion": "studentChecks",
+     "found": "No check had a composition whose answer is a negative angle beyond the obvious, such as sin⁻¹(sin 7π/6) = −π/6.",
+     "correction": {
+      "status": "CORRECTED",
+      "change": "Check i10 added; its answer is read from the evaluator and pinned by the hand oracle.",
+      "pinnedBy": "v0840C1221Lessons L1"
+     }
+    }
+   ],
+   "remainingLimitations": [
+    "Arguments that are not special values are discussed but not evaluated; their principal values are described, not computed."
+   ],
+   "findingCounts": {
+    "MAJOR": 0,
+    "MINOR": 1,
+    "OBSERVATION": 2
+   }
+  },
+  {
+   "contentArtifactId": "ncert_lemh1_s2_2_inverse_graphs_lesson",
+   "units": [
+    "C12-ITF-03"
+   ],
+   "statusBefore": "AI_REVIEW_MINOR_EDITS_REQUIRED",
+   "statusAfter": "AI_REVIEW_ACCEPTABLE",
+   "criteria": {
+    "mathematicalAccuracy": {
+     "status": "MEETS",
+     "evidence": {
+      "visuals": [
+       "itf03_fig_sin",
+       "itf03_fig_cos",
+       "itf03_fig_tan"
+      ]
+     },
+     "note": "Graphs pass the hardened validator (direction, required endpoints and asymptotes, identity) and ten adversarial controls (C1221 M1–M10)."
+    },
+    "sourceAlignment": {
+     "status": "MEETS_AFTER_CORRECTION",
+     "evidence": {},
+     "note": "The second objective read \"each inverse trigonometric function\", which widened the unit objective (graphs of sin⁻¹, cos⁻¹, tan⁻¹). It now names those three as the objective and the other three as required figures."
+    },
+    "conceptualExplanation": {
+     "status": "MEETS",
+     "evidence": {
+      "explanation": [
+       0,
+       1
+      ],
+      "quote": [
+       "On axes with the SAME scale, swapping coordinates is the reflection in the line y = x"
+      ]
+     },
+     "note": "Restriction, coordinate interchange, reflection, endpoints and asymptotes are each taught."
+    },
+    "workedExamples": {
+     "status": "MEETS",
+     "evidence": {
+      "workedExamples": [
+       "itf03.we1",
+       "itf03.we2",
+       "itf03.we3",
+       "itf03.we4"
+      ]
+     },
+     "note": ""
+    },
+    "studentChecks": {
+     "status": "MEETS",
+     "evidence": {
+      "checks": [
+       "itf03.g1",
+       "itf03.g2",
+       "itf03.g3",
+       "itf03.i1",
+       "itf03.i2",
+       "itf03.i3",
+       "itf03.i4",
+       "itf03.i5"
+      ]
+     },
+     "note": ""
+    },
+    "feedback": {
+     "status": "MEETS",
+     "evidence": {
+      "checks": [
+       "itf03.i3"
+      ]
+     },
+     "note": ""
+    },
+    "representationQuality": {
+     "status": "MEETS_AFTER_CORRECTION",
+     "evidence": {
+      "visuals": [
+       "itf03_fig_sin"
+      ]
+     },
+     "note": "Eight sampled coordinates were stored as −0; normalized to 0 (no meaning, but it is not tidy content). Screen geometry: the mirror line has slope −1 and endpoints reflect within 1.5 px at every width (walker)."
+    },
+    "misconceptions": {
+     "status": "MEETS",
+     "evidence": {},
+     "note": "Whole-graph reflection; asymptote as part of the graph; joining the sec⁻¹ pieces; unequal scales."
+    },
+    "prerequisiteUse": {
+     "status": "MEETS",
+     "evidence": {},
+     "note": "ITF-01 listed; Class 11 graphs in the readiness check."
+    }
+   },
+   "findings": [
+    {
+     "id": "AIR21-ITF03-1",
+     "severity": "MINOR",
+     "criterion": "sourceAlignment",
+     "found": "Objective 2 (\"each inverse trigonometric function\") widened the unit objective, whose mathematical objects are the graphs of sin⁻¹, cos⁻¹ and tan⁻¹.",
+     "correction": {
+      "status": "CORRECTED",
+      "change": "Objective names sin⁻¹, cos⁻¹, tan⁻¹ as the objective and the other three as required figures; a teacher note states the scope.",
+      "pinnedBy": "v0840C1221Lessons L3"
+     }
+    },
+    {
+     "id": "AIR21-ITF03-2",
+     "severity": "OBSERVATION",
+     "criterion": "representationQuality",
+     "found": "Eight sampled graph coordinates were −0.",
+     "correction": {
+      "status": "CORRECTED",
+      "change": "Sampling normalizes −0 to 0.",
+      "pinnedBy": "v0840C1221Audit A4"
+     }
+    }
+   ],
+   "remainingLimitations": [
+    "The window of each graph is narrower than the printed figure (ticks beyond ±π are not drawn); listed in FIGURE_MAPPING.json.",
+    "No screen-reader testing was performed; the alt text and legend were checked as text only."
+   ],
+   "findingCounts": {
+    "MAJOR": 0,
+    "MINOR": 1,
+    "OBSERVATION": 1
+   }
+  }
+ ],
+ "totals": {
+  "artifacts": 3,
+  "findings": 7,
+  "corrected": 7,
+  "open": 0
+ }
+}

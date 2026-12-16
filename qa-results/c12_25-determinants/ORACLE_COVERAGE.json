@@ -1,0 +1,63 @@
+{
+ "checkpoint": "133",
+ "generatedInputs": {
+  "entryNumerator": [
+   -9,
+   9
+  ],
+  "entryDenominator": [
+   1,
+   5
+  ],
+  "fractionalShare": 0.3,
+  "singularShare": 0.3,
+  "matrices": 450,
+  "systems": 450
+ },
+ "seed": 20261211,
+ "counts": {
+  "validationCases": 315,
+  "selectorCases": 11,
+  "indexCases": 24,
+  "rhsCases": 8,
+  "triangleMalformedCases": 22,
+  "immutabilityCases": 11,
+  "triangleOracleCases": 150,
+  "inverseCases": 390,
+  "generatedMatrices": 450,
+  "minorCofactorCases": 1950,
+  "singularCases": 60,
+  "system_UNIQUE": 349,
+  "generatedSystems": 450,
+  "system_INFINITE": 71,
+  "system_NONE": 30,
+  "inverseMethodCases": 349
+ },
+ "propertiesChecked": [
+  "determinant = Leibniz sum",
+  "expansion along every row and column = Leibniz sum",
+  "minor = det of the deleted submatrix",
+  "cofactor sign (−1)^(i+j)",
+  "adj = transpose of the cofactor matrix",
+  "A adj A = adj A A = |A| I",
+  "inverse two-sided identity",
+  "singular iff Leibniz sum = 0",
+  "classification = rank comparison (test-only oracle)",
+  "UNIQUE: AX = B",
+  "NONE: λ′A = O, λ′B ≠ 0, constant = λ′B",
+  "INFINITE: AX₀ = B, AN = O, N ≠ O, freeUnknowns = n − rank A",
+  "triangle: area = ½|Δ|, collinear iff Δ = 0, orientation sign",
+  "returned evidence shares no caller object and is deep-frozen"
+ ],
+ "fixtures": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "large cancellation [[M, M−1], [M+1, M]]",
+  "big triangle (0,0),(M,0),(0,M)",
+  "Δ unstorable, area storable",
+  "unstorable UNIQUE witness"
+ ],
+ "notExhaustive": "generated cases sample bounded integers and small fractions; this is not a proof over all matrices or systems"
+}

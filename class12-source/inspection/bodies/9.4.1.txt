@@ -1,0 +1,215 @@
+[p7:35] 9.4.1 Differential equations with variables separable
+[p7:36] A first order-first degree differential equation is of the form
+[p7:37]                                     dy
+[p7:38]                                         = F(x, y)                                         ... (1)
+[p7:39]                                     dx
+[p8:0]      If F (x, y) can be expressed as a product g (x) h(y), where, g(x) is a function of x
+[p8:1] and h(y) is a function of y, then the differential equation (1) is said to be of variable
+[p8:2] separable type. The differential equation (1) then has the form
+[p8:3]                                    dy
+[p8:4]                                        = h (y) . g (x)                             ... (2)
+[p8:5]                                    dx
+[p8:6] If h (y) ≠ 0, separating the variables, (2) can be rewritten as
+[p8:7]                                 1
+[p8:8]                                       dy = g (x) dx                                 ... (3)
+[p8:9]                                h( y )
+[p8:10] Integrating both sides of (3), we get
+[p8:11]                                   1
+[p8:12]                                ∫ h( y) dy = ∫ g ( x) dx                             ... (4)
+[p8:13] Thus, (4) provides the solutions of given differential equation in the form
+[p8:14]                                 H (y) = G (x) + C
+[p8:15]                                                          1
+[p8:16]      Here, H (y) and G (x) are the anti derivatives of h ( y ) and g (x) respectively and
+[p8:17] C is the arbitrary constant.
+[p8:18]                                                                       dy x + 1
+[p8:19] Example 4 Find the general solution of the differential equation        =      , (y ≠ 2)
+[p8:20]                                                                       dx 2 − y
+[p8:21] Solution We have
+[p8:22]                                       dy   x +1
+[p8:23]                                          =                                          ... (1)
+[p8:24]                                       dx   2− y
+[p8:25] Separating the variables in equation (1), we get
+[p8:26]                            (2 – y) dy = (x + 1) dx                                  ... (2)
+[p8:27] Integrating both sides of equation (2), we get
+[p8:28]                            ∫ (2 − y) dy = ∫ ( x + 1) dx
+[p8:29]                                       y2   x2
+[p8:30] or                             2y −      =    + x + C1
+[p8:31]                                       2    2
+[p8:32] or           x2 + y2 + 2x – 4y + 2 C1 = 0
+[p8:33] or              x2 + y2 + 2x – 4y + C = 0, where C = 2C1
+[p8:34] which is the general solution of equation (1).
+[p9:0]                                                                        dy 1 + y 2
+[p9:1] Example 5 Find the general solution of the differential equation         =        .
+[p9:2]                                                                        dx 1 + x 2
+[p9:3] Solution Since 1 + y2 ≠ 0, therefore separating the variables, the given differential
+[p9:4] equation can be written as
+[p9:5]                                   dy        dx
+[p9:6]                                       2 =                                             ... (1)
+[p9:7]                                  1+ y     1 + x2
+[p9:8] Integrating both sides of equation (1), we get
+[p9:9]                                    dy               dx
+[p9:10]                                ∫ 1 + y 2 = ∫ 1 + x2
+[p9:11] or                             tan–1 y = tan–1x + C
+[p9:12] which is the general solution of equation (1).
+[p9:13]                                                                         dy
+[p9:14] Example 6 Find the particular solution of the differential equation        = − 4 xy 2 given
+[p9:15]                                                                         dx
+[p9:16] that y = 1, when x = 0.
+[p9:17] Solution If y ≠ 0, the given differential equation can be written as
+[p9:18]                                   dy
+[p9:19]                                       = – 4x dx                                       ... (1)
+[p9:20]                                   y2
+[p9:21] Integrating both sides of equation (1), we get
+[p9:22]                                     dy
+[p9:23]                                    ∫ y 2 = − 4∫ x dx
+[p9:24]                                         1
+[p9:25] or                                 −      = – 2x2 + C
+[p9:26]                                         y
+[p9:27]                                             1
+[p9:28] or                                      y=                                            ... (2)
+[p9:29]                                         2x − C      2
+[p9:30] Substituting y = 1 and x = 0 in equation (2), we get, C = – 1.
+[p9:31]       Now substituting the value of C in equation (2), we get the particular solution of the
+[p9:32]                                           1
+[p9:33] given differential equation as y =              .
+[p9:34]                                         2x +1
+[p9:35]                                           2
+[p9:36] Example 7 Find the equation of the curve passing through the point (1, 1) whose
+[p9:37] differential equation is x dy = (2x2 + 1) dx (x ≠ 0).
+[p10:0] Solution The given differential equation can be expressed as
+[p10:1]                                        dy* =
+[p10:2]                                               1
+[p10:3] or                                dy =  2x +  dx                                              ... (1)
+[p10:4]                                               x
+[p10:5] Integrating both sides of equation (1), we get
+[p10:6]                                                         1
+[p10:7]                                       ∫ dy = ∫  2x + x  dx
+[p10:8] or                                    y = x2 + log | x | + C                          ... (2)
+[p10:9]     Equation (2) represents the family of solution curves of the given differential equation
+[p10:10] but we are interested in finding the equation of a particular member of the family which
+[p10:11] passes through the point (1, 1). Therefore substituting x = 1, y = 1 in equation (2), we
+[p10:12] get C = 0.
+[p10:13]     Now substituting the value of C in equation (2) we get the equation of the required
+[p10:14] curve as y = x2 + log | x |.
+[p10:15] Example 8 Find the equation of a curve passing through the point (–2, 3), given that
+[p10:16]                                                                       2x
+[p10:17] the slope of the tangent to the curve at any point (x, y) is             .
+[p10:18]                                                                       y2
+[p10:19]                                                                                       dy
+[p10:20] Solution We know that the slope of the tangent to a curve is given by                    .
+[p10:21]                                                                                       dx
+[p10:22]                                    dy    2x
+[p10:23] so,                                   = 2                                                       ... (1)
+[p10:24]                                    dx    y
+[p10:25] Separating the variables, equation (1) can be written as
+[p10:26]                                 y2 dy = 2x dx                                                   ... (2)
+[p10:27] Integrating both sides of equation (2), we get
+[p10:28]                                    ∫ y dy = ∫ 2x dx
+[p10:29]                                        2
+[p10:30]                                            y3
+[p10:31] or                                            = x2 + C                                          ... (3)
+[p10:32]                                            3
+[p10:33]                   dy
+[p10:34]  * The notation        due to Leibnitz is extremely flexible and useful in many calculation and formal
+[p10:35]                     dx
+[p10:36] transformations, where, we can deal with symbols dy and dx exactly as if they were ordinary numbers. By
+[p10:37] treating dx and dy like separate entities, we can give neater expressions to many calculations.
+[p10:38] Refer: Introduction to Calculus and Analysis, volume-I page 172, By Richard Courant,
+[p10:39] Fritz John Spinger – Verlog New York.
+[p11:0] Substituting x = –2, y = 3 in equation (3), we get C = 5.
+[p11:1] Substituting the value of C in equation (3), we get the equation of the required curve as
+[p11:2]                                                                  1
+[p11:3]                         y3
+[p11:4]                            = x 2 + 5 or y = (3x 2 + 15) 3
+[p11:5]                         3
+[p11:6] Example 9 In a bank, principal increases continuously at the rate of 5% per year. In
+[p11:7] how many years Rs 1000 double itself?
+[p11:8] Solution Let P be the principal at any time t. According to the given problem,
+[p11:9]                                   dp      5 
+[p11:10]                                       =       ×P
+[p11:11]                                   dt      100 
+[p11:12]                                   dp      P
+[p11:13] or                                    =                                             ... (1)
+[p11:14]                                   dt     20
+[p11:15] separating the variables in equation (1), we get
+[p11:16]                                   dp     dt
+[p11:17]                                       =                                             ... (2)
+[p11:18]                                   P      20
+[p11:19] Integrating both sides of equation (2), we get
+[p11:20]                                           t
+[p11:21]                                 log P =     + C1
+[p11:22]                                          20
+[p11:23]                                                 t
+[p11:24] or                                       P=   e ⋅ eC1
+[p11:25]                                                20
+[p11:26]                                                   t
+[p11:27] or                                       P = C e 20 (where e C1 = C )               ... (3)
+[p11:28] Now                                 P = 1000, when t = 0
+[p11:29]     Substituting the values of P and t in (3), we get C = 1000. Therefore, equation (3),
+[p11:30] gives
+[p11:31]                                                         t
+[p11:32]                                           P = 1000 e 20
+[p11:33]           Let t years be the time required to double the principal. Then
+[p11:34]                                               t
+[p11:35]                               2000 = 1000 e 20    ⇒ t = 20 loge2
+[p11:36]                                        EXERCISE 9.3
+[p11:37] For each of the differential equations in Exercises 1 to 10, find the general solution:
+[p11:38]             dy 1 − cos x                                dy
+[p11:39]      1.       =                                   2.       = 4 − y 2 (−2 < y < 2)
+[p11:40]             dx 1 + cos x                                dx
+[p12:0]        dy
+[p12:1]   3.      + y = 1 ( y ≠ 1)                        4. sec2 x tan y dx + sec2 y tan x dy = 0
+[p12:2]        dx
+[p12:3]                                                        dy
+[p12:4]   5. (ex + e–x) dy – (ex – e–x) dx = 0            6.      = (1 + x 2 ) (1 + y 2 )
+[p12:5]                                                        dx
+[p12:6]                                                             dy
+[p12:7]   7. y log y dx – x dy = 0                        8.   x5      = − y5
+[p12:8]                                                             dx
+[p12:9]         dy
+[p12:10]   9.       = sin −1 x                      10. ex tan y dx + (1 – ex) sec2 y dy = 0
+[p12:11]         dx
+[p12:12] For each of the differential equations in Exercises 11 to 14, find a particular solution
+[p12:13] satisfying the given condition:
+[p12:14]                             dy
+[p12:15] 11. ( x + x + x + 1)
+[p12:16]        3   2
+[p12:17]                                = 2x2 + x; y = 1 when x = 0
+[p12:18]                             dx
+[p12:19]                       dy
+[p12:20] 12.    x ( x 2 − 1)      = 1 ; y = 0 when x = 2
+[p12:21]                       dx
+[p12:22]          dy 
+[p12:23] 13. cos   = a (a ∈ R); y = 1 when x = 0
+[p12:24]          dx 
+[p12:25]        dy
+[p12:26] 14.       = y tan x ; y = 1 when x = 0
+[p12:27]        dx
+[p12:28] 15. Find the equation of a curve passing through the point (0, 0) and whose differential
+[p12:29]     equation is y′ = ex sin x.
+[p12:30]                                              dy
+[p12:31] 16. For the differential equation xy            = ( x + 2) ( y + 2) , find the solution curve
+[p12:32]                                              dx
+[p12:33]     passing through the point (1, –1).
+[p12:34] 17. Find the equation of a curve passing through the point (0, –2) given that at any
+[p12:35]     point (x, y) on the curve, the product of the slope of its tangent and y coordinate
+[p12:36]     of the point is equal to the x coordinate of the point.
+[p12:37] 18. At any point (x, y) of a curve, the slope of the tangent is twice the slope of the
+[p12:38]     line segment joining the point of contact to the point (– 4, –3). Find the equation
+[p12:39]     of the curve given that it passes through (–2, 1).
+[p12:40] 19. The volume of spherical balloon being inflated changes at a constant rate. If
+[p12:41]     initially its radius is 3 units and after 3 seconds it is 6 units. Find the radius of
+[p12:42]     balloon after t seconds.
+[p13:0] 20. In a bank, principal increases continuously at the rate of r% per year. Find the
+[p13:1]     value of r if Rs 100 double itself in 10 years (loge2 = 0.6931).
+[p13:2] 21. In a bank, principal increases continuously at the rate of 5% per year. An amount
+[p13:3]     of Rs 1000 is deposited with this bank, how much will it worth after 10 years
+[p13:4]     (e0.5 = 1.648).
+[p13:5] 22. In a culture, the bacteria count is 1,00,000. The number is increased by 10% in 2
+[p13:6]     hours. In how many hours will the count reach 2,00,000, if the rate of growth of
+[p13:7]     bacteria is proportional to the number present?
+[p13:8]                                                             dy
+[p13:9] 23. The general solution of the differential equation          = e x + y is
+[p13:10]                                                             dx
+[p13:11]        (A) ex + e–y = C                            (B) ex + ey = C
+[p13:12]         (C) e–x + ey = C                        (D) e–x + e–y = C

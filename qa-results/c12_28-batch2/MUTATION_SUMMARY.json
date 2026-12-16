@@ -1,0 +1,30 @@
+{
+ "checkpoint": "136",
+ "brief": "§10 report",
+ "layers": {
+  "mathematical model (retained)": [
+   23,
+   22
+  ],
+  "derivative checker (new)": [
+   17,
+   17
+  ],
+  "renderer (7 retained + 15 new)": [
+   22,
+   22
+  ]
+ },
+ "total": 62,
+ "detected": 61,
+ "undetected": 1,
+ "equivalent": [
+  "H05 — EQUIVALENT_WITH_DOCUMENTED_SCOPE (H05_INVESTIGATION.json; scope enforced by test H1)"
+ ],
+ "nonEquivalentSurvivors": [],
+ "unresolvedClassifications": [],
+ "rawDetectionRate": "61/62 = 98.4%",
+ "rateExcludingEquivalent": "61/61 = 100.0%",
+ "graphControls": "19 continuity-graph controls (c12.27, re-run by v0840C1227ContinuityLessons) + 18 parametric-graph controls (PARAMETRIC_GRAPH_NEGATIVE_CONTROLS.json), all detected in the final suite",
+ "note": "Mutation definitions were not altered to improve detection. MV04 was written as a clean mutant (no crash) before it was run."
+}

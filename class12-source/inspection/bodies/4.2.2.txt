@@ -1,0 +1,19 @@
+[p2:12] 4.2.2 Determinant of a matrix of order two
+[p2:13]                       a11 a12 
+[p2:14] Let             A=              be a matrix of order 2 × 2,
+[p2:15]                       a21 a22 
+[p2:16] then the determinant of A is defined as:
+[p2:17]         det (A) = |A| = ∆ =                = a11a22 – a21a12
+[p2:18]                            2 4
+[p2:19] Example 1 Evaluate             .
+[p2:20]                           –1 2
+[p2:21]                       2    4
+[p2:22] Solution We have               = 2 (2) – 4(–1) = 4 + 4 = 8.
+[p2:23]                       –1 2
+[p2:24]                             x  x +1
+[p2:25] Example 2 Evaluate
+[p2:26]                           x –1   x
+[p2:27] Solution We have
+[p2:28]         x  x +1
+[p2:29]                 = x (x) – (x + 1) (x – 1) = x2 – (x2 – 1) = x2 – x2 + 1 = 1
+[p2:30]       x –1   x

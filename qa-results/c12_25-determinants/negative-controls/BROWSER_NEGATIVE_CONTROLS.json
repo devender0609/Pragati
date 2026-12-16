@@ -1,0 +1,991 @@
+{
+ "generatedBy": "tools/browser-qa/c1225NegativeControls.mjs (checkpoint 133, c12.25)",
+ "note": "Defects are injected into the served page only. The build, registry and tracked evidence are unchanged. These are not acceptance runs.",
+ "controls": [
+  {
+   "control": "c125 hidden matrix column (retained control)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "a 3-column matrix frame narrowed so columns are hidden",
+   "artifact": "ncert_lemh1_s3_2_matrix_order_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_array\"] .overflow-x-auto{max-width:72px}",
+   "servedBuild": {
+    "origin": "http://localhost:45889/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:07:58.761Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 10,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/columns hidden/",
+   "firstProblems": [
+    "stage \"See it\": matrix frame overflows (columns hidden) at 230px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 230px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 300px",
+    "stage \"See it\": matrix frame overflows (columns hidden) at 300px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_1.json"
+  },
+  {
+   "control": "c12.22 product figure: hidden column of the left matrix (retained control)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "column 3 of A not rendered in any panel",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"] td[data-entry$=\",3\"]{display:none}",
+   "servedBuild": {
+    "origin": "http://localhost:42205/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:09:09.544Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/left cell 1,3 not fully visible/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 320px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 390px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 768px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,3 not fully visible; left cell 2,3 not fully visible; left cell 1,3 not fully visible at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_2.json"
+  },
+  {
+   "control": "c12.23 clipped matrix column (retained control)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "column 3 of A cut off inside the figure",
+   "artifact": "ncert_lemh1_s3_4_5_matrix_product_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_product\"] [data-matrix-role=\"left\"]{max-width:70px !important;overflow:hidden !important}",
+   "servedBuild": {
+    "origin": "http://localhost:42159/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:10:22.594Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 8,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/left cell \\d,3 (clipped by its container|not fully visible)/",
+   "firstProblems": [
+    "stage \"See it\": matrix product (4 panels): left cell 1,1 clipped by its container; left cell 1,3 clipped by its container; left cell 2,1 clipped by its container at 320px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,1 clipped by its container; left cell 1,3 clipped by its container; left cell 2,1 clipped by its container at 390px",
+    "stage \"See it\": matrix product (4 panels): left cell 1,1 clipped by its container; left cell 1,3 clipped by its container; left cell 2,1 clipped by its container at 768px",
+    "stage \"See it\": matrix product (1 panels): left cell 1,1 clipped by its container; left cell 1,2 clipped by its container; left cell 2,1 clipped by its container at 768px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_3.json"
+  },
+  {
+   "control": "missing determinant entry",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "entry (3, 3) rendered with no text in the panel for (1, 2)",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const c = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"] [data-term=\"1,2\"]')?.querySelector('[data-matrix-role=\"determinant\"] td[data-entry=\"3,3\"]'); if (c && c.textContent) c.textContent = ''; }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:42921/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:11:35.796Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/determinant entry 3,3 is empty/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: written total differs from the sum of the terms; term 1,2: minor array differs from the surviving entries; determinant entry 3,3 is empty at 320px",
+    "stage \"See it\": determinant_expansion: written total differs from the sum of the terms; term 1,2: minor array differs from the surviving entries; determinant entry 3,3 is empty at 390px",
+    "stage \"See it\": determinant_expansion: written total differs from the sum of the terms; term 1,2: minor array differs from the surviving entries; determinant entry 3,3 is empty at 768px",
+    "stage \"See it\": determinant_expansion: written total differs from the sum of the terms; term 1,2: minor array differs from the surviving entries; determinant entry 3,3 is empty at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_4.json"
+  },
+  {
+   "control": "missing determinant bar",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the left bar of every minor is not drawn",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedCss": "[data-visual-kind=\"determinant_expansion\"] [data-matrix-role=\"minor\"] td{border-left-width:0 !important}",
+   "servedBuild": {
+    "origin": "http://localhost:43453/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:12:46.083Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 10,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/minor: determinant bars missing/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets at 320px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets at 320px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets at 390px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets at 390px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_5.json"
+  },
+  {
+   "control": "determinant bars drawn as matrix brackets",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "a minor drawn with top borders (bracket-like)",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedCss": "[data-visual-kind=\"determinant_expansion\"] [data-matrix-role=\"minor\"] td{border-top:2px solid #000 !important}",
+   "servedBuild": {
+    "origin": "http://localhost:42011/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:13:54.218Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 10,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/bars missing or drawn as brackets/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets at 320px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets at 320px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets at 390px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets; minor: determinant bars missing or drawn as brackets at 390px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_6.json"
+  },
+  {
+   "control": "wrong deleted row or column",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "a surviving entry marked as deleted",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const c = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"] [data-term=\"1,2\"]')?.querySelector('td[data-entry=\"2,1\"]'); if (c && !c.hasAttribute('data-deleted')) c.setAttribute('data-deleted', 'true'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:35713/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:15:00.976Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/term 1,2: cell 2,1 wrongly crossed out/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: term 1,2: cell 2,1 wrongly crossed out at 320px",
+    "stage \"See it\": determinant_expansion: term 1,2: cell 2,1 wrongly crossed out at 390px",
+    "stage \"See it\": determinant_expansion: term 1,2: cell 2,1 wrongly crossed out at 768px",
+    "stage \"See it\": determinant_expansion: term 1,2: cell 2,1 wrongly crossed out at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_7.json"
+  },
+  {
+   "control": "wrong pivot highlight",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the panel for (1, 3) highlights (1, 1)",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"] [data-term=\"1,3\"]'); if (!p || p.querySelector('td[data-entry=\"1,1\"][data-pivot]')) return; p.querySelector('[data-pivot]')?.removeAttribute('data-pivot'); p.querySelector('td[data-entry=\"1,1\"]').setAttribute('data-pivot', 'true'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:40447/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:16:05.601Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/term 1,3: pivot highlight/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: term 1,3: pivot highlight on 1,3; term 1,3: pivot highlight on 1,1 at 320px",
+    "stage \"See it\": determinant_expansion: term 1,3: pivot highlight on 1,3; term 1,3: pivot highlight on 1,1 at 390px",
+    "stage \"See it\": determinant_expansion: term 1,3: pivot highlight on 1,3; term 1,3: pivot highlight on 1,1 at 768px",
+    "stage \"See it\": determinant_expansion: term 1,3: pivot highlight on 1,3; term 1,3: pivot highlight on 1,1 at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_8.json"
+  },
+  {
+   "control": "minor array differs from the surviving entries",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the minor shows 6 where 5 survives",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const c = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"] [data-term=\"1,1\"]')?.querySelector('[data-matrix-role=\"minor\"] td[data-entry=\"2,2\"]'); if (c && c.textContent !== '6') c.textContent = '6'; }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:40453/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:17:09.107Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/term 1,1: minor array differs/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: term 1,1: minor array differs from the surviving entries at 320px",
+    "stage \"See it\": determinant_expansion: term 1,1: minor array differs from the surviving entries at 390px",
+    "stage \"See it\": determinant_expansion: term 1,1: minor array differs from the surviving entries at 768px",
+    "stage \"See it\": determinant_expansion: term 1,1: minor array differs from the surviving entries at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_9.json"
+  },
+  {
+   "control": "wrong cofactor sign",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "position (1, 2) marked +",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"] [data-term=\"1,2\"]'); if (p && p.getAttribute('data-sign') !== '+') p.setAttribute('data-sign', '+'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:46413/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:18:13.553Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/term 1,2: sign/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: term 1,2: sign at 320px",
+    "stage \"See it\": determinant_expansion: term 1,2: sign at 390px",
+    "stage \"See it\": determinant_expansion: term 1,2: sign at 768px",
+    "stage \"See it\": determinant_expansion: term 1,2: sign at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_10.json"
+  },
+  {
+   "control": "written total inconsistent with the terms",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the total written as 46 for 45",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const v = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"] [data-sum] [data-value]'); if (v && v.textContent !== '46') v.textContent = '46'; }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:38185/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:19:16.643Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/written total differs/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: written total differs from the sum of the terms at 320px",
+    "stage \"See it\": determinant_expansion: written total differs from the sum of the terms at 390px",
+    "stage \"See it\": determinant_expansion: written total differs from the sum of the terms at 768px",
+    "stage \"See it\": determinant_expansion: written total differs from the sum of the terms at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_11.json"
+  },
+  {
+   "control": "omitted term panel",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the panel for (1, 3) is not a term panel",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const p = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"] [data-term=\"1,3\"]'); if (p) p.removeAttribute('data-term'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:40063/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:20:18.122Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/expansion terms 1,1 1,2 differ from the line/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: expansion terms 1,1 1,2 differ from the line 1,1 1,2 1,3 at 320px",
+    "stage \"See it\": determinant_expansion: expansion terms 1,1 1,2 differ from the line 1,1 1,2 1,3 at 390px",
+    "stage \"See it\": determinant_expansion: expansion terms 1,1 1,2 differ from the line 1,1 1,2 1,3 at 768px",
+    "stage \"See it\": determinant_expansion: expansion terms 1,1 1,2 differ from the line 1,1 1,2 1,3 at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_12.json"
+  },
+  {
+   "control": "clipped determinant column (320 px and every width)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "column 3 of the determinant cut off",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedCss": "[data-visual-kind=\"determinant_expansion\"] [data-matrix-role=\"determinant\"]{display:block !important;max-width:60px !important;overflow:hidden !important}",
+   "servedBuild": {
+    "origin": "http://localhost:36137/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:21:22.443Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 10,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/determinant cell \\d,3 (clipped by its container|not fully visible)/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: determinant cell 3,3 clipped by its container; determinant cell 3,2 clipped by its container; determinant cell 2,3 clipped by its container at 320px",
+    "stage \"See it\": determinant_expansion: determinant cell 3,3 clipped by its container; determinant cell 3,2 clipped by its container; determinant cell 2,3 clipped by its container at 320px",
+    "stage \"See it\": determinant_expansion: determinant cell 3,3 clipped by its container; determinant cell 3,2 clipped by its container; determinant cell 2,3 clipped by its container at 390px",
+    "stage \"See it\": determinant_expansion: determinant cell 3,3 clipped by its container; determinant cell 3,2 clipped by its container; determinant cell 2,3 clipped by its container at 390px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_13.json"
+  },
+  {
+   "control": "wrong area",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "area written as 12 (the signed Δ) instead of 6",
+   "artifact": "ncert_lemh1_s4_3_triangle_area_lesson",
+   "injectedJs": "(() => { const F = () => { const v = document.querySelector('figure[data-visual-kind=\"triangle_area\"] [data-value]'); if (v && v.textContent !== '12') v.textContent = '12'; }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:44817/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:22:28.494Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/written area differs/",
+   "firstProblems": [
+    "stage \"See it\": triangle_area: written area differs from ½|Δ| at 320px",
+    "stage \"See it\": triangle_area: written area differs from ½|Δ| at 390px",
+    "stage \"See it\": triangle_area: written area differs from ½|Δ| at 768px",
+    "stage \"See it\": triangle_area: written area differs from ½|Δ| at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_14.json"
+  },
+  {
+   "control": "collinear points drawn as a triangle",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the collinear figure claims a triangle",
+   "artifact": "ncert_lemh1_s4_3_triangle_area_lesson",
+   "injectedJs": "(() => { const F = () => { const s = [...document.querySelectorAll('figure[data-visual-kind=\"triangle_area\"] [data-shape=\"segment\"]')][0]; if (s) s.setAttribute('data-shape', 'triangle'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:44049/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:23:34.076Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/drawn shape does not match collinearity/",
+   "firstProblems": [
+    "stage \"See it\": triangle_area: the drawn shape does not match collinearity at 320px",
+    "stage \"See it\": triangle_area: the drawn shape does not match collinearity at 390px",
+    "stage \"See it\": triangle_area: the drawn shape does not match collinearity at 768px",
+    "stage \"See it\": triangle_area: the drawn shape does not match collinearity at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_15.json"
+  },
+  {
+   "control": "missing equation",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "equation 2 not rendered as an equation",
+   "artifact": "ncert_lemh1_s4_6_consistency_lesson",
+   "injectedJs": "(() => { const F = () => { const l = document.querySelector('figure[data-visual-kind=\"matrix_equation\"] [data-equation=\"2\"]'); if (l) l.removeAttribute('data-equation'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:46021/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:24:37.226Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/an equation is missing/",
+   "firstProblems": [
+    "stage \"See it\": matrix_equation: an equation is missing at 320px",
+    "stage \"See it\": matrix_equation: an equation is missing at 390px",
+    "stage \"See it\": matrix_equation: an equation is missing at 768px",
+    "stage \"See it\": matrix_equation: an equation is missing at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_16.json"
+  },
+  {
+   "control": "c12.25 determinant displayed with matrix brackets (corner serifs on a minor)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "a minor drawn with bracket corners",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { for (const c of document.querySelectorAll('figure[data-visual-kind=\"determinant_expansion\"] [data-term=\"1,1\"] [data-matrix-role=\"minor\"] td')) if (!c.hasAttribute('data-bracket-corners')) { c.setAttribute('data-bracket-corners', 'lt'); c.style.backgroundImage = 'linear-gradient(#000,#000)'; } }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:42355/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:25:43.456Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/minor: determinant bars missing or drawn as brackets/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets at 320px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets at 390px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets at 768px",
+    "stage \"See it\": determinant_expansion: minor: determinant bars missing or drawn as brackets at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_17.json"
+  },
+  {
+   "control": "c12.25 matrix displayed with determinant bars (corner serifs removed)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "K, J and M drawn with side strokes only, as if they were determinants",
+   "artifact": "ncert_lemh1_s4_5_adjoint_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_array\"] td{background-image:none !important}",
+   "servedBuild": {
+    "origin": "http://localhost:36315/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:26:48.150Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 15,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/matrix bracket corners missing/",
+   "firstProblems": [
+    "stage \"See it\": matrix_array: matrix_array: matrix bracket corners missing (reads as determinant bars) at 320px",
+    "stage \"See it\": matrix_array: matrix_array: matrix bracket corners missing (reads as determinant bars) at 320px",
+    "stage \"See it\": matrix_array: matrix_array: matrix bracket corners missing (reads as determinant bars) at 320px",
+    "stage \"See it\": matrix_array: matrix_array: matrix bracket corners missing (reads as determinant bars) at 390px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_18.json"
+  },
+  {
+   "control": "c12.25 matrix drawn as a closed box (the c12.24 rendering)",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "full-width top borders on the first row",
+   "artifact": "ncert_lemh1_s4_5_adjoint_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_array\"] td[data-entry^=\"1,\"]{border-top:2px solid #1e293b !important}",
+   "servedBuild": {
+    "origin": "http://localhost:45291/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:27:52.327Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 15,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/matrix drawn as a closed box/",
+   "firstProblems": [
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 320px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 320px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 320px",
+    "stage \"See it\": matrix_array: matrix_array: matrix drawn as a closed box, not square brackets at 390px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_19.json"
+  },
+  {
+   "control": "c12.25 wrong selected expansion row",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the figure claims row 2 while its panels expand row 1",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const f = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"][data-along=\"row,1\"]'); if (f) f.setAttribute('data-along', 'row,2'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:38721/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:28:57.423Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/expansion terms 1,1 1,2 1,3 differ from the line 2,1 2,2 2,3/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: expansion terms 1,1 1,2 1,3 differ from the line 2,1 2,2 2,3 at 320px",
+    "stage \"See it\": determinant_expansion: expansion terms 1,1 1,2 1,3 differ from the line 2,1 2,2 2,3 at 390px",
+    "stage \"See it\": determinant_expansion: expansion terms 1,1 1,2 1,3 differ from the line 2,1 2,2 2,3 at 768px",
+    "stage \"See it\": determinant_expansion: expansion terms 1,1 1,2 1,3 differ from the line 2,1 2,2 2,3 at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_20.json"
+  },
+  {
+   "control": "c12.25 wrong deleted column",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "column 2 crossed out in the panel for (1, 3)",
+   "artifact": "ncert_lemh1_s4_2_3_order_three_lesson",
+   "injectedJs": "(() => { const F = () => { const c = document.querySelector('figure[data-visual-kind=\"determinant_expansion\"] [data-term=\"1,3\"]')?.querySelector('[data-matrix-role=\"determinant\"] td[data-entry=\"3,2\"]'); if (c && !c.hasAttribute('data-deleted')) c.setAttribute('data-deleted', 'true'); }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:37271/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:30:02.070Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/term 1,3: cell 3,2 wrongly crossed out/",
+   "firstProblems": [
+    "stage \"See it\": determinant_expansion: term 1,3: cell 3,2 wrongly crossed out at 320px",
+    "stage \"See it\": determinant_expansion: term 1,3: cell 3,2 wrongly crossed out at 390px",
+    "stage \"See it\": determinant_expansion: term 1,3: cell 3,2 wrongly crossed out at 768px",
+    "stage \"See it\": determinant_expansion: term 1,3: cell 3,2 wrongly crossed out at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_21.json"
+  },
+  {
+   "control": "c12.25 clipped fractional entry",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the fraction in entry (1, 1) of N cut to one character",
+   "artifact": "ncert_lemh1_s4_5_inverse_lesson",
+   "injectedCss": "[data-visual-kind=\"matrix_array\"] td[data-entry=\"1,1\"] span{display:block !important;max-width:6px !important;overflow:hidden !important;white-space:nowrap !important}",
+   "servedBuild": {
+    "origin": "http://localhost:41783/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:31:07.413Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 10,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/entry 1,1 not fully visible/",
+   "firstProblems": [
+    "stage \"See it\": matrix_array: entry 1,1 not fully visible at 320px",
+    "stage \"See it\": matrix_array: entry 1,1 not fully visible at 320px",
+    "stage \"See it\": matrix_array: entry 1,1 not fully visible at 390px",
+    "stage \"See it\": matrix_array: entry 1,1 not fully visible at 390px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_22.json"
+  },
+  {
+   "control": "c12.25 wrong triangle coordinates",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "the first vertex labelled (1, 0) while Δ uses (0, 0)",
+   "artifact": "ncert_lemh1_s4_3_triangle_area_lesson",
+   "injectedJs": "(() => { const F = () => { const t = document.querySelector('figure[data-visual-kind=\"triangle_area\"] [data-vertex-label]'); if (t && !t.textContent.startsWith('A(1,')) t.textContent = 'A(1, 0)'; }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:34281/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:32:10.621Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/vertex 1 label \"A\\(1, 0\\)\" differs from row 1 of Δ/",
+   "firstProblems": [
+    "stage \"See it\": triangle_area: vertex 1 label \"A(1, 0)\" differs from row 1 of Δ at 320px",
+    "stage \"See it\": triangle_area: vertex 1 label \"A(1, 0)\" differs from row 1 of Δ at 390px",
+    "stage \"See it\": triangle_area: vertex 1 label \"A(1, 0)\" differs from row 1 of Δ at 768px",
+    "stage \"See it\": triangle_area: vertex 1 label \"A(1, 0)\" differs from row 1 of Δ at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_23.json"
+  },
+  {
+   "control": "c12.25 plausible but wrong matrix equation",
+   "layer": "browser walkthrough (headless Chrome, served preview build)",
+   "defect": "A shows 1 where the equation 2x − y = 4 needs −1",
+   "artifact": "ncert_lemh1_s4_6_consistency_lesson",
+   "injectedJs": "(() => { const F = () => { const c = document.querySelector('figure[data-visual-kind=\"matrix_equation\"] [data-matrix-role=\"coefficients\"] td[data-entry=\"1,2\"]'); if (c && c.textContent !== '1') c.textContent = '1'; }; F(); new MutationObserver(F).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-active', 'data-panel'] }); })()",
+   "servedBuild": {
+    "origin": "http://localhost:42965/",
+    "dir": "dist-preview",
+    "mode": "preview",
+    "indexSha256": "3f1405ad8f2ce7babe2c70313f2dbff3a775872df4bb2753b0f82ae64779e670",
+    "entryScripts": [
+     {
+      "path": "/assets/main-D9DJIHWk.js",
+      "sha256": "bc6324aae47d727866675e9faa14475bd03cb235e4ae796fffc6b3fa90f5e757"
+     }
+    ],
+    "evidence": {
+     "file": "dist-preview.build-evidence.json",
+     "mode": "preview",
+     "scanOk": true,
+     "draftSections": 288
+    },
+    "verifiedAt": "2026-12-11T19:33:15.676Z"
+   },
+   "walkerExit": 1,
+   "runs": 5,
+   "problems": 5,
+   "runsWithProblems": 5,
+   "runsWithExpectedProblem": 5,
+   "expectedProblem": "/equation 1 .* differs from row 1 of A and B/",
+   "firstProblems": [
+    "stage \"See it\": matrix_equation: equation 1 \"2x − y = 4\" differs from row 1 of A and B at 320px",
+    "stage \"See it\": matrix_equation: equation 1 \"2x − y = 4\" differs from row 1 of A and B at 390px",
+    "stage \"See it\": matrix_equation: equation 1 \"2x − y = 4\" differs from row 1 of A and B at 768px",
+    "stage \"See it\": matrix_equation: equation 1 \"2x − y = 4\" differs from row 1 of A and B at 1024px"
+   ],
+   "expected": "every run reports the expected problem",
+   "pass": true,
+   "file": "qa-results/c12_25-determinants/negative-controls/nc1225_24.json"
+  }
+ ],
+ "allControlsFire": true
+}

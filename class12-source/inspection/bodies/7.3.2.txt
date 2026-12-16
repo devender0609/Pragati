@@ -1,0 +1,85 @@
+[p17:40] 7.3.2 Integration using trigonometric identities
+[p17:41] When the integrand involves some trigonometric functions, we use some known identities
+[p17:42] to find the integral as illustrated through the following example.
+[p17:43] Example 7 Find (i) ∫ cos x dx                 (ii) ∫ sin 2 x cos 3 x dx    (iii) ∫ sin x dx
+[p17:44]                                     2                                                 3
+[p18:0] Solution
+[p18:1]  (i) Recall the identity cos 2x = 2 cos2 x – 1, which gives
+[p18:2]                                         1 + cos 2 x
+[p18:3]                           cos2 x =
+[p18:4]                                              2
+[p18:5]                                         1                     1      1
+[p18:6]       Therefore,                    =
+[p18:7]                                         2 ∫ (1 + cos 2x ) dx = ∫ dx + ∫ cos 2 x dx
+[p18:8]                                                               2      2
+[p18:9]                                         x 1
+[p18:10]                                     =    + sin 2 x + C
+[p18:11]                                         2 4
+[p18:12]                                                 1
+[p18:13]  (ii) Recall the identity sin x cos y =           [sin (x + y) + sin (x – y)]    (Why?)
+[p18:14]                                                 2
+[p18:15]       Then                          =
+[p18:16]                                         1 1                 
+[p18:17]                                     =     – cos 5 x + cos x  + C
+[p18:18]                                         2 5                 
+[p18:19]                                       1            1
+[p18:20]                                     = –  cos 5 x + cos x + C
+[p18:21]                                      10            2
+[p18:22] (iii) From the identity sin 3x = 3 sin x – 4 sin3 x, we find that
+[p18:23]                                     3sin x – sin 3x
+[p18:24]                          sin3 x =
+[p18:25]                                            4
+[p18:26]                                         3                 1
+[p18:27]                      ∫ sin x dx = 4 ∫ sin x dx – 4 ∫ sin 3x dx
+[p18:28]                           3
+[p18:29]       Therefore,
+[p18:30]                                             3         1
+[p18:31]                                     = –       cos x + cos 3 x + C
+[p18:32]                                             4        12
+[p18:33]       Alternatively, ∫ sin x dx = ∫ sin x sin x dx = ∫ (1 – cos x ) sin x dx
+[p18:34]                            3                    2                        2
+[p18:35]       Put cos x = t so that – sin x dx = dt
+[p18:36]                                                                                 t3
+[p18:37]       Therefore,                           2
+[p18:38]                                             (       )
+[p18:39]                      ∫ sin x dx = − ∫ 1 – t dt = – ∫ dt + ∫ t dt = – t +
+[p18:40]                           3                                  2
+[p18:41]                                                                                 3
+[p18:42]                                                                                    +C
+[p18:43]                                           1
+[p18:44]                                = – cos x +  cos3 x + C
+[p18:45]                                           3
+[p18:46] Remark It can be shown using trigonometric identities that both answers are equivalent.
+[p19:0]                                         EXERCISE 7.3
+[p19:1] Find the integrals of the functions in Exercises 1 to 22:
+[p19:2]   1. sin2 (2x + 5)           2. sin 3x cos 4x          3. cos 2x cos 4x cos 6x
+[p19:3]          3                          3      3
+[p19:4]   4. sin (2x + 1)            5. sin x cos x            6. sin x sin 2x sin 3x
+[p19:5]                                        1 – cos x                     cos x
+[p19:6]   7. sin 4x sin 8x                8.                          9.
+[p19:7]                                        1 + cos x                   1 + cos x
+[p19:8]                                                                      sin 2 x
+[p19:9] 10. sin4 x                    11. cos4 2x                    12.
+[p19:10]                                                                    1 + cos x
+[p19:11]       cos 2 x – cos 2α                 cos x – sin x
+[p19:12] 13.                          14.                             15. tan3 2x sec 2x
+[p19:13]        cos x – cos α                    1 + sin 2 x
+[p19:14]          4
+[p19:15]                                  sin 3 x + cos3 x                  cos 2 x + 2sin 2 x
+[p19:16] 16. tan x                    17.                             18.
+[p19:17]                                   sin 2 x cos 2 x                       cos 2 x
+[p19:18]            1                                cos 2 x
+[p19:19] 19.                          20.                             21. sin – 1 (cos x)
+[p19:20]       sin x cos3 x                     ( cos x + sin x )2
+[p19:21]                 1
+[p19:22] 22.
+[p19:23]      cos (x – a ) cos (x – b)
+[p19:24] Choose the correct answer in Exercises 23 and 24.
+[p19:25]         sin 2 x − cos 2 x
+[p19:26] 23.    ∫ sin 2 x cos 2 x dx is equal to
+[p19:27]       (A) tan x + cot x + C                           (B) tan x + cosec x + C
+[p19:28]       (C) – tan x + cot x + C                         (D) tan x + sec x + C
+[p19:29]           e x (1 + x)
+[p19:30] 24.    ∫ cos2 (e x x) dx equals
+[p19:31]       (A) – cot (exx) + C                             (B) tan (xex) + C
+[p19:32]       (C) tan (ex) + C                                (D) cot (ex) + C

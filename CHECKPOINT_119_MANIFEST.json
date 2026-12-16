@@ -1,0 +1,132 @@
+{
+ "checkpoint": "119B",
+ "canonicalVersion": "0.84.0-c12.11-inspection-WIP",
+ "archiveClass": "WIP-NOT-FIRST-GREEN",
+ "verdict": "CLASS_12_SOURCE_DECOMPOSITION_INCOMPLETE",
+ "base": {
+  "archive": "pragati-c12_10-wip.zip",
+  "sha256": "d17aed5499ef57962a4b0de7813485e69d42bb66c14e8095f73da3d9ca19b48d"
+ },
+ "milestoneArchives": {
+  "governance": "0cdc23378700f6baca1191f79d1dcaad3d8cb93cdcdd9642eec580c146280729",
+  "audit": "1bcade542fcd7819e8cc9c0a053c4623c6a87b93361004a2812aa4a0c7878a23",
+  "scope": "4fd0098ec33543a8014ae2e253e12ef4a1166f3698b29fa2f3030448f0752da8",
+  "inventories": "a6361257b48f395a95a0dae8aba0a1fdb456d7638a4e10bcffd8af61263d711b"
+ },
+ "denominators": {
+  "chapters": 13,
+  "sections": 65,
+  "subsections": 47,
+  "pdfPages": 484,
+  "printedFolios": 458,
+  "status": "PRIMARY_SOURCE_VERIFIED, not reopened"
+ },
+ "atomicAudit": {
+  "parents": 83,
+  "children": 185,
+  "parentStatusCounts": {
+   "SUBSTANTIVE_SOURCE_MATCH": 79,
+   "PARTIAL_SOURCE_MATCH": 4
+  },
+  "childStatusCounts": {
+   "SUBSTANTIVE_SOURCE_MATCH": 181,
+   "PARTIAL_SOURCE_MATCH": 4
+  }
+ },
+ "correspondenceDispositions": {
+  "section": {
+   "CBSE_OWNED": 50,
+   "INTRODUCTION": 13,
+   "NCERT_ENRICHMENT": 1,
+   "NCERT_ONLY_REQUIRED_PREREQUISITE": 1
+  },
+  "subsection": {
+   "CBSE_OWNED": 44,
+   "IN_SCOPE_SUPPORTING": 3
+  }
+ },
+ "sectionIntents": {
+  "count": 65,
+  "verifiedEvidence": true,
+  "withUnresolvedIssues": 60
+ },
+ "subsectionIntents": {
+  "count": 47,
+  "roleCounts": {
+   "NEW_CORE_CONTENT": 44,
+   "SUPPORTING": 3
+  },
+  "supportingReverification": {
+   "3.5.1": "REMAINS_IN_SCOPE_SUPPORTING",
+   "7.2.1": "RECLASSIFIED_CBSE_OWNED",
+   "7.3.2": "REMAINS_IN_SCOPE_SUPPORTING",
+   "7.8.1": "REMAINS_IN_SCOPE_SUPPORTING"
+  }
+ },
+ "visualInventory": {
+  "required": 109,
+  "typeAndPurposeInspected": 109,
+  "labelsVerified": 4,
+  "complete": false,
+  "status": "TYPE_AND_PURPOSE_INSPECTED_LABELS_INCOMPLETE"
+ },
+ "notationInventory": {
+  "required": 289,
+  "visuallyVerified": 10,
+  "complete": false,
+  "status": "DETECTED_NOT_VERIFIED",
+  "hazardPages": 357,
+  "hazardPagesRendered": 10
+ },
+ "pageAccounting": {
+  "filePresent": {
+   "true": 484
+  },
+  "readable": {
+   "true": 484
+  },
+  "textInspected": {
+   "CHAPTER_TEXT_SEGMENTED": 400,
+   "STRUCTURE_CLASSIFIED": 84
+  },
+  "visualInspected": {
+   "NO": 389,
+   "CONTACT_SHEET": 85,
+   "LEGIBLE_RENDER": 10
+  },
+  "notationVerified": {
+   "NOT_APPLICABLE": 127,
+   "NOT_VERIFIED": 349,
+   "VERIFIED": 8
+  },
+  "meaningInspected": {
+   "EVIDENCED": 182,
+   "NOT_EVIDENCED": 302
+  }
+ },
+ "errata": 9,
+ "architectureGapAudit": {
+  "REUSABLE": 4,
+  "EXTENDABLE": 12,
+  "NEW_MODEL_REQUIRED": 9,
+  "UNRESOLVED": 2
+ },
+ "policy": {
+  "C12-Q1": "RESOLVED",
+  "C12-Q2": "RESOLVED",
+  "C12-Q3": "RESOLVED",
+  "C12-Q4": "OPEN",
+  "C12-Q5": "RESOLVED_FOR_CORE_SOURCE_SET",
+  "C12-Q6": "OWNER_SCOPE_DECISION_RECORDED"
+ },
+ "class11": "AWAITING_HUMAN_REVIEW preserved; owner-authorized sequencing exception recorded; frozen trees byte-unchanged (digest f3d2f242…b9b4aa)",
+ "notStarted": [
+  "canonical decomposition",
+  "granularity risk",
+  "prerequisite graph",
+  "Class XI→XII transition audit",
+  "semantic models"
+ ],
+ "decompositionGate": "CLOSED",
+ "tests": "157 files / 3339 tests / 0 failures, exit 0 (+1 file, +18 tests vs 156 / 3321)"
+}

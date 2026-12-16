@@ -1,0 +1,52 @@
+{
+ "checkpoint": "128",
+ "stage": "B",
+ "version": "0.84.0-c12.20-inverse-trig",
+ "state": "FIRST_GREEN",
+ "what": "C12-ITF-01 (domains and ranges) and C12-ITF-02 (principal values) authored as two draft artifacts in class12InverseTrigSections.ts. Every value in them is interpolated from inverseTrig.ts. A new visual family, inverse_branch_table (L-2.TABLE), was added with its validator, renderer (InverseTrigFigures.tsx), dispatch and representation family. Chapter 2 is registered in the Class 12 catalogue. The AI instructional review is recorded (AI only).",
+ "stageAArchive": {
+  "name": "pragati-c12_20-inverse-trig-infrastructure-FIRST-GREEN.zip",
+  "sha256": "dee7f35ae81f39dd5ff339f1a358eb642bd733b1dcb9a237f525bdbd433dc5ac",
+  "bytes": 198150577
+ },
+ "artifacts": [
+  "ncert_lemh1_s2_2_inverse_domains_lesson",
+  "ncert_lemh1_s2_2_principal_values_lesson"
+ ],
+ "coverage": {
+  "canonicalUnits": 86,
+  "materiallyAuthoredUnits": 13,
+  "remainingUncoveredUnits": 73,
+  "distinctArtifacts": 15
+ },
+ "queue": {
+  "AUTHORED_DRAFT": 13,
+  "NOT_STARTED": 73
+ },
+ "granularity": "GD-C12-ITF0102: SEPARATE_ARTIFACTS; C12-Q4 stays OPEN",
+ "safeguards": "ERR-03, ERR-11, ERR-12 and ERR-56, the domain restrictions, L-2.TABLE and the architecture dependency: all consumed with evidence (C1216 #10, C1220 Z1)",
+ "aiReview": "class12-source/CLASS12_INVERSE_TRIG_AI_REVIEW.c12_20.json: 2 artifacts, 7 objectives, 6 MINOR findings, all corrected; AI review, not human",
+ "qa": {
+  "tsc": {
+   "app": 0,
+   "build": 0
+  },
+  "fullSuite": {
+   "filesDiscovered": 178,
+   "filesExecuted": 178,
+   "tests": 3626,
+   "failed": 0,
+   "skipped": 0,
+   "exit": 0
+  },
+  "nonMutation": "the CHECKPOINT_128_MANIFEST (2271 files) verified unchanged after the full suite",
+  "regenerateFixedPoint": true,
+  "validateDecomposition": "valid"
+ },
+ "notInStageB": [
+  "ITF-03 graphs (Stage C)",
+  "browser walks, public-safe and adversarial builds (Stage C)"
+ ],
+ "humanReview": "none; nothing published or deployed",
+ "security": "SECURITY_SCAN_NOT_EXECUTED (no HAWK_API_KEY)"
+}

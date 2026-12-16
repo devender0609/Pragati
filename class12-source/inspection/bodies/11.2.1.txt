@@ -1,0 +1,83 @@
+[p3:11] 11.2.1 Direction cosines of a line passing through two points
+[p3:12] Since one and only one line passes through two given points, we can determine the
+[p3:13] direction cosines of a line passing through the given points P(x1, y1, z1) and Q(x2, y2, z2)
+[p3:14] as follows (Fig 11.2 (a)).
+[p3:15]                                                Fig 11.2
+[p3:16]     Let l, m, n be the direction cosines of the line PQ and let it makes angles α, β and γ
+[p3:17] with the x, y and z-axis, respectively.
+[p3:18]     Draw perpendiculars from P and Q to XY-plane to meet at R and S. Draw a
+[p3:19] perpendicular from P to QS to meet at N. Now, in right angle triangle PNQ, ∠PQN= γ
+[p3:20] (Fig 11.2 (b).
+[p3:21]                                    NQ   z −z
+[p3:22] Therefore,            cos γ =         = 2 1
+[p3:23]                                    PQ    PQ
+[p3:24]                             x2 − x1             y −y
+[p3:25] Similarly            cos α =        and cos β = 2 1
+[p3:26]                              PQ                  PQ
+[p3:27]    Hence, the direction cosines of the line segment joining the points P(x1, y1, z1) and
+[p3:28] Q(x2, y2, z2) are
+[p4:0]                                       x2 − x1 y2 − y1 z2 − z1
+[p4:1]                                              ,       ,
+[p4:2]                                         PQ      PQ      PQ
+[p4:3]                                                                                                2
+[p4:4] where                      PQ =        ( x2 − x1 ) 2 + ( y2 − y1 ) 2 + ( z2 − z1 )
+[p4:5]  ANote The direction ratios of the line segment joining P(x , y , z ) and Q(x , y , z )
+[p4:6]                                                                                1   1   1               2    2   2
+[p4:7]  may be taken as
+[p4:8]            x2 – x1, y2 – y1, z2 – z1 or x1 – x2, y1 – y2, z1 – z2
+[p4:9] Example 1 If a line makes angle 90°, 60° and 30° with the positive direction of x, y and
+[p4:10] z-axis respectively, find its direction cosines.
+[p4:11]                                                                                                                 1
+[p4:12] Solution Let the d . c .'s of the lines be l , m, n. Then l = cos 900 = 0, m = cos 600 =                          ,
+[p4:13]                                                                                                                 2
+[p4:14]                 3
+[p4:15] n = cos 300 =     .
+[p4:16]                2
+[p4:17] Example 2 If a line has direction ratios 2, – 1, – 2, determine its direction cosines.
+[p4:18] Solution Direction cosines are
+[p4:19]                    2                                  −1                               −2
+[p4:20]                                       ,                               ,
+[p4:21]                                                                           2 + (− 1) + (−2) 2
+[p4:22]            2           2          2         2           2         2        2               2
+[p4:23]           2 + ( −1) + (−2)                 2 + ( −1) + (−2)
+[p4:24]          2 −1 −2
+[p4:25] or        , ,
+[p4:26]          3 3 3
+[p4:27] Example 3 Find the direction cosines of the line passing through the two points
+[p4:28] (– 2, 4, – 5) and (1, 2, 3).
+[p4:29] Solution We know the direction cosines of the line passing through two points
+[p4:30] P(x1, y1, z1) and Q(x2, y2, z2) are given by
+[p4:31]                                   x2 − x1 y2 − y1 z2 − z1
+[p4:32]                                          ,       ,
+[p4:33]                                     PQ      PQ      PQ
+[p4:34]                                                 ( x2 − x1 ) 2 + ( y 2 − y1 ) 2 + (z 2 − z1 )
+[p4:35]                                                                                                    2
+[p4:36] where                             PQ =
+[p4:37] Here P is (– 2, 4, – 5) and Q is (1, 2, 3).
+[p4:38] So                           PQ = (1 − (−2)) 2 + (2 − 4)2 + (3 − (−5)) 2 =                                 77
+[p4:39] Thus, the direction cosines of the line joining two points is
+[p4:40]                                            3          −2       8
+[p4:41]                                               ,           ,
+[p4:42]                                            77          77      77
+[p5:0] Example 4 Find the direction cosines of x, y and z-axis.
+[p5:1] Solution The x-axis makes angles 0°, 90° and 90° respectively with x, y and z-axis.
+[p5:2] Therefore, the direction cosines of x-axis are cos 0°, cos 90°, cos 90° i.e., 1,0,0.
+[p5:3] Similarly, direction cosines of y-axis and z-axis are 0, 1, 0 and 0, 0, 1 respectively.
+[p5:4] Example 5 Show that the points A (2, 3, – 4), B (1, – 2, 3) and C (3, 8, – 11) are
+[p5:5] collinear.
+[p5:6] Solution Direction ratios of line joining A and B are
+[p5:7]      1 – 2, – 2 – 3, 3 + 4 i.e., – 1, – 5, 7.
+[p5:8]      The direction ratios of line joining B and C are
+[p5:9]      3 –1, 8 + 2, – 11 – 3, i.e., 2, 10, – 14.
+[p5:10]      It is clear that direction ratios of AB and BC are proportional, hence, AB is parallel
+[p5:11] to BC. But point B is common to both AB and BC. Therefore, A, B, C are
+[p5:12] collinear points.
+[p5:13]                                    EXERCISE 11.1
+[p5:14]   1. If a line makes angles 90°, 135°, 45° with the x, y and z-axes respectively, find its
+[p5:15]      direction cosines.
+[p5:16]   2. Find the direction cosines of a line which makes equal angles with the coordinate
+[p5:17]      axes.
+[p5:18]   3. If a line has the direction ratios –18, 12, – 4, then what are its direction cosines ?
+[p5:19]   4. Show that the points (2, 3, 4), (– 1, – 2, 1), (5, 8, 7) are collinear.
+[p5:20]   5. Find the direction cosines of the sides of the triangle whose vertices are
+[p5:21]      (3, 5, – 4), (– 1, 1, 2) and (– 5, – 5, – 2).

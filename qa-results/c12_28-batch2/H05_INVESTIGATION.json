@@ -1,0 +1,58 @@
+{
+ "checkpoint": "136",
+ "mutation": {
+  "id": "H05",
+  "name": "side resolution replaces a zero modulus by a bare 0 (the argument's domain is dropped)",
+  "file": "src/curriculum/continuity.ts",
+  "original": "return sign > 0 ? a : sign < 0 ? neg(a) : given(num(0), a);",
+  "mutant": "return sign > 0 ? a : sign < 0 ? neg(a) : num(0);"
+ },
+ "classification": "EQUIVALENT_WITH_DOCUMENTED_SCOPE",
+ "callPaths": {
+  "resolveConsumers": [
+   "continuity.ts oneSidedOwn: ratLimit(toRat(resolve(rule, c, s)), c, s) — the only consumer outside resolve itself",
+   "inside resolve: |a| → ratLocalSign(toRat(a)); [a] → ratLimit(toRat(a)) and ratLocalSign(d) with d.z = ra.z"
+  ],
+  "publicContractsReachingIt": [
+   "oneSidedLimit",
+   "limitAt",
+   "continuityAt (via limits)",
+   "continuityOnDomain (via continuityAt)",
+   "oneSidedDerivative / differentiabilityAt (limits of the difference quotient)",
+   "derivativeChecker (c12.28): checkDerivativeClaim, checkChainRule, checkParametricPoint, checkParametricClaim — through differentiabilityAt and oneSidedLimit only"
+  ],
+  "notReaching": [
+   "excludedPointsIn, cancelCommonFactor, isNowhereDefined, derivativeIdentity, parametricQuotientIdentity — they read the ORIGINAL expression's restrictions, never a resolved one"
+  ]
+ },
+ "argument": [
+  "The sign-0 branch is reached only when ratLocalSign(toRat(a)) returned 0. ratLocalSign throws NotDefinedNear first if any restriction polynomial of a is the zero polynomial (nowhere()), so at that point every restriction of a is a NON-ZERO polynomial and p ≡ 0.",
+  "toRat(given(0, a)) = {p: 0, q: 1, z: a.z}; toRat(0) = {p: 0, q: 1, z: []}. They differ only by a.z, a list of non-zero polynomials.",
+  "Every consumer of a resolved expression reads z only through nowhere() — \"is some restriction the zero polynomial?\" — which is false for both. A parent division adds its own restriction b.p, computed from p and q, which are identical. Floor resolution copies ra.z, again read only through nowhere().",
+  "Restrictions that are non-zero polynomials exclude finitely many points, which do not change a one-sided limit on a punctured neighbourhood. So every public result is identical: the mutant is equivalent ON THIS SCOPE."
+ ],
+ "assumptions": [
+  "resolve has exactly one external consumer (oneSidedOwn → ratLimit); enforced by test H1 in v0840C1228DerivativeChecker",
+  "no code enumerates the zeros of a resolved expression's restrictions (the Option A kernel and the checker never call resolve; enforced by H1)",
+  "if a future change lists exclusions of a resolved expression, H05 becomes observable and given(0, a) is then load-bearing: it is kept in production as defence in depth"
+ ],
+ "empiricalEvidence": [
+  {
+   "run": "before the checker",
+   "generatedExpressions": "zero-valued arguments with genuine restrictions (R − R, 0·R, (x−a)/(x−b) − same, (x − x)·1/(x−a), (R − R)^k) inside 10 contexts × 4 function shapes × 12 seeds",
+   "publicResults": 170400,
+   "sign0BranchHits": 340510,
+   "outputsIdentical": true
+  },
+  {
+   "run": "after the checker (reassessment, brief §4)",
+   "additional": "checkDerivativeClaim, checkChainRule and checkParametricPoint on the same functions",
+   "publicResults": 184800,
+   "checkerResults": 14400,
+   "sign0BranchHits": 476690,
+   "outputsIdentical": true
+  }
+ ],
+ "differentialSource": "tools/class12/c1228H05Differential.ts.txt (copied into an isolated workspace and run with the original and with the mutant)",
+ "counted": "NOT counted as detected; reported as an equivalent mutant"
+}

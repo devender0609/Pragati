@@ -1,0 +1,175 @@
+[p1:16] 6.2 Rate of Change of Quantities
+[p1:17]                                   ds
+[p1:18] Recall that by the derivative         , we mean the rate of change of distance s with
+[p1:19]                                   dt
+[p1:20] respect to the time t. In a similar fashion, whenever one quantity y varies with another
+[p1:21]                                                          dy
+[p1:22] quantity x, satisfying some rule y = f ( x ) , then         (or f ′(x)) represents the rate of
+[p1:23]                                                          dx
+[p1:24]                                   dy 
+[p1:25] change of y with respect to x and dx         (or f ′(x0)) represents the rate of change
+[p1:26]                                         x = x0
+[p1:27] of y with respect to x at x = x0 .
+[p1:28]      Further, if two variables x and y are varying with respect to another variable t, i.e.,
+[p1:29] if x = f (t ) and y = g (t ) , then by Chain Rule
+[p1:30]                                      dy   dy      dx      dx
+[p1:31]                                         =            , if    ≠0
+[p1:32]                                      dx   dt      dt      dt
+[p2:0]    Thus, the rate of change of y with respect to x can be calculated using the rate of
+[p2:1] change of y and that of x both with respect to t.
+[p2:2]       Let us consider some examples.
+[p2:3] Example 1 Find the rate of change of the area of a circle per second with respect to
+[p2:4] its radius r when r = 5 cm.
+[p2:5] Solution The area A of a circle with radius r is given by A = πr2. Therefore, the rate
+[p2:6]                                                                    dA d
+[p2:7] of change of the area A with respect to its radius r is given by     = ( π r 2 ) = 2π r .
+[p2:8]                                                                    dr dr
+[p2:9]                    dA
+[p2:10] When r = 5 cm,        = 10π . Thus, the area of the circle is changing at the rate of
+[p2:11]                    dr
+[p2:12] 10π cm2/s.
+[p2:13] Example 2 The volume of a cube is increasing at a rate of 9 cubic centimetres per
+[p2:14] second. How fast is the surface area increasing when the length of an edge is 10
+[p2:15] centimetres ?
+[p2:16] Solution Let x be the length of a side, V be the volume and S be the surface area of
+[p2:17] the cube. Then, V = x3 and S = 6x2, where x is a function of time t.
+[p2:18]                                    dV
+[p2:19] Now                                   = 9cm3/s (Given)
+[p2:20]                                    dt
+[p2:21]                                           dV d 3     d         dx
+[p2:22] Therefore                            9=     = ( x ) = ( x3 ) ⋅    (By Chain Rule)
+[p2:23]                                           dt dt      dx        dt
+[p2:24]                                                 dx
+[p2:25]                                        = 3x ⋅
+[p2:26]                                             2
+[p2:27]                                                 dt
+[p2:28]                                    dx   3
+[p2:29] or                                    = 2                                          ... (1)
+[p2:30]                                    dt   x
+[p2:31]                                    dS   d            d           dx
+[p2:32] Now                                   =    (6 x 2 ) = (6 x 2 ) ⋅        (By Chain Rule)
+[p2:33]                                    dt   dt           dx          dt
+[p2:34]                                                 3  36
+[p2:35]                                        = 12x ⋅  2  =                       (Using (1))
+[p2:36]                                                x  x
+[p2:37]                                    dS
+[p2:38] Hence, when           x = 10 cm,      = 3.6 cm2 /s
+[p2:39]                                    dt
+[p3:0] Example 3 A stone is dropped into a quiet lake and waves move in circles at a speed
+[p3:1] of 4cm per second. At the instant, when the radius of the circular wave is 10 cm, how
+[p3:2] fast is the enclosed area increasing?
+[p3:3] Solution The area A of a circle with radius r is given by A = πr2. Therefore, the rate
+[p3:4] of change of area A with respect to time t is
+[p3:5]                dA   d            d           dr        dr
+[p3:6]                   =    (π r 2 ) = (π r 2 ) ⋅    = 2π r                (By Chain Rule)
+[p3:7]                dt   dt           dr          dt        dt
+[p3:8]                                   dr
+[p3:9] It is given that                     = 4cm/s
+[p3:10]                                   dt
+[p3:11]                                  dA
+[p3:12] Therefore, when r = 10 cm,            = 2π (10) (4) = 80π
+[p3:13]                                   dt
+[p3:14] Thus, the enclosed area is increasing at the rate of 80π cm2/s, when r = 10 cm.
+[p3:15]               dy
+[p3:16]  ANote dx is positive if y increases as x increases and is negative if y decreases
+[p3:17]  as x increases.
+[p3:18] Example 4 The length x of a rectangle is decreasing at the rate of 3 cm/minute and
+[p3:19] the width y is increasing at the rate of 2cm/minute. When x =10cm and y = 6cm, find
+[p3:20] the rates of change of (a) the perimeter and (b) the area of the rectangle.
+[p3:21] Solution Since the length x is decreasing and the width y is increasing with respect to
+[p3:22] time, we have
+[p3:23]               dx                                dy
+[p3:24]                   = −3 cm/min           and        = 2 cm/min
+[p3:25]                dt                               dt
+[p3:26]  (a) The perimeter P of a rectangle is given by
+[p3:27]                                   P = 2 (x + y)
+[p3:28]                                 dP        dx dy 
+[p3:29]       Therefore                      = 2  +  = 2 ( −3 + 2) = −2 cm/min
+[p3:30]                                  dt       dt dt 
+[p3:31]  (b) The area A of the rectangle is given by
+[p3:32]                                   A=x . y
+[p3:33]                                   dA   dx          dy
+[p3:34]       Therefore                      =    ⋅ y + x⋅
+[p3:35]                                   dt   dt          dt
+[p3:36]                                       = – 3(6) + 10(2) (as x = 10 cm and y = 6 cm)
+[p3:37]                                       = 2 cm2/min
+[p4:0] Example 5 The total cost C(x) in Rupees, associated with the production of x units of
+[p4:1] an item is given by
+[p4:2]                       C (x) = 0.005 x3 – 0.02 x2 + 30x + 5000
+[p4:3]      Find the marginal cost when 3 units are produced, where by marginal cost we
+[p4:4] mean the instantaneous rate of change of total cost at any level of output.
+[p4:5] Solution Since marginal cost is the rate of change of total cost with respect to the
+[p4:6] output, we have
+[p4:7]                                           dC
+[p4:8] Marginal                   cost (MC) =       = 0.005(3x 2 ) − 0.02(2 x ) + 30
+[p4:9]                                           dx
+[p4:10]                            x = 3, MC = 0.015(3 ) − 0.04(3) + 30
+[p4:11]                                                   2
+[p4:12] When
+[p4:13]                                       = 0.135 – 0.12 + 30 = 30.015
+[p4:14] Hence, the required marginal cost is ` 30.02 (nearly).
+[p4:15] Example 6 The total revenue in Rupees received from the sale of x units of a product
+[p4:16] is given by R(x) = 3x2 + 36x + 5. Find the marginal revenue, when x = 5, where by
+[p4:17] marginal revenue we mean the rate of change of total revenue with respect to the
+[p4:18] number of items sold at an instant.
+[p4:19] Solution Since marginal revenue is the rate of change of total revenue with respect to
+[p4:20] the number of units sold, we have
+[p4:21]                                        dR
+[p4:22] Marginal Revenue                (MR) =     = 6 x + 36
+[p4:23]                                         dx
+[p4:24] When                              x = 5, MR = 6(5) + 36 = 66
+[p4:25] Hence, the required marginal revenue is ` 66.
+[p4:26]                                   EXERCISE 6.1
+[p4:27]   1. Find the rate of change of the area of a circle with respect to its radius r when
+[p4:28]      (a) r = 3 cm                        (b) r = 4 cm
+[p4:29]   2. The volume of a cube is increasing at the rate of 8 cm3/s. How fast is the
+[p4:30]      surface area increasing when the length of an edge is 12 cm?
+[p4:31]   3. The radius of a circle is increasing uniformly at the rate of 3 cm/s. Find the rate
+[p4:32]      at which the area of the circle is increasing when the radius is 10 cm.
+[p4:33]   4. An edge of a variable cube is increasing at the rate of 3 cm/s. How fast is the
+[p4:34]      volume of the cube increasing when the edge is 10 cm long?
+[p4:35]   5. A stone is dropped into a quiet lake and waves move in circles at the speed of
+[p4:36]      5 cm/s. At the instant when the radius of the circular wave is 8 cm, how fast is
+[p4:37]      the enclosed area increasing?
+[p5:0]  6. The radius of a circle is increasing at the rate of 0.7 cm/s. What is the rate of
+[p5:1]     increase of its circumference?
+[p5:2]  7. The length x of a rectangle is decreasing at the rate of 5 cm/minute and the
+[p5:3]     width y is increasing at the rate of 4 cm/minute. When x = 8cm and y = 6cm, find
+[p5:4]     the rates of change of (a) the perimeter, and (b) the area of the rectangle.
+[p5:5]  8. A balloon, which always remains spherical on inflation, is being inflated by pumping
+[p5:6]     in 900 cubic centimetres of gas per second. Find the rate at which the radius of
+[p5:7]     the balloon increases when the radius is 15 cm.
+[p5:8]  9. A balloon, which always remains spherical has a variable radius. Find the rate at
+[p5:9]     which its volume is increasing with the radius when the later is 10 cm.
+[p5:10] 10. A ladder 5 m long is leaning against a wall. The bottom of the ladder is pulled
+[p5:11]     along the ground, away from the wall, at the rate of 2cm/s. How fast is its height
+[p5:12]     on the wall decreasing when the foot of the ladder is 4 m away from the wall ?
+[p5:13] 11. A particle moves along the curve 6y = x3 +2. Find the points on the curve at
+[p5:14]     which the y-coordinate is changing 8 times as fast as the x-coordinate.
+[p5:15]                                                            1
+[p5:16] 12. The radius of an air bubble is increasing at the rate of cm/s. At what rate is the
+[p5:17]                                                            2
+[p5:18]       volume of the bubble increasing when the radius is 1 cm?
+[p5:19]                                                                               3
+[p5:20] 13. A balloon, which always remains spherical, has a variable diameter          (2 x + 1) .
+[p5:21]                                                                               2
+[p5:22]      Find the rate of change of its volume with respect to x.
+[p5:23] 14. Sand is pouring from a pipe at the rate of 12 cm3/s. The falling sand forms a cone
+[p5:24]      on the ground in such a way that the height of the cone is always one-sixth of the
+[p5:25]      radius of the base. How fast is the height of the sand cone increasing when the
+[p5:26]      height is 4 cm?
+[p5:27] 15. The total cost C (x) in Rupees associated with the production of x units of an
+[p5:28]      item is given by
+[p5:29]                       C (x) = 0.007x3 – 0.003x2 + 15x + 4000.
+[p5:30]      Find the marginal cost when 17 units are produced.
+[p5:31] 16. The total revenue in Rupees received from the sale of x units of a product is
+[p5:32]      given by
+[p5:33]                               R (x) = 13x2 + 26x + 15.
+[p5:34]      Find the marginal revenue when x = 7.
+[p5:35] Choose the correct answer for questions 17 and 18.
+[p5:36] 17. The rate of change of the area of a circle with respect to its radius r at r = 6 cm is
+[p5:37]      (A) 10π             (B) 12π          (C) 8π           (D) 11π
+[p6:0] 18. The total revenue in Rupees received from the sale of x units of a product is
+[p6:1]     given by
+[p6:2]     R(x) = 3x2 + 36x + 5. The marginal revenue, when x = 15 is
+[p6:3]     (A) 116            (B) 96         (C) 90         (D) 126
